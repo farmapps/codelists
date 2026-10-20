@@ -1,0 +1,9 @@
+{
+  "$type": "nl.agroconnect.codelist.nutrient",
+  "listEntry": {
+    "entryId": "NaO",
+    "name": "Sodium oxide",
+    "description": "Not essential for most plants; helps some crops such as beet, celery and spinach; too much harms the soil",
+    "added": "2026-10-20T00:00:00Z"
+  }
+}

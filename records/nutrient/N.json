@@ -1,0 +1,9 @@
+{
+  "$type": "nl.agroconnect.codelist.nutrient",
+  "listEntry": {
+    "entryId": "N",
+    "name": "Nitrogen",
+    "description": "Leaf and stem growth, green colour",
+    "added": "2026-10-20T00:00:00Z"
+  }
+}
