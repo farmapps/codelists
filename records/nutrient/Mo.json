@@ -4,6 +4,13 @@
     "entryId": "Mo",
     "name": "Molybdenum",
     "description": "Nitrogen metabolism, nitrogen fixation in legumes",
-    "added": "2026-10-20T00:00:00Z"
+    "added": "2026-10-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Molybdeen",
+        "description": "Stikstofstofwisseling, stikstofbinding bij vlinderbloemigen"
+      }
+    ]
   }
 }

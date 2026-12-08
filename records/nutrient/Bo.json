@@ -4,6 +4,13 @@
     "entryId": "Bo",
     "name": "Boron",
     "description": "Cell walls, pollination, fruit set",
-    "added": "2026-10-20T00:00:00Z"
+    "added": "2026-10-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Borium",
+        "description": "Celwanden, bestuiving, vruchtzetting"
+      }
+    ]
   }
 }

@@ -4,6 +4,13 @@
     "entryId": "CaO",
     "name": "Calcium oxide",
     "description": "Cell walls, root tips; prevents blossom-end rot",
-    "added": "2026-10-20T00:00:00Z"
+    "added": "2026-10-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Calciumoxide",
+        "description": "Celwanden, worteltoppen; voorkomt neusrot"
+      }
+    ]
   }
 }

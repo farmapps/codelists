@@ -4,6 +4,13 @@
     "entryId": "Fe",
     "name": "Iron",
     "description": "Making chlorophyll; too little gives yellow young leaves (chlorosis)",
-    "added": "2026-10-20T00:00:00Z"
+    "added": "2026-10-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "IJzer",
+        "description": "Aanmaak van bladgroen; een tekort geeft gele jonge bladeren (chlorose)"
+      }
+    ]
   }
 }

@@ -4,6 +4,13 @@
     "entryId": "K2O",
     "name": "Potassium oxide",
     "description": "Water regulation, fruit quality, disease resistance",
-    "added": "2026-10-20T00:00:00Z"
+    "added": "2026-10-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaliumoxide",
+        "description": "Waterhuishouding, vruchtkwaliteit, weerstand tegen ziekten"
+      }
+    ]
   }
 }

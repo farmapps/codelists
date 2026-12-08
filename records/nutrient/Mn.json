@@ -4,6 +4,13 @@
     "entryId": "Mn",
     "name": "Manganese",
     "description": "Photosynthesis, enzymes",
-    "added": "2026-10-20T00:00:00Z"
+    "added": "2026-10-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mangaan",
+        "description": "Fotosynthese, enzymen"
+      }
+    ]
   }
 }
