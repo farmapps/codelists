@@ -1,0 +1,3 @@
+# Codelists
+
+Convert all excel files in the folder docs/codelists to codelist records, a code list is an atproto lexicon and the list entries are the records als list should share the same nsid prefix of nl.agroconnect.codelist. For codelist cl363 there is an example nl.agroconnect.codelist.nutrient the main language in the entries should be english and other languages added as localized versions when available the code of the list should be the entryid and also the atproto recordkey the orginal list name (clxxx) should be added as a thirdparti ID see the published nl.agroconnect.ecrop lexicons records should be publishable and validate with the goat tool 
