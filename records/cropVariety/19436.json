@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19436",
+    "name": "Welsa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Welsa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19436",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

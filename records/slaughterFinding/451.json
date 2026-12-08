@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "451",
+    "name": "Multiple abscesses peritoneum",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Multipele abcessen buikvlies"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "451",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

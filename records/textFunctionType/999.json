@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.textFunctionType",
+  "listEntry": {
+    "entryId": "999",
+    "name": "Free text",
+    "added": "2019-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "999",
+        "schemeId": "cl603"
+      }
+    ]
+  }
+}

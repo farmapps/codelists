@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1040107",
+    "name": "Rapeseed",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Raapzaad"
+      },
+      {
+        "lang": "fr",
+        "name": "Colza"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1040107",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Brassica rapa subsp. oleifera",
+  "eppoCode": "BRSRO"
+}

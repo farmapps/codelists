@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "343",
+    "name": "Agrotop TurboDrop HiSpeed 110-02",
+    "added": "2019-03-28T00:00:00Z",
+    "deleted": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrotop TurboDrop HiSpeed 110-02"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "343",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

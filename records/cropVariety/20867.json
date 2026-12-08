@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20867",
+    "name": "Viper",
+    "added": "2025-01-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Viper"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20867",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

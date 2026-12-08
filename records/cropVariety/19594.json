@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19594",
+    "name": "Yabi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Yabi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19594",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

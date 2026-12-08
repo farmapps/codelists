@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "342",
+    "name": "Groenten vers",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groenten vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "342",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

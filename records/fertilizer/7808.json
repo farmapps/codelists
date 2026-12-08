@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7808",
+    "name": "Lebosol-Magphos",
+    "added": "2025-08-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lebosol-Magphos",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7808",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

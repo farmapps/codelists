@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "HOLLANDBEAN",
+    "name": "Holland Bean",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Holland Bean"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HOLLANDBEAN",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

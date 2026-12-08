@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "36",
+    "name": "Hypro Guardian Air 110-04",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hypro Guardian Air 110-04"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "36",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

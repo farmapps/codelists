@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20200",
+    "name": "SX Avalanche RR",
+    "added": "2019-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SX Avalanche RR"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20200",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

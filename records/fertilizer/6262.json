@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6262",
+    "name": "Organic agricultural compost (VAR)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GFT-landbouwcompost (VAR)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6262",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

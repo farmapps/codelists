@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "109",
+    "name": "Onbedekt gangbaar biologisch",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbedekt gangbaar biologisch",
+        "description": "Verder opsplitsen via ContainerCategory."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "109",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

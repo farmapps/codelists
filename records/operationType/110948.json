@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110948",
+    "name": "Topping",
+    "added": "2018-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Toppen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110948",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12566",
+    "name": "Dixi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dixi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12566",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

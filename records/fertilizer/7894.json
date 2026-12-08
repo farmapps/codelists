@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7894",
+    "name": "Profi Zink Plus",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Profi Zink Plus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7894",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

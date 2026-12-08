@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040693",
+    "name": "Tulip tree",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amerikaanse tulpenboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Tulipe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040693",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Liriodendron tulipifera",
+  "eppoCode": "LIRTU"
+}

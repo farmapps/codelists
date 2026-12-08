@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041230",
+    "name": "Dyers oak",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verfeik"
+      },
+      {
+        "lang": "fr",
+        "name": "Chêne à plumes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041230",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Quercus velutina",
+  "eppoCode": "QUEVE"
+}

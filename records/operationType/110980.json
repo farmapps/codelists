@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110980",
+    "name": "Planting hole punching",
+    "added": "2019-03-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Plantgaten ponzen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110980",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

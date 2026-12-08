@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20075",
+    "name": "HM 1823",
+    "added": "2018-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "HM 1823",
+        "description": "oud: 20068"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20075",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

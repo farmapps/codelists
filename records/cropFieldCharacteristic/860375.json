@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860375",
+    "name": "Kosten loonwerk bemesting",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kosten loonwerk bemesting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860375",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

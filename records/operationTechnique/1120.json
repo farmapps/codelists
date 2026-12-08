@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1120",
+    "name": "Natural enemy",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natuurlijke vijanden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1120",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041723",
+    "name": "Japanese royal fern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koningsvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Fougère royale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041723",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Osmunda japonica",
+  "eppoCode": "OSMJA"
+}

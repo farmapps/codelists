@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "151000",
+    "name": "Melkquota (Kompensatieregeling",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melkquota (Kompensatieregeling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "151000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

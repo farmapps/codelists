@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_8413_NL",
+    "name": "Oxytetracycline 40% WO",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oxytetracycline 40% WO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 8413",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042014",
+    "name": "False apple mint",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wollige munt"
+      },
+      {
+        "lang": "fr",
+        "name": "Menthe laineuse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042014",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Mentha rotundifolia",
+  "eppoCode": "MENRO"
+}

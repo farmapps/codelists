@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3437",
+    "name": "Crop Fuel",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crop Fuel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3437",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

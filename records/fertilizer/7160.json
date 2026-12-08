@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7160",
+    "name": "Piglet slurry",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lisier - Porc (cochonets)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7160",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20068",
+    "name": "Cornet",
+    "added": "2018-07-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cornet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20068",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

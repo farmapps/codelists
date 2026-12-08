@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "35",
+    "name": "Kippen: Geheel of gedeeltelijk strooiselstal (incl. volièrestal/scharrelstal)",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kippen: Geheel of gedeeltelijk strooiselstal (incl. volièrestal/scharrelstal)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "35",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "26.8",
+  "phosphatePerTon": "24.9"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16077",
+    "name": "Norlin",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Norlin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16077",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

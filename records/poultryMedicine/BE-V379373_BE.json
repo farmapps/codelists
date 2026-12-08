@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V379373_BE",
+    "name": "Hydrodoxx 50% (Pot)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hydrodoxx 50% (Pot)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V379373",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.advisedFertilizerElement",
+  "listEntry": {
+    "entryId": "BBWR33",
+    "name": "Water retention at pF 3,3",
+    "added": "2022-02-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waterretentie bij pF 3,3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BBWR33",
+        "schemeId": "cl080"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

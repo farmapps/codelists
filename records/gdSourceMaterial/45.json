@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "45",
+    "name": "Weefsel",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weefsel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "45",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

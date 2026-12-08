@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7289",
+    "name": "Top Mix Standard",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Mix standaard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7289",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

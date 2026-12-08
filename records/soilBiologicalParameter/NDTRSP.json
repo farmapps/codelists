@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
+  "listEntry": {
+    "entryId": "NDTRSP",
+    "name": "Tr.spp_min_100_C",
+    "added": "2018-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tr.spp_min_100_C",
+        "description": "nieuw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NDTRSP",
+        "schemeId": "cl074"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LOR001"
+  }
+}

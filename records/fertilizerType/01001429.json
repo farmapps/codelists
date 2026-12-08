@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "01001429",
+    "name": "Herwonnen fosfaten (o.a. struviet)",
+    "added": "2016-01-13T00:00:00Z",
+    "modified": "2016-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Herwonnen fosfaten (o.a. struviet)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "01001429",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

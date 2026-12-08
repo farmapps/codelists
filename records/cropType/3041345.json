@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041345",
+    "name": "Fraser fir",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fraserspar"
+      },
+      {
+        "lang": "fr",
+        "name": "Sapin de fraser"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041345",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Abies fraseri",
+  "eppoCode": "ABIFR"
+}

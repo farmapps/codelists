@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "4007",
+    "name": "60er Kali",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "60er Kali"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4007",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

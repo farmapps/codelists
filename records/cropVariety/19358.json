@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19358",
+    "name": "Vollenda",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vollenda"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19358",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

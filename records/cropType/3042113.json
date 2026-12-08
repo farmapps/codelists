@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042113",
+    "name": "Poker plant",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grote lisdodde"
+      },
+      {
+        "lang": "fr",
+        "name": "La quenouille"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042113",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Typha latifolia",
+  "eppoCode": "TYHLA"
+}

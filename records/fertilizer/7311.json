@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7311",
+    "name": "Entec corn fertilizer NP 25-5 + 0.3 B",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ENTEC maïsmest NP 25-5+0.3 B"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7311",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

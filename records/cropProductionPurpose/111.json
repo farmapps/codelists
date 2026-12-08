@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "111",
+    "name": "dry harvesting",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Droog te oogsten"
+      },
+      {
+        "lang": "fr",
+        "name": "récolte sèche"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "111",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

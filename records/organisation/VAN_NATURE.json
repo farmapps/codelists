@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "VAN_NATURE",
+    "name": "Van Nature",
+    "added": "2019-02-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Nature"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAN_NATURE",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

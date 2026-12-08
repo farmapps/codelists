@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "2_162",
+    "name": "Bacteriële infectie",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bacteriële infectie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "162",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "2"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2030402",
+    "name": "Husk tomato",
+    "added": "2017-02-06T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tomatillo"
+      },
+      {
+        "lang": "fr",
+        "name": "Tomatillo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2030402",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Physalis philadelphica",
+  "eppoCode": "PHYIX"
+}

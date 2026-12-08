@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17662",
+    "name": "Royale",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Royale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17662",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

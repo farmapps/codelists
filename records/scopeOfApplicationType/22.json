@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.scopeOfApplicationType",
+  "listEntry": {
+    "entryId": "22",
+    "name": "Field vegetable prodution",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vollegrondsgroententeelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "22",
+        "schemeId": "cl364"
+      }
+    ]
+  }
+}

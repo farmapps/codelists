@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "60200",
+    "name": "Single seed drilling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Precisiezaaien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60200",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

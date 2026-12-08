@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationOrder",
+  "listEntry": {
+    "entryId": "65",
+    "name": "zwaar maaien",
+    "added": "2021-10-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "zwaar maaien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "65",
+        "schemeId": "cl255"
+      }
+    ]
+  }
+}

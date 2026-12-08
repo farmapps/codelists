@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20353",
+    "name": "Kwanza",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kwanza"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20353",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

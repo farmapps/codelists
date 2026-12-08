@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "RAIFFEISEN_HMH",
+    "name": "Raiffeisen Hohe Mark Hamaland",
+    "added": "2022-07-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Raiffeisen Hohe Mark Hamaland",
+        "description": "Raiffeisen Hohe Mark Hamaland, Hafenstrasse 11-13, 46483 Wesel, Duitsland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "RAIFFEISEN_HMH",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20096",
+    "name": "Hermosa",
+    "added": "2019-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hermosa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20096",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

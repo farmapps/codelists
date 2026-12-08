@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "361",
+    "name": "Cacaobonenmeel",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cacaobonenmeel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "361",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

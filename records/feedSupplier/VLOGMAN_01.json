@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VLOGMAN_01",
+    "name": "Veevoederhandel H. Vlogman te Vorden",
+    "added": "2017-04-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veevoederhandel H. Vlogman te Vorden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VLOGMAN_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

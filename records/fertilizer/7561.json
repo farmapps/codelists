@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7561",
+    "name": "Powerbasic Nevis 290",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Powerbasic Nevis / 290"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7561",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

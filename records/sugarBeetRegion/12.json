@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetRegion",
+  "listEntry": {
+    "entryId": "12",
+    "name": "Zuidoost löss",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuidoost löss"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl044"
+      }
+    ]
+  }
+}

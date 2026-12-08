@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010135",
+    "name": "Glory of the snow",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grote sneeuwroem"
+      },
+      {
+        "lang": "fr",
+        "name": "Snowdrop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010135",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Chionodoxa forbesii",
+  "eppoCode": "CIXFO"
+}

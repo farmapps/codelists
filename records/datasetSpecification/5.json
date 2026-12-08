@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.datasetSpecification",
+  "listEntry": {
+    "entryId": "5",
+    "name": "gewasanalyses",
+    "added": "2012-11-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "gewasanalyses"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl258"
+      }
+    ]
+  }
+}

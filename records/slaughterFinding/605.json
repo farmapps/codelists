@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "605",
+    "name": "tumor back",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tumor rug"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "605",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "080302",
+    "name": "loin eye area P2",
+    "added": "2025-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "080302",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

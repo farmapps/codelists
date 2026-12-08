@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16549",
+    "name": "Peace Flame",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Peace Flame"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16549",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

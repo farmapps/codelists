@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "276",
+    "name": "Maisglutenvoer vers (corngold)",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maisglutenvoer vers (corngold)",
+        "description": "Incl. maisglutenvoer vers valt onder EV- overig terwijl het een nat bijproduct is dat ontstaat bij de natte zetmeelwinning uit mais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "276",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

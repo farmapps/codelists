@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20621",
+    "name": "PigCorn Middenvroeg",
+    "added": "2022-07-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PigCorn Middenvroeg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20621",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

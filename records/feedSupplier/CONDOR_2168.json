@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_2168",
+    "name": "VOF G. Sonder, Echelpoelweg 12, 7595 KA Weerselo",
+    "added": "2016-06-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "VOF G. Sonder, Echelpoelweg 12, 7595 KA Weerselo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_2168",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "10",
+    "name": "Rundvee: Vaste mest",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rundvee: Vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "6.4",
+  "phosphatePerTon": "3.2"
+}

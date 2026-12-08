@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBREIN",
+    "name": "Ruw eiwit totaal",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruw eiwit totaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBREIN",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

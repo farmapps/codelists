@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153134",
+    "name": "FOM Back-fat",
+    "added": "2021-07-09T00:00:00Z",
+    "modified": "2021-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FOM spekdikte"
+      },
+      {
+        "lang": "de",
+        "name": "FOM_SPECKMASS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153134",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

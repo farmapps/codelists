@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.containerType",
+  "listEntry": {
+    "entryId": "BOTTLE",
+    "name": "bottle",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "fles"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BOTTLE",
+        "schemeId": "cl380"
+      }
+    ]
+  }
+}

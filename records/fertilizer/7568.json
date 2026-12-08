@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7568",
+    "name": "Silifeed 15/ 500",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Silifeed 15/500"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7568",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

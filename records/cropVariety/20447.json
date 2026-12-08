@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20447",
+    "name": "Balard",
+    "added": "2021-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Balard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20447",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

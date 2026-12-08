@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000000208",
+    "name": "Weidegangtoeslag (Ondernemingsdeel)",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weidegangtoeslag (Ondernemingsdeel)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000000208",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11222",
+    "name": "Boldor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boldor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11222",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

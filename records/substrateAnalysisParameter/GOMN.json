@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.substrateAnalysisParameter",
+  "listEntry": {
+    "entryId": "GOMN",
+    "name": "Mn",
+    "added": "2022-04-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GOMN",
+        "schemeId": "cl447"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "M33"
+  }
+}

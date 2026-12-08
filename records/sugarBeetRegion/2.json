@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetRegion",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Zeeuwse Eilanden",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zeeuwse Eilanden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl044"
+      }
+    ]
+  }
+}

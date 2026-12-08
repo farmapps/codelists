@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20974",
+    "name": "Baroque",
+    "added": "2025-09-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baroque"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20974",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

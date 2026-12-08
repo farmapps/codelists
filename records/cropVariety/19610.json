@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19610",
+    "name": "Yellow Flight",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Yellow Flight"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19610",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

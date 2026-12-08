@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "985",
+    "name": "Tulp, overige bloemkwekerijgewassen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tulp, overige bloemkwekerijgewassen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "985",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

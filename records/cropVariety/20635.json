@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20635",
+    "name": "KWS Sabrum",
+    "added": "2022-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "KWS Sabrum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20635",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

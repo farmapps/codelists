@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19144",
+    "name": "Valenciennes",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Valenciennes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19144",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

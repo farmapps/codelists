@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "51766_DE",
+    "name": "Salinomycin-Natrium 120 g/kg (Sacox 120 microGranulat",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Salinomycin-Natrium 120 g/kg (Sacox 120 microGranulat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "51766",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "DE"
+}

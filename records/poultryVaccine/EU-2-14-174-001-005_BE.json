@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "EU-2-14-174-001-005_BE",
+    "name": "Nobilis IB Primo QX",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis IB Primo QX"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EU/2/14/174/001–005",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

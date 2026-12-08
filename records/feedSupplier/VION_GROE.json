@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VION_GROE",
+    "name": "Vion Groenlo BV, Den Sliem 8, Groenlo",
+    "added": "2020-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vion Groenlo BV, Den Sliem 8, Groenlo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VION_GROE",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

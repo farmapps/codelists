@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "920",
+    "name": "DBL (920)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DBL (920)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "920",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.compostSludgeParameter",
+  "listEntry": {
+    "entryId": "125",
+    "name": "Total pollution (product)",
+    "added": "2023-09-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Totale verontreiniging (product)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "125",
+        "schemeId": "cl499"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

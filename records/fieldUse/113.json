@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "113",
+    "name": "Eenmalige oogst",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eenmalige oogst",
+        "description": "Is een TeeltSysteem?"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "113",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

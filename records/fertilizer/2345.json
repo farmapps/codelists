@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2345",
+    "name": "Laying hen manure, aviary system (35A)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Legkippenmest volie.(35A)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2345",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17183",
+    "name": "Red Cap",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Cap"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17183",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

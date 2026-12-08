@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_6377",
+    "name": "Keizer Feerwerd",
+    "added": "2012-02-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Keizer Feerwerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_6377",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

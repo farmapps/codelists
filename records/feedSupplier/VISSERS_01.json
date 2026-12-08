@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VISSERS_01",
+    "name": "Vissers Mengvoeders B.V., Helvoirt",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vissers Mengvoeders B.V., Helvoirt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VISSERS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

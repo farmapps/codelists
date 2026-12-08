@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "173",
+    "name": "Vreugdenhil Milksupply Belgie BV",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vreugdenhil Milksupply Belgie BV",
+        "description": "per 1-4-2024"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "173",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

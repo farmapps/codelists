@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1302",
+    "name": "43.2 Unaccept. risk of contamin. of meat",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "43.2 Onaanvaardbaar risico verontreiniging vlees"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1302",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

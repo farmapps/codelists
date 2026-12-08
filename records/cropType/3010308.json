@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010308",
+    "name": "Eternal Flame",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eeuwige vlam"
+      },
+      {
+        "lang": "fr",
+        "name": "Flamme éternelle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010308",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Calathea crocata",
+  "eppoCode": "CBACR"
+}

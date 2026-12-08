@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18666",
+    "name": "Taninaso",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Taninaso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18666",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

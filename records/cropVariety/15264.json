@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15264",
+    "name": "Maradonna",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maradonna"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15264",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

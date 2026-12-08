@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "268",
+    "name": "Tempo OUD (268)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tempo OUD (268)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "268",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

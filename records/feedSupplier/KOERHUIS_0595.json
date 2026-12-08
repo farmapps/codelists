@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0595",
+    "name": "Terhorst Mengvoeder-Kunstmest B.V.",
+    "added": "2015-12-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Terhorst Mengvoeder-Kunstmest B.V."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0595",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "10",
+    "name": "EDI-schaap I&R",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDI-schaap I&R"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

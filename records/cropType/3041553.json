@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041553",
+    "name": "Bamboo",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dwergbamboe"
+      },
+      {
+        "lang": "fr",
+        "name": "Le bambou nain"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041553",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pleioblastus argenteostriatus",
+  "eppoCode": "PLEAR"
+}

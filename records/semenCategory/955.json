@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "955",
+    "name": "Cofok (955)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cofok (955)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "955",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

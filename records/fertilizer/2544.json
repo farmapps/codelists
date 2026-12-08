@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2544",
+    "name": "Horti-molybdenum",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Horti-Molybdeen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2544",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

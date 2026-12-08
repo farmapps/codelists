@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16978",
+    "name": "Purdy",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Purdy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16978",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041597",
+    "name": "Cuckoo-pint",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gevlekte aronskelk"
+      },
+      {
+        "lang": "fr",
+        "name": "Arum tacheté"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041597",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Arum maculatum",
+  "eppoCode": "ABGMA"
+}

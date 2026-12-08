@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040590",
+    "name": "Hollyhock",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Balkanroos"
+      },
+      {
+        "lang": "fr",
+        "name": "Guimauve pâle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040590",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Alcea pallida",
+  "eppoCode": "AKAPA"
+}

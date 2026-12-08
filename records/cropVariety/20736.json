@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20736",
+    "name": "Bellise",
+    "added": "2023-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bellise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20736",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

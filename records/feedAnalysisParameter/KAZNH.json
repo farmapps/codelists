@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "KAZNH",
+    "name": "Zink (microgram/kg)",
+    "added": "2026-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zink (microgram/kg)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KAZNH",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MCKG"
+  }
+}

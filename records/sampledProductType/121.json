@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "121",
+    "name": "Klaver+Gras kuil/balen",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2026-03-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klaver+Gras kuil/balen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "121",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

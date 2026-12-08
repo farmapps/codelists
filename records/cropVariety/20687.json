@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20687",
+    "name": "Orenda",
+    "added": "2023-01-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Orenda"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20687",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

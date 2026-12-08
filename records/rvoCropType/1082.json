@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1082",
+    "name": "Buxus, pot- en containerveld",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Buxus, pot- en containerveld"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1082",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

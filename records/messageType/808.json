@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "808",
+    "name": "postAnimalLocation",
+    "added": "2021-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "postAnimalLocation"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "808",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

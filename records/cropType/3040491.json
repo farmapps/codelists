@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040491",
+    "name": "Coastal gazania",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Middaggoud"
+      },
+      {
+        "lang": "fr",
+        "name": "L'or du midi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040491",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Gazania rigens",
+  "eppoCode": "GAZRI"
+}

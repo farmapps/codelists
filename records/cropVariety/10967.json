@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10967",
+    "name": "Bel Air",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bel Air"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10967",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

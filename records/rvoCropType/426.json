@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "426",
+    "name": "Overige groenbemesters, vlinderbloemige-",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige groenbemesters, vlinderbloemige-"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "426",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

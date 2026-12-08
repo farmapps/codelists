@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003020",
+    "name": "Toeslag bijzondere melk",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Toeslag bijzondere melk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003020",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

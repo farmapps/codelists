@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "FR",
+    "name": "Free Range (niet gebruikt)",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Free Range (niet gebruikt)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FR",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

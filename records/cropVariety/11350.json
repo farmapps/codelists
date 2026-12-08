@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11350",
+    "name": "Breugel",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Breugel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11350",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

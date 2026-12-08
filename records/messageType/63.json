@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "63",
+    "name": "EDI-Zuivel, Belgische bedrijven voor het NRS (VRV-België)",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDI-Zuivel, Belgische bedrijven voor het NRS (VRV-België)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "63",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

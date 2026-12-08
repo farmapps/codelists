@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9034",
+    "name": "Zomergerst",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zomergerst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9034",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.datasetSpecification",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Dataset specification (AgroConnect code list CL258)",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          }
+        }
+      }
+    }
+  }
+}

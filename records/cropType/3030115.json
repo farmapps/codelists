@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030115",
+    "name": "Broom",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brem"
+      },
+      {
+        "lang": "fr",
+        "name": "Genêt à balai"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030115",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cytisus scoparius",
+  "eppoCode": "SAOSC"
+}

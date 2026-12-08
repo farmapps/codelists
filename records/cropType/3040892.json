@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040892",
+    "name": "Golden rain",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gouden regen"
+      },
+      {
+        "lang": "fr",
+        "name": "Pluie d'or"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040892",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Laburnum x watereri",
+  "eppoCode": "LABWA"
+}

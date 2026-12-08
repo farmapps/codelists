@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1041",
+    "name": "Chrysant, bloembollen en -knollen",
+    "added": "2016-01-01T00:00:00Z",
+    "deleted": "2018-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chrysant, bloembollen en -knollen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1041",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

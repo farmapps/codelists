@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "385",
+    "name": "16-50 µm",
+    "added": "2020-10-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "16-50 µm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "385",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

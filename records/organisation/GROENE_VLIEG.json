@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "GROENE_VLIEG",
+    "name": "De Groene Vlieg",
+    "added": "2016-05-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "De Groene Vlieg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GROENE_VLIEG",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

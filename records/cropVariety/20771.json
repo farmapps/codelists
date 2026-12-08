@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20771",
+    "name": "Aveline",
+    "added": "2024-05-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aveline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20771",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

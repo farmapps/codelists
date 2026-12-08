@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10416",
+    "name": "Anosta",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Anosta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10416",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

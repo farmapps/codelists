@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17577",
+    "name": "Rosaly",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rosaly"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17577",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

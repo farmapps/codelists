@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20095",
+    "name": "Primabelle",
+    "added": "2019-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Primabelle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20095",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

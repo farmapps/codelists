@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.greenManure",
+  "listEntry": {
+    "entryId": "MV",
+    "name": "Mengel vlinderbloemig",
+    "added": "2025-03-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mengel vlinderbloemig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MV",
+        "schemeId": "cl104"
+      }
+    ]
+  }
+}

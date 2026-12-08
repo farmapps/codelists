@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20905",
+    "name": "Advena KWS",
+    "added": "2025-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Advena KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20905",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

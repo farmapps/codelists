@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15326",
+    "name": "Maritsa 48/5",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maritsa 48/5"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15326",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

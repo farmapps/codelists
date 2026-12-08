@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18036",
+    "name": "Sigra",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sigra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18036",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

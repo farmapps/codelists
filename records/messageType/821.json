@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "821",
+    "name": "postMortality",
+    "added": "2021-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "postMortality"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "821",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

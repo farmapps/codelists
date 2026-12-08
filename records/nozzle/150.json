@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "150",
+    "name": "HTA D3-21 TKSS-7.5",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "HTA D3-21 TKSS-7.5"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

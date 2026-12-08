@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "371",
+    "name": "Hardi B-JET 80-05",
+    "added": "2019-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hardi B-JET 80-05"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "371",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

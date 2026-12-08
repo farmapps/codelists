@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16073",
+    "name": "Norbu",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Norbu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16073",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

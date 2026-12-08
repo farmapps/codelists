@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "287",
+    "name": "BCPC M/C",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BCPC M/C"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "287",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_5388_NL",
+    "name": "Cosumix Plus",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cosumix Plus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 5388",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82122",
+    "name": "Intra row burning",
+    "added": "2019-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Branden in de rij"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82122",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

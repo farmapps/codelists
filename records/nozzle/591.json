@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "591",
+    "name": "AgroTop TurboDrop TD-XL 80-02",
+    "added": "2024-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AgroTop TurboDrop TD-XL 80-02"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "591",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

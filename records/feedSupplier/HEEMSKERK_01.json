@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HEEMSKERK_01",
+    "name": "Heemskerk Dairy te Diessen",
+    "added": "2016-08-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Heemskerk Dairy te Diessen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HEEMSKERK_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

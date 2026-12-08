@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041586",
+    "name": "Garland chrysanthemum",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gekroonde ganzebloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Chénopode couronné"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041586",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Glebionis coronarium",
+  "eppoCode": "CHYCO"
+}

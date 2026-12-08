@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7946",
+    "name": "Effluent",
+    "added": "2026-10-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Effluent"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7946",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

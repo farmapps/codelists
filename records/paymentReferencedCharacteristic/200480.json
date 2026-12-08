@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.paymentReferencedCharacteristic",
+  "listEntry": {
+    "entryId": "200480",
+    "name": "CumulatedQualityScore",
+    "added": "2018-08-31T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "200480",
+        "schemeId": "cl769"
+      }
+    ]
+  }
+}

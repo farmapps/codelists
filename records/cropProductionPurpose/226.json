@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "226",
+    "name": "fauna, agriculture",
+    "added": "2015-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natuur, hoofdfunctie landbouw"
+      },
+      {
+        "lang": "fr",
+        "name": "agriculture"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "226",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

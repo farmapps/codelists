@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "180",
+    "name": "Buitenrozen",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Buitenrozen"
+      },
+      {
+        "lang": "fr",
+        "name": "rosiers d'extérieur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "180",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

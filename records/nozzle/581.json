@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "581",
+    "name": "TeeJet TTI 60-110-03 VP",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet TTI 60-110-03 VP"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "581",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02030000",
+    "name": "Zuiveringsslib",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuiveringsslib"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02030000",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1874",
+    "name": "Overig kleinfruit (zoals kruisbessen, kiwi's)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overig kleinfruit (zoals kruisbessen, kiwi's)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1874",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "233",
+    "name": "ABCES HAM / 73",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces ham / 73"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "233",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

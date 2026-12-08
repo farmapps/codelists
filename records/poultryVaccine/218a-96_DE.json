@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "218a-96_DE",
+    "name": "Poulvac bursine 2",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Poulvac bursine 2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "218a/96",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

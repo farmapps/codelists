@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20236",
+    "name": "Jolenta KWS",
+    "added": "2020-01-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jolenta KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20236",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

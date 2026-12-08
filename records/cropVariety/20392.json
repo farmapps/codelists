@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20392",
+    "name": "Delfin",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Delfin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20392",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6323",
+    "name": "0",
+    "added": "2012-02-24T00:00:00Z",
+    "deleted": "2023-12-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuiveringsslib",
+        "description": "Staat ook al vermeld als 2411; 6323 komt te vervallen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6323",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

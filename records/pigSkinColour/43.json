@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigSkinColour",
+  "listEntry": {
+    "entryId": "43",
+    "name": "Yellow Berkshire",
+    "added": "2020-01-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "43",
+        "schemeId": "cl645"
+      }
+    ]
+  }
+}

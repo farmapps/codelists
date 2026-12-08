@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigSkinColour",
+  "listEntry": {
+    "entryId": "15",
+    "name": "White with red patches containing black spots",
+    "added": "2020-01-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "15",
+        "schemeId": "cl645"
+      }
+    ]
+  }
+}

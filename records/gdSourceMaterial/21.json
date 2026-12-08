@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "21",
+    "name": "Neusswab",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Neusswab"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

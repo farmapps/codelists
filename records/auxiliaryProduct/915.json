@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "915",
+    "name": "Zonnebloemolie",
+    "added": "2018-11-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zonnebloemolie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "915",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTRHAR"
+  }
+}

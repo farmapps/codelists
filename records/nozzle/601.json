@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "601",
+    "name": "Lechler AD 90-04 C",
+    "added": "2025-05-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lechler AD 90-04 C"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "601",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

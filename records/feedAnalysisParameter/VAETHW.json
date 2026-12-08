@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VAETHW",
+    "name": "Ethanol (Wageningen)",
+    "added": "2016-03-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ethanol (Wageningen)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAETHW",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "GRMKGM"
+  }
+}

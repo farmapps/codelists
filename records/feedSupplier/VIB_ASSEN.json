@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VIB_ASSEN",
+    "name": "VIB",
+    "added": "2024-12-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "VIB",
+        "description": "VIB, Lauwers 9, Assen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VIB_ASSEN",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

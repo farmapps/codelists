@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFLG",
+    "name": "Beoordeling kuil Finland volgens Flieg (4-9)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beoordeling kuil Finland volgens Flieg (4-9)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFLG",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "NONE"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19855",
+    "name": "Gedser",
+    "added": "2017-02-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gedser"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19855",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "08.00.00",
+    "name": "Remarks on udder / teats",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uier"
+      },
+      {
+        "lang": "de",
+        "name": "Striche"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "08.00.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12099",
+    "name": "Cornelia van Ast",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cornelia van Ast"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12099",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

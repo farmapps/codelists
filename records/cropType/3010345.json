@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010345",
+    "name": "Umbrella tree",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Westerse magnolia"
+      },
+      {
+        "lang": "fr",
+        "name": "Magnolie occidentale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010345",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Magnolia tripetala",
+  "eppoCode": "MAGTR"
+}

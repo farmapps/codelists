@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10823",
+    "name": "Barbados",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barbados"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10823",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "259",
+    "name": "Peen-schijvenpeen",
+    "added": "2023-02-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Peen-schijvenpeen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "259",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

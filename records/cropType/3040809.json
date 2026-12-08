@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040809",
+    "name": "Clematis",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Clematis"
+      },
+      {
+        "lang": "fr",
+        "name": "Clematis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040809",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Clematis sp",
+  "eppoCode": "CLVSS"
+}

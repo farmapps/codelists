@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "563",
+    "name": "Disolex",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Disolex"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "563",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTRHAR"
+  }
+}

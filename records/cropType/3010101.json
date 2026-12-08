@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010101",
+    "name": "Amaryllis",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amaryllis"
+      },
+      {
+        "lang": "fr",
+        "name": "Amarante verte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010101",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Amaryllis sp",
+  "eppoCode": "AMYSS"
+}

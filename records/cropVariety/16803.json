@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16803",
+    "name": "Pratex",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pratex"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16803",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

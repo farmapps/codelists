@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15499",
+    "name": "Memphis Bell",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Memphis Bell"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15499",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

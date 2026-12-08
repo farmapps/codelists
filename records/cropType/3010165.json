@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010165",
+    "name": "Jonquil narcissus",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele Narcis"
+      },
+      {
+        "lang": "fr",
+        "name": "Narcisse jaune"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010165",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Narcissus jonquilla",
+  "eppoCode": "NARJO"
+}

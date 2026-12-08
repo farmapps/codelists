@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "608",
+    "name": "Triticale (korrel, DS=870 g/kg)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Triticale (korrel, DS=870 g/kg)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "608",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0547",
+    "name": "Screever",
+    "added": "2016-01-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Screever"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0547",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

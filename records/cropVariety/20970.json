@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20970",
+    "name": "Abalone",
+    "added": "2025-09-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abalone"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20970",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "151100",
+    "name": "Chisel ploughing",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kultivateren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "151100",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

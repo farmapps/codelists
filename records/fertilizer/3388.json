@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3388",
+    "name": "Step Hi-mag",
+    "added": "2012-10-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Step Hi-mag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3388",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

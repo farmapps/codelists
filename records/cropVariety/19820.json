@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19820",
+    "name": "Ciklamen",
+    "added": "2016-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ciklamen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19820",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

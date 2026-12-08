@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13745",
+    "name": "Green Rocket",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Green Rocket"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13745",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

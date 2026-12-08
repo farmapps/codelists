@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "401098.01.01_DE",
+    "name": "Enro-Sleecol",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Enro-Sleecol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "401098.01.01",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "DE"
+}

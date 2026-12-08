@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860371",
+    "name": "Kosten loonwerk",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kosten loonwerk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860371",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

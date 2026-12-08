@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3171",
+    "name": "Kristalon Lilac",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kristalon Lila"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3171",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

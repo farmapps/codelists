@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "100",
+    "name": "Struisvogels, emoes en nandoes: Vaste mest",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Struisvogels, emoes en nandoes: Vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "100",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "23.1",
+  "phosphatePerTon": "18.7"
+}

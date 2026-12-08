@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12620",
+    "name": "Dora",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dora"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12620",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

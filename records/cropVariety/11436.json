@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11436",
+    "name": "Bureau",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bureau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11436",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

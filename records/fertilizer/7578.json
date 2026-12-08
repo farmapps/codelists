@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7578",
+    "name": "Top Mix Fruit Kali",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Mix Fruit Kali"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7578",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

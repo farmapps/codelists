@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.12.11",
+    "name": "Third service in one cycle",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "3 keer gedekt"
+      },
+      {
+        "lang": "de",
+        "name": "3.besamung"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.12.11",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

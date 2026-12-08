@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10446",
+    "name": "Appia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Appia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10446",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

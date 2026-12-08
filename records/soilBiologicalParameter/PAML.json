@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
+  "listEntry": {
+    "entryId": "PAML",
+    "name": "Meloidogyne_plt_25of10",
+    "added": "2018-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Meloidogyne_plt_25of10",
+        "description": "nieuw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PAML",
+        "schemeId": "cl074"
+      }
+    ]
+  }
+}

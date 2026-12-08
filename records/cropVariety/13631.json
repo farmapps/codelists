@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13631",
+    "name": "Golden Cheers",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Golden Cheers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13631",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040819",
+    "name": "Garden bougainvillea",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Drielingenplant"
+      },
+      {
+        "lang": "fr",
+        "name": "La plante triplet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040819",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Bougainvillea spectabilis",
+  "eppoCode": "BOUSP"
+}

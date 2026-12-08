@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.geoLocationType",
+  "listEntry": {
+    "entryId": "2",
+    "name": "lijn",
+    "added": "2013-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "lijn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl401"
+      }
+    ]
+  }
+}

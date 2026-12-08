@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "150038",
+    "name": "Type code",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Type"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150038",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

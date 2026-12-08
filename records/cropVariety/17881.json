@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17881",
+    "name": "Scaldis",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Scaldis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17881",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

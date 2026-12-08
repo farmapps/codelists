@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "1203",
+    "name": "Insect trapping",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Insecten vangen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1203",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

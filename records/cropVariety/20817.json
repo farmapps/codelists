@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20817",
+    "name": "Marlin",
+    "added": "2024-09-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Marlin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20817",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

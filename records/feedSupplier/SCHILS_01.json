@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "SCHILS_01",
+    "name": "Schils B.V., Sittard",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schils B.V., Sittard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SCHILS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

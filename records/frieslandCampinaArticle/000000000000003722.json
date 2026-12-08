@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003722",
+    "name": "Bedrijfsbezoek door adviseur",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bedrijfsbezoek door adviseur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003722",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

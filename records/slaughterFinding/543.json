@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "543",
+    "name": "Contamination carcass due to pathology",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bezoedeling karkas t.g.v. pathologie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "543",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

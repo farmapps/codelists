@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "468",
+    "name": "Verwelkingspunt (pF 4,2)",
+    "added": "2026-05-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verwelkingspunt (pF 4,2)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "468",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

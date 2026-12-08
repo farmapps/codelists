@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9204",
+    "name": "Echinacea",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Echinacea"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9204",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

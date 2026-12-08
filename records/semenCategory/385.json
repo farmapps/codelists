@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "385",
+    "name": "JSR Leanpacker (385)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "JSR Leanpacker (385)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "385",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

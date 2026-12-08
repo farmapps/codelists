@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "JOINDATA_01",
+    "name": "JoinData",
+    "added": "2022-04-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "JoinData",
+        "description": "Nieuwe Kanaal 7-F, 6709 PA Wageningen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "JOINDATA_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

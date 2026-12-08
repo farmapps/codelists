@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7271",
+    "name": "YaraLiva Nitrabor",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nitrabor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7271",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

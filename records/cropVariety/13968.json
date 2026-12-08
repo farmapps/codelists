@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13968",
+    "name": "Heroud",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Heroud"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13968",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "150100",
+    "name": "Deep ploughing",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diepploegen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150100",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

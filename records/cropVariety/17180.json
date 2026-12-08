@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17180",
+    "name": "Red Bone",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Bone"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17180",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7847",
+    "name": "Microbial enriched compost 2",
+    "added": "2025-11-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Microbieel verrijkte compost 2",
+        "description": "alleen N is bepaald"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7847",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

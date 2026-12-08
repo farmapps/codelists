@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.geoLocationType",
+  "listEntry": {
+    "entryId": "5",
+    "name": "multipoint",
+    "added": "2013-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "multipoint"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl401"
+      }
+    ]
+  }
+}

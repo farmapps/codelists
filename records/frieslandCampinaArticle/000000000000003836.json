@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003836",
+    "name": "PlanetProof toeslag",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PlanetProof toeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003836",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryQualityCharacteristic",
+  "listEntry": {
+    "entryId": "109",
+    "name": "voetzoollaesie totaal (pt)",
+    "added": "2019-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "voetzoollaesie totaal (pt)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "109",
+        "schemeId": "cl640"
+      }
+    ]
+  }
+}

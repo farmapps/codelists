@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0005",
+    "name": "Van Benthem Veevoeders en Kunstmest B.V., Vollenhove",
+    "added": "2015-08-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Benthem Veevoeders en Kunstmest B.V., Vollenhove",
+        "description": "uitmigreren naar BENTHEM_01"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0005",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

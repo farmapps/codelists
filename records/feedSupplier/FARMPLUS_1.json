@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "FARMPLUS_1",
+    "name": "FarmPlus, vestigingsplaats Wemeldinge",
+    "added": "2024-12-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FarmPlus, vestigingsplaats Wemeldinge",
+        "description": "FarmPlus, Oostelijke Kanaalweg 5, 4424 NC Wemeldinge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FARMPLUS_1",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

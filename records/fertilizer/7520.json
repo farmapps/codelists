@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7520",
+    "name": "FoliPlus Npro 28",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foliplus Npro 28"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7520",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

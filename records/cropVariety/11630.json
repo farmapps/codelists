@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11630",
+    "name": "Carentan 3",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Carentan 3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11630",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

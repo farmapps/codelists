@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16694",
+    "name": "Pius",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pius"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16694",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

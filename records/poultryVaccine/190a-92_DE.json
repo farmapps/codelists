@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "190a-92_DE",
+    "name": "Nobilis Ma5+Clone30",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis Ma5+Clone30"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "190a/92",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.packagingType",
+  "listEntry": {
+    "entryId": "8",
+    "name": "franko wortel",
+    "added": "2013-01-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "franko wortel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8",
+        "schemeId": "cl365"
+      }
+    ]
+  }
+}

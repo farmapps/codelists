@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7942",
+    "name": "Foli-Phos",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foli-Phos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7942",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

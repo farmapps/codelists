@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "E757_NL",
+    "name": "Elancoban (Monensin-Na)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Elancoban (Monensin-Na)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "E757",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "NL"
+}

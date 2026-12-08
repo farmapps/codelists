@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15154",
+    "name": "Lynx Tre",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lynx Tre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15154",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

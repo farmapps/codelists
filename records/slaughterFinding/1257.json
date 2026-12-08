@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1257",
+    "name": "Inflammation belly button",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontsteking Navel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1257",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

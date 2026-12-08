@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15831",
+    "name": "Multi White Silk",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Multi White Silk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15831",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

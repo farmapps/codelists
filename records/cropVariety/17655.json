@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17655",
+    "name": "Royal Trinity",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Royal Trinity"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17655",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

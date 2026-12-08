@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042168",
+    "name": "Yellow vetchling",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veldlathyrus"
+      },
+      {
+        "lang": "fr",
+        "name": "Fieldlathyrus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042168",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lathyrus pratensis",
+  "eppoCode": "LTHPR"
+}

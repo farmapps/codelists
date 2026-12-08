@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7664",
+    "name": "GroGrass N+S",
+    "added": "2021-12-01T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GroGrass N+S"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7664",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

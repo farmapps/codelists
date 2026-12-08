@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1047",
+    "name": "Andijvie",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Andijvie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1047",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

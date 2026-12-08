@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16608",
+    "name": "Petrosa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Petrosa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16608",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

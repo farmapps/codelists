@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10174",
+    "name": "Alderman a mezza rama",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alderman a mezza rama"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10174",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "18_179",
+    "name": "Hersenafwijking",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hersenafwijking"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "179",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "18"
+}

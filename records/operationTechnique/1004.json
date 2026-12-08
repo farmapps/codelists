@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1004",
+    "name": "Airplane remote sensing",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waarnemen vanuit vliegtuig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1004",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9212",
+    "name": "Asperge groen",
+    "added": "2015-09-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Asperge groen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9212",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

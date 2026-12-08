@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "3_999",
+    "name": "Blokje",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blokje"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "999",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "3"
+}

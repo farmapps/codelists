@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514016",
+    "name": "Rente op uitstaand kapitaal",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rente op uitstaand kapitaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514016",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

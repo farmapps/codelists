@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_105505_NL",
+    "name": "Soludox (10 mg/kg levend)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Soludox (10 mg/kg levend)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 105505",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

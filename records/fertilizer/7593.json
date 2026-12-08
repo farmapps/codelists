@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7593",
+    "name": "Total Leaf Mix",
+    "added": "2021-01-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Total Leaf Mix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7593",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

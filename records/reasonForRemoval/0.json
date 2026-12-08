@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.reasonForRemoval",
+  "listEntry": {
+    "entryId": "0",
+    "name": "unknown",
+    "added": "2026-01-09T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "0",
+        "schemeId": "cl664"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "500073",
+    "name": "Water: verbruik regenwater",
+    "added": "2020-02-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Water: verbruik regenwater"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "500073",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

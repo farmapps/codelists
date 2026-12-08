@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "KOCH_BT",
+    "name": "Koch Bodemtechniek",
+    "added": "2016-05-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koch Bodemtechniek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOCH_BT",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

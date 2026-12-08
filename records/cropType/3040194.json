@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040194",
+    "name": "Gold Mound",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lantana"
+      },
+      {
+        "lang": "fr",
+        "name": "Lantana"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040194",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lantana sp",
+  "eppoCode": "LANSS"
+}

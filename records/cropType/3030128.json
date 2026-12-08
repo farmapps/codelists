@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030128",
+    "name": "Hemlock",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Scheerlingsden"
+      },
+      {
+        "lang": "fr",
+        "name": "Le pin rouge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030128",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Tsuga diversifolia",
+  "eppoCode": "TSUDI"
+}

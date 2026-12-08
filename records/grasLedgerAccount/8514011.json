@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514011",
+    "name": "Renteloze lening niet-leden",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Renteloze lening niet-leden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514011",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

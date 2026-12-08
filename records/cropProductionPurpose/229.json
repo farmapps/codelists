@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "229",
+    "name": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit tijdelijk",
+    "added": "2015-06-25T00:00:00Z",
+    "deleted": "2024-03-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit tijdelijk"
+      },
+      {
+        "lang": "fr",
+        "name": "bordure de prairie permanante"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "229",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

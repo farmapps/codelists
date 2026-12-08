@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBPCL",
+    "name": "Chloride (% DM)",
+    "added": "2023-02-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chloride (% DM)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBPCL",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

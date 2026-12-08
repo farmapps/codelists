@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6301",
+    "name": "Vinasse potash (low chlorine)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vinassekali (chloorarm)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6301",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

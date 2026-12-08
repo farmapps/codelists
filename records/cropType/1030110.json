@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1030110",
+    "name": "Purple podded beans",
+    "added": "2019-03-18T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauwschokkers"
+      },
+      {
+        "lang": "fr",
+        "name": "Bluechips"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1030110",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pisum sativum"
+}

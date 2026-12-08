@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_934",
+    "name": "J. Rijk Veevoeders BV Heesch",
+    "added": "2013-01-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "J. Rijk Veevoeders BV Heesch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_934",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19354",
+    "name": "Vocale",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vocale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19354",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

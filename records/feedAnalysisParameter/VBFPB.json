@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFPB",
+    "name": "Ned rund: Fermenteerbare P balans",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: Fermenteerbare P balans"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFPB",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

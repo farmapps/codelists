@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7342",
+    "name": "Kieserit granules",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kieseriet korrel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7342",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

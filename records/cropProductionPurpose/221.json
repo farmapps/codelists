@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "221",
+    "name": "Vrucht",
+    "added": "2015-05-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "fruit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "221",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

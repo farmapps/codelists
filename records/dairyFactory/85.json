@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "85",
+    "name": "Willig, schaap",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Willig, schaap"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "85",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

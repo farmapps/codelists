@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11895",
+    "name": "Cilema",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cilema"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11895",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

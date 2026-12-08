@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16189",
+    "name": "Offenham 1",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Offenham 1"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16189",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

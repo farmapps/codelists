@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1275",
+    "name": "Tumor forelimb",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tumor voorpoot (vp)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1275",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

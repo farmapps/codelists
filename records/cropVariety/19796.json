@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19796",
+    "name": "Wilhelmina KWS",
+    "added": "2016-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wilhelmina KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19796",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

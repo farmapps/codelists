@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "ISIDORUS_01",
+    "name": "Isidorus Mengvoeders B.V., Weert",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Isidorus Mengvoeders B.V., Weert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ISIDORUS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

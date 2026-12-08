@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigChargeOrPremium",
+  "listEntry": {
+    "entryId": "100",
+    "name": "correction (weight) per pig or delivery settlement (ct/kg)",
+    "added": "2020-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "correction (weight) per pig or delivery settlement (ct/kg)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "100",
+        "schemeId": "cl649"
+      }
+    ]
+  }
+}

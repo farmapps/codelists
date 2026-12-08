@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.29.01",
+    "name": "Conformation",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Conformatie"
+      },
+      {
+        "lang": "de",
+        "name": "Allgvorkom"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.29.01",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

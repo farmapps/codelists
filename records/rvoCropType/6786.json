@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6786",
+    "name": "Timothee, graszaad",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Timothee, graszaad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6786",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

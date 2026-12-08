@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "611",
+    "name": "Tumor testicles",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tumor testikels"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "611",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

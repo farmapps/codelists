@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10826",
+    "name": "Barbaresco",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barbaresco"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10826",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

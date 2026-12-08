@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationOrder",
+  "listEntry": {
+    "entryId": "60",
+    "name": "zeer licht weiden",
+    "added": "2021-10-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "zeer licht weiden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60",
+        "schemeId": "cl255"
+      }
+    ]
+  }
+}

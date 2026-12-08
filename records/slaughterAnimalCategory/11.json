@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterAnimalCategory",
+  "listEntry": {
+    "entryId": "11",
+    "name": "borg",
+    "added": "2020-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "borg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl651"
+      }
+    ]
+  }
+}

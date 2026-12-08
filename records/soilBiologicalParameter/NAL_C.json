@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
+  "listEntry": {
+    "entryId": "NAL_C",
+    "name": "Lo.caespiticola_min?",
+    "added": "2015-09-08T00:00:00Z",
+    "modified": "2018-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lo.caespiticola_min?",
+        "description": "Gewijzigde omschrijving"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NAL_C",
+        "schemeId": "cl074"
+      }
+    ]
+  }
+}

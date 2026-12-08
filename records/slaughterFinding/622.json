@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "622",
+    "name": "lung tumor",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tumor long"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "622",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

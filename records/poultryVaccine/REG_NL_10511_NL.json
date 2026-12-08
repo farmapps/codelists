@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_10511_NL",
+    "name": "Avipro IBD XTREME",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avipro IBD XTREME"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 10511",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

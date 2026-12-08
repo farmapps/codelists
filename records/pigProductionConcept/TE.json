@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "TE",
+    "name": "GF Balance Robuust Be/Ge",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GF Balance Robuust Be/Ge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TE",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

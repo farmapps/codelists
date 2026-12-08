@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9063",
+    "name": "Chinese kool vers",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chinese kool vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9063",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

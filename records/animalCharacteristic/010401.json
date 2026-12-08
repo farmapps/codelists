@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "010401",
+    "name": "Gilt weight at arrival sow unit",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "010401",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

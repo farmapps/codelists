@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11008",
+    "name": "Belusa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Belusa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11008",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

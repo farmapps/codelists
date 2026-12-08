@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "101",
+    "name": "EDI-mesttransport werkinstructie",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDI-mesttransport werkinstructie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "101",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

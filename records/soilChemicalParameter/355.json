@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "355",
+    "name": "Mg-vrd vv",
+    "added": "2015-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mg-vrd vv"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "355",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

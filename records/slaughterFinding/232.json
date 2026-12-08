@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "232",
+    "name": "SLAP / 72",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SLAP / 72"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "232",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

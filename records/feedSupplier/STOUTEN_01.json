@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "STOUTEN_01",
+    "name": "Stouten Fourage",
+    "added": "2019-05-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stouten Fourage",
+        "description": "Stouten Fourage ( kvknummer 22025232 )."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "STOUTEN_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

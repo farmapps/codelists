@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "50700",
+    "name": "Rolling or dragging",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rollen of slepen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "50700",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

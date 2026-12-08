@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "13_175",
+    "name": "Scheren",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Scheren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "175",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "13"
+}

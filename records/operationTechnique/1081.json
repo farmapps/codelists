@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1081",
+    "name": "Screen grading",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sorteren met zeven"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1081",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

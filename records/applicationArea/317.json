@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.applicationArea",
+  "listEntry": {
+    "entryId": "317",
+    "name": "Veredelingsteelt en basiszaadproductie van akkerbouw-, groente- en fruitgewassen, kruiden en sierte…",
+    "description": "Veredelingsteelt en basiszaadproductie van akkerbouw-, groente- en fruitgewassen, kruiden en sierteeltgewassen.",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veredelingsteelt en basiszaadproductie van akkerbouw-, groente- en fruitgewassen, kruiden en sierte…"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "317",
+        "schemeId": "cl278"
+      }
+    ]
+  }
+}

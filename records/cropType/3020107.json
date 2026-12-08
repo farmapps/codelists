@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3020107",
+    "name": "Carnation",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Anjer"
+      },
+      {
+        "lang": "fr",
+        "name": "Oeillet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3020107",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Dianthus sp",
+  "eppoCode": "DINSS"
+}

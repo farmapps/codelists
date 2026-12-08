@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_115900_NL",
+    "name": "Avishield ND",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avishield ND"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 115900",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

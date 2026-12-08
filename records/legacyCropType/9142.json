@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9142",
+    "name": "Witte bonen",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte bonen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9142",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11732",
+    "name": "Cebeco ER 2148",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cebeco ER 2148"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11732",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

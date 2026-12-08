@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "150037",
+    "name": "PSE-code",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PSE-code"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150037",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

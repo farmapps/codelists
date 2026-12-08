@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7932",
+    "name": "INNOFert Zink-Chelaat",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "INNOFert Zink-Chelaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7932",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

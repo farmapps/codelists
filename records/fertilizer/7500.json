@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7500",
+    "name": "DCM Antagon",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DCM Antagon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7500",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17192",
+    "name": "Red Creole",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Creole"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17192",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

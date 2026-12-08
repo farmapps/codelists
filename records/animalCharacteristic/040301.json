@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "040301",
+    "name": "% IMF",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "040301",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

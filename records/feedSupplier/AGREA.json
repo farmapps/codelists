@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "AGREA",
+    "name": "Agrea",
+    "added": "2023-01-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrea"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AGREA",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15973",
+    "name": "Nescio",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nescio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15973",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

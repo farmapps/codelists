@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryBreed",
+  "listEntry": {
+    "entryId": "10",
+    "name": "Ross 308",
+    "added": "2021-11-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ross 308"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10",
+        "schemeId": "cl659"
+      }
+    ]
+  }
+}

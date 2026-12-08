@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1050",
+    "name": "Bonen (paarden) bontbl",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonen (paarden) bontbl"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1050",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

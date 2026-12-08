@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2112",
+    "name": "Potassium sulfate (standard)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaliumsulfaat (standaard)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2112",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

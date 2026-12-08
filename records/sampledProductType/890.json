@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "890",
+    "name": "Kunstmelk",
+    "added": "2019-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kunstmelk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "890",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

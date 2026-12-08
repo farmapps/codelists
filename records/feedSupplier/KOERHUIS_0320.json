@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0320",
+    "name": "Fa. J. de Heus en Zn.",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fa. J. de Heus en Zn."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0320",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

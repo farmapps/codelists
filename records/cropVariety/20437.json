@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20437",
+    "name": "Armedi",
+    "added": "2021-01-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Armedi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20437",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

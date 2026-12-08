@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15670",
+    "name": "Mocira",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mocira"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15670",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

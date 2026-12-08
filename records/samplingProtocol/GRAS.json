@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.samplingProtocol",
+  "listEntry": {
+    "entryId": "GRAS",
+    "name": "Graslandvernietiging",
+    "added": "2013-12-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Graslandvernietiging"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GRAS",
+        "schemeId": "cl269"
+      }
+    ]
+  }
+}

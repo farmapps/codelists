@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7611",
+    "name": "DCM Xtra-MIX 1 16-3-8, minigran",
+    "added": "2021-05-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DCM Xtra-mix 1 16-3-8 minigran"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7611",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

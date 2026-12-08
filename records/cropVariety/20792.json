@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20792",
+    "name": "Lucera",
+    "added": "2024-09-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lucera"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20792",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

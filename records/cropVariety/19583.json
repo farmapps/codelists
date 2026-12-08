@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19583",
+    "name": "Wunder von",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wunder von"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19583",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

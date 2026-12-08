@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedMixture",
+  "listEntry": {
+    "entryId": "13747",
+    "name": "Green Spirit",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Green Spirit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13747",
+        "schemeId": "cl274"
+      }
+    ]
+  }
+}

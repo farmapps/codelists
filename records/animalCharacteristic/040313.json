@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "040313",
+    "name": "Auto FOM Loin (Kg)",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "040313",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

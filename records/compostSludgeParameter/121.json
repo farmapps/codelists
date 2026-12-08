@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.compostSludgeParameter",
+  "listEntry": {
+    "entryId": "121",
+    "name": "Glass 2-20 mm",
+    "added": "2023-09-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Glas 2-20 mm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "121",
+        "schemeId": "cl499"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

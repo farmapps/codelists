@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_6428",
+    "name": "Mulder Agro, Kollumerzwaag",
+    "added": "2015-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mulder Agro, Kollumerzwaag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_6428",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "ZUIVEL_NL",
+    "name": "ZuivelNL",
+    "added": "2018-02-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ZuivelNL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ZUIVEL_NL",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

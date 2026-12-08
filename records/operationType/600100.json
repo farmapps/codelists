@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "600100",
+    "name": "Building repair and maintenance",
+    "added": "2014-08-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gebouwen reparatie en onderhoud"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "600100",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

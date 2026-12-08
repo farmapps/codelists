@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1112",
+    "name": "Aardappelzetmeel niet ontsloten",
+    "added": "2021-12-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelzetmeel niet ontsloten",
+        "description": "Wordt ook wel ‘aardappelzetmeel niet ontsloten steekvast' wordt genoemd."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1112",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

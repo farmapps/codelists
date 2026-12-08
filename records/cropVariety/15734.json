@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15734",
+    "name": "Mont Blanc",
+    "added": "2012-12-13T00:00:00Z",
+    "deleted": "2020-09-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mont Blanc",
+        "description": "Dubbel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15734",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

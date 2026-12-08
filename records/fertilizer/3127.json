@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3127",
+    "name": "WUXAL aminocal",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wuxal Aminocal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3127",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

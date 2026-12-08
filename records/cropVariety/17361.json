@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17361",
+    "name": "Residence",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Residence"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17361",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

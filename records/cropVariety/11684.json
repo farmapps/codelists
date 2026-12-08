@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11684",
+    "name": "Casa Grande",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Casa Grande"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11684",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "101900",
+    "name": "Chopping in tanker",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hakselen en bunker"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "101900",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

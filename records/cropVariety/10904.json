@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10904",
+    "name": "Barrocky",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barrocky"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10904",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

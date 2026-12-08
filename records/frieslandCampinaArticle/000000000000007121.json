@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000007121",
+    "name": "Toeslag eiwit",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Toeslag eiwit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000007121",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

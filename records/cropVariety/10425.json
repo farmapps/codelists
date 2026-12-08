@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10425",
+    "name": "Antina",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Antina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10425",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

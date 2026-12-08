@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20059",
+    "name": "Artemia",
+    "added": "2018-06-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Artemia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20059",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

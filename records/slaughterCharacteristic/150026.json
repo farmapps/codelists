@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "150026",
+    "name": "Remark slaughter plant",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slachterij-opmerking-code"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150026",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3039",
+    "name": "Calcium ammonium nitrate (KAS 26% + 35% SO3)",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalkammonsalpeter (KAS 26% + 3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3039",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

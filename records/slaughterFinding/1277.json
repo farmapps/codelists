@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1277",
+    "name": "Would utterum",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wond anus/darm (ad)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1277",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

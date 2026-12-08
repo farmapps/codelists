@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "11",
+    "name": "Breuk",
+    "added": "2021-09-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Breuk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

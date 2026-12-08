@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "9_87",
+    "name": "Kobalt tekort (Co)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kobalt tekort (Co)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "87",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "9",
+  "healingPeriodDays": 42
+}

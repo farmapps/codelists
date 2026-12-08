@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.deliveryCharacteristic",
+  "listEntry": {
+    "entryId": "860381",
+    "name": "860381 LVR_Kaliumgehalte",
+    "added": "2013-04-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "860381 LVR_Kaliumgehalte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860381",
+        "schemeId": "cl267"
+      }
+    ]
+  }
+}

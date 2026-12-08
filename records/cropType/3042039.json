@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042039",
+    "name": "Black Japanese bamboo",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwarte bamboe"
+      },
+      {
+        "lang": "fr",
+        "name": "Le bambou noir"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042039",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Phyllostachys nigra",
+  "eppoCode": "PLLNI"
+}

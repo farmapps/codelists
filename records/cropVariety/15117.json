@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15117",
+    "name": "Lucky Red",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lucky Red"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15117",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

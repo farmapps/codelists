@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "760032",
+    "name": "Vorig ras rotatie",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vorig ras rotatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "760032",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

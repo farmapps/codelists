@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "VANMEIR",
+    "name": "Van Meir",
+    "added": "2017-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Meir"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VANMEIR",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

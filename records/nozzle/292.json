@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "292",
+    "name": "Hypro Guardian Air Twin 035",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hypro Guardian Air Twin 035"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "292",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

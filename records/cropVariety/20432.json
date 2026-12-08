@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20432",
+    "name": "Ion",
+    "added": "2020-12-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ion"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20432",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

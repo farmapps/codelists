@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20934",
+    "name": "Aztec",
+    "added": "2025-06-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aztec"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20934",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

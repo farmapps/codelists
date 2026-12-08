@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7720",
+    "name": "WUXAL Ascofol Cu",
+    "added": "2023-11-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wuxal Ascofol Cu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7720",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

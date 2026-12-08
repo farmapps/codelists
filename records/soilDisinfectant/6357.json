@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "6357",
+    "name": "Vydate L",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vydate L"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6357",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

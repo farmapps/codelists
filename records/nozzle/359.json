@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "359",
+    "name": "Albuz OCI 80-04",
+    "added": "2019-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Albuz OCI 80-04"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "359",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

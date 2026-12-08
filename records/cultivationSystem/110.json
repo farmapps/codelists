@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "110",
+    "name": "Onbedekt niet grondgebonden biologisch",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbedekt niet grondgebonden biologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

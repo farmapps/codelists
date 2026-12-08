@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80070",
+    "name": "Smoking",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80070",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12240",
+    "name": "Cyberspace",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cyberspace"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12240",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

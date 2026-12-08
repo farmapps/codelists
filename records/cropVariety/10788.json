@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10788",
+    "name": "Balmain",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Balmain"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10788",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

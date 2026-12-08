@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.ublItemProperty",
+  "listEntry": {
+    "entryId": "702857",
+    "name": "DiercategorieCode",
+    "added": "2021-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DiercategorieCode"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702857",
+        "schemeId": "cl800"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860249",
+    "name": "Aantasting grashaantje",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantasting grashaantje"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860249",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

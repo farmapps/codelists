@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860216",
+    "name": "Bewaring pootgoed",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bewaring pootgoed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860216",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

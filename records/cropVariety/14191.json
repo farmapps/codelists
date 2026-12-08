@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14191",
+    "name": "Interfla",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Interfla"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14191",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

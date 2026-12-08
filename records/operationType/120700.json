@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "120700",
+    "name": "Product grading/sorting",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sorteren produkt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "120700",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

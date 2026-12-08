@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
+  "listEntry": {
+    "entryId": "NATRP6",
+    "name": "Tr.primitivus_min_250",
+    "added": "2015-09-08T00:00:00Z",
+    "modified": "2018-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tr.primitivus_min_250",
+        "description": "Gewijzigde omschrijving"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NATRP6",
+        "schemeId": "cl074"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LOR003"
+  }
+}

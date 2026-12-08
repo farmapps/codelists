@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7514",
+    "name": "Fervent sulfur",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fervent Zwavel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7514",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

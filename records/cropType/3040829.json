@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040829",
+    "name": "Rooting cotoneaster",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dwergmispel"
+      },
+      {
+        "lang": "fr",
+        "name": "Nèfle naine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040829",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cotoneaster radicans",
+  "eppoCode": "CTTRA"
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040173",
+    "name": "Candy Tuft",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte scheefkelk"
+      },
+      {
+        "lang": "fr",
+        "name": "Calice blanc asymétrique"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040173",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Iberis sempervirens",
+  "eppoCode": "IBESE"
+}

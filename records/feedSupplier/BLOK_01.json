@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BLOK_01",
+    "name": "Arie Blok B.V., Woerden",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Arie Blok B.V., Woerden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BLOK_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

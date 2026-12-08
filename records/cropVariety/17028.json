@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17028",
+    "name": "Queens Promise",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Queens Promise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17028",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040178",
+    "name": "English Ivy / Ivy",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klimop"
+      },
+      {
+        "lang": "fr",
+        "name": "Lierre d'escalade"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040178",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hedera sp",
+  "eppoCode": "HEESS"
+}

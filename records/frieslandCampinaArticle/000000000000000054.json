@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000000054",
+    "name": "Correctie seizoenstoeslag",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Correctie seizoenstoeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000000054",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

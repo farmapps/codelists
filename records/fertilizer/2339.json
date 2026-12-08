@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2339",
+    "name": "Laying hen manure, dry (32)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Legkippenmest drog. (32)",
+        "description": "Bron: Eurofins Agro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2339",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

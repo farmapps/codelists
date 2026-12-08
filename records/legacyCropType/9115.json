@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9115",
+    "name": "Radicchio rosso",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Radicchio rosso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9115",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

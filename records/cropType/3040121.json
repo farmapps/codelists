@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040121",
+    "name": "Golden Bell / Forsythia",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chinees klokje"
+      },
+      {
+        "lang": "fr",
+        "name": "Cloche chinoise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040121",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Forsythia x intermedia",
+  "eppoCode": "FOSIN"
+}

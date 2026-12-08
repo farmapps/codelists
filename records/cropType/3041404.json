@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041404",
+    "name": "Microbiota",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Valse jeneverbes"
+      },
+      {
+        "lang": "fr",
+        "name": "Faux genévrier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041404",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Microbiota decussata",
+  "eppoCode": "MJBDE"
+}

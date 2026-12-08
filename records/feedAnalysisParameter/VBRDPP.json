@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBRDPP",
+    "name": "Dld rund: RDP GfE 2023",
+    "added": "2026-06-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dld rund: RDP GfE 2023"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBRDPP",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

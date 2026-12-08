@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10194",
+    "name": "Algarve",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Algarve"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10194",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

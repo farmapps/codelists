@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7861",
+    "name": "Nergetic DZ+",
+    "added": "2026-01-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nergetic DZ+"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7861",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16638",
+    "name": "Pietra",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pietra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16638",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

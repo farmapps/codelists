@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041290",
+    "name": "Zöschen maple",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zoeschen esdoorn"
+      },
+      {
+        "lang": "fr",
+        "name": "Erable de Zoeschen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041290",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Acer x zoeschense",
+  "eppoCode": "ACRZO"
+}

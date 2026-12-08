@@ -1,0 +1,23 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.cropCover",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Crop cover (AgroConnect code list CL041)",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          }
+        }
+      }
+    }
+  }
+}

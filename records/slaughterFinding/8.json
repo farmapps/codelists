@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "8",
+    "name": "Heart rate afgk PA",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hartslag afgk PA"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

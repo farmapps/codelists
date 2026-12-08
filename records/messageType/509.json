@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "509",
+    "name": "EDI-NRS ESAP",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDI-NRS ESAP"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "509",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

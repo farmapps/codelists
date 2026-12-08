@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860423",
+    "name": "Beregeningsmethode",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beregeningsmethode"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860423",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

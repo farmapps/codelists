@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "27",
+    "name": "Pony ‘s: Vaste mest",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pony ‘s: Vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "27",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "4.7",
+  "phosphatePerTon": "3.2"
+}

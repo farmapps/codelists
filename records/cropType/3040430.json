@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040430",
+    "name": "Annual phlox",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eenjarige flox"
+      },
+      {
+        "lang": "fr",
+        "name": "Phlox annuel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040430",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Phlox drummondii",
+  "eppoCode": "POXDR"
+}

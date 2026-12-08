@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.manureAdditiveType",
+  "listEntry": {
+    "entryId": "EMINEX",
+    "name": "Eminex",
+    "added": "2024-09-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eminex"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EMINEX",
+        "schemeId": "cl451"
+      }
+    ]
+  }
+}

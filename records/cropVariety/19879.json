@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19879",
+    "name": "Kompetens",
+    "added": "2017-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kompetens"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19879",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

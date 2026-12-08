@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7329",
+    "name": "NPK 12-5-17 (low chlorine)",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NPK 12-5-17 chloorarm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7329",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

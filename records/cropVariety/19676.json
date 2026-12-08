@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19676",
+    "name": "Zappalito",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zappalito"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19676",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

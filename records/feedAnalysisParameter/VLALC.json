@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VLALC",
+    "name": "Norfor: Alcohol",
+    "added": "2015-12-05T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Norfor: Alcohol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VLALC",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "GRMKGM"
+  }
+}

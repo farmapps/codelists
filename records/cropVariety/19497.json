@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19497",
+    "name": "White Squall",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "White Squall"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19497",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

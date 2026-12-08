@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedType",
+  "listEntry": {
+    "entryId": "800",
+    "name": "Strooisel",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Strooisel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "800",
+        "schemeId": "cl419"
+      }
+    ]
+  }
+}

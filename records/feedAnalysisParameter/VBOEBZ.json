@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBOEBZ",
+    "name": "Ned rund: OEB 1991 excl zand",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: OEB 1991 excl zand"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBOEBZ",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

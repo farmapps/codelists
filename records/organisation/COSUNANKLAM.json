@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "COSUNANKLAM",
+    "name": "Cosun Beet Company Anklam Germany",
+    "added": "2025-03-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cosun Beet Company Anklam Germany"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "COSUNANKLAM",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

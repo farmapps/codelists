@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.tuberDisease",
+  "listEntry": {
+    "entryId": "4",
+    "name": "Phytophthora",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Phytophthora"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl028"
+      }
+    ]
+  }
+}

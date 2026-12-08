@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "109",
+    "name": "canned",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Conserven"
+      },
+      {
+        "lang": "fr",
+        "name": "conserve"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "109",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

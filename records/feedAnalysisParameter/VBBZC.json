@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBBZC",
+    "name": "Boterzuur tbv Samplinq",
+    "added": "2015-12-05T00:00:00Z",
+    "modified": "2019-11-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boterzuur tbv Samplinq",
+        "description": "Omschrijving aangepast"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBBZC",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4020221",
+    "name": "White currant",
+    "added": "2019-03-18T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte bes"
+      },
+      {
+        "lang": "fr",
+        "name": "Groseille blanche"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4020221",
+        "schemeId": "cl263"
+      }
+    ]
+  }
+}

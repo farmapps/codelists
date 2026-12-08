@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153126",
+    "name": "Auto FOM Meat % Belly",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Auto FOM vlees % buik"
+      },
+      {
+        "lang": "de",
+        "name": "AUTOFOM_MFL_BAUCH"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153126",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19965",
+    "name": "Smiths Comet",
+    "added": "2017-06-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smiths Comet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19965",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

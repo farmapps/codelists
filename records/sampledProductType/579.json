@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "579",
+    "name": "Sojabonen verhit",
+    "added": "2021-11-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sojabonen verhit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "579",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

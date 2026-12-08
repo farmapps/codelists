@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20822",
+    "name": "Stanwix",
+    "added": "2024-09-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stanwix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20822",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

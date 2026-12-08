@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040421",
+    "name": "Ragwort",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cineraria"
+      },
+      {
+        "lang": "fr",
+        "name": "Cineraria"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040421",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cineraria sp",
+  "eppoCode": "CNFSS"
+}

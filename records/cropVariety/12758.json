@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12758",
+    "name": "Dyson",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dyson"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12758",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

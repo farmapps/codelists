@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7067",
+    "name": "Potassium nitrate",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nitrate de potassium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7067",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

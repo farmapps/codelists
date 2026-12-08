@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12741",
+    "name": "Durga",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Durga"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12741",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

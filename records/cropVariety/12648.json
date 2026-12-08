@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12648",
+    "name": "Double Cardinal",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Double Cardinal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12648",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

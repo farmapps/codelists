@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "EENDRACHT_01",
+    "name": "A.V.C. De Eendracht Staphorst Rouveen UA",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "A.V.C. De Eendracht Staphorst Rouveen UA"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EENDRACHT_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

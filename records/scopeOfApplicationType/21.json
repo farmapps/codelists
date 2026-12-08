@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.scopeOfApplicationType",
+  "listEntry": {
+    "entryId": "21",
+    "name": "Maize",
+    "added": "2015-08-31T00:00:00Z",
+    "deleted": "2015-10-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mais",
+        "description": "Niels Maris, Agrovison, 13okt15: hoort hier niet thuis, valt onder voedergewassen."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21",
+        "schemeId": "cl364"
+      }
+    ]
+  }
+}

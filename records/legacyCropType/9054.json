@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9054",
+    "name": "Augurken",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Augurken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9054",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

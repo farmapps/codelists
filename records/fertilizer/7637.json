@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7637",
+    "name": "Mantus",
+    "added": "2021-07-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mantus",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7637",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

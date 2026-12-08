@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20597",
+    "name": "Flexine",
+    "added": "2022-06-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flexine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20597",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

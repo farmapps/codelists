@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "50410",
+    "name": "Zig zag harrowing",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sleepeggen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "50410",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

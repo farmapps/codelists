@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "NEW_FEED_01",
+    "name": "New Feed B.V., Weert",
+    "added": "2021-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "New Feed B.V., Weert",
+        "description": "New Feed B.V., Weert, Rubenslaan 2, 26006PG Weert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NEW_FEED_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

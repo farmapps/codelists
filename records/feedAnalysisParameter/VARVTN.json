@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VARVTN",
+    "name": "RuwVet (NIRS)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "RuwVet (NIRS)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VARVTN",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

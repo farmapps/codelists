@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17303",
+    "name": "Regilius",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Regilius"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17303",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

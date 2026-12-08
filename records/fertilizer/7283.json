@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7283",
+    "name": "Top Mix Seed potatoes",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Mix pootgoed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7283",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

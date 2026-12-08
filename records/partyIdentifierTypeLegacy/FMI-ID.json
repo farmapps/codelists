@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierTypeLegacy",
+  "listEntry": {
+    "entryId": "FMI-ID",
+    "name": "Pigproducer at organisation",
+    "added": "2019-10-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pigproducer at organisation"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FMI-ID",
+        "schemeId": "cl707"
+      }
+    ]
+  }
+}

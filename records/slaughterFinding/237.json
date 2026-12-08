@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "237",
+    "name": "TAIL BITTER / 92",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Staartbijter / 92"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "237",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

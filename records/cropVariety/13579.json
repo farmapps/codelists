@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13579",
+    "name": "Giroy",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Giroy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13579",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

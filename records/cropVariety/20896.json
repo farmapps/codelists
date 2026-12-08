@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20896",
+    "name": "Leonore",
+    "added": "2025-05-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leonore"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20896",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

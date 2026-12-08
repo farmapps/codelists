@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "18_176",
+    "name": "Achterblijver",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Achterblijver"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "176",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "18"
+}

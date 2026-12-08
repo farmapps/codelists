@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1091",
+    "name": "Square baling",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vierkante grote balen persen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1091",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

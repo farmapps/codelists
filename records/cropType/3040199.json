@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040199",
+    "name": "Hemp Agrimony / Eupatorium",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leverkruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Liverwort"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040199",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Eupatorium maculatum",
+  "eppoCode": "EUPML"
+}

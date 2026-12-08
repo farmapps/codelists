@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20525",
+    "name": "Oratorio",
+    "added": "2021-11-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oratorio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20525",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

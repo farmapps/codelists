@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17132",
+    "name": "Ras valeriaan",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ras valeriaan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17132",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

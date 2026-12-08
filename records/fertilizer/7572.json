@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7572",
+    "name": "StessImmune",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "StessImmune"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7572",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

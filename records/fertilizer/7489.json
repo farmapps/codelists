@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7489",
+    "name": "Bio Terra II",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bio Terra II"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7489",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

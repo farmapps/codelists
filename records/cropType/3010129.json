@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010129",
+    "name": "Japanese anemone",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chinese anemoon"
+      },
+      {
+        "lang": "fr",
+        "name": "Anémone du Japon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010129",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Anemone hupehensis",
+  "eppoCode": "ANMHU"
+}

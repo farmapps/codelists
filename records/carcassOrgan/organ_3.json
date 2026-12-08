@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.carcassOrgan",
+  "listEntry": {
+    "entryId": "organ_3",
+    "name": "Long Afgekeurd",
+    "added": "2023-10-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Long Afgekeurd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl782"
+      }
+    ]
+  },
+  "codeType": "organ"
+}

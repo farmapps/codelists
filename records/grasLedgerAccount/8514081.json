@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514081",
+    "name": "Corr. kg melk voorgaande per.",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Corr. kg melk voorgaande per."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514081",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

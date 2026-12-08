@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.greenlinqOperationType",
+  "listEntry": {
+    "entryId": "1008",
+    "name": "spuiten",
+    "added": "2017-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "spuiten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1008",
+        "schemeId": "cl434"
+      }
+    ]
+  }
+}

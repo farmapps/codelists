@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5030109",
+    "name": "Stevia",
+    "added": "2013-10-11T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stevia"
+      },
+      {
+        "lang": "fr",
+        "name": "Stevia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5030109",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Stevia rebaudiana",
+  "eppoCode": "SVARE"
+}

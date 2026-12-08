@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectCharacteristic",
+  "listEntry": {
+    "entryId": "4",
+    "name": "Breedte",
+    "added": "2014-10-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Breedte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl408"
+      }
+    ]
+  }
+}

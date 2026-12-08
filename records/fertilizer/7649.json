@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7649",
+    "name": "Fervent manganese",
+    "added": "2021-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fervent Mangaan",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7649",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

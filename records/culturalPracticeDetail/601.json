@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "601",
+    "name": "Fertilizer application",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bemesten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "601",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

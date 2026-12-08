@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.schemeIdType",
+  "listEntry": {
+    "entryId": "GLN",
+    "name": "global location number",
+    "added": "2019-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "GLN",
+        "schemeId": "cl604"
+      }
+    ]
+  }
+}

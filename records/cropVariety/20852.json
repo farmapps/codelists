@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20852",
+    "name": "Rubisco",
+    "added": "2024-10-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rubisco"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20852",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

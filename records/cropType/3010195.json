@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010195",
+    "name": "Lily of the Incas / Alstroemeria",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Incalelie"
+      },
+      {
+        "lang": "fr",
+        "name": "Lys"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010195",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Alstroemeria sp",
+  "eppoCode": "ALTSS"
+}

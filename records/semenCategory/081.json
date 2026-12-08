@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "081",
+    "name": "Belgische Pietrain (081)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Belgische Pietrain (081)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "081",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14617",
+    "name": "Komachi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Komachi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14617",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

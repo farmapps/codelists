@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBBOTS",
+    "name": "Botanische Samenstelling Zwi 101-106",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Botanische Samenstelling Zwi 101-106"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBBOTS",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "NONE"
+  }
+}

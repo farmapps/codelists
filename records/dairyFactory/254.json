@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "254",
+    "name": "Eko Holland",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eko Holland",
+        "description": "duitse veehouders"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "254",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

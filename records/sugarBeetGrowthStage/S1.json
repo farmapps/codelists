@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetGrowthStage",
+  "listEntry": {
+    "entryId": "S1",
+    "name": "Voor zaai",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voor zaai"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "S1",
+        "schemeId": "cl075"
+      }
+    ]
+  }
+}

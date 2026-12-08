@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18700",
+    "name": "Tarzan",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tarzan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18700",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

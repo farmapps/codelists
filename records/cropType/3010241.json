@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010241",
+    "name": "Siberian squill",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oosterse sterhyacinth"
+      },
+      {
+        "lang": "fr",
+        "name": "Jacynthe étoilée orientale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010241",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Scilla siberica",
+  "eppoCode": "SLLSI"
+}

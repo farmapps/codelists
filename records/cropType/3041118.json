@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041118",
+    "name": "Fuzzy deutzia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roze deutzia"
+      },
+      {
+        "lang": "fr",
+        "name": "Deutzia rose"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041118",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Deutzia scabra",
+  "eppoCode": "DEZSC"
+}

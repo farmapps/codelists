@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860584",
+    "name": "Geschatte gewasopbrengst in kg",
+    "added": "2020-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geschatte gewasopbrengst in kg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860584",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1030109",
+    "name": "Sugar Snap Pea",
+    "added": "2015-01-19T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "deleted": "2015-04-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Suikererwt",
+        "description": "dubbel"
+      },
+      {
+        "lang": "fr",
+        "name": "Pois sugar snap"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1030109",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pisum sativum subsp. sativum convar. axiphium",
+  "eppoCode": "PIBSZ"
+}

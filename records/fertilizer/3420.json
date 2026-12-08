@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3420",
+    "name": "Potato Optimal",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappel-Optimaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3420",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

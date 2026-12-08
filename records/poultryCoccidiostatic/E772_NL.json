@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "E772_NL",
+    "name": "Maxiban G160 (Narasin-Nicarbazin)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maxiban G160 (Narasin-Nicarbazin)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "E772",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "NL"
+}

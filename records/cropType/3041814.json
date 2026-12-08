@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041814",
+    "name": "Prairie dropseed",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Parelgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Meadowlark"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041814",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Sporobolus heterolepis",
+  "eppoCode": "SPZHE"
+}

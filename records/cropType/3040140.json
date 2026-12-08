@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040140",
+    "name": "Escallonia",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Escallonia"
+      },
+      {
+        "lang": "fr",
+        "name": "Escallonia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040140",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Escallonia sp",
+  "eppoCode": "ESASS"
+}

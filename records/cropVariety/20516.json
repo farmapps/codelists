@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20516",
+    "name": "Bio-Glorietta",
+    "added": "2021-09-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bio-Glorietta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20516",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20341",
+    "name": "Bresko",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bresko"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20341",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

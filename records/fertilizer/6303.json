@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6303",
+    "name": "Vinasse Kali-SFL (low chlorine)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vinassekali-SFL (chloorarm)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6303",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

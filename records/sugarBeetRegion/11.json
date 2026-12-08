@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetRegion",
+  "listEntry": {
+    "entryId": "11",
+    "name": "Zuidoost rivierklei",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuidoost rivierklei"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl044"
+      }
+    ]
+  }
+}

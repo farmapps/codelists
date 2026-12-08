@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12230",
+    "name": "Cuor di bue grosso",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cuor di bue grosso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12230",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

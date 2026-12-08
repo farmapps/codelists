@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041969",
+    "name": "Black root",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Virginische ereprijs"
+      },
+      {
+        "lang": "fr",
+        "name": "Citronnier commun"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041969",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Veronicastrum virginicum",
+  "eppoCode": "VEKVI"
+}

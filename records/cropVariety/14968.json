@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14968",
+    "name": "Liberator",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Liberator"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14968",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

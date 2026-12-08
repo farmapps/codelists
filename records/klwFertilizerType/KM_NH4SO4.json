@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "KM_NH4SO4",
+    "name": "Ammonium sulfate",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwavelzure ammoniak",
+        "description": "Ammonium sulfate, as 100% (NH4)2SO4 (NPK 21-0-0), market mix, at regional storage/RER Economic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KM_NH4SO4",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

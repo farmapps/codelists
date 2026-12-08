@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003865",
+    "name": "Vergoeding i.v.m. aanschaf Lely Sphere",
+    "added": "2024-10-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vergoeding i.v.m. aanschaf Lely Sphere"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003865",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

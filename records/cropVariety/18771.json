@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18771",
+    "name": "Terra Gold",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Terra Gold"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18771",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

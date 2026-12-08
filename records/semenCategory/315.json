@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "315",
+    "name": "TEE growth ter Avest-G (8315)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TEE growth ter Avest-G (8315)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "315",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

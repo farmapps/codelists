@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.trackTillage",
+  "listEntry": {
+    "entryId": "2",
+    "name": "non track tillage",
+    "added": "2015-05-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "geen rijpaden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl302"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20459",
+    "name": "Perseus",
+    "added": "2021-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Perseus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20459",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

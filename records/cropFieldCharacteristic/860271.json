@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860271",
+    "name": "Onderzoeksinstituut alen",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onderzoeksinstituut alen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860271",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

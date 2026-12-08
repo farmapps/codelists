@@ -1,0 +1,23 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.tradeMessageType",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Trade message type (AgroConnect code list CL601)",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          }
+        }
+      }
+    }
+  }
+}

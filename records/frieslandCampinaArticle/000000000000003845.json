@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003845",
+    "name": "De Fryske toeslag",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "De Fryske toeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003845",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

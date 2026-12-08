@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11155",
+    "name": "Blackhawk",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blackhawk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11155",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

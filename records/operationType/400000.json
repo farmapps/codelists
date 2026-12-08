@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "400000",
+    "name": "Observing/scouting",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waarnemen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "400000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

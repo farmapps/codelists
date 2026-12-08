@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860625",
+    "name": "The BBCH-scale phenological stages of plants.",
+    "added": "2025-10-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BBCH gewasstadium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860625",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

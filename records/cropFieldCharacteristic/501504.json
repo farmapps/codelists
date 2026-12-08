@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "501504",
+    "name": "Groenbemester voor de teelt",
+    "added": "2017-07-24T00:00:00Z",
+    "modified": "2017-07-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groenbemester voor de teelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "501504",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

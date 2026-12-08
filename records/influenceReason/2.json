@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.influenceReason",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Te grof zaaibed",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Te grof zaaibed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl037"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18935",
+    "name": "Touch",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Touch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18935",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

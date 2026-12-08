@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040147",
+    "name": "Flaming Katy",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalanchoë"
+      },
+      {
+        "lang": "fr",
+        "name": "Kalanchoe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040147",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Kalanchoe sp",
+  "eppoCode": "KANSS"
+}

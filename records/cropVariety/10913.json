@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10913",
+    "name": "Bartali",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bartali"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10913",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

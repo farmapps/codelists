@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860245",
+    "name": "Aantasting bruine roest",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantasting bruine roest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860245",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

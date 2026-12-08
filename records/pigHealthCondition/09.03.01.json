@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.03.01",
+    "name": "Too few piglets",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Te weinig biggen"
+      },
+      {
+        "lang": "de",
+        "name": "Zu wenig ferkel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.03.01",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

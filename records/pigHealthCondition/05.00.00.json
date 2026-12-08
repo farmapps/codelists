@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "05.00.00",
+    "name": "Nervous disorders / disease",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zenuwstelsel/gedrag"
+      },
+      {
+        "lang": "de",
+        "name": "Krank nerv"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "05.00.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

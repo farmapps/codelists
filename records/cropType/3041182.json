@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041182",
+    "name": "Spanish oak",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spaanse eik"
+      },
+      {
+        "lang": "fr",
+        "name": "Chêne espagnol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041182",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Quercus x hispanica",
+  "eppoCode": "QUEHI"
+}

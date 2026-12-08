@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82060",
+    "name": "Dripping",
+    "added": "2018-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Druppelen gewasbeschermingsmiddel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82060",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

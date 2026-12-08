@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6290",
+    "name": "Sheep manure, straw",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schapenmest - stro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6290",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030112",
+    "name": "Black Cherry",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amerikaanse Vogelkers"
+      },
+      {
+        "lang": "fr",
+        "name": "Cerisier noir"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030112",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Prunus serotina",
+  "eppoCode": "PRNSO"
+}

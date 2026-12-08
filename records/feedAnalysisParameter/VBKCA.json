@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBKCA",
+    "name": "K/Ca-verhouding",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "K/Ca-verhouding"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBKCA",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

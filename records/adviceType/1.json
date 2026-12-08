@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.adviceType",
+  "listEntry": {
+    "entryId": "1",
+    "name": "bemestingsadvies",
+    "added": "2012-11-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "bemestingsadvies"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl257"
+      }
+    ]
+  }
+}

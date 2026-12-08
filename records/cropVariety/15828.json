@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15828",
+    "name": "Multi Record",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Multi Record"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15828",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

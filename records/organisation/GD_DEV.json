@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "GD_DEV",
+    "name": "Gezondheidsdienst voor Dieren, Deventer",
+    "added": "2018-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gezondheidsdienst voor Dieren, Deventer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GD_DEV",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

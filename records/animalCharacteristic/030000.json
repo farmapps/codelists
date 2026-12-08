@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "030000",
+    "name": "Actual loin-depth",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "030000",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.eventType",
+  "listEntry": {
+    "entryId": "101",
+    "name": "Loading",
+    "added": "2019-09-09T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "101",
+        "schemeId": "cl606"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041546",
+    "name": "Alpine hard fern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dubbelloof"
+      },
+      {
+        "lang": "fr",
+        "name": "Double feuillage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041546",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Blechnum penna-marina",
+  "eppoCode": "BLEPM"
+}

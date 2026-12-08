@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041663",
+    "name": "Awned wheatgrass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hondstarwegras"
+      },
+      {
+        "lang": "fr",
+        "name": "Herbe aux étoiles canine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041663",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Elymus caninus",
+  "eppoCode": "AGRCA"
+}

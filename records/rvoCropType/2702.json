@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2702",
+    "name": "Aardbeien open grond, productie",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardbeien open grond, productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2702",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

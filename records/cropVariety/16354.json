@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16354",
+    "name": "Ov. consumptie aard.",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ov. consumptie aard."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16354",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

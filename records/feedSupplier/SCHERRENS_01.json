@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "SCHERRENS_01",
+    "name": "Voeders Scherrens NV, Wingene",
+    "added": "2021-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voeders Scherrens NV, Wingene",
+        "description": "Voeders Scherrens NV, Wingene, Romerijstraat 3,"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SCHERRENS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

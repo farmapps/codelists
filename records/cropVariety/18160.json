@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18160",
+    "name": "Soleon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Soleon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18160",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

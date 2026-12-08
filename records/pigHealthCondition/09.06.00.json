@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.06.00",
+    "name": "Irregular returner",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onregelmatige terugkomer"
+      },
+      {
+        "lang": "de",
+        "name": "Unr.umraus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.06.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

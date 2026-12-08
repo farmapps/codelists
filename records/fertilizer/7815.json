@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7815",
+    "name": "YaraVita Getreide Plus",
+    "added": "2025-08-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "YaraVita Getreide Plus",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7815",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

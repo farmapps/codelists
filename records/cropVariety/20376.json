@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20376",
+    "name": "Amarock",
+    "added": "2020-10-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amarock"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20376",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

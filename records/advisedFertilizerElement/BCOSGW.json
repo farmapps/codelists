@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.advisedFertilizerElement",
+  "listEntry": {
+    "entryId": "BCOSGW",
+    "name": "Input eff. OM per crop",
+    "added": "2022-02-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aanvoer eos per gewas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BCOSGW",
+        "schemeId": "cl080"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

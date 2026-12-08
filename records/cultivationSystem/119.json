@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "119",
+    "name": "Onbedekt zaaibed",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbedekt zaaibed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "119",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02030026",
+    "name": "Vloeibaar (zuiverings)slib",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vloeibaar (zuiverings)slib"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02030026",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

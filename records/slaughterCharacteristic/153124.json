@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153124",
+    "name": "Shoulder weight deboned",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schouder gewicht boneless"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153124",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

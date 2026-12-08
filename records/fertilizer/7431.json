@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7431",
+    "name": "Grasmaster Complete",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasmaster Compleet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7431",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

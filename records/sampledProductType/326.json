@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "326",
+    "name": "Sesamzaadschroot",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sesamzaadschroot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "326",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

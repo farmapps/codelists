@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "908",
+    "name": "Repakking",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Herverpakken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "908",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

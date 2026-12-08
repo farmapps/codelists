@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19234",
+    "name": "Verdon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verdon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19234",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

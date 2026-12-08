@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "111",
+    "name": "Onbedekt pot- encontainerteelt biologisch",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbedekt pot- encontainerteelt biologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "111",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

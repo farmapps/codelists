@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042116",
+    "name": "Horse mint",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hertsmunt"
+      },
+      {
+        "lang": "fr",
+        "name": "Monnaie de cerf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042116",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Mentha longifolia",
+  "eppoCode": "MENLO"
+}

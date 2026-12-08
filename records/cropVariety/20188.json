@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20188",
+    "name": "Crop 78",
+    "added": "2019-05-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crop 78"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20188",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041940",
+    "name": "Althaea",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tuinhibiscus"
+      },
+      {
+        "lang": "fr",
+        "name": "Hibiscus de jardin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041940",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hibiscus syriacus",
+  "eppoCode": "HIBSY"
+}

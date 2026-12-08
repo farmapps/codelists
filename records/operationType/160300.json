@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "160300",
+    "name": "Drainage tile cleaning",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Drains doorspuiten en onderhouden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "160300",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

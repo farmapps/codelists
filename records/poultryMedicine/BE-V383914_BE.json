@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V383914_BE",
+    "name": "Aurofac Granular 250mg/g",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aurofac Granular 250mg/g"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V383914",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

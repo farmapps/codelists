@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13335",
+    "name": "Fortrose",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fortrose"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13335",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "513",
+    "name": "EDI-NRS ERME",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDI-NRS ERME"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "513",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

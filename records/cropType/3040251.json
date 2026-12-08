@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040251",
+    "name": "Lion's Ear / Wild Dagga",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leeuwenoor"
+      },
+      {
+        "lang": "fr",
+        "name": "Larkspur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040251",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Leonotis leonurus",
+  "eppoCode": "LEOLE"
+}

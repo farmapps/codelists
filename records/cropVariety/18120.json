@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18120",
+    "name": "Snow Green",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snow Green"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18120",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

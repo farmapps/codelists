@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_101024_NL",
+    "name": "Pharmasin 100 mg/g",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pharmasin 100 mg/g"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 101024",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

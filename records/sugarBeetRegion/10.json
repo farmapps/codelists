@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetRegion",
+  "listEntry": {
+    "entryId": "10",
+    "name": "Zuidoost zand",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuidoost zand"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10",
+        "schemeId": "cl044"
+      }
+    ]
+  }
+}

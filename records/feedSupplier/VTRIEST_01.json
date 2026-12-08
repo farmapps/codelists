@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VTRIEST_01",
+    "name": "Van Triest Veevoeders B.V., Hoogeveen",
+    "added": "2016-02-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Triest Veevoeders B.V., Hoogeveen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VTRIEST_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

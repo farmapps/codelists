@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18465",
+    "name": "Supernano giallo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Supernano giallo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18465",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

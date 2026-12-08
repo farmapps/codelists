@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042167",
+    "name": "Three-cleft bur-marigold",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veerdelig tandzaad"
+      },
+      {
+        "lang": "fr",
+        "name": "L'agripaume du printemps"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042167",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Bidens tripartita",
+  "eppoCode": "BIDTR"
+}

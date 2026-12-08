@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "326",
+    "name": "Varioselect ID 120-01",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Varioselect ID 120-01"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "326",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

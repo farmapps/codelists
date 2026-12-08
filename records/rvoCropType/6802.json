@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6802",
+    "name": "Sedum",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sedum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6802",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

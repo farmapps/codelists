@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19687",
+    "name": "Zelox",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zelox"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19687",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

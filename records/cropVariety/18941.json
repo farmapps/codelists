@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18941",
+    "name": "Tourmaline",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tourmaline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18941",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

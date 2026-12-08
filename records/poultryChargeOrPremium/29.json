@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryChargeOrPremium",
+  "listEntry": {
+    "entryId": "29",
+    "name": "Nabetaling ivm",
+    "added": "2021-04-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nabetaling ivm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "29",
+        "schemeId": "cl641"
+      }
+    ]
+  }
+}

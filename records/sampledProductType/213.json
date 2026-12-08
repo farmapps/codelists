@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "213",
+    "name": "Luzernehooi",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luzernehooi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "213",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

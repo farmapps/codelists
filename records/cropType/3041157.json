@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041157",
+    "name": "Common St John's-wort",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sint-Janskruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Millepertuis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041157",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hypericum perforatum",
+  "eppoCode": "HYPPE"
+}

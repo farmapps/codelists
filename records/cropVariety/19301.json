@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19301",
+    "name": "Violet Beauty",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Violet Beauty"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19301",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

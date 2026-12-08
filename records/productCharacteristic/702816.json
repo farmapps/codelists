@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "702816",
+    "name": "Nutrient-B",
+    "added": "2015-03-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutrient-B"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702816",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

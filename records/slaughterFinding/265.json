@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "265",
+    "name": "Cat 3: Dead in the stable",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cat.3: dood op stal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "265",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VA_KDN",
+    "name": "BLGG kdNDF (meting)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BLGG kdNDF (meting)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VA_KDN",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1H"
+  }
+}

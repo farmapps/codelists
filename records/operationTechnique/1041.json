@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1041",
+    "name": "Image processing",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onkruid waarnemen met camera"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1041",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

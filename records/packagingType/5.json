@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.packagingType",
+  "listEntry": {
+    "entryId": "5",
+    "name": "fust/can",
+    "added": "2013-01-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "fust/can"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl365"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "250",
+    "name": "baby leaf",
+    "added": "2019-06-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baby leaf"
+      },
+      {
+        "lang": "fr",
+        "name": "Feuille de bébé ou feuille d'érable"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "250",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

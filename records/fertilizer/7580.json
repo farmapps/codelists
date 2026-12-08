@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7580",
+    "name": "Top Mix Tulips",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Mix Tulpen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7580",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

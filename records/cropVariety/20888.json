@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20888",
+    "name": "Dunastar",
+    "added": "2025-04-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dunastar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20888",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

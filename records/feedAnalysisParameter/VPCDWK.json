@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VPCDWK",
+    "name": "Partijber: Wijze inkuilen (over/tegen elkaar)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Partijber: Wijze inkuilen (over/tegen elkaar)",
+        "description": "1 = in een keer ingekuild, 2 = tegen elkaar ingekuild, 3 = over elkaar ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VPCDWK",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

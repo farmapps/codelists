@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19817",
+    "name": "AC Peregrine",
+    "added": "2016-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AC Peregrine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19817",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

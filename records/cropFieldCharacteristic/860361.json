@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860361",
+    "name": "Aantasting rupsen",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantasting rupsen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860361",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

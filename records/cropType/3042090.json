@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042090",
+    "name": "Swordleaf rush",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dwergbies"
+      },
+      {
+        "lang": "fr",
+        "name": "La ruée vers les nains"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042090",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Juncus ensifolius",
+  "eppoCode": "IUNEN"
+}

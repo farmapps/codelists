@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041547",
+    "name": "Deer Fern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dubbelloofvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Fougère à double feuille"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041547",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Blechnum spicant",
+  "eppoCode": "BLESP"
+}

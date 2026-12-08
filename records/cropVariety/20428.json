@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20428",
+    "name": "Mertha KWS",
+    "added": "2020-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mertha KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20428",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

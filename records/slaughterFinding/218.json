@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "218",
+    "name": "LONG ABSCESSES / 40",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Longabcessen / 40"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "218",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

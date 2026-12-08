@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3335",
+    "name": "Goat slurry (60)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geiten drijfmest (60)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3335",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

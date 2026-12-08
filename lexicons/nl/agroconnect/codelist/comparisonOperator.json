@@ -1,0 +1,23 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.comparisonOperator",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Comparison operator (AgroConnect code list CL407)",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          }
+        }
+      }
+    }
+  }
+}

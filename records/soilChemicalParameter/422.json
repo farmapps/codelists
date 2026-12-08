@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "422",
+    "name": "B-plantbeschikbaar",
+    "added": "2020-10-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "B-plantbeschikbaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "422",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "GRMHAR"
+  }
+}

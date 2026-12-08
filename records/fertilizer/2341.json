@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2341",
+    "name": "Laying hen manure, post-drying (33A)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Legkippenmest nagedr(33A)",
+        "description": "Bron: Eurofins Agro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2341",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

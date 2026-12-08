@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0366",
+    "name": "Kalfsupport",
+    "added": "2025-01-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalfsupport",
+        "description": "Kalfsupport BV, De Steenmaat 4, 7783 DE, Gramsbergen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0366",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

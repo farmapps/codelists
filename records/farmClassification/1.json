@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.farmClassification",
+  "listEntry": {
+    "entryId": "1",
+    "name": "derogatie",
+    "added": "2012-08-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "derogatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl254"
+      }
+    ]
+  }
+}

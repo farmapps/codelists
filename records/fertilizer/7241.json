@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7241",
+    "name": "Pony manure",
+    "added": "2012-10-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pony 's vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7241",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

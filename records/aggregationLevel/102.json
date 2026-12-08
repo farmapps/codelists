@@ -1,0 +1,15 @@
+{
+  "$type": "nl.agroconnect.codelist.aggregationLevel",
+  "listEntry": {
+    "entryId": "102",
+    "name": "monthAverageUreum_REG",
+    "added": "2023-01-30T00:00:00Z",
+    "modified": "2023-07-13T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "102",
+        "schemeId": "cl780"
+      }
+    ]
+  }
+}

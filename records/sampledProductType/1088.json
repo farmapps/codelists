@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1088",
+    "name": "Melasse suikerriet",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melasse suikerriet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1088",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

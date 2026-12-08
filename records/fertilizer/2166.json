@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2166",
+    "name": "Monopotassium phosphate",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monokaliumfosfaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2166",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_9687_NL",
+    "name": "Paracox 5",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paracox 5"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 9687",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

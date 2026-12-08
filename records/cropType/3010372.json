@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010372",
+    "name": "Spotted dumbcane",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dief van Bagdad"
+      },
+      {
+        "lang": "fr",
+        "name": "Voleur de Bagdad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010372",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Dieffenbachia maculata",
+  "eppoCode": "DIFMA"
+}

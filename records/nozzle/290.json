@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "290",
+    "name": "Cleanacres Airtec ES 40",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cleanacres Airtec ES 40"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "290",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040976",
+    "name": "Sharp-leaved willow",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaspische zandwilg"
+      },
+      {
+        "lang": "fr",
+        "name": "Saule de la mer Caspienne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040976",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Salix acutifolia",
+  "eppoCode": "SAXAC"
+}

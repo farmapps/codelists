@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.ublItemProperty",
+  "listEntry": {
+    "entryId": "205806",
+    "name": "VEM waarde",
+    "added": "2021-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "VEM waarde"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "205806",
+        "schemeId": "cl800"
+      }
+    ]
+  }
+}

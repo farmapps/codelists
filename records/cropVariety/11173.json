@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11173",
+    "name": "Bleu de Solaise",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bleu de Solaise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11173",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

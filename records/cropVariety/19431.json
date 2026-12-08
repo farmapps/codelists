@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19431",
+    "name": "Wekpaltlez",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wekpaltlez"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19431",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "121",
+    "name": "Onbedekt weeuwenteelt met oogst in juni",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbedekt weeuwenteelt met oogst in juni"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "121",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

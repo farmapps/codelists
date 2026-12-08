@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20458",
+    "name": "Moschus",
+    "added": "2021-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Moschus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20458",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

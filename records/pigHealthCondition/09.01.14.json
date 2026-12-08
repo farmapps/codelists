@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.01.14",
+    "name": "Reciproke translocatie",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reciproke translocatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.01.14",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

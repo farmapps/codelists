@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19788",
+    "name": "Bondi",
+    "added": "2015-02-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bondi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19788",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

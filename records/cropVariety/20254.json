@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20254",
+    "name": "KWS Starlight",
+    "added": "2020-01-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "KWS Starlight"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20254",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

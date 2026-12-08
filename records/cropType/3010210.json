@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010210",
+    "name": "Chinese potato",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Olifantenoor"
+      },
+      {
+        "lang": "fr",
+        "name": "Oreille d'éléphant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010210",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Colocasia esculenta",
+  "eppoCode": "CXSES"
+}

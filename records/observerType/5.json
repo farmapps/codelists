@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observerType",
+  "listEntry": {
+    "entryId": "5",
+    "name": "video system",
+    "added": "2023-07-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "video system"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl675"
+      }
+    ]
+  }
+}

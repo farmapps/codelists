@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "51771_BE",
+    "name": "Nicarbazine 250g/kg",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nicarbazine 250g/kg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "51771",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "BE"
+}

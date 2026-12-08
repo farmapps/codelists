@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.mplCharacteristicDomain",
+  "listEntry": {
+    "entryId": "107",
+    "name": "Klimaatscore (KLW)",
+    "added": "2018-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klimaatscore (KLW)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "107",
+        "schemeId": "cl770"
+      }
+    ]
+  }
+}

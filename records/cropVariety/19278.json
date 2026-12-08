@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19278",
+    "name": "Vienne",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vienne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19278",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

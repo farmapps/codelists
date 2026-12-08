@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003740",
+    "name": "Extra vaste kosten zelfzuivelen",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Extra vaste kosten zelfzuivelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003740",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

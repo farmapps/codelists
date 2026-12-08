@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14029",
+    "name": "Hollandia KWS",
+    "added": "2012-12-13T00:00:00Z",
+    "deleted": "2017-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hollandia KWS",
+        "description": "vervallen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14029",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

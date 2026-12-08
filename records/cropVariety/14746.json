@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14746",
+    "name": "La Center",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "La Center"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14746",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041069",
+    "name": "Oriental beech",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oosterse beuk"
+      },
+      {
+        "lang": "fr",
+        "name": "Hêtre oriental"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041069",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Fagus sylvatica subsp. orientalis",
+  "eppoCode": "FAUSO"
+}

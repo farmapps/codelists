@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "57",
+    "name": "ECOstyle LuisVrij Rozen Gebruiksklaar",
+    "added": "2018-11-16T00:00:00Z",
+    "deleted": "2018-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ECOstyle LuisVrij Rozen Gebruiksklaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "57",
+        "schemeId": "cl034"
+      }
+    ]
+  }
+}

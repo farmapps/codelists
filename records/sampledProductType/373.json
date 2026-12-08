@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "373",
+    "name": "Sorghum/Gierst/Jap.haver GPS",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2026-03-23T00:00:00Z",
+    "deleted": "2026-03-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sorghum/Gierst/Jap.haver GPS",
+        "description": "Depricated, vervallen; is nu gesplitst."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "373",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "128",
+    "name": "Natuur met beweiden",
+    "added": "2016-03-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natuur met beweiden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "128",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

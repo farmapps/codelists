@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "539",
+    "name": "Pathological forelimb contamination",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bezoedeling pathologisch voorpoot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "539",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

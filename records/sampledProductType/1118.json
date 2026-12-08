@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1118",
+    "name": "Avocadopulp",
+    "added": "2023-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avocadopulp"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1118",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

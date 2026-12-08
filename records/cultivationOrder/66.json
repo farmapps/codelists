@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationOrder",
+  "listEntry": {
+    "entryId": "66",
+    "name": "standweiden",
+    "added": "2021-10-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "standweiden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "66",
+        "schemeId": "cl255"
+      }
+    ]
+  }
+}

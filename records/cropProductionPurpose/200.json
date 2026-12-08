@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "200",
+    "name": "Laanboom",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Laanboom"
+      },
+      {
+        "lang": "fr",
+        "name": "arbres d'avenue"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "200",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

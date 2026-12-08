@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "16993.00.00_DE",
+    "name": "Colistinsulfat 1Mio I.E./g",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Colistinsulfat 1Mio I.E./g"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16993.00.00",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "DE"
+}

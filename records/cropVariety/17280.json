@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17280",
+    "name": "Redon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Redon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17280",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

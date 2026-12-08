@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterAnimalCategory",
+  "listEntry": {
+    "entryId": "12",
+    "name": "fokbeer",
+    "added": "2023-06-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "fokbeer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl651"
+      }
+    ]
+  }
+}

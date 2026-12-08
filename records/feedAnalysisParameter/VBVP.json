@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBVP",
+    "name": "Verteerbaar fosfor",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verteerbaar fosfor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBVP",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010110",
+    "name": "Freesia",
+    "added": "2013-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Freesia"
+      },
+      {
+        "lang": "fr",
+        "name": "Freesia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010110",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Freesia sp",
+  "eppoCode": "FRESS"
+}

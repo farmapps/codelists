@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1935",
+    "name": "Maiskolvensilage",
+    "added": "2019-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maiskolvensilage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1935",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

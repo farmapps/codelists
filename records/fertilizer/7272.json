@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7272",
+    "name": "YaraBela Optimag",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Yarabela Optimag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7272",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

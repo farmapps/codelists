@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1074",
+    "name": "Klaver rode stro",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klaver rode stro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1074",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

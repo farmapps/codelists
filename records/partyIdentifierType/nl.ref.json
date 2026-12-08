@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "nl.ref",
+    "name": "not applicable",
+    "added": "2019-10-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "allocated by generating party"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "nl.ref",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

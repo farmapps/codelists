@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040427",
+    "name": "Hare's-ear",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Doorwas"
+      },
+      {
+        "lang": "fr",
+        "name": "Thornwort"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040427",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Bupleurum rotundifolium",
+  "eppoCode": "BUPRO"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.farmClassification",
+  "listEntry": {
+    "entryId": "4",
+    "name": "biogisch bedrijf",
+    "added": "2012-08-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "biogisch bedrijf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl254"
+      }
+    ]
+  }
+}

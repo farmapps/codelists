@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20058",
+    "name": "Ampere",
+    "added": "2018-06-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ampere"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20058",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

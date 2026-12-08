@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15989",
+    "name": "Newburg",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Newburg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15989",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

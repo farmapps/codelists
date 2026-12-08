@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerRecommendationScope",
+  "listEntry": {
+    "entryId": "10",
+    "name": "per cut per year",
+    "added": "2021-10-25T00:00:00Z",
+    "modified": "2022-07-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "per snede per jaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10",
+        "schemeId": "cl081"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10959",
+    "name": "Becada",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Becada"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10959",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

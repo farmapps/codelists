@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.datasetSpecification",
+  "listEntry": {
+    "entryId": "1",
+    "name": "bouwplan",
+    "added": "2012-11-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "bouwplan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl258"
+      }
+    ]
+  }
+}

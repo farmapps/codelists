@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17127",
+    "name": "Ras preis",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ras preis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17127",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

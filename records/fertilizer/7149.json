@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7149",
+    "name": "Cattle manure, free-range",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fumier - Bovin - stabulation libre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7149",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

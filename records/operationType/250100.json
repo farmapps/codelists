@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "250100",
+    "name": "Manure transport",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mest transporteren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "250100",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

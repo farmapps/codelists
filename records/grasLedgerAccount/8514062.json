@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514062",
+    "name": "Cor. vaste kosten per afrek.",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cor. vaste kosten per afrek."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514062",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "492",
+    "name": "Microbiële biomassa hvh",
+    "added": "2026-05-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Microbiële biomassa hvh"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "492",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

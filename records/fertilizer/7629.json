@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7629",
+    "name": "TerraNature Structure + Mg",
+    "added": "2021-05-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TerraNature Structure + Mg",
+        "description": "Ten Brinke"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7629",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

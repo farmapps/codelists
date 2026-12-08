@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7948",
+    "name": "Mid stability biowaste compost after digestion",
+    "added": "2026-10-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mid stabiele compost na vergisting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7948",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

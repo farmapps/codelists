@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "515",
+    "name": "HARDI ISO F-06-110",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "HARDI ISO F-06-110"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "515",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

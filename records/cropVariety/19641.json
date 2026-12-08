@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19641",
+    "name": "YR Atlas",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "YR Atlas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19641",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "22",
+    "name": "IKB 2 skin",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "IKB 2 huid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "22",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "CRPSCH",
+    "name": "EDI-Crop-croppingscheme",
+    "added": "2013-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDI-Crop-croppingscheme"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CRPSCH",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

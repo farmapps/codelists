@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040212",
+    "name": "Nemesia",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nemesia"
+      },
+      {
+        "lang": "fr",
+        "name": "Némésie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040212",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Nemesia sp",
+  "eppoCode": "NMESS"
+}

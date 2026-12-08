@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7779",
+    "name": "Lebosol-Hepta Eisen",
+    "added": "2025-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lebosol Hepta Eisen",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7779",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

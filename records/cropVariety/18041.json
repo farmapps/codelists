@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18041",
+    "name": "Silk Spirit",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Silk Spirit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18041",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

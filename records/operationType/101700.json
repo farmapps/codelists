@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "101700",
+    "name": "Windrowing",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwadmaaien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "101700",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

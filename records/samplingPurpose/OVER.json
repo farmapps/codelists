@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.samplingPurpose",
+  "listEntry": {
+    "entryId": "OVER",
+    "name": "Overige/geen/oud",
+    "added": "2016-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige/geen/oud"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "OVER",
+        "schemeId": "cl282"
+      }
+    ]
+  }
+}

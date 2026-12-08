@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "632",
+    "name": "Biosweet",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Biosweet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "632",
+        "schemeId": "cl034"
+      }
+    ]
+  }
+}

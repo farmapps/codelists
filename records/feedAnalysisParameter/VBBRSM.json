@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBBRSM",
+    "name": "Kuilkenner mais: broeigevoeligheid",
+    "added": "2021-10-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kuilkenner mais: broeigevoeligheid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBBRSM",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "NONE"
+  }
+}

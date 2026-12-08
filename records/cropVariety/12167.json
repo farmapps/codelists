@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12167",
+    "name": "Crepen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crepen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12167",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

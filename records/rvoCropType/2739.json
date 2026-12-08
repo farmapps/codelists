@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2739",
+    "name": "Koolrabi, productie",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koolrabi, productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2739",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

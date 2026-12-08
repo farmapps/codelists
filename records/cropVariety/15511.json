@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15511",
+    "name": "Meracoli",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Meracoli"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15511",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

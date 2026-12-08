@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19361",
+    "name": "Volturno",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Volturno"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19361",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15072",
+    "name": "Long Lady",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Long Lady"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15072",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

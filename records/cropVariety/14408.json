@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14408",
+    "name": "Julius Caesar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Julius Caesar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14408",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

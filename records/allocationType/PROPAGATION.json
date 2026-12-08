@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.allocationType",
+  "listEntry": {
+    "entryId": "PROPAGATION",
+    "name": "Zaaizaad, pootgoed, plantmateriaal",
+    "added": "2014-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zaaizaad, pootgoed, plantmateriaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PROPAGATION",
+        "schemeId": "cl271"
+      }
+    ]
+  }
+}

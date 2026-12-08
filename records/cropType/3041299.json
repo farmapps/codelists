@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041299",
+    "name": "Black raspberry",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwarte framboos"
+      },
+      {
+        "lang": "fr",
+        "name": "Framboise noire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041299",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rubus occidentalis",
+  "eppoCode": "RUBOC"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_2182_NL",
+    "name": "Colisol",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Colisol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 2182",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

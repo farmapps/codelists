@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18276",
+    "name": "Stabilis",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stabilis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18276",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VPBYM3",
+    "name": "Partijber: Bijpr.inhoud",
+    "added": "2015-12-05T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Partijber: Bijpr.inhoud"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VPBYM3",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MTQ"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13177",
+    "name": "Fiery Club",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fiery Club"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13177",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040218",
+    "name": "Slipperwort",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pantoffelplant"
+      },
+      {
+        "lang": "fr",
+        "name": "Pied de maison"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040218",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Calceolaria sp",
+  "eppoCode": "CAZSS"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBDPPF",
+    "name": "Dld paard: Vert.Ruw eiwit",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dld paard: Vert.Ruw eiwit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBDPPF",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

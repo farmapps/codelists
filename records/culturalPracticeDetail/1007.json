@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "1007",
+    "name": "Chemical soil sampling",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chemische bemonstering bodem"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1007",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

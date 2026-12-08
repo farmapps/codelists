@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "22",
+    "name": "Gaai",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gaai"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "22",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

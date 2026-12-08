@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3361",
+    "name": "Ferrate",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fertraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3361",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

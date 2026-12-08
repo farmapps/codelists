@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "KM_LIME",
+    "name": "Lime",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalk - kalksteen",
+        "description": "Lime fertilizer, at plant/RER Economic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KM_LIME",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "160600",
+    "name": "Side slope mowing",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Taludmaaien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "160600",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

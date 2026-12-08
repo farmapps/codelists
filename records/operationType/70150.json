@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "70150",
+    "name": "Side band application",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rijenbemesting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "70150",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

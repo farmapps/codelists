@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1075",
+    "name": "Koekjesmeel",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koekjesmeel",
+        "description": "Koekjesmeel is vetter dan biscuitmeel."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1075",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

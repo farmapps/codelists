@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10405",
+    "name": "Anjou 207",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Anjou 207"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10405",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

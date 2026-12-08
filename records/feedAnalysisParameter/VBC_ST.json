@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBC_ST",
+    "name": "Starch Cargill",
+    "added": "2020-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Starch Cargill"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBC_ST",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

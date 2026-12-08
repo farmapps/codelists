@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "169",
+    "name": "Peen-waspeen",
+    "added": "2012-11-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Peen-waspeen"
+      },
+      {
+        "lang": "fr",
+        "name": "Carotte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "169",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

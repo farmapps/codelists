@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1145",
+    "name": "Smulmax +",
+    "added": "2024-10-22T00:00:00Z",
+    "modified": "2024-11-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smulmax +",
+        "description": "Smulmax +: DS 180 mengsel van natte bijproducten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1145",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

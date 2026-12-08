@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "241",
+    "name": "Moerbomen",
+    "added": "2015-09-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Moerbomen"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbres à noix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "241",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

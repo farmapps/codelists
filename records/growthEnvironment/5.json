@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.growthEnvironment",
+  "listEntry": {
+    "entryId": "5",
+    "name": "green house",
+    "added": "2017-06-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl299"
+      }
+    ]
+  }
+}

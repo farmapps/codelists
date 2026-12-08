@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17737",
+    "name": "Sahara",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sahara"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17737",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

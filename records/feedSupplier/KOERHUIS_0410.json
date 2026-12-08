@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0410",
+    "name": "Koenis B.V.",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koenis B.V."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0410",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

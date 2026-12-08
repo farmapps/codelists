@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "216",
+    "name": "Erwtenstro",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Erwtenstro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "216",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

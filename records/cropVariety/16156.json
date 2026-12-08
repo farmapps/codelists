@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16156",
+    "name": "NX1445",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NX1445"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16156",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

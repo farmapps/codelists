@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V111657_BE",
+    "name": "Tiamutin 45%",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tiamutin 45%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V111657",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

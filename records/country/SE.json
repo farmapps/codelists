@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.country",
+  "listEntry": {
+    "entryId": "SE",
+    "name": "Sweden",
+    "added": "2015-01-01T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "SE",
+        "schemeId": "cl250"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041557",
+    "name": "Wall germander",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Echte gamander"
+      },
+      {
+        "lang": "fr",
+        "name": "Gamander"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041557",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Teucrium chamaedrys",
+  "eppoCode": "TEUCH"
+}

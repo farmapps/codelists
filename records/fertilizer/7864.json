@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7864",
+    "name": "Granukalk 53",
+    "added": "2026-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Granukalk 53"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7864",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

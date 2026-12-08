@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11967",
+    "name": "Cocktail Twins",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cocktail Twins"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11967",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

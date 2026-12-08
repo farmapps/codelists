@@ -1,0 +1,15 @@
+{
+  "$type": "nl.agroconnect.codelist.aggregationLevel",
+  "listEntry": {
+    "entryId": "103",
+    "name": "monthAverageLactose_REG",
+    "added": "2023-01-30T00:00:00Z",
+    "modified": "2023-07-13T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "103",
+        "schemeId": "cl780"
+      }
+    ]
+  }
+}

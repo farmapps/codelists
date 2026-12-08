@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BUS_01",
+    "name": "Fouragehandel Bus BV te Winsum",
+    "added": "2016-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fouragehandel Bus BV te Winsum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BUS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

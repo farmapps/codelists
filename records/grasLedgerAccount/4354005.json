@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4354005",
+    "name": "Tankhuur periodiek",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tankhuur periodiek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4354005",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

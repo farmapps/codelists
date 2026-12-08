@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20493",
+    "name": "Doublemax",
+    "added": "2021-07-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Doublemax"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20493",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1097",
+    "name": "Peren. Aangeplant lopende seizoen.",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Peren. Aangeplant lopende seizoen."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1097",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

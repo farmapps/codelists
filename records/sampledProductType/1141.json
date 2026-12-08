@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1141",
+    "name": "Tarwevoerbloem",
+    "added": "2024-01-04T00:00:00Z",
+    "modified": "2024-01-05T00:00:00Z",
+    "deleted": "2025-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tarwevoerbloem",
+        "description": "Komen te vervallen, bestond reeds als 1104"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1141",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

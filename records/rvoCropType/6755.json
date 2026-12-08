@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6755",
+    "name": "Italiaans raaigras, groenbemesting, vanggewas",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Italiaans raaigras, groenbemesting, vanggewas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6755",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

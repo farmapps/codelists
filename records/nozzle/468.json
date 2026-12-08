@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "468",
+    "name": "Agrotop AirMix 03 OC",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrotop AirMix 03 OC"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "468",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

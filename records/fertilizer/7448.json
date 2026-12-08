@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7448",
+    "name": "Floranid Permanent 16-7-15",
+    "added": "2019-11-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Floranid Permanent 16+7+15"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7448",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

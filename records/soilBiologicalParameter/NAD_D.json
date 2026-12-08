@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
+  "listEntry": {
+    "entryId": "NAD_D",
+    "name": "Di.dipsaci*_min",
+    "added": "2015-09-08T00:00:00Z",
+    "modified": "2018-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Di.dipsaci*_min",
+        "description": "Gewijzigde omschrijving"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NAD_D",
+        "schemeId": "cl074"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "NBR"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041774",
+    "name": "Hairy-awn muhly",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Muhlenbergia"
+      },
+      {
+        "lang": "fr",
+        "name": "Muhlenbergia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041774",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Muhlenbergia capillaris",
+  "eppoCode": "MUHCA"
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010124",
+    "name": "Windflower",
+    "added": "2015-01-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Westenwindbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de vent d'ouest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010124",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Zephyranthes sp",
+  "eppoCode": "ZEPSS"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1157",
+    "name": "Sodaraap (natronloog behandelde raapzaad)",
+    "added": "2026-07-02T00:00:00Z",
+    "modified": "2026-07-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sodaraap (natronloog behandelde raapzaad)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1157",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

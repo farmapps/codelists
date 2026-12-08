@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "909",
+    "name": "Salix cortex",
+    "added": "2018-11-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Salix cortex"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "909",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041604",
+    "name": "Adder's fern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewone eikvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "La fougère de chêne commun"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041604",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Polypodium vulgare",
+  "eppoCode": "PLVVU"
+}

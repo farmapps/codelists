@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.insulation",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Niet",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Niet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl008"
+      }
+    ]
+  }
+}

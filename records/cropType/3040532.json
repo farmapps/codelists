@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040532",
+    "name": "Connate beggarticks",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smal tandzaad"
+      },
+      {
+        "lang": "fr",
+        "name": "Séneçon à dents étroites"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040532",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Bidens connata",
+  "eppoCode": "BIDCN"
+}

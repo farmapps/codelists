@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17987",
+    "name": "Shakira",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Shakira"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17987",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

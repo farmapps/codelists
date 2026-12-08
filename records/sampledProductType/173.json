@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "173",
+    "name": "Aardappelzetmeel nat",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-12-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelzetmeel nat",
+        "description": "Wordt ook wel ‘aardappelzetmeel niet ontsloten vloeibaar’ wordt genoemd."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "173",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

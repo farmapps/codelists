@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "370",
+    "name": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit tijdelijk g…",
+    "description": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit tijdelijk gras",
+    "added": "2015-01-01T00:00:00Z",
+    "deleted": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit tijdelijk g…"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "370",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

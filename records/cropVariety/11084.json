@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11084",
+    "name": "Bianco gigante di Castelnuovo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bianco gigante di Castelnuovo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11084",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

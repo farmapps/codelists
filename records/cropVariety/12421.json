@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12421",
+    "name": "Delinel",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Delinel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12421",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

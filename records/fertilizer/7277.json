@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7277",
+    "name": "Top Mix Asparagus Entec",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Mix asperge entec"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7277",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

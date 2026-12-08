@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VAREIW",
+    "name": "Reineiweiß",
+    "added": "2016-03-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reineiweiß"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAREIW",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

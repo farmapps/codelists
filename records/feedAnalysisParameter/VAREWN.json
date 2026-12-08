@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VAREWN",
+    "name": "Reineiweiß NIRS",
+    "added": "2022-07-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reineiweiß NIRS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAREWN",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "84",
+    "name": "Carcass rejected",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Karkas afgekeurd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "84",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

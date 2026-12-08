@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6308",
+    "name": "Veal calf solid manure, litter",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vleeskippen vaste mest - strooisel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6308",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041535",
+    "name": "Mother of the evening",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Damastbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de Damas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041535",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hesperis matronalis",
+  "eppoCode": "HEVMA"
+}

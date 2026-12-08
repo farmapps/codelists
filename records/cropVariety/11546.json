@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11546",
+    "name": "Canary",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Canary"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11546",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

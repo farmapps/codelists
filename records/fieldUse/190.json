@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "190",
+    "name": "Met schil",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Met schil"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "190",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

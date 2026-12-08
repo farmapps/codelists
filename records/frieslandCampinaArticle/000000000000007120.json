@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000007120",
+    "name": "Toeslag vet",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Toeslag vet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000007120",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1010101",
+    "name": "Potato",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappel"
+      },
+      {
+        "lang": "fr",
+        "name": "Pomme de terre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1010101",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Solanum tuberosum",
+  "eppoCode": "SOLTU"
+}

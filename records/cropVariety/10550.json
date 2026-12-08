@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10550",
+    "name": "Arlonia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Arlonia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10550",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

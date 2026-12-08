@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "405",
+    "name": "Erwten (gehele plant) ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2025-11-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Erwten (gehele plant) ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "405",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

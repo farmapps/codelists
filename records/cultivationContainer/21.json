@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationContainer",
+  "listEntry": {
+    "entryId": "21",
+    "name": "plant breeding box",
+    "added": "2015-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "plantenkwekerskist"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21",
+        "schemeId": "cl891"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13555",
+    "name": "Gigante de Bulgaria",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gigante de Bulgaria"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13555",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

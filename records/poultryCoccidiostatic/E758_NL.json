@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "E758_NL",
+    "name": "Robenz 66 G (Robenidine)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Robenz 66 G (Robenidine)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "E758",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "NL"
+}

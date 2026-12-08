@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "11596",
+    "name": "Nemacur 10g",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nemacur 10g"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11596",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

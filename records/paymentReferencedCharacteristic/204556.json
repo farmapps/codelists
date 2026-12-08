@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.paymentReferencedCharacteristic",
+  "listEntry": {
+    "entryId": "204556",
+    "name": "PaymentProtein",
+    "added": "2018-08-31T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "204556",
+        "schemeId": "cl769"
+      }
+    ]
+  }
+}

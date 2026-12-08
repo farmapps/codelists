@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBOEP2",
+    "name": "Ned rund: Onbest.Eiwit balans Blgg2007 2 uur",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: Onbest.Eiwit balans Blgg2007 2 uur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBOEP2",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

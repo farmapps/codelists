@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationGroup",
+  "listEntry": {
+    "entryId": "6",
+    "name": "Cultivated grassland",
+    "added": "2012-11-15T00:00:00Z",
+    "modified": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cultuurgrasland",
+        "description": "Niet laten vervallen"
+      },
+      {
+        "lang": "fr",
+        "name": "Priarie cultivée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6",
+        "schemeId": "cl259"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBVM22",
+    "name": "Ned rund: Voeder Eenheid Melk 2022 in drogestof",
+    "added": "2023-07-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: Voeder Eenheid Melk 2022 in drogestof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBVM22",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "VEMKGM"
+  }
+}

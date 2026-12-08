@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9075",
+    "name": "Gele erwten",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele erwten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9075",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

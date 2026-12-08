@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "MS",
+    "name": "MeatFriends Ster",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "MeatFriends Ster"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MS",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

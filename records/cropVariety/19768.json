@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19768",
+    "name": "Dafne",
+    "added": "2014-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dafne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19768",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

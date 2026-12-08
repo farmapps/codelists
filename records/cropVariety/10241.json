@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10241",
+    "name": "Alojzia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alojzia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10241",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

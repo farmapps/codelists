@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "7",
+    "name": "Hekking, geit",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hekking, geit",
+        "description": "stop per 1-1-2014"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "OCI_DYNA_NOVO",
+    "name": "OCI: Dynamon NOVO",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "OCI: Dynamon NOVO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "OCI_DYNA_NOVO",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedMixture",
+  "listEntry": {
+    "entryId": "15666",
+    "name": "MK 1",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "MK 1"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15666",
+        "schemeId": "cl274"
+      }
+    ]
+  }
+}

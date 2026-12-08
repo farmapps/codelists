@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17401",
+    "name": "RGAS773",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "RGAS773"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17401",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

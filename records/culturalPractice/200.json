@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPractice",
+  "listEntry": {
+    "entryId": "200",
+    "name": "Tillage",
+    "added": "2014-07-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Teelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "200",
+        "schemeId": "cl291"
+      }
+    ]
+  }
+}

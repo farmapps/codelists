@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "631",
+    "name": "John Deere PSGATCQ2003",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "John Deere PSGATCQ2003"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "631",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

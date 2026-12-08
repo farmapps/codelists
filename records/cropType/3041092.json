@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041092",
+    "name": "Pontic oak",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pontische eik"
+      },
+      {
+        "lang": "fr",
+        "name": "Chêne pontique"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041092",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Quercus pontica",
+  "eppoCode": "QUEPT"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_2655_NL",
+    "name": "Nobilis Rismavac",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis Rismavac"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 2655",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

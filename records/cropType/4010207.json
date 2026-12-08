@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4010207",
+    "name": "Nectarine",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nectarine"
+      },
+      {
+        "lang": "fr",
+        "name": "Nectarine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4010207",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Prunus persica var. nucipersica",
+  "eppoCode": "PRNPN"
+}

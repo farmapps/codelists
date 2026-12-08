@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "974.00.00_DE",
+    "name": "Apralan Soluble",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Apralan Soluble"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "974.00.00",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "DE"
+}

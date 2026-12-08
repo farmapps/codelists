@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14967",
+    "name": "Libelle",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Libelle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14967",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

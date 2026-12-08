@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationType",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Biologic Dynamic (Demeter)",
+    "added": "2015-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Biologisch Dinamisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl298"
+      }
+    ]
+  }
+}

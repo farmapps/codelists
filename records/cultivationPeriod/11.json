@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationPeriod",
+  "listEntry": {
+    "entryId": "11",
+    "name": "second year, after December 31th",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "2e jaars na 31/12"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl253"
+      }
+    ]
+  }
+}

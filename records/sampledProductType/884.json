@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "884",
+    "name": "Kaaswei",
+    "added": "2019-05-01T00:00:00Z",
+    "deleted": "2021-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaaswei"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "884",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

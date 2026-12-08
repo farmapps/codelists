@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003863",
+    "name": "Rente melkvolumeregeling",
+    "added": "2026-02-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rente melkvolumeregeling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003863",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

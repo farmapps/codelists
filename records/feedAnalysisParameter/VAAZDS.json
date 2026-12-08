@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VAAZDS",
+    "name": "Azijnzuur ds",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Azijnzuur ds",
+        "description": "For feed code 178: use VBAZDS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAAZDS",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9123",
+    "name": "Schorseneren",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schorseneren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9123",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

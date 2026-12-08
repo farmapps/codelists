@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19729",
+    "name": "Zwitserse Reuzen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwitserse Reuzen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19729",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

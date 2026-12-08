@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17234",
+    "name": "Red Mate",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Mate"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17234",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

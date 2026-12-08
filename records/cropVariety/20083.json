@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20083",
+    "name": "Ducato",
+    "added": "2018-11-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ducato"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20083",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedType",
+  "listEntry": {
+    "entryId": "20",
+    "name": "Plantgoed",
+    "added": "2014-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Plantgoed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20",
+        "schemeId": "cl036"
+      }
+    ]
+  }
+}

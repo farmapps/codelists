@@ -1,0 +1,15 @@
+{
+  "$type": "nl.agroconnect.codelist.pigCategory",
+  "listEntry": {
+    "entryId": "5",
+    "name": "sow in production",
+    "added": "2022-01-28T00:00:00Z",
+    "modified": "2024-03-21T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl663"
+      }
+    ]
+  }
+}

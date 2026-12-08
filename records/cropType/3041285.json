@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041285",
+    "name": "Downy birch",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zachte berk"
+      },
+      {
+        "lang": "fr",
+        "name": "Bouleau à papier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041285",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Betula pubescens",
+  "eppoCode": "BETPB"
+}

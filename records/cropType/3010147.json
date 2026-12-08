@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010147",
+    "name": "Sicilian honey garlic",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bulgaarse sierui"
+      },
+      {
+        "lang": "fr",
+        "name": "Oignon perlé bulgare"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010147",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Nectaroscordum siculum",
+  "eppoCode": "NCSSI"
+}

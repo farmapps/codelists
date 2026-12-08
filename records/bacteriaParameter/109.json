@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.bacteriaParameter",
+  "listEntry": {
+    "entryId": "109",
+    "name": "Pseudomonas syringae pv. porri",
+    "added": "2022-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pseudomonas syringae pv. porri"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "109",
+        "schemeId": "cl551"
+      }
+    ]
+  }
+}

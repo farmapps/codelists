@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetRegion",
+  "listEntry": {
+    "entryId": "22",
+    "name": "Flevoland",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flevoland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "22",
+        "schemeId": "cl044"
+      }
+    ]
+  }
+}

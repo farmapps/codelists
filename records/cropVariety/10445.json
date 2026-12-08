@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10445",
+    "name": "Apor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Apor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10445",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

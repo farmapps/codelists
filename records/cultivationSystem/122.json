@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "122",
+    "name": "Onbedekt vrijster of vroege teelt met oogst juni/juli",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbedekt vrijster of vroege teelt met oogst juni/juli"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "122",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

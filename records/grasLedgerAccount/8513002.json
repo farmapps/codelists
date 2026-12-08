@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8513002",
+    "name": "MV heffing",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "MV heffing"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8513002",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

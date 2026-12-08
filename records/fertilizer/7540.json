@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7540",
+    "name": "N-xt N24 + S",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "N-xt N 24 S"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7540",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

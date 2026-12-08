@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860576",
+    "name": "Weersomstandigheid bij spuiten",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weersomstandigheid bij spuiten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860576",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

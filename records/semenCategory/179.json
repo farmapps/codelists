@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "179",
+    "name": "Topigs Topselect (179)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Topigs Topselect (179)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "179",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

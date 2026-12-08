@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "110",
+    "name": "Champost²: n.v.t.",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Champost²: n.v.t."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "7",
+  "phosphatePerTon": "3.9"
+}

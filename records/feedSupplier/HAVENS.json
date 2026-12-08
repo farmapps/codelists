@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HAVENS",
+    "name": "Havens Graanhandel N.V.",
+    "added": "2024-08-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Havens Graanhandel N.V.",
+        "description": "Havens Graanhandel N.V., Monseigneur Geurtsstraat 41, 5823 AC Maashees"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HAVENS",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

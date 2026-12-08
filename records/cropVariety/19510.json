@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19510",
+    "name": "Wiener Riesen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wiener Riesen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19510",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041410",
+    "name": "Common hemlock",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Westerse hemlockspar"
+      },
+      {
+        "lang": "fr",
+        "name": "Ciguë de l'Ouest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041410",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Tsuga heterophylla",
+  "eppoCode": "TSUHE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "188",
+    "name": "MKS ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "MKS ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "188",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

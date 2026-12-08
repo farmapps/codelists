@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V061957_BE",
+    "name": "Linco-Spectin 100",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Linco-Spectin 100"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V061957",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

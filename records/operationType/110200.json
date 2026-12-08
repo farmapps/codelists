@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110200",
+    "name": "Thinning",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dunnen en wieden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110200",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

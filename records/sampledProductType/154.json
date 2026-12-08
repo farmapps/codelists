@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "154",
+    "name": "Bladkool ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bladkool ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "154",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

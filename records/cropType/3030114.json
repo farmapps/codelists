@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030114",
+    "name": "Beech",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beuk"
+      },
+      {
+        "lang": "fr",
+        "name": "Hêtre commun"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030114",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Fagus sylvatica",
+  "eppoCode": "FAUSY"
+}

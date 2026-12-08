@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3328",
+    "name": "Cerecal Solid",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cerecal Solid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3328",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

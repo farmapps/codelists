@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14587",
+    "name": "Kiwanis",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kiwanis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14587",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

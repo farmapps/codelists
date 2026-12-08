@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VAADEN",
+    "name": "ADF onoplosbaar eiwit NIRS",
+    "added": "2016-03-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ADF onoplosbaar eiwit NIRS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAADEN",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

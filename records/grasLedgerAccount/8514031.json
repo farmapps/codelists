@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514031",
+    "name": "Verwerkingskosten",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verwerkingskosten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514031",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

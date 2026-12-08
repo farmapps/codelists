@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10015",
+    "name": "Aastar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aastar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10015",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2410",
+    "name": "Vinasse potash-SFL (low chlorine)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vinassekali-SFL (chlrarm)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2410",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

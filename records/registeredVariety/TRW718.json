@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.registeredVariety",
+  "listEntry": {
+    "entryId": "TRW718",
+    "name": "Barkston",
+    "added": "2016-09-29T00:00:00Z",
+    "deleted": "2015-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barkston"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TRW718",
+        "schemeId": "cl375"
+      }
+    ]
+  },
+  "crop": "Tarwe"
+}

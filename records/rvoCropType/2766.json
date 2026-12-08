@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2766",
+    "name": "Selderij, bleek- en groen-, zaden en opkweekmateriaal",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Selderij, bleek- en groen-, zaden en opkweekmateriaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2766",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

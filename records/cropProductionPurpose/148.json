@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "148",
+    "name": "Vermeerdering-kralen",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vermeerdering-kralen"
+      },
+      {
+        "lang": "fr",
+        "name": "Perles de propagation"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "148",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

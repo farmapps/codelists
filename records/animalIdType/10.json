@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalIdType",
+  "listEntry": {
+    "entryId": "10",
+    "name": "slaughtering Id",
+    "added": "2023-07-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "10",
+        "schemeId": "cl607"
+      }
+    ]
+  }
+}

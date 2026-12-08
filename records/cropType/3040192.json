@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040192",
+    "name": "Groundsel / Cineraria",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruiskruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Gloires du matin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040192",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ligularia dentata",
+  "eppoCode": "LGLDE"
+}

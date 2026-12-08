@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2187",
+    "name": "NTS (24N)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NTS (24N)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2187",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

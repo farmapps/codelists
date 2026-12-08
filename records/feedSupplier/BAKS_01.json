@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BAKS_01",
+    "name": "Baks Agri Foods B.V., Borculo",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baks Agri Foods B.V., Borculo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BAKS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

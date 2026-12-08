@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedMixture",
+  "listEntry": {
+    "entryId": "11072",
+    "name": "BG 11",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BG 11"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11072",
+        "schemeId": "cl274"
+      }
+    ]
+  }
+}

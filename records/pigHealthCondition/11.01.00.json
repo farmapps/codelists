@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "11.01.00",
+    "name": "Sold as GGPSow",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kerndier"
+      },
+      {
+        "lang": "de",
+        "name": "Verk-ggps"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11.01.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

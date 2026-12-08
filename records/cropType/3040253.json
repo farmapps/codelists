@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040253",
+    "name": "Myosotis",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vergeet-me-nietje"
+      },
+      {
+        "lang": "fr",
+        "name": "Myosotis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040253",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Myosotis sp",
+  "eppoCode": "MYOSS"
+}

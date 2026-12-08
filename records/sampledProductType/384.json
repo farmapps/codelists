@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "384",
+    "name": "Havervoer",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Havervoer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "384",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

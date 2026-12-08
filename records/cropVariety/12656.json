@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12656",
+    "name": "Double Flag",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Double Flag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12656",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

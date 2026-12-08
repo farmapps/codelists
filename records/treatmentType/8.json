@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.treatmentType",
+  "listEntry": {
+    "entryId": "8",
+    "name": "afvoeren",
+    "added": "2019-11-06T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "8",
+        "schemeId": "cl611"
+      }
+    ]
+  }
+}

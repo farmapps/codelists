@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041499",
+    "name": "Creeping fog",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonte gladde witbol"
+      },
+      {
+        "lang": "fr",
+        "name": "Bouton d'or blanc lisse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041499",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Holcus mollis",
+  "eppoCode": "HOLMO"
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4040102",
+    "name": "China gooseberry",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kiwi"
+      },
+      {
+        "lang": "fr",
+        "name": "Kiwi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4040102",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Actinidia deliciosa",
+  "eppoCode": "ATIDE"
+}

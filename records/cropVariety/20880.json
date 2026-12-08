@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20880",
+    "name": "Meryem",
+    "added": "2025-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Meryem"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20880",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

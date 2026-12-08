@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "41616",
+    "name": "Eco plough",
+    "added": "2024-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eco-ploeg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "41616",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

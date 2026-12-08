@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10087",
+    "name": "Admiral",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Admiral"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10087",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

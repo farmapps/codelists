@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fuelType",
+  "listEntry": {
+    "entryId": "4",
+    "name": "mixed diesel",
+    "added": "2025-07-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "mixed diesel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl902"
+      }
+    ]
+  }
+}

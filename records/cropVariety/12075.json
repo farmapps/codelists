@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12075",
+    "name": "Coquette",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Coquette"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12075",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

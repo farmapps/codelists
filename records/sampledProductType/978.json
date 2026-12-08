@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "978",
+    "name": "Snijmais ingekuild, vers materiaal",
+    "added": "2021-11-10T00:00:00Z",
+    "modified": "2026-04-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snijmais ingekuild, vers materiaal",
+        "description": "Als 178; metingen uitgevoerd in vers materiaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "978",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

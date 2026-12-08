@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "654",
+    "name": "Brandnetel",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brandnetel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "654",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042098",
+    "name": "Seep monkey flower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele maskerbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur masquée jaune"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042098",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Mimulus guttatus",
+  "eppoCode": "MIUGU"
+}

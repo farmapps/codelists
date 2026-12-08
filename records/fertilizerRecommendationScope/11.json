@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerRecommendationScope",
+  "listEntry": {
+    "entryId": "11",
+    "name": "per year",
+    "added": "2021-10-25T00:00:00Z",
+    "modified": "2022-07-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "per jaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl081"
+      }
+    ]
+  }
+}

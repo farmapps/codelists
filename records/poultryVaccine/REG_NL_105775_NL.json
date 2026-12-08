@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_105775_NL",
+    "name": "Transmune",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Transmune"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 105775",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

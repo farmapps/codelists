@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "13_32",
+    "name": "Schurft (mijten)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schurft (mijten)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "32",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "13",
+  "healingPeriodDays": 42
+}

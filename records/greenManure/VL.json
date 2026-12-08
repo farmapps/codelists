@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.greenManure",
+  "listEntry": {
+    "entryId": "VL",
+    "name": "Vlinderbloemige (klaver)",
+    "added": "2025-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vlinderbloemige (klaver)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VL",
+        "schemeId": "cl104"
+      }
+    ]
+  }
+}

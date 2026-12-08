@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20378",
+    "name": "Avici",
+    "added": "2020-10-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avici"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20378",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13257",
+    "name": "Flaming Springgreen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flaming Springgreen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13257",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

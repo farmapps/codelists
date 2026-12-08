@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "221",
+    "name": "Roggestro",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roggestro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "221",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11189",
+    "name": "Bluebird",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bluebird"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11189",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

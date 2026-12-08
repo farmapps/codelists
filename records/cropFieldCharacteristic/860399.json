@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860399",
+    "name": "Kosten loonwerk bewerking",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kosten loonwerk bewerking"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860399",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

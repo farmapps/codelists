@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "150027",
+    "name": "Lost carcass identification (fell form slaughter hook)",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overligger"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150027",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

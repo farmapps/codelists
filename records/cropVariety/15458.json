@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15458",
+    "name": "Mechelse 2",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mechelse 2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15458",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "61",
+    "name": "Dutch Quality Milk",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dutch Quality Milk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "61",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

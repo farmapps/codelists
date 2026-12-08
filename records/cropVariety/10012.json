@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10012",
+    "name": "Aagje",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aagje"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10012",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

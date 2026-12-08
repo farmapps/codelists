@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_109364_NL",
+    "name": "Poulvac E. coli",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Poulvac E. coli"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 109364",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

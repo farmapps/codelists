@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "FORFARMERS_01",
+    "name": "ForFarmers, Lochem",
+    "added": "2010-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ForFarmers, Lochem"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FORFARMERS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

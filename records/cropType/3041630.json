@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041630",
+    "name": "Holy flax",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groene heiligenbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Le sainfoin vert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041630",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Santolina rosmarinifolia",
+  "eppoCode": "SNTRO"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VAOEW",
+    "name": "Buffer oplosbr eiwit",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Buffer oplosbr eiwit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAOEW",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

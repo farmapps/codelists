@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17700",
+    "name": "Ruse 1",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruse 1"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17700",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

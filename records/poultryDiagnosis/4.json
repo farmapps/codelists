@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryDiagnosis",
+  "listEntry": {
+    "entryId": "4",
+    "name": "Gastrointestinal disorder",
+    "added": "2022-01-23T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl661"
+      }
+    ]
+  }
+}

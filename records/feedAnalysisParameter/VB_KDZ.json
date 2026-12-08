@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VB_KDZ",
+    "name": "BLGG kdZET (verslag)",
+    "added": "2015-12-05T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BLGG kdZET (verslag)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VB_KDZ",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1H"
+  }
+}

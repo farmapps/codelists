@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_6995_NL",
+    "name": "AviPro ILT",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AviPro ILT"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 6995",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

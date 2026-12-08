@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_DRY",
+    "name": "Drip loss",
+    "added": "2020-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fokwaarde drip verlies"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EBV_DRY",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

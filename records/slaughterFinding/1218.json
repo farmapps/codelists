@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1218",
+    "name": "inflammation generalized",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontsteking gegeneraliseerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1218",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

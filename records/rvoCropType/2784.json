@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2784",
+    "name": "Waspeen, zaden en opkweekmateriaal",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waspeen, zaden en opkweekmateriaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2784",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

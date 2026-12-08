@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.laboratoryAuthorisation",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Voederwaardeonderzoek",
+    "added": "2014-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voederwaardeonderzoek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl409"
+      }
+    ]
+  }
+}

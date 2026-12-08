@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16363",
+    "name": "Ov. plantuien",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ov. plantuien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16363",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040781",
+    "name": "Chinese beech",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chinese beuk"
+      },
+      {
+        "lang": "fr",
+        "name": "Hêtre chinois"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040781",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Fagus engleriana",
+  "eppoCode": "FAUEN"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "487",
+    "name": "Inflammation liver",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontsteking lever"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "487",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

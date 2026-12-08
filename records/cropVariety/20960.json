@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20960",
+    "name": "Damona",
+    "added": "2025-06-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Damona"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20960",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

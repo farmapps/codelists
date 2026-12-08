@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KRIJGER_01",
+    "name": "Krijger Molenaars, Renesse",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Krijger Molenaars, Renesse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KRIJGER_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

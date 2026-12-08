@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20080",
+    "name": "Higgins",
+    "added": "2018-11-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Higgins"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20080",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

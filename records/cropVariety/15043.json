@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15043",
+    "name": "Little Rainbow",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Little Rainbow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15043",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

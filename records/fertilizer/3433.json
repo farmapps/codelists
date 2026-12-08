@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3433",
+    "name": "N-xt FertiPhos",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "N-xt FertiPhos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3433",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

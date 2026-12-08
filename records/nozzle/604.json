@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "604",
+    "name": "EUSpray IC1012",
+    "added": "2026-06-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EUSpray IC1012"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "604",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

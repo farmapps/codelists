@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.paymentReferencedCharacteristic",
+  "listEntry": {
+    "entryId": "204606",
+    "name": "AverageUreumDairyCompany",
+    "added": "2018-08-31T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "204606",
+        "schemeId": "cl769"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "114",
+    "name": "protein",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eiwitproductie"
+      },
+      {
+        "lang": "fr",
+        "name": "protéïnes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "114",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

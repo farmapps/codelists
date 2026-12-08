@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "18_105",
+    "name": "Zenuwbeschadiging",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zenuwbeschadiging"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "105",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "18",
+  "healingPeriodDays": 42
+}

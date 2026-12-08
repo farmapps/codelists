@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13326",
+    "name": "Forlana",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Forlana"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13326",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

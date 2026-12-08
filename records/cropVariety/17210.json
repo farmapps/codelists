@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17210",
+    "name": "Red Fort",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Fort"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17210",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

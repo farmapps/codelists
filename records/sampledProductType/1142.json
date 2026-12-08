@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1142",
+    "name": "Maisvezel",
+    "added": "2024-01-04T00:00:00Z",
+    "modified": "2024-01-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maisvezel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1142",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

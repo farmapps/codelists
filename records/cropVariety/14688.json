@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14688",
+    "name": "Kortanken",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kortanken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14688",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

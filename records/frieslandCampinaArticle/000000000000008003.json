@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000008003",
+    "name": "Foqus planet ondernemingstoeslag 3 pnt",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foqus planet ondernemingstoeslag 3 pnt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000008003",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

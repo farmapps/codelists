@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "HS",
+    "name": "Good Farming Hems Star",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Good Farming Hems Star"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HS",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

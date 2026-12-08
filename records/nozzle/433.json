@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "433",
+    "name": "Lechler IDN 120-03",
+    "added": "2019-03-28T00:00:00Z",
+    "deleted": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lechler IDN 120-03"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "433",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

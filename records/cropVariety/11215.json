@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11215",
+    "name": "Bohdan",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bohdan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11215",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

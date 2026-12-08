@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetRegion",
+  "listEntry": {
+    "entryId": "31",
+    "name": "Midden Brabant",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Midden Brabant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "31",
+        "schemeId": "cl044"
+      }
+    ]
+  }
+}

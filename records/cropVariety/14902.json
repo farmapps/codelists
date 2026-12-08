@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14902",
+    "name": "Legio",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Legio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14902",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10099",
+    "name": "Advanti",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Advanti"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10099",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

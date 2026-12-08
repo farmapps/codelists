@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20587",
+    "name": "Tokio",
+    "added": "2022-06-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tokio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20587",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "93",
+    "name": "Aurora, koe",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aurora, koe",
+        "description": "stop per 1-10-2019"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "93",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

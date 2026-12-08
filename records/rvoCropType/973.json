@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "973",
+    "name": "Iris, overige bloemkwekerijgewassen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Iris, overige bloemkwekerijgewassen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "973",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02010408",
+    "name": "Vaste Geitenmest",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaste Geitenmest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02010408",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

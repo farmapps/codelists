@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rating",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Matig",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Matig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl010"
+      }
+    ]
+  }
+}

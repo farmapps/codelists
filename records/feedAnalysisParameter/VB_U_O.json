@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VB_U_O",
+    "name": "BLGG %UOS (verslag)",
+    "added": "2015-12-05T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BLGG %UOS (verslag)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VB_U_O",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

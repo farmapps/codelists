@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19976",
+    "name": "Badger DMR",
+    "added": "2017-07-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Badger DMR"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19976",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BRUINS_01",
+    "name": "J. Bruins en Zn. B.V., Hardenberg",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "J. Bruins en Zn. B.V., Hardenberg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BRUINS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

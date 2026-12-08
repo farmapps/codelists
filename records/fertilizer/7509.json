@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7509",
+    "name": "Easy Start NK + BS",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Easy Start NK + BS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7509",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

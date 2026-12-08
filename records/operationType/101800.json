@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "101800",
+    "name": "Combine harvesting from windrow",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwaddorsen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "101800",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

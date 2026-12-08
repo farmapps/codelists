@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12254",
+    "name": "DA Sven",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DA Sven"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12254",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

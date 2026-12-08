@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17016",
+    "name": "Qualitis",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Qualitis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17016",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

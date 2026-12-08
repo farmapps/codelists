@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.climateControlMethod",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Mech. Ventilatie (buitenlucht)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mech. Ventilatie (buitenlucht)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl007"
+      }
+    ]
+  }
+}

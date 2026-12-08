@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.advisedFertilizerElement",
+  "listEntry": {
+    "entryId": "BBOS1",
+    "name": "OM stock after mineralization",
+    "added": "2022-02-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Org.stof voorraad na afbraak os"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BBOS1",
+        "schemeId": "cl080"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

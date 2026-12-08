@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "ZO",
+    "name": "Zeugen Ongeklast",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zeugen Ongeklast"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ZO",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

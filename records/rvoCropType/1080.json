@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1080",
+    "name": "Vaste planten, open grond",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaste planten, open grond"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1080",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

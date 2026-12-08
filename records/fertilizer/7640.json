@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7640",
+    "name": "Quatrosol",
+    "added": "2021-09-29T00:00:00Z",
+    "modified": "2022-07-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Quatrosol",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7640",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

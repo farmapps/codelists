@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "28",
+    "name": "Rug",
+    "added": "2021-09-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rug"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "28",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

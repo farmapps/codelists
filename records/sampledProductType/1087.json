@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1087",
+    "name": "Maiszetmeel",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maiszetmeel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1087",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

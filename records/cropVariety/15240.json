@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15240",
+    "name": "Mandara",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mandara"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15240",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

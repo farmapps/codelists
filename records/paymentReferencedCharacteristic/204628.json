@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.paymentReferencedCharacteristic",
+  "listEntry": {
+    "entryId": "204628",
+    "name": "MonthlyAverageProteinProductionUnit",
+    "added": "2018-08-31T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "204628",
+        "schemeId": "cl769"
+      }
+    ]
+  }
+}

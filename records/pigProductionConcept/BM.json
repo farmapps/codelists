@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "BM",
+    "name": "Berenmesters",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Berenmesters"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BM",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

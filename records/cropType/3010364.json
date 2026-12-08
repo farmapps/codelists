@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010364",
+    "name": "Bladder hibiscus",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Drie-urenbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur à trois feuilles"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010364",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hibiscus trionum",
+  "eppoCode": "HIBTR"
+}

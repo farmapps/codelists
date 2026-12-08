@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040841",
+    "name": "Egyptian willow",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Egyptische wilg"
+      },
+      {
+        "lang": "fr",
+        "name": "Saule d'Égypte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040841",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Salix aegyptiaca",
+  "eppoCode": "SAXAE"
+}

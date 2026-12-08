@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13198",
+    "name": "Finett",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Finett"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13198",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

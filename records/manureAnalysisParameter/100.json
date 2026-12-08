@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
+  "listEntry": {
+    "entryId": "100",
+    "name": "Ammoniak-stikstof",
+    "added": "2021-02-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ammoniak-stikstof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "100",
+        "schemeId": "cl445"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "GRMKGM"
+  }
+}

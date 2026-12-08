@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "252",
+    "name": "C/N-ratio",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "C/N-ratio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "252",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

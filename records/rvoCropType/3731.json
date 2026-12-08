@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "3731",
+    "name": "Aardappelen, poot, op zand/veengrond (NAK)",
+    "added": "2011-01-01T00:00:00Z",
+    "deleted": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelen, poot, op zand/veengrond (NAK)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3731",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

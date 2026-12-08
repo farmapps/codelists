@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzleType",
+  "listEntry": {
+    "entryId": "GEWSD",
+    "name": "gewone (spleet)dop",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "gewone (spleet)dop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GEWSD",
+        "schemeId": "cl130"
+      }
+    ]
+  }
+}

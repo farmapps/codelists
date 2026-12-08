@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "646",
+    "name": "Lechler FL 1,2/48",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lechler FL 1,2/48"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "646",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

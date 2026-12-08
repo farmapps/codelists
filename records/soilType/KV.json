@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilType",
+  "listEntry": {
+    "entryId": "KV",
+    "name": "Kleiig veen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kleiig veen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KV",
+        "schemeId": "cl021"
+      }
+    ]
+  }
+}

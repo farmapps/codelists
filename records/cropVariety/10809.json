@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10809",
+    "name": "Banff",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Banff"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10809",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

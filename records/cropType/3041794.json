@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041794",
+    "name": "Geranium-Hardy",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ooievaarsbek"
+      },
+      {
+        "lang": "fr",
+        "name": "Storkbush"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041794",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Geranium cinereum",
+  "eppoCode": "GERCI"
+}

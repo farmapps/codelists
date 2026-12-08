@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "221",
+    "name": "GP Landras (221)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GP Landras (221)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "221",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

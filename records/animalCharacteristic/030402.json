@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "030402",
+    "name": "Loin-depth (P3) at entrance farrowing",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "030402",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7712",
+    "name": "Genaktis",
+    "added": "2022-09-14T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Genaktis",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7712",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

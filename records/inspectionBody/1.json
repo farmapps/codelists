@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.inspectionBody",
+  "listEntry": {
+    "entryId": "1",
+    "name": "NAK Agro",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NAK Agro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl030"
+      }
+    ]
+  }
+}

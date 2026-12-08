@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigSkinColour",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Unicolour White",
+    "added": "2020-01-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl645"
+      }
+    ]
+  }
+}

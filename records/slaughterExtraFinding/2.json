@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Cat. 2 Roodblik",
+    "added": "2021-09-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cat. 2 Roodblik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041855",
+    "name": "Japanese silver grass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reuzenriet"
+      },
+      {
+        "lang": "fr",
+        "name": "Roseau géant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041855",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Miscanthus floridulus",
+  "eppoCode": "MISFL"
+}

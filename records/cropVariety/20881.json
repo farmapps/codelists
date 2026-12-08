@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20881",
+    "name": "Sidney",
+    "added": "2025-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sidney"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20881",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

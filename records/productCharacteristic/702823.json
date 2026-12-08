@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "702823",
+    "name": "Nutrient-VET",
+    "added": "2015-03-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutrient-VET"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702823",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

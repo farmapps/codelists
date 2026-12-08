@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "802",
+    "name": "Wikke, bonte",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wikke, bonte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "802",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

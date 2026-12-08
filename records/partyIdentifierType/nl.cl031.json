@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "nl.cl031",
+    "name": "not specified",
+    "added": "2026-10-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "door AgroConnect uitgegeven identifiers voor bedrijven en organisaties"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "nl.cl031",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

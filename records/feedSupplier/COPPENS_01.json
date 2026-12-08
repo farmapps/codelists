@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "COPPENS_01",
+    "name": "Coppens Diervoeding B.V., Helmond",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Coppens Diervoeding B.V., Helmond"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "COPPENS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

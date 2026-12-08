@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "188",
+    "name": "Ui-zaaisjalot",
+    "added": "2014-10-16T00:00:00Z",
+    "modified": "2018-04-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ui-zaaisjalot"
+      },
+      {
+        "lang": "fr",
+        "name": "Graines d'échalote"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "188",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

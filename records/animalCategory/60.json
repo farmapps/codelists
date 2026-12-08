@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCategory",
+  "listEntry": {
+    "entryId": "60",
+    "name": "Geit",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60",
+        "schemeId": "cl418"
+      }
+    ]
+  }
+}

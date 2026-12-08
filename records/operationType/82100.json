@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82100",
+    "name": "Spray with spray can",
+    "added": "2018-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spuitbus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82100",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

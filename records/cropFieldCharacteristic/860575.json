@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860575",
+    "name": "CropField is deleted",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CropField is deleted"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860575",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

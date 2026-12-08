@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "60300",
+    "name": "Broadcast seeding",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Breedwerpig zaaien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60300",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

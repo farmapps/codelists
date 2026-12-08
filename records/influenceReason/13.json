@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.influenceReason",
+  "listEntry": {
+    "entryId": "13",
+    "name": "Muizenvraat",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Muizenvraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13",
+        "schemeId": "cl037"
+      }
+    ]
+  }
+}

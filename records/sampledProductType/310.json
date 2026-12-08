@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "310",
+    "name": "Bonen (Phaseolus) verhit",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonen (Phaseolus) verhit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "310",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

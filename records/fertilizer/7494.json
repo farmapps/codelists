@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7494",
+    "name": "Cobalt sulfate",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cobaltsulfaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7494",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

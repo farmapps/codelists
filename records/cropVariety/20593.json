@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20593",
+    "name": "Odysseus",
+    "added": "2022-06-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Odysseus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20593",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

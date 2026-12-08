@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13866",
+    "name": "Hanrian",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hanrian"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13866",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

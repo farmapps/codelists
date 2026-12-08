@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "13",
+    "name": "Kidneys",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nieren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

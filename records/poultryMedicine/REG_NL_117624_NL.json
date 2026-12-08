@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_117624_NL",
+    "name": "Coldostin",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Coldostin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 117624",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

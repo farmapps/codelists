@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2216",
+    "name": "Ferti-chel Manganese",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fertichel Mangaan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2216",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "219",
+    "name": "Bedekt niet kerende grondbewerking rijpadensysteem biologisch",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bedekt niet kerende grondbewerking rijpadensysteem biologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "219",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

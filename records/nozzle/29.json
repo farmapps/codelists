@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "29",
+    "name": "Hardi MD Duo 120-04",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hardi MD Duo 120-04"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "29",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

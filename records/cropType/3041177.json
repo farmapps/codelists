@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041177",
+    "name": "Carolina silverbell",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sneeuwklokjesboom"
+      },
+      {
+        "lang": "fr",
+        "name": "L'arbre aux perce-neige"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041177",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Halesia carolina",
+  "eppoCode": "HASCA"
+}

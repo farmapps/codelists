@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18399",
+    "name": "Sugar Jewel",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sugar Jewel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18399",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "210",
+    "name": "Bedekt niet grondgebonden biologisch",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bedekt niet grondgebonden biologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "210",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13790",
+    "name": "Groninger",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groninger"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13790",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

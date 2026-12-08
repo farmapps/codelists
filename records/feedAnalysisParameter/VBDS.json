@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBDS",
+    "name": "Drogestof uit Lds+Vocht (standaard)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Drogestof uit Lds+Vocht (standaard)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBDS",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "GRMKGM"
+  }
+}

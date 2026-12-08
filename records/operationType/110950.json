@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110950",
+    "name": "Mowing",
+    "added": "2018-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maaien DN Kubota"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110950",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

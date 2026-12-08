@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10234",
+    "name": "Almanac",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Almanac"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10234",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

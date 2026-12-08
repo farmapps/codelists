@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11377",
+    "name": "Brilliant Star Magic",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brilliant Star Magic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11377",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

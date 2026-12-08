@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19472",
+    "name": "White Heaven",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "White Heaven"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19472",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

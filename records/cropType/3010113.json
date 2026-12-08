@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010113",
+    "name": "Squill",
+    "added": "2015-01-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Buishyacint of Sterhyancint"
+      },
+      {
+        "lang": "fr",
+        "name": "Jacinthe tubulaire ou jacinthe étoilée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010113",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Puschkinia scilloides var. libanotica",
+  "eppoCode": "PUKSL"
+}

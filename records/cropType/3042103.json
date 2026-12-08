@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042103",
+    "name": "Saltbush",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gesteelde zoutmelde"
+      },
+      {
+        "lang": "fr",
+        "name": "Prairie salée tachetée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042103",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Halimione pedunculata",
+  "eppoCode": "ATXPE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7892",
+    "name": "Profi Mangaan 500",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Profi Mangaan 500"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7892",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

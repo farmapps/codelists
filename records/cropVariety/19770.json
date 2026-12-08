@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19770",
+    "name": "Rubisko",
+    "added": "2014-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rubisko"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19770",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

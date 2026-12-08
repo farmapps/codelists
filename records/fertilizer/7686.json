@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7686",
+    "name": "Pasture Blend Healthy",
+    "added": "2021-12-01T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weide Blend Gezond"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7686",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

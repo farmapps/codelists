@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0617",
+    "name": "De Valk, Lunteren",
+    "added": "2015-12-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "De Valk, Lunteren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0617",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

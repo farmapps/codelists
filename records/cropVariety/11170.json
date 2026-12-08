@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11170",
+    "name": "Blauwschok",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauwschok"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11170",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

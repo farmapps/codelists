@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "094",
+    "name": "Gelsenkirchen Duitsland",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gelsenkirchen Duitsland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "094",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

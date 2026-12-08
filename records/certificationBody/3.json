@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.certificationBody",
+  "listEntry": {
+    "entryId": "3",
+    "name": "ECAS",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ECAS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl048"
+      }
+    ]
+  }
+}

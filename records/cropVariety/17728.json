@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17728",
+    "name": "Sacre Coeur",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sacre Coeur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17728",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

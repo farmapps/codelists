@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "555",
+    "name": "Bleeding abdomen",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloeding buik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "555",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

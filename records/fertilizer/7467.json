@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7467",
+    "name": "Ferto-Gypsum",
+    "added": "2020-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ferto-Gips"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7467",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

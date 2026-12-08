@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.mplCharacteristicDomain",
+  "listEntry": {
+    "entryId": "103",
+    "name": "CDM (Continue DiergezondheidsMonitor, GD)",
+    "added": "2018-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CDM (Continue DiergezondheidsMonitor, GD)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "103",
+        "schemeId": "cl770"
+      }
+    ]
+  }
+}

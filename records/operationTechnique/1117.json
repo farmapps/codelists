@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1117",
+    "name": "Ripping",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Woelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1117",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

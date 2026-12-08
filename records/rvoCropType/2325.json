@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2325",
+    "name": "Bessen, rode",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bessen, rode"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2325",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

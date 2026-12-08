@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3265",
+    "name": "FLEX Beet NP 16-7 + Na B",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flex Biet NP 16+7 Na B"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3265",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

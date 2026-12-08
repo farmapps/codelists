@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "461",
+    "name": "Sn-plantbeschikbaar",
+    "added": "2024-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sn-plantbeschikbaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "461",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MCKG"
+  }
+}

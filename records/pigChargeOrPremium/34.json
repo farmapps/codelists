@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigChargeOrPremium",
+  "listEntry": {
+    "entryId": "34",
+    "name": "combinatiekorting gelten",
+    "added": "2023-06-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "combinatiekorting gelten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "34",
+        "schemeId": "cl649"
+      }
+    ]
+  }
+}

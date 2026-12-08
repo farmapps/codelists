@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21001",
+    "name": "Blazer Russet",
+    "added": "2025-11-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blazer Russet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21001",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

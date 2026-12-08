@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042136",
+    "name": "Meadowsweet",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Moerasspirea"
+      },
+      {
+        "lang": "fr",
+        "name": "Reine des prés"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042136",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Filipendula ulmaria",
+  "eppoCode": "FIIUL"
+}

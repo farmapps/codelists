@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VION_FARM",
+    "name": "Vion Farming BV",
+    "added": "2020-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vion Farming BV"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VION_FARM",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

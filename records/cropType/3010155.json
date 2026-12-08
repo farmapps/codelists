@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010155",
+    "name": "Lady's leek",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Indianen bieslook"
+      },
+      {
+        "lang": "fr",
+        "name": "Ail penché"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010155",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Allium cernuum",
+  "eppoCode": "ALLCR"
+}

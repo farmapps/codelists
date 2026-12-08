@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042102",
+    "name": "Water betony",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geoord helmkruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Figuier d'Europe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042102",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Scrophularia auriculata",
+  "eppoCode": "SCUAU"
+}

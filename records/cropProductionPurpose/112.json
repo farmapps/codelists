@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "112",
+    "name": "dry harvesting",
+    "added": "2020-07-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Droog te oogsten landbouwerwten"
+      },
+      {
+        "lang": "fr",
+        "name": "pois fourragers récoltés à sec"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "112",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

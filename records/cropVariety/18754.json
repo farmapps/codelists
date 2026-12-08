@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18754",
+    "name": "Tendresse",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tendresse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18754",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

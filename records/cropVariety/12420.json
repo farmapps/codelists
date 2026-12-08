@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12420",
+    "name": "Delilah Improved",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Delilah Improved"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12420",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

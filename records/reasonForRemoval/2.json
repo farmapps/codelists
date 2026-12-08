@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.reasonForRemoval",
+  "listEntry": {
+    "entryId": "2",
+    "name": "sold to slaughterplant",
+    "added": "2022-01-28T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl664"
+      }
+    ]
+  }
+}

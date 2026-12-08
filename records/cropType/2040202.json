@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2040202",
+    "name": "White cauliflower",
+    "added": "2015-01-19T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte bloemkool"
+      },
+      {
+        "lang": "fr",
+        "name": "Witte bloemkool"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2040202",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Brassica oleracea var. botrytis",
+  "eppoCode": "BRSOB"
+}

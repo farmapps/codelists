@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0215",
+    "name": "A.V.C. De Eendracht Staphorst Rouveen UA",
+    "added": "2015-08-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "A.V.C. De Eendracht Staphorst Rouveen UA",
+        "description": "uitmigreren naar EENDRACHT_01"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0215",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

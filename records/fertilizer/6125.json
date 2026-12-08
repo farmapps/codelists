@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6125",
+    "name": "NPK 20-20-0 + 4MgO",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NPK 20+20+0+4MgO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6125",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

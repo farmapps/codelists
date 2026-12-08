@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20375",
+    "name": "Adelinde",
+    "added": "2020-10-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Adelinde"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20375",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

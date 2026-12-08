@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041390",
+    "name": "Purple broom",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Purperen brem"
+      },
+      {
+        "lang": "fr",
+        "name": "L'ajonc violet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041390",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cytisus purpureus",
+  "eppoCode": "CCJPU"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2020202",
+    "name": "Flageolet",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flageolet"
+      },
+      {
+        "lang": "fr",
+        "name": "Flageolet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2020202",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Phaseolus vulgaris",
+  "eppoCode": "PHSVX"
+}

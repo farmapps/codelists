@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "HAGRANOP",
+    "name": "Hagranop",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hagranop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HAGRANOP",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

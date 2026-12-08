@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "150500",
+    "name": "Earth moving",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grondschuiven en verplaatssen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150500",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

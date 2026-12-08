@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20088",
+    "name": "Edonia KWS",
+    "added": "2018-12-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Edonia KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20088",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

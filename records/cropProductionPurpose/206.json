@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "206",
+    "name": "Veredelingsteelt en basiszaadproductie van akkerbouw- groente en fruitgewassen, kruiden en sierteel…",
+    "description": "Veredelingsteelt en basiszaadproductie van akkerbouw- groente en fruitgewassen, kruiden en sierteeltgewassen",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veredelingsteelt en basiszaadproductie van akkerbouw- groente en fruitgewassen, kruiden en sierteel…"
+      },
+      {
+        "lang": "fr",
+        "name": "Sélection Culture et production de semences de base de cultures maraîchères et fruitières arables,…"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "206",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

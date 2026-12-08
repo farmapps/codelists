@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20322",
+    "name": "Maxlim",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maxlim"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20322",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041847",
+    "name": "Hybrid coral bells",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Purperklokje"
+      },
+      {
+        "lang": "fr",
+        "name": "Pied d'alouette violet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041847",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Heuchera x brizoides",
+  "eppoCode": "HCHBR"
+}

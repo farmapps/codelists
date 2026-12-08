@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VELLINGA_01",
+    "name": "Gebr. Vellinga B.V., Sibadawei 26A, 8734 HE Easterein",
+    "added": "2015-11-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gebr. Vellinga B.V., Sibadawei 26A, 8734 HE Easterein"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VELLINGA_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20028",
+    "name": "Lariat",
+    "added": "2018-04-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lariat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20028",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

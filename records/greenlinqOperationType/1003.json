@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.greenlinqOperationType",
+  "listEntry": {
+    "entryId": "1003",
+    "name": "foggen",
+    "added": "2017-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "foggen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1003",
+        "schemeId": "cl434"
+      }
+    ]
+  }
+}

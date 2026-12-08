@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "666",
+    "name": "Vlas, olie-. Lijnzaad niet van vezelvlas",
+    "added": "1970-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vlas, olie-. Lijnzaad niet van vezelvlas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "666",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

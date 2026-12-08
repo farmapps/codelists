@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "500000",
+    "name": "Soil sampling",
+    "added": "2014-08-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grondbemonsteren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "500000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

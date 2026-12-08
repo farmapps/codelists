@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042101",
+    "name": "Hedge-hyssop",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Genadekruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Gracewort"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042101",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Gratiola officinalis",
+  "eppoCode": "GRIOF"
+}

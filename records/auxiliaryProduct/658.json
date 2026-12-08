@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "658",
+    "name": "Nemaslug",
+    "added": "2019-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nemaslug"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "658",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

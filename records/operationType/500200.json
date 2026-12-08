@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "500200",
+    "name": "Sampling for chemical soil analyses",
+    "added": "2014-08-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bemonsteren op boden chemie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "500200",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

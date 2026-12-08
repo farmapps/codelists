@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7950",
+    "name": "Biowaste Digestate",
+    "added": "2026-10-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Biowaste Digestate"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7950",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

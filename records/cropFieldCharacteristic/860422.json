@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860422",
+    "name": "Elk jaar org.bemesting",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Elk jaar org.bemesting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860422",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

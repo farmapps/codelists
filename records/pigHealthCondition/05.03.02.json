@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "05.03.02",
+    "name": "Aggression towards piglets",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agressie naar biggen"
+      },
+      {
+        "lang": "de",
+        "name": "Aggression gegenüber Ferkeln"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "05.03.02",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

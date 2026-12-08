@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "400",
+    "name": "Unfit for human consumption",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ongeschikt menselijke consump."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "400",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

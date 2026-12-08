@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.growthMedium",
+  "listEntry": {
+    "entryId": "999",
+    "name": "unknown",
+    "added": "2015-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "onbekend"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "999",
+        "schemeId": "cl300"
+      }
+    ]
+  }
+}

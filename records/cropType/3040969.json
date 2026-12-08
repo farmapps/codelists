@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040969",
+    "name": "Everblooming honeysuckle",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kamperfoelie"
+      },
+      {
+        "lang": "fr",
+        "name": "Chèvrefeuille"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040969",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lonicera x heckrottii",
+  "eppoCode": "LONHC"
+}

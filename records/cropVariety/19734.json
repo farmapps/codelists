@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19734",
+    "name": "Volante",
+    "added": "2013-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Volante"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19734",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

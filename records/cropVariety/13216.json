@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13216",
+    "name": "Firenza",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Firenza"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13216",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

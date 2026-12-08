@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "484",
+    "name": "heart inflammation",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontsteking hart"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "484",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

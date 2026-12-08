@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14084",
+    "name": "Hysky",
+    "added": "2019-09-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hysky"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14084",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

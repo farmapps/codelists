@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBAAT",
+    "name": "Den rund: AAT in ds",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Den rund: AAT in ds"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBAAT",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20388",
+    "name": "Hexham",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hexham"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20388",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

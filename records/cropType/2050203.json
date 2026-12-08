@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2050203",
+    "name": "Root parsley",
+    "added": "2015-01-19T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wortelpeterselie",
+        "description": "9mrt23: was vervallen, is hersteld."
+      },
+      {
+        "lang": "fr",
+        "name": "Persil de carotte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2050203",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Petroselinum crispum var. tuberosum",
+  "eppoCode": "PARCT"
+}

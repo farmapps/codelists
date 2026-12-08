@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11766",
+    "name": "Cepunto Yellow",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cepunto Yellow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11766",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

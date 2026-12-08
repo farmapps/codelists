@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14177",
+    "name": "Inova",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Inova"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14177",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "544",
+    "name": "Olie",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Olie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "544",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTRHAR"
+  }
+}

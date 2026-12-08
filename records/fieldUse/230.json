@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "230",
+    "name": "Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit blijvend gras",
+    "added": "2015-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit blijvend gras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "230",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

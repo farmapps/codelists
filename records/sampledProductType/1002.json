@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1002",
+    "name": "Sodagrain / ontsloten tarwe",
+    "added": "2020-07-06T00:00:00Z",
+    "modified": "2021-09-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sodagrain / ontsloten tarwe",
+        "description": "Sodagrain / ontsloten tarwe: tarwe behandelt met natronloog (lagere DS%)."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1002",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

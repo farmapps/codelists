@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11295",
+    "name": "Boskoop Glory",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boskoop Glory"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11295",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

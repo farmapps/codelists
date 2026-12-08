@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000004601",
+    "name": "Kosten afwikkeling derdenbeslag",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kosten afwikkeling derdenbeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000004601",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

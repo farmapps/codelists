@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "575",
+    "name": "Raapzaad/Koolzaad",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Raapzaad/Koolzaad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "575",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

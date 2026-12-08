@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
+  "listEntry": {
+    "entryId": "NAP_V",
+    "name": "Pr.vulnus_min_100",
+    "added": "2015-09-08T00:00:00Z",
+    "modified": "2018-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pr.vulnus_min_100",
+        "description": "Gewijzigde omschrijving"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NAP_V",
+        "schemeId": "cl074"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LOR001"
+  }
+}

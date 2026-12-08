@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
+  "listEntry": {
+    "entryId": "130",
+    "name": "IJzer (Fe)",
+    "added": "2021-02-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "IJzer (Fe)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "130",
+        "schemeId": "cl445"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MGMKG"
+  }
+}

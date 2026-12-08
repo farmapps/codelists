@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.physicalProperty",
+  "listEntry": {
+    "entryId": "1",
+    "name": "DryMatter",
+    "added": "2013-01-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "droge stof%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl370"
+      }
+    ]
+  }
+}

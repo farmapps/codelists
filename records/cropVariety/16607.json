@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16607",
+    "name": "Peto 285",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Peto 285"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16607",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

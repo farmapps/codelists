@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.loadingMethod",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Cichorei muis",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cichorei muis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl051"
+      }
+    ]
+  }
+}

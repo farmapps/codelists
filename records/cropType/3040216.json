@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040216",
+    "name": "Orchid",
+    "added": "2015-01-22T00:00:00Z",
+    "modified": "2021-12-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Orchidee"
+      },
+      {
+        "lang": "fr",
+        "name": "Orchidée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040216",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Orchis sp",
+  "eppoCode": "ORSSS"
+}

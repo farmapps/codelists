@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
+  "listEntry": {
+    "entryId": "NAX_RV",
+    "name": "Xi.rivesi_min?",
+    "added": "2018-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Xi.rivesi_min?",
+        "description": "nieuw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NAX_RV",
+        "schemeId": "cl074"
+      }
+    ]
+  }
+}

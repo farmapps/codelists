@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3307",
+    "name": "Radovit",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Radovit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3307",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

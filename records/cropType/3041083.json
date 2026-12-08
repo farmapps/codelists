@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041083",
+    "name": "Caucasian oak",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Perzische eik"
+      },
+      {
+        "lang": "fr",
+        "name": "Chêne persan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041083",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Quercus macranthera",
+  "eppoCode": "QUEMA"
+}

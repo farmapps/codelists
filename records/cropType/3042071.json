@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042071",
+    "name": "Cobweb house leek",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spinnenwebhuislook"
+      },
+      {
+        "lang": "fr",
+        "name": "Ail domestique en toile d'araignée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042071",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Sempervivum arachnoideum",
+  "eppoCode": "SEPAR"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80650",
+    "name": "Helicopter spraying",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spuiten met helicopter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80650",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

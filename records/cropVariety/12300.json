@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12300",
+    "name": "Dark Orange Vyking",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dark Orange Vyking"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12300",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

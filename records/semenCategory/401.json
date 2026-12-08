@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "401",
+    "name": "Tybor E (0401)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tybor E (0401)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "401",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

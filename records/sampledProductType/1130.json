@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1130",
+    "name": "Rode wortelrestant",
+    "added": "2023-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rode wortelrestant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1130",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

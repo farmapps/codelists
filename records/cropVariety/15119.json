@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15119",
+    "name": "Lucullus",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lucullus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15119",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

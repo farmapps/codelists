@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15258",
+    "name": "Maori",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maori"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15258",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

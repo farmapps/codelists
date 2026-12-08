@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1068",
+    "name": "Potato lifting / windrowing",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappels rooien in zwad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1068",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

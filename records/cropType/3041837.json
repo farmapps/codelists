@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041837",
+    "name": "Chinese fairy grass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Prachtriet"
+      },
+      {
+        "lang": "fr",
+        "name": "Magnifique roseau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041837",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Miscanthus sinensis",
+  "eppoCode": "MISSI"
+}

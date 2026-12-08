@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14794",
+    "name": "Lady van Eijk",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lady van Eijk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14794",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

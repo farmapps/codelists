@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBNEDY",
+    "name": "Schothorst: Netto Energy Dairy",
+    "added": "2021-03-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schothorst: Netto Energy Dairy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBNEDY",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

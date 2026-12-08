@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20975",
+    "name": "Cereza",
+    "added": "2025-09-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cereza"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20975",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

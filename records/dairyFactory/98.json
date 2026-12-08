@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "98",
+    "name": "Aurora Kaas GmbH, koe",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aurora Kaas GmbH, koe",
+        "description": "per 1-10-2019"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "98",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

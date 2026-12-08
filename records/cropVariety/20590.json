@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20590",
+    "name": "Rossini",
+    "added": "2022-06-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rossini"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20590",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

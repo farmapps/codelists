@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1089",
+    "name": "Nigerzaad",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nigerzaad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1089",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

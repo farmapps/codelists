@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.determinationRating",
+  "listEntry": {
+    "entryId": "10",
+    "name": "laag",
+    "added": "2017-05-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "laag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10",
+        "schemeId": "cl432"
+      }
+    ]
+  }
+}

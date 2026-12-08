@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16491",
+    "name": "Parrot Negrita",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Parrot Negrita"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16491",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

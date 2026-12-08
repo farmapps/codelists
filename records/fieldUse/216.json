@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "216",
+    "name": "Met peul",
+    "added": "2015-05-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Met peul"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "216",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

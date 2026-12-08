@@ -1,18 +1,46 @@
 #!/usr/bin/env python3
 """Convert AgroConnect code list spreadsheets into nl.agroconnect.codelist.* records.
 
-Usage: python3 tools/convert.py [list ...]     (default: all configured lists)
+Usage: python3 tools/convert.py [CLnnn ...]     (default: all configured lists)
 
-Reads the spreadsheets directly from docs/codelists/Code_lists_AgroConnect_master.zip
-and writes records/<lexicon-name>/<code>.json. Existing records of a converted list
-are removed first, so the output always mirrors the source.
+Reads the spreadsheets from docs/codelists/Code_lists_AgroConnect_master.zip, driven by
+tools/codelists.json, and writes:
+  records/<lexicon>/<rkey>.json                      one record per code
+  lexicons/nl/agroconnect/codelist/<lexicon>.json    generated record lexicons
+  docs/conversion-report.md                          what was converted / skipped
+
+Configuration per list (tools/codelists.json, "lists" -> "CLnnn"):
+  lexicon      NSID name of the list (nl.agroconnect.codelist.<lexicon>)
+  title        English title, used in the lexicon description
+  file         spreadsheet file name inside the zip (.xlsx or .xls)
+  sheet        sheet name (default: first sheet in which the code column is found)
+  header_row   0-based header row (default: first row containing the code column)
+  columns      role -> column spec. Roles: code, en, nl, de, fr, added, modified,
+               deleted, notes. A column spec is a header text (matched case- and
+               whitespace-insensitive), a 0-based column index, a list of specs
+               (first non-empty value wins) or a template "{Header A}: {Header B}".
+  notes_lang   language of the notes column: "nl" (default) or "en"
+  key          template for the record key when the code alone is not unique
+  duplicates   "current" (default: identical repeats are merged; on conflict an entry
+               that is not deleted wins, else the first; conflicts are reported) or "error"
+  key          may reference mapped extra properties as {@property}
+  listid       false when the sheet has no list id column (default: rows are only taken
+               when their list id matches the list)
+  listid_also  extra list ids accepted in the list id column (typos in the source)
+  extra        record property -> {"col": spec, "map": {...}, "ref": list nsid,
+               "type": "string"|"boolean"|"integer"}; see lexicon generation below
+  fixup        name of a Python fixup function in FIXUPS
+  manual_lexicon  true when the lexicon file is maintained by hand
 """
 import datetime
+import glob
 import io
 import json
 import os
 import re
+import subprocess
 import sys
+import tempfile
 import zipfile
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -20,12 +48,20 @@ from xlsx_reader import read  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ZIP = os.path.join(ROOT, 'docs/codelists/Code_lists_AgroConnect_master.zip')
+CONFIG = os.path.join(ROOT, 'tools/codelists.json')
+LEXDIR = os.path.join(ROOT, 'lexicons/nl/agroconnect/codelist')
+REPORT = os.path.join(ROOT, 'docs/conversion-report.md')
 NSID_PREFIX = 'nl.agroconnect.codelist'
-RKEY = re.compile(r'^[A-Za-z0-9.\-_:~]{1,512}$')
-
-EMPTY = {'', '-'}  # cell values meaning "no value"
 UNIT = f'{NSID_PREFIX}.unit'
+RKEY = re.compile(r'^[A-Za-z0-9.\-_:~]{1,512}$')
+EMPTY = {'', '-'}  # cell values meaning "no value"
+ROLES = ('code', 'en', 'nl', 'de', 'fr', 'added', 'modified', 'deleted', 'notes')
+LISTID_HEADERS = {'codelijst nummer', 'codelijst', 'nr. codelijst', 'id code list', 'code list id',
+                  'code coderingslijst', 'code list', 'codelist id', 'identifier code list', 'id codelijst'}
+MAX_NAME = 100
 
+
+# ---------------------------------------------------------------- fixups
 
 def cl020_fixup(f):
     """Known data errors in CL020 v2025p03."""
@@ -35,152 +71,429 @@ def cl020_fixup(f):
     if f['code'] == 'CO2EQFPCM':
         # English name is 'pieces' (copy error); notes give the meaning
         f['en'] = 'kilogram CO2 equivalent per kilogram fat and protein corrected milk'
-    if f['notes_nl'] == f['nl']:
-        f['notes_nl'] = ''  # notes only repeat the Dutch name
+    if f['notes'] == f['nl']:
+        f['notes'] = ''  # notes only repeat the Dutch name
     if f['code'] == 'GRMLTR':
         f['description'] = 'Replaced by GL'
     return f
 
 
-# Per-list configuration. Column values are 0-based indexes in the data rows.
-#   cols:  code, nl, en (required); added, modified, deleted (Excel dates);
-#          notes_nl (Dutch description) -- all optional except code/added
-#   extra: record property -> (column, mapping); mapping maps the cell value to
-#          the output value (a (listId, code) tuple becomes a codeType reference,
-#          None maps -> omit property); mapping None passes the cell value as-is
-#   fixup: function(fields) -> fields, to repair known data errors
-LISTS = {
-    'CL020': {
-        'file': 'CL020.UnitsOfMeasurement.v2025p03.xlsx',
-        'sheet': 'Blad1',
-        'header_row': 6,
-        'lexicon': 'unit',
-        'cols': {'code': 2, 'nl': 4, 'en': 5, 'added': 7, 'modified': 8, 'deleted': 9,
-                 'notes_nl': 10},
-        'extra': {
-            'symbol': (3, None),
-            'unitType': (1, {'Unit, basic': 'basic', 'Unit, composed': 'composed',
-                             'Unit': None}),
-            'uneceCommonCode': (6, {'1': True, '0': False}),
-        },
-        'fixup': cl020_fixup,
-    },
-    'CL363': {
-        'file': 'CL363.Nutrienten.v2022p01.xlsx',
-        'sheet': 'Blad1',
-        'header_row': 4,          # 0-based row index of the column header
-        'lexicon': 'nutrient',
-        'cols': {'code': 2, 'nl': 3, 'en': 5, 'added': 7, 'deleted': 8},
-        'extra': {
-            'unit': (6, {
-                'procent': (UNIT, 'P1'),   # CL020 P1 = percent
-                'float': (UNIT, 'PH'),     # only used for pH; CL020 PH = acidity
-            }),
-            'parentChild': (4, {'P': 'parent', 'C': 'child'}),
-        },
-    },
-}
+def cl372_fixup(f):
+    """CL372: the code is spread over four 2-digit cells."""
+    f['code'] = ''.join(p.zfill(2) for p in f['code'].split('|'))
+    return f
+
+
+FIXUPS = {'cl020': cl020_fixup, 'cl372': cl372_fixup}
+
+
+# ---------------------------------------------------------------- helpers
+
+def norm(h):
+    return re.sub(r'\s+', ' ', str(h)).strip().lower()
 
 
 def excel_date(value):
-    """Excel serial (1900 date system) -> atproto datetime string."""
+    """Excel serial (1900 date system) or d-m-yyyy text -> atproto datetime, or None."""
     if not value:
         return None
-    days = float(value)
-    d = datetime.datetime(1899, 12, 30) + datetime.timedelta(days=days)
+    v = value.strip()
+    if re.fullmatch(r'\d+(\.\d+)?', v):
+        d = datetime.datetime(1899, 12, 30) + datetime.timedelta(days=float(v))
+    else:
+        m = re.fullmatch(r'(\d{1,2})-(\d{1,2})-(\d{4})', v)
+        if not m:
+            return None
+        d = datetime.datetime(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+    if not 1900 < d.year < 2100:
+        return None
     return d.strftime('%Y-%m-%dT%H:%M:%SZ')
 
 
 def normalise_code(code):
-    code = code.strip()
+    code = re.sub(r'\s+', ' ', code).strip()
     if re.fullmatch(r'\d+\.0', code):
         code = code[:-2]
     return code
 
 
-def convert(cl, cfg, zf):
-    with zf.open(cfg['file']) as fh:
-        wb = read(io.BytesIO(fh.read()))
-    rows = wb[cfg['sheet']]
-    c = cfg['cols']
-    extra = cfg.get('extra', {})
+def to_rkey(code):
+    """Map a code to a valid record key; the original code stays in thirdPartyIds."""
+    k = code.replace('&lt', 'lt').replace('&gt', 'gt').replace('<', 'lt').replace('>', 'gt')
+    k = k.replace('%', 'pct').replace('+', 'plus').replace('&', 'and')
+    k = re.sub(r'\s+', '_', k.strip())
+    k = re.sub(r'[^A-Za-z0-9.\-_:~]', '-', k)
+    k = re.sub(r'([-_])[-_]+', r'\1', k).strip('-_')
+    if not k or k in ('.', '..') or not re.search(r'[A-Za-z0-9]', k) or len(k) > 512:
+        return None
+    return k
 
-    records = {}
-    for r in rows[cfg['header_row'] + 1:]:
-        # data rows carry a list id (CLnnn) in column A; notes and separators do not
-        if not r or not re.fullmatch(r'CL\d+', r[0].strip().upper()):
+
+def truncate(s, n):
+    return s if len(s) <= n else s[:n - 1].rstrip() + '…'
+
+
+def load_workbook(zf, name, tmp):
+    data = zf.read(name)
+    if name.endswith('.xls'):
+        src = os.path.join(tmp, 'in.xls')
+        with open(src, 'wb') as fh:
+            fh.write(data)
+        subprocess.run(['soffice', '--headless', '--convert-to', 'xlsx', '--outdir', tmp, src],
+                       check=True, capture_output=True)
+        with open(os.path.join(tmp, 'in.xlsx'), 'rb') as fh:
+            data = fh.read()
+    return read(io.BytesIO(data))
+
+
+class Sheet:
+    """Resolves column specs against the header row of a sheet."""
+
+    def __init__(self, rows, header_row):
+        self.rows = rows
+        self.header_row = header_row
+        self.header = [norm(h) for h in rows[header_row]]
+
+    def index(self, spec):
+        if isinstance(spec, int):
+            return spec
+        n = norm(spec)
+        if n in self.header:
+            return self.header.index(n)
+        raise KeyError(f'column {spec!r} not found in header {self.rows[self.header_row]}')
+
+    def used(self, spec):
+        """Column indexes a spec refers to."""
+        if spec is None:
+            return []
+        if isinstance(spec, list):
+            return [i for s in spec for i in self.used(s)]
+        if isinstance(spec, str) and '{' in spec:
+            return [self.index(h) for h in re.findall(r'\{([^}]+)\}', spec)]
+        return [self.index(spec)]
+
+    def value(self, row, spec):
+        if spec is None:
+            return ''
+        if isinstance(spec, list):
+            for s in spec:
+                v = self.value(row, s)
+                if v:
+                    return v
+            return ''
+        if isinstance(spec, str) and '{' in spec:
+            # template: empty placeholders are left out together with the text before them
+            out, sep = '', ''
+            for tok in re.split(r'(\{[^}]+\})', spec):
+                if tok.startswith('{'):
+                    v = self.value(row, tok[1:-1])
+                    if v:
+                        # separators between values; leading text is kept when it holds letters
+                        out += (sep if out or re.search(r'[A-Za-z0-9]', sep) else '') + v
+                    sep = ''
+                else:
+                    sep += tok
+            return out
+        i = self.index(spec)
+        v = row[i].strip() if i < len(row) else ''
+        if re.fullmatch(r'-?\d+\.\d{12,}', v):
+            v = '%.10g' % float(v)  # binary float noise, e.g. 9.1999999999999993
+        return '' if v in EMPTY else re.sub(r'\s+', ' ', v)
+
+
+def find_header(rows, spec):
+    if isinstance(spec, list):
+        spec = spec[0]
+    if isinstance(spec, str) and '{' in spec:
+        spec = re.findall(r'\{([^}]+)\}', spec)[0]
+    if isinstance(spec, int):
+        raise ValueError('header_row is required when the code column is given by index')
+    for i, r in enumerate(rows[:30]):
+        if norm(spec) in [norm(h) for h in r]:
+            return i
+    return None
+
+
+# ---------------------------------------------------------------- conversion
+
+def convert(cl, cfg, zf, units, overview, tmp):
+    wb = load_workbook(zf, cfg['file'], tmp)
+    cols = cfg['columns']
+    code_spec = cols['code']
+    if isinstance(code_spec, dict):  # {"join": [...]} -> cells joined with '|'
+        code_spec = code_spec['join']
+    sheets = [cfg['sheet']] if 'sheet' in cfg else list(wb)
+    sheet = None
+    for sn in sheets:
+        rows = wb[sn]
+        hr = cfg.get('header_row')
+        if hr is None:
+            hr = find_header(rows, code_spec if not isinstance(cols['code'], dict) else cols['code']['join'][0])
+        if hr is not None:
+            sheet = Sheet(rows, hr)
+            break
+    if sheet is None:
+        raise ValueError(f'{cl}: code column {code_spec!r} not found')
+
+    listid_col = next((i for i, h in enumerate(sheet.header) if h in LISTID_HEADERS), None)
+    if cfg.get('listid') is False:
+        listid_col = None
+    extra = cfg.get('extra', {})
+    fixup = FIXUPS.get(cfg.get('fixup'))
+    report = {'skipped': [], 'fallback_added': 0, 'truncated': 0, 'unknown_units': set(),
+              'rkey_changed': 0, 'duplicates': []}
+
+    def code_of(r):
+        if isinstance(cols['code'], dict):
+            return '|'.join(sheet.value(r, s) or '00' for s in code_spec)
+        return normalise_code(sheet.value(r, code_spec))
+
+    list_added = excel_date(overview.get(cl, {}).get('added')) or \
+        f"{re.search(r'v(\d{4})', cfg['file']).group(1)}-01-01T00:00:00Z"
+    accepted_ids = {cl} | set(cfg.get('listid_also', []))
+    records, seen = {}, {}
+    for r in sheet.rows[sheet.header_row + 1:]:
+        if not any(r):
             continue
-        f = {k: (r[i].strip() if i < len(r) else '') for k, i in c.items()}
-        f = {k: ('' if v in EMPTY else v) for k, v in f.items()}
-        f.setdefault('notes_nl', '')
-        f['code'] = normalise_code(f['code'])
-        f['extra'] = {p: (r[i].strip() if i < len(r) else '') for p, (i, _) in extra.items()}
-        if r[0].strip().upper() != cl:
-            print(f'  warning: {cl} code {f["code"]!r} has list id {r[0]!r} in column A')
-        if 'fixup' in cfg:
-            f = cfg['fixup'](f)
-        code, nl, en = f['code'], f['nl'], f['en']
-        if not code:
-            raise ValueError(f'{cl}: row without code: {r}')
-        if not RKEY.match(code) or code in ('.', '..'):
-            raise ValueError(f'{cl}: code {code!r} is not a valid record key')
-        if code in records:
-            raise ValueError(f'{cl}: duplicate code {code!r}')
-        if not (en or nl):
-            raise ValueError(f'{cl}: code {code!r} has no name')
-        entry = {
-            'entryId': code,
-            'name': en or nl,          # English is the main language; Dutch as fallback
-        }
-        if f.get('description'):
+        if listid_col is not None:
+            lid = r[listid_col].strip() if listid_col < len(r) else ''
+            m = re.fullmatch(r'(CL)?\s*0*(\d+)(\.\S*)?', lid, re.I)
+            if not m or 'CL%03d' % int(m.group(2)) not in accepted_ids:
+                continue  # notes, separators, sub-headers, rows of other lists
+        code = code_of(r)
+        if not code or (isinstance(cols['code'], dict) and not code.strip('0|')):
+            continue
+        f = {role: sheet.value(r, cols.get(role)) for role in ROLES if role != 'code'}
+        f['code'] = code
+        f['extra'] = {p: sheet.value(r, x['col']) for p, x in extra.items()}
+        f['description'] = ''
+        if fixup:
+            f = fixup(f)
+        code = f['code']
+        name = f['en'] or f['nl'] or f['de'] or f['fr']
+        if not name:
+            report['skipped'].append((code, 'no name'))
+            continue
+        if cfg.get('key'):
+            key_spec = cfg['key']
+            for prop, x in extra.items():  # {@prop}: mapped value of an extra property
+                if '{@' + prop + '}' in key_spec:
+                    key_spec = key_spec.replace('{@' + prop + '}', str(x['map'].get(f['extra'][prop]) or ''))
+            raw_key = sheet.value(r, key_spec) if '{' in key_spec else key_spec
+        else:
+            raw_key = code
+        rkey = to_rkey(raw_key)
+        if rkey is None:
+            report['skipped'].append((code, 'code cannot be used as record key'))
+            continue
+        if rkey != raw_key:
+            report['rkey_changed'] += 1
+        if rkey in records:
+            if cfg.get('duplicates') == 'error':
+                raise ValueError(f'{cl}: duplicate record key {rkey!r} (code {code!r})')
+            if seen[rkey] != (name, f['nl']):
+                report['duplicates'].append(code)
+            # an entry that is still valid wins over a deleted one; otherwise the first stays
+            if not ('deleted' in records[rkey]['listEntry'] and not excel_date(f['deleted'])):
+                continue
+        seen[rkey] = (name, f['nl'])
+
+        entry = {'entryId': rkey, 'name': truncate(name, MAX_NAME)}
+        if len(name) > MAX_NAME:
+            report['truncated'] += 1
+            entry['description'] = truncate(name, 300)
+        notes_lang = cfg.get('notes_lang', 'nl')
+        if f['description']:
             entry['description'] = f['description']
-        entry['added'] = excel_date(f.get('added'))
-        if not entry['added']:
-            raise ValueError(f'{cl}: code {code!r} has no added date')
+        elif f['notes'] and notes_lang == 'en':
+            entry['description'] = truncate(f['notes'], 300)
+        added = excel_date(f['added'])
+        if not added:
+            added = list_added
+            report['fallback_added'] += 1
+        entry['added'] = added
         for k in ('modified', 'deleted'):
-            if excel_date(f.get(k)):
+            if excel_date(f[k]):
                 entry[k] = excel_date(f[k])
-        if nl:
-            loc = {'lang': 'nl', 'name': nl}
-            if f['notes_nl']:
-                loc['description'] = f['notes_nl']
-            entry['localized'] = [loc]
-        entry['thirdPartyIds'] = [{'content': code, 'schemeId': f'{NSID_PREFIX}.{cl.lower()}'}]
+        localized = []
+        for lang in ('nl', 'de', 'fr'):
+            if f[lang]:
+                loc = {'lang': lang, 'name': truncate(f[lang], MAX_NAME)}
+                if lang == notes_lang and f['notes']:
+                    loc['description'] = truncate(f['notes'], 300)
+                localized.append(loc)
+        if localized:
+            entry['localized'] = localized
+        tp = [{'content': code.replace('|', ''), 'schemeId': cl.lower()}]
+        entry['thirdPartyIds'] = tp
         record = {'$type': f"{NSID_PREFIX}.{cfg['lexicon']}", 'listEntry': entry}
-        for prop, (_, mapping) in extra.items():
+
+        for prop, x in extra.items():
             raw = f['extra'].get(prop, '')
             if raw in EMPTY:
                 continue
-            if mapping is None:
-                record[prop] = raw
-                continue
-            if raw not in mapping:
-                raise ValueError(f'{cl}: code {code!r} has unmapped {prop} value {raw!r}')
-            value = mapping[raw]
-            if value is None:
-                continue
-            if isinstance(value, tuple):
-                value = {'listId': value[0], 'content': value[1]}
+            if 'map' in x:
+                if raw not in x['map']:
+                    raise ValueError(f'{cl}: code {code!r} has unmapped {prop} value {raw!r}')
+                value = x['map'][raw]
+                if value is None:
+                    continue
+                if isinstance(value, list):
+                    value = {'listId': value[0], 'content': value[1]}
+            elif x.get('ref'):
+                if x['ref'] == UNIT and raw not in units:
+                    report['unknown_units'].add(raw)
+                    continue
+                value = {'listId': x['ref'], 'content': raw}
+            elif x.get('type') == 'boolean':
+                value = raw.lower() in ('1', 'ja', 'yes', 'x', 'true', 'wel')
+            elif x.get('type') == 'integer':
+                if not re.fullmatch(r'-?\d+(\.0+)?', raw):
+                    continue  # not a number (e.g. a dash meaning "none")
+                value = int(float(raw))
+            else:
+                value = truncate(raw, 1000)
             record[prop] = value
-        records[code] = record
+        records[rkey] = record
 
-    out = os.path.join(ROOT, 'records', cfg['lexicon'])
+    used = set()
+    for role in ROLES:
+        used.update(sheet.used(cols.get(role)) if role != 'code' else sheet.used(code_spec))
+    for x in extra.values():
+        used.update(sheet.used(x['col']))
+    if listid_col is not None:
+        used.add(listid_col)
+    if cfg.get('key'):
+        used.update(sheet.used(re.sub(r'\{@[^}]+\}', '', cfg['key'])))
+    unused = [h for i, h in enumerate(sheet.rows[sheet.header_row]) if h.strip() and i not in used]
+    report['unused'] = unused
+    report['sheet'] = sheet
+    return records, report
+
+
+def write_records(lexicon, records):
+    out = os.path.join(ROOT, 'records', lexicon)
     os.makedirs(out, exist_ok=True)
-    for f in os.listdir(out):
-        if f.endswith('.json'):
-            os.remove(os.path.join(out, f))
-    for code, rec in records.items():
-        with open(os.path.join(out, f'{code}.json'), 'w', encoding='utf-8') as fh:
+    for f in glob.glob(os.path.join(out, '*.json')):
+        os.remove(f)
+    for rkey, rec in records.items():
+        with open(os.path.join(out, f'{rkey}.json'), 'w', encoding='utf-8') as fh:
             json.dump(rec, fh, ensure_ascii=False, indent=2)
             fh.write('\n')
-    print(f'{cl} -> {out}: {len(records)} records')
+
+
+def write_lexicon(cl, cfg):
+    props = {'listEntry': {'type': 'ref', 'ref': f'{NSID_PREFIX}.defs#listEntry'}}
+    for prop, x in cfg.get('extra', {}).items():
+        if x.get('ref') or (x.get('map') and any(isinstance(v, list) for v in x['map'].values())):
+            p = {'type': 'ref', 'ref': f'{NSID_PREFIX}.defs#codeType'}
+        elif x.get('type') in ('boolean', 'integer'):
+            p = {'type': x['type']}
+        else:
+            p = {'type': 'string', 'maxLength': 1000}
+        if x.get('description'):
+            p['description'] = x['description']
+        if x.get('map') and all(isinstance(v, str) or v is None for v in x['map'].values()):
+            p['knownValues'] = sorted({v for v in x['map'].values() if v})
+        props[prop] = p
+    lex = {
+        'lexicon': 1,
+        'id': f"{NSID_PREFIX}.{cfg['lexicon']}",
+        'defs': {'main': {
+            'type': 'record',
+            'description': f"{cfg['title']} (AgroConnect code list {cl})",
+            'key': 'any',
+            'record': {'type': 'object', 'required': ['listEntry'], 'properties': props},
+        }},
+    }
+    with open(os.path.join(LEXDIR, f"{cfg['lexicon']}.json"), 'w', encoding='utf-8') as fh:
+        json.dump(lex, fh, ensure_ascii=False, indent=2)
+        fh.write('\n')
+
+
+def read_overview(zf, name):
+    out = {}
+    for r in read(io.BytesIO(zf.read(name))).popitem()[1]:
+        if r and re.fullmatch(r'CL\d+', r[0].strip()):
+            r = r + [''] * 7
+            out[r[0].strip()] = {'nl': r[1], 'en': r[2], 'added': r[3], 'deleted': r[5]}
+    return out
+
+
+def write_report(results, skipped_lists, config):
+    lines = ['# Code list conversion report', '',
+             'Generated by `tools/convert.py` from `docs/codelists/Code_lists_AgroConnect_master.zip`.', '',
+             '## Converted lists', '',
+             '| List | Lexicon | Source | Records | Deleted | Notes |', '|---|---|---|---|---|---|']
+    for cl, (cfg, records, rep) in sorted(results.items()):
+        deleted = sum('deleted' in r['listEntry'] for r in records.values())
+        notes = []
+        if rep['skipped']:
+            reasons = {}
+            for code, why in rep['skipped']:
+                reasons.setdefault(why, []).append(code)
+            for why, codes in reasons.items():
+                notes.append(f"{len(codes)} rows skipped ({why}: {', '.join(c[:20] for c in codes[:5])}"
+                             f"{'…' if len(codes) > 5 else ''})")
+        if rep['duplicates']:
+            notes.append(f"{len(rep['duplicates'])} codes used for more than one entry, current entry kept "
+                         f"({', '.join(rep['duplicates'][:5])})")
+        if cfg.get('listid_also'):
+            notes.append(f"rows marked with list id {', '.join(cfg['listid_also'])} included (typo in the source)")
+        if rep['rkey_changed']:
+            notes.append(f"{rep['rkey_changed']} codes changed to fit the record key syntax")
+        if rep['fallback_added']:
+            notes.append(f"{rep['fallback_added']} without added date (list date used)")
+        if rep['truncated']:
+            notes.append(f"{rep['truncated']} names truncated to {MAX_NAME} characters")
+        if rep['unknown_units']:
+            notes.append(f"unit codes not in CL020 dropped: {', '.join(sorted(rep['unknown_units']))}")
+        if rep['unused']:
+            notes.append('not converted: ' + ', '.join(re.sub(r'\s+', ' ', h) for h in rep['unused']))
+        lines.append(f"| {cl} | `{cfg['lexicon']}` | {cfg['file']} | {len(records)} | {deleted} | "
+                     f"{'<br>'.join(notes).replace('|', '/')} |")
+    lines += ['', '## Not converted', '', '| List | File | Reason |', '|---|---|---|']
+    for cl, (files, reason) in sorted(skipped_lists.items()):
+        lines.append(f"| {cl} | {'<br>'.join(files)} | {reason} |")
+    with open(REPORT, 'w', encoding='utf-8') as fh:
+        fh.write('\n'.join(lines) + '\n')
 
 
 def main(argv):
-    wanted = [a.upper() for a in argv] or list(LISTS)
-    with zipfile.ZipFile(ZIP) as zf:
-        for cl in wanted:
-            convert(cl, LISTS[cl], zf)
+    with open(CONFIG, encoding='utf-8') as fh:
+        config = json.load(fh)
+    lists = config['lists']
+    wanted = [a.upper() for a in argv] or sorted(lists)
+    results, failed = {}, {}
+    with zipfile.ZipFile(ZIP) as zf, tempfile.TemporaryDirectory() as tmp:
+        overview = read_overview(zf, config['overview'])
+        # units first: other lists reference CL020 codes
+        order = sorted(wanted, key=lambda c: c != 'CL020')
+        units = set()
+        if 'CL020' not in order:
+            units = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(ROOT, 'records/unit/*.json'))}
+        for cl in order:
+            cfg = lists[cl]
+            try:
+                records, rep = convert(cl, cfg, zf, units, overview, tmp)
+            except Exception as e:  # report and continue with the other lists
+                failed[cl] = str(e)
+                print(f'{cl}: FAILED {e}')
+                continue
+            if cl == 'CL020':
+                units = set(records)
+            write_records(cfg['lexicon'], records)
+            if not cfg.get('manual_lexicon'):
+                write_lexicon(cl, cfg)
+            results[cl] = (cfg, records, rep)
+            print(f"{cl} -> {cfg['lexicon']}: {len(records)} records"
+                  + (f", {len(rep['skipped'])} rows skipped" if rep['skipped'] else ''))
+    if not argv:
+        skipped = {cl: (v['files'], v['reason']) for cl, v in config['skip'].items()}
+        skipped.update({cl: ([lists[cl]['file']], 'conversion failed: ' + e) for cl, e in failed.items()})
+        write_report(results, skipped, config)
+    if failed:
+        sys.exit(1)
 
 
 if __name__ == '__main__':

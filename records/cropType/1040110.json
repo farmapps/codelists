@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1040110",
+    "name": "Abyssinian mustard",
+    "added": "2013-10-11T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ethiopische mosterd"
+      },
+      {
+        "lang": "fr",
+        "name": "Moutarde éthiopienne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1040110",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Brassica carinata",
+  "eppoCode": "BRSCA"
+}

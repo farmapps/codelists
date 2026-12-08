@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "410",
+    "name": "K-bodemvoorraad",
+    "added": "2020-10-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "K-bodemvoorraad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "410",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

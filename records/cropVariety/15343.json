@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15343",
+    "name": "Marmora",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Marmora"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15343",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

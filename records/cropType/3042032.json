@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042032",
+    "name": "Licorice",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zoethout"
+      },
+      {
+        "lang": "fr",
+        "name": "Réglisse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042032",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Glycyrrhiza glabra",
+  "eppoCode": "GYCGL"
+}

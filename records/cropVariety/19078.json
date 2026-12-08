@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19078",
+    "name": "Uhlater",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uhlater"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19078",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

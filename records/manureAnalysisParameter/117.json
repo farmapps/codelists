@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
+  "listEntry": {
+    "entryId": "117",
+    "name": "Nikkel (mg)",
+    "added": "2021-02-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nikkel (mg)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "117",
+        "schemeId": "cl445"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MGMKG"
+  }
+}

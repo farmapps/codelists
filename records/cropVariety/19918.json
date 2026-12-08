@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19918",
+    "name": "Hilleshög 4302RR",
+    "added": "2017-04-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hilleshög 4302RR"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19918",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15731",
+    "name": "Monstrueux d'Elbeuf",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monstrueux d'Elbeuf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15731",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

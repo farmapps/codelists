@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "183",
+    "name": "Wikken ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2025-11-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wikken ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "183",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

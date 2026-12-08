@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropCategory",
+  "listEntry": {
+    "entryId": "GRL",
+    "name": "Grassland",
+    "added": "2026-10-13T00:00:00Z",
+    "modified": "2026-10-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GRL",
+        "schemeId": "cl961"
+      }
+    ]
+  }
+}

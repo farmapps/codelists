@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20031",
+    "name": "Poncho Pinto",
+    "added": "2018-04-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Poncho Pinto"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20031",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "022",
+    "name": "Noordvlees van Gool (België)",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Noordvlees van Gool (België)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "022",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

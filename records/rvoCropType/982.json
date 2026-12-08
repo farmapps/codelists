@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "982",
+    "name": "Narcis, overige bloemkwekerijgewassen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Narcis, overige bloemkwekerijgewassen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "982",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

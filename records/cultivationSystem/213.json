@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "213",
+    "name": "Bedekt hydrocultuur biologisch",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bedekt hydrocultuur biologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "213",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetRegion",
+  "listEntry": {
+    "entryId": "18",
+    "name": "Hansa herfstlevering Nld",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hansa herfstlevering Nld"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18",
+        "schemeId": "cl044"
+      }
+    ]
+  }
+}

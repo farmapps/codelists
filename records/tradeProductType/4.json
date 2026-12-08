@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.tradeProductType",
+  "listEntry": {
+    "entryId": "4",
+    "name": "mest-additief",
+    "added": "2022-10-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "mest-additief"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl416"
+      }
+    ]
+  }
+}

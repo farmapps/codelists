@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "15",
+    "name": "Keelswab",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Keelswab"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

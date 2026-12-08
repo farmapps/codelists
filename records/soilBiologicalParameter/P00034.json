@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
+  "listEntry": {
+    "entryId": "P00034",
+    "name": "Andere dan ACA cysten aangetroffen (Oc)",
+    "added": "2020-02-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Andere dan ACA cysten aangetroffen (Oc)",
+        "description": "nieuw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "P00034",
+        "schemeId": "cl074"
+      }
+    ]
+  }
+}

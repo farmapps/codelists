@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1073",
+    "name": "Roller cultivating",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rollen met tandenrol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1073",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

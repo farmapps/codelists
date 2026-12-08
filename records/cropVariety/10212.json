@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10212",
+    "name": "All Star",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "All Star"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10212",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

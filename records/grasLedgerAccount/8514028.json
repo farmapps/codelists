@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514028",
+    "name": "Bijzondere vervoerskosten",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bijzondere vervoerskosten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514028",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

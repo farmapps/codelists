@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropGroup",
+  "listEntry": {
+    "entryId": "14",
+    "name": "Kruisbloemigen",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruisbloemigen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14",
+        "schemeId": "cl260"
+      }
+    ]
+  }
+}

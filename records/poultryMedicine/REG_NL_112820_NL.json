@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_112820_NL",
+    "name": "Suramox 1000 mg/g",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Suramox 1000 mg/g"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 112820",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

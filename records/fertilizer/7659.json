@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7659",
+    "name": "Corn Fertilizer 24-0 Sulfur + 0.3B",
+    "added": "2021-11-30T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maismest 24-0 Zwavel (+0,3B)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7659",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

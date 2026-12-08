@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1135",
+    "name": "Uien-restant",
+    "added": "2023-12-20T00:00:00Z",
+    "modified": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uien-restant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1135",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

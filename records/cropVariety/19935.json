@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19935",
+    "name": "SX Canyon RR(844TT)",
+    "added": "2017-04-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SX Canyon RR(844TT)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19935",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

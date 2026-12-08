@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16119",
+    "name": "NSL 02-3544",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NSL 02-3544"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16119",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

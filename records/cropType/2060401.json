@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2060401",
+    "name": "Garlic",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Knoflook"
+      },
+      {
+        "lang": "fr",
+        "name": "Ail"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2060401",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Allium sativum",
+  "eppoCode": "ALLSA"
+}

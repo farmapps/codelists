@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20663",
+    "name": "Cockpit",
+    "added": "2022-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cockpit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20663",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

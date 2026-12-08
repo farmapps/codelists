@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "216",
+    "name": "Met peul",
+    "added": "2015-05-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Met peul"
+      },
+      {
+        "lang": "fr",
+        "name": "avec gousse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "216",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

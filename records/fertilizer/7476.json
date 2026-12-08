@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7476",
+    "name": "Agrocote Max 44-0-0, 3-4 months",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrocote 3-4 mnd 44-0-0"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7476",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

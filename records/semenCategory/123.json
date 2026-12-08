@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "123",
+    "name": "DBL/I (123)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DBL/I (123)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "123",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

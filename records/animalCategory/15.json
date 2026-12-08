@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCategory",
+  "listEntry": {
+    "entryId": "15",
+    "name": "Bruine rat",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bruine rat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15",
+        "schemeId": "cl418"
+      }
+    ]
+  }
+}

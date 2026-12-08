@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CAV_DENHAM_01",
+    "name": "CAV Den Ham, Den Ham",
+    "added": "2012-02-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CAV Den Ham, Den Ham"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CAV_DENHAM_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

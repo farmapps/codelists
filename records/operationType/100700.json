@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "100700",
+    "name": "Two phase harvesting",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voorraadrooien (tweefase)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "100700",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

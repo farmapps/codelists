@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030113",
+    "name": "Birch",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Berk"
+      },
+      {
+        "lang": "fr",
+        "name": "Bouleau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030113",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Betula sp",
+  "eppoCode": "BETSS"
+}

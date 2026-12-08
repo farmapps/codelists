@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "564",
+    "name": "TeeJet AI80025",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet AI80025"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "564",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VEVEKA_01",
+    "name": "Verveka Veevoeder B.V., Hoornaar",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verveka Veevoeder B.V., Hoornaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VEVEKA_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

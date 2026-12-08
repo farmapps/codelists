@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_FER",
+    "name": "# of observations EBVs Reproduction Traits",
+    "added": "2024-08-23T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "EBV_FER",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17385",
+    "name": "Reveille",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reveille"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17385",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

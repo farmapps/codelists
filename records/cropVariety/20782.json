@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20782",
+    "name": "Invictus",
+    "added": "2024-07-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Invictus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20782",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

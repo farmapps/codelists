@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80801",
+    "name": "Cart spraying",
+    "added": "2021-01-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spuiten met spuitkar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80801",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

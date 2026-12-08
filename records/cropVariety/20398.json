@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20398",
+    "name": "Scale",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Scale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20398",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

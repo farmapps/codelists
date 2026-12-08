@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041183",
+    "name": "Exotic love vine",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spaanse vlag"
+      },
+      {
+        "lang": "fr",
+        "name": "Drapeau espagnol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041183",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ipomoea lobata",
+  "eppoCode": "QAMLO"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "653",
+    "name": "edema neck",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oedeem nek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "653",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

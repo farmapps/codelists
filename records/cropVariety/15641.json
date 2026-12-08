@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15641",
+    "name": "Miro",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Miro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15641",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

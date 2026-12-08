@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectCharacteristic",
+  "listEntry": {
+    "entryId": "5",
+    "name": "Hoogte",
+    "added": "2014-10-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hoogte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl408"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19766",
+    "name": "Sanette",
+    "added": "2014-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sanette"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19766",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

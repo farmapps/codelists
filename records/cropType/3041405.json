@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041405",
+    "name": "Evergreen magnolia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Valse tulpenboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Faux tulipier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041405",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Magnolia grandiflora",
+  "eppoCode": "MAGGR"
+}

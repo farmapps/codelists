@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "03.05.00",
+    "name": "Respiratory problems due to lung problems",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Longproblemen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "03.05.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.physicalProperty",
+  "listEntry": {
+    "entryId": "31",
+    "name": "coating percentage",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "coatingspercentage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "31",
+        "schemeId": "cl370"
+      }
+    ]
+  }
+}

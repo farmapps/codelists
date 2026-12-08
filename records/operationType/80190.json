@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80190",
+    "name": "Spraying",
+    "added": "2018-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spuiten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80190",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

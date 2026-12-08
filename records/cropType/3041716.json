@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041716",
+    "name": "Common Globularia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kogelbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fiche d'information"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041716",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Globularia punctata",
+  "eppoCode": "GLBPU"
+}

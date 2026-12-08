@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "26",
+    "name": "Ezels: Vaste mest",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ezels: Vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "26",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "5",
+  "phosphatePerTon": "3"
+}

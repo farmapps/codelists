@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860573",
+    "name": "Opmerking teelt",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Opmerking teelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860573",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

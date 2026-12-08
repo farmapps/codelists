@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "74",
+    "name": "Hyproca Goat Milk",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hyproca Goat Milk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "74",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

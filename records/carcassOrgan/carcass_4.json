@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.carcassOrgan",
+  "listEntry": {
+    "entryId": "carcass_4",
+    "name": "1+3",
+    "added": "2023-10-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "1+3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl782"
+      }
+    ]
+  },
+  "codeType": "carcass"
+}

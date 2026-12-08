@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514029",
+    "name": "Ophaalheffing",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ophaalheffing"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514029",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

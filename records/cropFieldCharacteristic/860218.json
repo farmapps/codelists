@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860218",
+    "name": "Klimaatbeheersingsmethode",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klimaatbeheersingsmethode"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860218",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

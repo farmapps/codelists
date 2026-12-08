@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VLEUTEN_01",
+    "name": "Bart van der Vleuten, St Oedenrode",
+    "added": "2024-09-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bart van der Vleuten, St Oedenrode",
+        "description": "Bart Van Der Vleuten Handelsmaatschappij B.V., Waterhoef 22, St Oedenrode"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VLEUTEN_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

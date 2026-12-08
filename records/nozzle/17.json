@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "17",
+    "name": "Airmix AM 110-05",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Airmix AM 110-05"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

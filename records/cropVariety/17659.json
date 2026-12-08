@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17659",
+    "name": "Royal Virgin",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Royal Virgin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17659",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.partyType",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Party type (AgroConnect code list CL369)",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          }
+        }
+      }
+    }
+  }
+}

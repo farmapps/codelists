@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13785",
+    "name": "Groene Gewone",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groene Gewone"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13785",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterAnimalCategory",
+  "listEntry": {
+    "entryId": "05",
+    "name": "zeug",
+    "added": "2020-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "zeug"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "05",
+        "schemeId": "cl651"
+      }
+    ]
+  }
+}

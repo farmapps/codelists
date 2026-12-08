@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_6368",
+    "name": "Agrarisch Handelsbedrijf Wijster, Wijster",
+    "added": "2019-01-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrarisch Handelsbedrijf Wijster, Wijster"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_6368",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

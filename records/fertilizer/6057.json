@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6057",
+    "name": "Calcium ammonium nitrate + MgO",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalkammonsalpeter + MgO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6057",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

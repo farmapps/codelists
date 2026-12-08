@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.01.07",
+    "name": "Persistant frenulum",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Frenulum persistens"
+      },
+      {
+        "lang": "de",
+        "name": "Persistierent frenulum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.01.07",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10374",
+    "name": "Ancora",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ancora"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10374",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

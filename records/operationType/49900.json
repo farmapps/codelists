@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "49900",
+    "name": "Other soil tillage operations",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige grondbewerken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "49900",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

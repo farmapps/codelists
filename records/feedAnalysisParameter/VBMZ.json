@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBMZ",
+    "name": "Kuilkenner: Melkzuur (berekend)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kuilkenner: Melkzuur (berekend)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBMZ",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

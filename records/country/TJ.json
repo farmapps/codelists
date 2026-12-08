@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.country",
+  "listEntry": {
+    "entryId": "TJ",
+    "name": "Tajikistan",
+    "added": "2015-01-01T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "TJ",
+        "schemeId": "cl250"
+      }
+    ]
+  }
+}

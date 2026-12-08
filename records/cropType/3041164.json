@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041164",
+    "name": "Russian olive",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smalbladige olijfwilg"
+      },
+      {
+        "lang": "fr",
+        "name": "Saule olive à petites feuilles"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041164",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Elaeagnus angustifolia",
+  "eppoCode": "ELGAN"
+}

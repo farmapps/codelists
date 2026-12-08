@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "6583",
+    "name": "Shell nmc 510",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Shell nmc 510"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6583",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

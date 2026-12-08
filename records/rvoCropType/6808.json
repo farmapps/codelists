@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6808",
+    "name": "Tuunwallen",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tuunwallen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6808",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "467",
+    "name": "Neck/neck inflammation",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontsteking nek/hals"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "467",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

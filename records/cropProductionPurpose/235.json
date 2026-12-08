@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "235",
+    "name": "Aangeplant voorafgaande aan lopende seizoen",
+    "added": "2015-07-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aangeplant voorafgaande aan lopende seizoen"
+      },
+      {
+        "lang": "fr",
+        "name": "planté avant la saison actuelle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "235",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

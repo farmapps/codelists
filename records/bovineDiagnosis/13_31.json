@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "13_31",
+    "name": "Luizen",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luizen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "31",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "13",
+  "healingPeriodDays": 42
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "228",
+    "name": "Hardi LD 110-025",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hardi LD 110-025"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "228",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

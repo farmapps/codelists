@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBDZG6",
+    "name": "Verteerbr.zetmeel(g) 6 mnd",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verteerbr.zetmeel(g) 6 mnd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBDZG6",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14443",
+    "name": "Kallista",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kallista"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14443",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

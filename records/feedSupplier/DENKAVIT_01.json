@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "DENKAVIT_01",
+    "name": "Denkavit Nederland B.V., voorthuizen",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Denkavit Nederland B.V., voorthuizen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "DENKAVIT_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

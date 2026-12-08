@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19624",
+    "name": "Yellow Wonder",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Yellow Wonder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19624",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

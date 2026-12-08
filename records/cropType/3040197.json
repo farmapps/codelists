@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040197",
+    "name": "Spathe",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lepelplant"
+      },
+      {
+        "lang": "fr",
+        "name": "Cuillère à plante"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040197",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Spathiphyllum wallisii",
+  "eppoCode": "SQFWA"
+}

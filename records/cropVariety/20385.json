@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20385",
+    "name": "Hiverna",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hiverna"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20385",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

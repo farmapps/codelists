@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19992",
+    "name": "ES Hubble",
+    "added": "2018-01-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ES Hubble"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19992",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

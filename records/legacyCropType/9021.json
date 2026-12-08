@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9021",
+    "name": "Spinazie",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spinazie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9021",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

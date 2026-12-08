@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "GL",
+    "name": "Good Farming Global Luxe",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Good Farming Global Luxe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GL",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

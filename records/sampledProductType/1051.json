@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1051",
+    "name": "Bonen (paarden) witbl",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonen (paarden) witbl"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1051",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

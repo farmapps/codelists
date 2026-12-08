@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "166",
+    "name": "Luzerne ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luzerne ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "166",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

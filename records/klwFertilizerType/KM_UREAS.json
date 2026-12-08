@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "KM_UREAS",
+    "name": "Ureum + zwavel",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ureum + zwavel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KM_UREAS",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

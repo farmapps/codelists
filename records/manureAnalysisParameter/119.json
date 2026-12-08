@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
+  "listEntry": {
+    "entryId": "119",
+    "name": "Organische stikstof",
+    "added": "2021-02-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Organische stikstof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "119",
+        "schemeId": "cl445"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "GRMKGM"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "071000",
+    "name": "Actual temperature outside",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "071000",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

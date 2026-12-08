@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterEventCharacteristic",
+  "listEntry": {
+    "entryId": "103",
+    "name": "OrganLungLiverCode",
+    "added": "2019-11-06T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "103",
+        "schemeId": "cl610"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1123",
+    "name": "Mosterdbostel",
+    "added": "2023-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mosterdbostel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1123",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

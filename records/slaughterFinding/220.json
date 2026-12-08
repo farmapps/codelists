@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "220",
+    "name": "SKIN CONDITION / 49",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Huidaandoening / 49"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "220",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

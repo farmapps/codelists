@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20160",
+    "name": "Portabella",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Portabella"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20160",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

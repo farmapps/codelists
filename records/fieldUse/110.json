@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "110",
+    "name": "Corncobmix",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Corncobmix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

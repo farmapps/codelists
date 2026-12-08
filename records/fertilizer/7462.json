@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7462",
+    "name": "YaraTera CALCINIT",
+    "added": "2020-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "YaraTera Calcinit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7462",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

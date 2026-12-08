@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.greenManure",
+  "listEntry": {
+    "entryId": "SP",
+    "name": "Spurrie",
+    "added": "2024-01-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spurrie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SP",
+        "schemeId": "cl104"
+      }
+    ]
+  }
+}

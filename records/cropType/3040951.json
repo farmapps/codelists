@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040951",
+    "name": "Ginkgo",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japanse notenboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Noyer japonais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040951",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ginkgo biloba",
+  "eppoCode": "GIKBI"
+}

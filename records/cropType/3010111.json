@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010111",
+    "name": "Acidanthera murielae / Ethiopian Gladioli",
+    "added": "2015-01-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abessijnse Gladiool"
+      },
+      {
+        "lang": "fr",
+        "name": "Glaïeuls"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010111",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Gladiolus callianthus",
+  "eppoCode": "GLACA"
+}

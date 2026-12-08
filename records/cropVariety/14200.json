@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14200",
+    "name": "Intermezzo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Intermezzo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14200",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_937",
+    "name": "Van de Gevel , W.",
+    "added": "2013-01-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van de Gevel , W."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_937",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

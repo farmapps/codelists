@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19752",
+    "name": "Aleide",
+    "added": "2013-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aleide"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19752",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

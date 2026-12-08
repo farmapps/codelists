@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19735",
+    "name": "Tournesol",
+    "added": "2013-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tournesol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19735",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

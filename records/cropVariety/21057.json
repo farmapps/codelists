@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21057",
+    "name": "Premium Bakmix",
+    "added": "2026-10-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Premium Bakmix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21057",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

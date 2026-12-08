@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2628",
+    "name": "Hoogstamboomgaard",
+    "added": "2009-05-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hoogstamboomgaard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2628",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

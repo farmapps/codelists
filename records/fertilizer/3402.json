@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3402",
+    "name": "FoliPlus Duo Ca + Mg",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foliplus Duo Ca+Mg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3402",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBNEL",
+    "name": "Dld rund: Netto Energie Laktation",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dld rund: Netto Energie Laktation"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBNEL",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "JK"
+  }
+}

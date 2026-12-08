@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "WX",
+    "name": "Welfare",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Welfare"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WX",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "625",
+    "name": "Albuz FESI 15",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Albuz FESI 15"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "625",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

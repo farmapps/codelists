@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "300",
+    "name": "EC",
+    "added": "2026-01-01T00:00:00Z",
+    "modified": "2021-03-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EC",
+        "description": "milliSiemens/centimeter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "300",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MSCME"
+  }
+}

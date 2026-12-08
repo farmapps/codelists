@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20938",
+    "name": "Afra",
+    "added": "2025-06-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20938",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

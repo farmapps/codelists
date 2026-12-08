@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153133",
+    "name": "FOM Meat %",
+    "added": "2021-07-09T00:00:00Z",
+    "modified": "2021-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FOM vlees %"
+      },
+      {
+        "lang": "de",
+        "name": "FOM_MFL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153133",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

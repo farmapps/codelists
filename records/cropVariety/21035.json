@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21035",
+    "name": "Habicht",
+    "added": "2026-05-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Habicht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21035",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

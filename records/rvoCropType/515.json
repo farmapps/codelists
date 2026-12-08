@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "515",
+    "name": "Zonnebloemen",
+    "added": "1970-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zonnebloemen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "515",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

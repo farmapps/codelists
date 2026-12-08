@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110964",
+    "name": "Planting of cuttings",
+    "added": "2018-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stek steken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110964",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21022",
+    "name": "Lempa",
+    "added": "2026-02-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lempa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21022",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

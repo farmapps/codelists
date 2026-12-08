@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "RVVREI",
+    "name": "I&RVL Varkens Reiniging/ontsmetting",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "I&RVL Varkens Reiniging/ontsmetting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "RVVREI",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

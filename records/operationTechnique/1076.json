@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1076",
+    "name": "Rotary harrowing",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rotorkopeggen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1076",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

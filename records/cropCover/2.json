@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropCover",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Top-tex met winddichte zijstroken",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top-tex met winddichte zijstroken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl041"
+      }
+    ]
+  }
+}

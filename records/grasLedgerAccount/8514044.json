@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514044",
+    "name": "Cor. vrijstelling ledenres.rek",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cor. vrijstelling ledenres.rek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514044",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

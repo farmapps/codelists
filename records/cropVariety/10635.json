@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10635",
+    "name": "Atlantico",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Atlantico"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10635",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

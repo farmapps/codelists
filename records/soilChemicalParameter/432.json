@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "432",
+    "name": "Co-min vv",
+    "added": "2020-10-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Co-min vv"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "432",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MCLTR"
+  }
+}

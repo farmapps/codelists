@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19786",
+    "name": "Lycienna KWS",
+    "added": "2015-01-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lycienna KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19786",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

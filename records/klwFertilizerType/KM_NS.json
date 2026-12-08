@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "KM_NS",
+    "name": "NS meststof (korrel)",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NS meststof (korrel)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KM_NS",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "103",
+    "name": "Blend",
+    "added": "2012-02-24T00:00:00Z",
+    "deleted": "2025-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mengmest",
+        "description": "Deze bevat: 4,0 kg N - 1,0 kg P2O5 - 35,5 kg K2O, per ton, werkingscoeffficient N = 50%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "103",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

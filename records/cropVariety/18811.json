@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18811",
+    "name": "Thermidrôme",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Thermidrôme"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18811",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

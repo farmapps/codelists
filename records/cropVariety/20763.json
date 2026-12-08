@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20763",
+    "name": "Lady Luce",
+    "added": "2024-03-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lady Luce"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20763",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

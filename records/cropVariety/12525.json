@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12525",
+    "name": "Dick Passchier",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dick Passchier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12525",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

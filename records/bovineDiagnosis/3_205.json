@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "3_205",
+    "name": "Arsenale wandscheur",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Arsenale wandscheur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "205",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "3"
+}

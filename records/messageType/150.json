@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "150",
+    "name": "EDI-versie",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDI-versie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

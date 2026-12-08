@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7633",
+    "name": "Allcrop Bioplasma",
+    "added": "2021-07-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Allcrop Bioplasma",
+        "description": "organische bladbemesting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7633",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

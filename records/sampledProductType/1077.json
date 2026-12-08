@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1077",
+    "name": "Kool (bloemkool)",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kool (bloemkool)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1077",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

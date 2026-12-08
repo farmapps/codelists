@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetGrowthStage",
+  "listEntry": {
+    "entryId": "S4",
+    "name": "Kort na opkomst",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kort na opkomst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "S4",
+        "schemeId": "cl075"
+      }
+    ]
+  }
+}

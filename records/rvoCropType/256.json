@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "256",
+    "name": "Bieten, suiker-",
+    "added": "1970-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bieten, suiker-"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "256",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

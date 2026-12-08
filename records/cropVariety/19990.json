@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19990",
+    "name": "Fortnox",
+    "added": "2017-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fortnox"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19990",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

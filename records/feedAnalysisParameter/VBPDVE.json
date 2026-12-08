@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBPDVE",
+    "name": "Provimi: PDVE",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Provimi: PDVE"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBPDVE",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

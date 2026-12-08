@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "270",
+    "name": "Mangaan",
+    "added": "2026-01-01T00:00:00Z",
+    "modified": "2015-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mangaan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "270",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MCKG"
+  }
+}

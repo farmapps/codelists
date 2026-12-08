@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "71050",
+    "name": "Trailing hose manure application",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sleepslangenbemesting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "71050",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

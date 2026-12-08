@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "16",
+    "name": "Abces Schouder",
+    "added": "2021-09-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces Schouder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

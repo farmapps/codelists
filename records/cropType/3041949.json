@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041949",
+    "name": "False Solomon's seal",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Valse salomonszegel"
+      },
+      {
+        "lang": "fr",
+        "name": "Faux sage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041949",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Smilacina racemosa",
+  "eppoCode": "SMLRA"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14268",
+    "name": "Ivtagolf",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ivtagolf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14268",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

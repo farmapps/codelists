@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "500068",
+    "name": "Energie: inkoop elektriciteit",
+    "added": "2020-02-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Energie: inkoop elektriciteit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "500068",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

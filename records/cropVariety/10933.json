@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10933",
+    "name": "Bastet",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bastet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10933",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

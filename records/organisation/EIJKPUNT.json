@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "EIJKPUNT",
+    "name": "Eijkpunt",
+    "added": "2016-05-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eijkpunt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EIJKPUNT",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

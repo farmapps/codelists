@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041875",
+    "name": "Two-row stonecrop",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roze vetkruid"
+      },
+      {
+        "lang": "fr",
+        "name": "L'herbe à plumes rose"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041875",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Sedum spurium",
+  "eppoCode": "SEDSU"
+}

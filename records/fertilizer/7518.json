@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7518",
+    "name": "Foliar extra NRG",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foliar Extra NRG"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7518",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

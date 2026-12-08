@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11040",
+    "name": "Berlikumer 2",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Berlikumer 2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11040",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigChargeOrPremium",
+  "listEntry": {
+    "entryId": "102",
+    "name": "correction (muscle thickness) per pig or delivery settlement (ct/kg)",
+    "added": "2020-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "correction (muscle thickness) per pig or delivery settlement (ct/kg)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "102",
+        "schemeId": "cl649"
+      }
+    ]
+  }
+}

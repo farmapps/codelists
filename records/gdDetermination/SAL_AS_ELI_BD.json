@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdDetermination",
+  "listEntry": {
+    "entryId": "SAL_AS_ELI_BD",
+    "name": "Salmonella B/D LPS antistoffen ELISA",
+    "added": "2019-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Salmonella B/D LPS antistoffen ELISA"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SAL_AS_ELI_BD",
+        "schemeId": "cl703"
+      }
+    ]
+  }
+}

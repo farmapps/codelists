@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "9_81",
+    "name": "Slepende melkziekte (energie tekort)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slepende melkziekte (energie tekort)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "81",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "9",
+  "healingPeriodDays": 42
+}

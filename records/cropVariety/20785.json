@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20785",
+    "name": "Baltic Fire",
+    "added": "2024-09-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baltic Fire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20785",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

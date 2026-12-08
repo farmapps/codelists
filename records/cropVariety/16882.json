@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16882",
+    "name": "Prince of Marvel",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Prince of Marvel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16882",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

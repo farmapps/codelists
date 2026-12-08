@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20973",
+    "name": "Baltic Rose",
+    "added": "2025-09-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baltic Rose"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20973",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

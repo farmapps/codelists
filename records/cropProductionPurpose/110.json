@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "110",
+    "name": "Corncobmix",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Corncobmix"
+      },
+      {
+        "lang": "fr",
+        "name": "mélange d'épi de maïs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2178",
+    "name": "Grass salt, red",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Graszout Rood"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2178",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "407",
+    "name": "P-bodemvoorraad (P2O5)",
+    "added": "2020-10-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "P-bodemvoorraad (P2O5)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "407",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

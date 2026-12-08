@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1050418",
+    "name": "Festulolium",
+    "added": "2019-03-07T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Festulolium"
+      },
+      {
+        "lang": "fr",
+        "name": "Festulolium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1050418",
+        "schemeId": "cl263"
+      }
+    ]
+  }
+}

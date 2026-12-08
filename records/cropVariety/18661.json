@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18661",
+    "name": "Tangalco",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tangalco"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18661",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

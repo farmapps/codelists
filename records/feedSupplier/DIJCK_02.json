@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "DIJCK_02",
+    "name": "Van Dijck B.V., Rasquert",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Dijck B.V., Rasquert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "DIJCK_02",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

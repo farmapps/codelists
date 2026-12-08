@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16376",
+    "name": "Ov. Witlof",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ov. Witlof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16376",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

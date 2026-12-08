@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "AGRIFIRMFEED",
+    "name": "Agrifirm Feed",
+    "added": "2010-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrifirm Feed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AGRIFIRMFEED",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

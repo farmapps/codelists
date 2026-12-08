@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.influenceReason",
+  "listEntry": {
+    "entryId": "8",
+    "name": "Nachtvorst",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nachtvorst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8",
+        "schemeId": "cl037"
+      }
+    ]
+  }
+}

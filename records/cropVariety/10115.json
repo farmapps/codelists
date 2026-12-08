@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10115",
+    "name": "Agility",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agility"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10115",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

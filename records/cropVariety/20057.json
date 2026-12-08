@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20057",
+    "name": "Amalfi",
+    "added": "2018-06-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amalfi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20057",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

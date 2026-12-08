@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82126",
+    "name": "Thermic inter row weed control",
+    "added": "2019-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Thermisch tussen de rij"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82126",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16709",
+    "name": "Platina",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Platina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16709",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

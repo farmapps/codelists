@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20890",
+    "name": "Sababa",
+    "added": "2025-04-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sababa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20890",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

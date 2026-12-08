@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14398",
+    "name": "Judith Ruby",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Judith Ruby"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14398",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041451",
+    "name": "Annual beardgrass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baardgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Polypogon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041451",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Polypogon monspeliensis",
+  "eppoCode": "POHMO"
+}

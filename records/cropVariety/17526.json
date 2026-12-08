@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17526",
+    "name": "Roman Empire",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roman Empire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17526",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

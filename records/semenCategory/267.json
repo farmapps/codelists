@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "267",
+    "name": "Dalland C4L (267)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dalland C4L (267)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "267",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

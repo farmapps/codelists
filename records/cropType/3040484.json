@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040484",
+    "name": "Morocco toadflax",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Marokkaanse vlasleeuwenbek"
+      },
+      {
+        "lang": "fr",
+        "name": "Le lion de lin marocain"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040484",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Linaria maroccana",
+  "eppoCode": "LINMA"
+}

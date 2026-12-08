@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierTypeLegacy",
+  "listEntry": {
+    "entryId": "IandR",
+    "name": "not applicable",
+    "added": "2018-02-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Identificatie & Registratie Rund nummer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "I&R",
+        "schemeId": "cl707"
+      }
+    ]
+  }
+}

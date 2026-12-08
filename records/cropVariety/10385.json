@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10385",
+    "name": "Anellino di Trento",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Anellino di Trento"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10385",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

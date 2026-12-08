@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "08.03.06",
+    "name": "Irregular distribution of teats",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Speenplaatsing"
+      },
+      {
+        "lang": "de",
+        "name": "Str.vertei"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "08.03.06",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

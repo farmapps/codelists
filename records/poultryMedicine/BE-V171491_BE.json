@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V171491_BE",
+    "name": "Promycine 1.000 I.U./mg",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Promycine 1.000 I.U./mg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V171491",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

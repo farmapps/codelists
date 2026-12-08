@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "525",
+    "name": "Contamination slaughter process belly",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bezoedeling slachtproces buik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "525",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

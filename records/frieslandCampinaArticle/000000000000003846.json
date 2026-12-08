@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003846",
+    "name": "Vergoeding CO2 bonus mestvergister (kWh)",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vergoeding CO2 bonus mestvergister (kWh)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003846",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

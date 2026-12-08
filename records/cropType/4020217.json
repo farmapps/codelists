@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4020217",
+    "name": "Jostaberry",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jostabes"
+      },
+      {
+        "lang": "fr",
+        "name": "Jostaberry"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4020217",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ribes ×nidigrolaria josta",
+  "eppoCode": "RIBNG"
+}

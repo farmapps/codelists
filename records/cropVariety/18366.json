@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18366",
+    "name": "Strawberry and cream",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Strawberry and cream"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18366",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

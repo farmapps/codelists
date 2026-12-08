@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "CROPR",
+    "name": "CropR",
+    "added": "2013-09-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CropR"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CROPR",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

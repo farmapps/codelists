@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "275",
+    "name": "Graanspoeling vers",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-10-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Graanspoeling vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "275",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

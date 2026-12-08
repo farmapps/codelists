@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3440",
+    "name": "Calcifert S",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Calcifert S"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3440",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

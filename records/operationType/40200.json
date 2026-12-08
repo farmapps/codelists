@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "40200",
+    "name": "Spring tine harrowing",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cultivateren triltand"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "40200",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

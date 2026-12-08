@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "83",
+    "name": "Happy Goat B.V.",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Happy Goat B.V.",
+        "description": "per 1-5-2024"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "83",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

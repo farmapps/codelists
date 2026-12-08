@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13289",
+    "name": "Flocki CS",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flocki CS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13289",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

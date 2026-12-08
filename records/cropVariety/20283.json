@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20283",
+    "name": "Easytron",
+    "added": "2020-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Easytron"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20283",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

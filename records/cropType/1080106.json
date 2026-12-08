@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1080106",
+    "name": "Quinua",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Quinoa"
+      },
+      {
+        "lang": "fr",
+        "name": "Quinoa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1080106",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Chenopodium quinoa",
+  "eppoCode": "CHEQU"
+}

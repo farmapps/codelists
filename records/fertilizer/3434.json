@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3434",
+    "name": "Potassium sulfur HF",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "KaliZwavel HF"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3434",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

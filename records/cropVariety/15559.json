@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15559",
+    "name": "Mézières",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mézières"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15559",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

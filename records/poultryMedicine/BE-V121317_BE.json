@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V121317_BE",
+    "name": "Flumiquil 50%",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flumiquil 50%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V121317",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

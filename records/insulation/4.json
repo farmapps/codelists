@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.insulation",
+  "listEntry": {
+    "entryId": "4",
+    "name": "Polyurethaan (PUR)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Polyurethaan (PUR)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl008"
+      }
+    ]
+  }
+}

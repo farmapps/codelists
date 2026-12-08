@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1103",
+    "name": "No permission to slaughter",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geen toestemming tot slachten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1103",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigCategoryEdi",
+  "listEntry": {
+    "entryId": "20",
+    "name": "rearing sow",
+    "added": "2019-10-21T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "20",
+        "schemeId": "cl608"
+      }
+    ]
+  }
+}

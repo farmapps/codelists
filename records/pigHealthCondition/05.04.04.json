@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "05.04.04",
+    "name": "Streptococcus suis encephalitis",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hersenvliesontsteking (Strep)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "05.04.04",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.bacteriaParameter",
+  "listEntry": {
+    "entryId": "102",
+    "name": "Erwinia carotovora subsp. atro.",
+    "added": "2022-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Erwinia carotovora subsp. atro."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "102",
+        "schemeId": "cl551"
+      }
+    ]
+  }
+}

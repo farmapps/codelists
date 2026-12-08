@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.researchInstitute",
+  "listEntry": {
+    "entryId": "1",
+    "name": "BLGG Oosterbeek",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BLGG Oosterbeek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl003"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15141",
+    "name": "Lutetia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lutetia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15141",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3441",
+    "name": "APP 11-37 Liquid Ammonium Polyphosphate",
+    "added": "2016-10-19T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "APP 11-37"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3441",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

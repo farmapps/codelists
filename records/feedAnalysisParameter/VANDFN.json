@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VANDFN",
+    "name": "NDF (NIRS)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NDF (NIRS)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VANDFN",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

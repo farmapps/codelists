@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13280",
+    "name": "Flevo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flevo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13280",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

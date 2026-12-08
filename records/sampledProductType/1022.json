@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1022",
+    "name": "Tarwestro, brokjes",
+    "added": "2021-09-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tarwestro, brokjes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1022",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7668",
+    "name": "GroGrass Tasty",
+    "added": "2021-12-01T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GroGrass Smakelijk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7668",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

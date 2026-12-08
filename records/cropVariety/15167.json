@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15167",
+    "name": "Madeleine Royal",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Madeleine Royal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15167",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

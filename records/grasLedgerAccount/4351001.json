@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4351001",
+    "name": "Premie verzekering",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Premie verzekering"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4351001",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

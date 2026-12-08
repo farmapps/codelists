@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "549",
+    "name": "Maisgries",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2020-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maisgries"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "549",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

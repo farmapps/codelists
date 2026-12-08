@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10626",
+    "name": "Atena",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Atena"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10626",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

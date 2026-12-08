@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20400",
+    "name": "Fasto",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fasto"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20400",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

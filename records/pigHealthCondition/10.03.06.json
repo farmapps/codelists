@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.03.06",
+    "name": "Leptospira infections",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leptospiren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.03.06",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

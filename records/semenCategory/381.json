@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "381",
+    "name": "JSR Sub (381)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "JSR Sub (381)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "381",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

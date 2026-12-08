@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14986",
+    "name": "Lille",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lille"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14986",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

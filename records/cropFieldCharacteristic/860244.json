@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860244",
+    "name": "Aantasting gele roest",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantasting gele roest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860244",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

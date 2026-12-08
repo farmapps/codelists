@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20878",
+    "name": "Telias",
+    "added": "2025-01-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Telias"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20878",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.physicalProperty",
+  "listEntry": {
+    "entryId": "23",
+    "name": "ChemicalForm",
+    "added": "2013-02-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "chemische vorm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "23",
+        "schemeId": "cl370"
+      }
+    ]
+  }
+}

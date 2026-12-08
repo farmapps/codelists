@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041371",
+    "name": "Japanese umbrella pine",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kransspar of Japanse parasolden"
+      },
+      {
+        "lang": "fr",
+        "name": "Couronne d'épicéa ou de pin japonais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041371",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Sciadopitys verticillata",
+  "eppoCode": "SIOVE"
+}

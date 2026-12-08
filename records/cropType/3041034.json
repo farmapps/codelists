@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041034",
+    "name": "Coastal leucothoe",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leucothoe of Druifheide"
+      },
+      {
+        "lang": "fr",
+        "name": "Leucothoe ou cépage Heide"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041034",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Leucothoe axillaris",
+  "eppoCode": "LUTAX"
+}

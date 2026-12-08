@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17894",
+    "name": "Scenic",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Scenic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17894",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

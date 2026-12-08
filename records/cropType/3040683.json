@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040683",
+    "name": "American white elm",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amerikaanse iep"
+      },
+      {
+        "lang": "fr",
+        "name": "Orme"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040683",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ulmus americana",
+  "eppoCode": "ULMAM"
+}

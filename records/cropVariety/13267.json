@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13267",
+    "name": "Flatcol",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flatcol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13267",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12778",
+    "name": "Ebano",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ebano"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12778",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

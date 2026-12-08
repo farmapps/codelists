@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1020101",
+    "name": "Winter wheat",
+    "added": "2013-10-02T00:00:00Z",
+    "modified": "2025-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wintertarwe",
+        "description": "discussie 19-11-15"
+      },
+      {
+        "lang": "fr",
+        "name": "Blé d'hiver"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1020101",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Triticum aestivum",
+  "eppoCode": "TRZAW"
+}

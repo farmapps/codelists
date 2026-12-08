@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040424",
+    "name": "Dwarf convolvulus",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dagschone"
+      },
+      {
+        "lang": "fr",
+        "name": "Dayshade"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040424",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Convolvulus tricolor",
+  "eppoCode": "CONTR"
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBMEZ",
+    "name": "Dld rund: Metaboliseerbare Energie excl zand",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dld rund: Metaboliseerbare Energie excl zand"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBMEZ",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "JK"
+  }
+}

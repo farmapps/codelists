@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1041",
+    "name": "Aardappelchips",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelchips"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1041",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

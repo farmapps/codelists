@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1039",
+    "name": "Chrysant, overige bloemkwekerijgewassen",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chrysant, overige bloemkwekerijgewassen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1039",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

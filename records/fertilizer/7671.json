@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7671",
+    "name": "Grasgroen Start, liquid",
+    "added": "2021-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasgroen Start Vloeibaar",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7671",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

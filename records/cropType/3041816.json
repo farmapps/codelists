@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041816",
+    "name": "Gromwell",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Parelzaad"
+      },
+      {
+        "lang": "fr",
+        "name": "Graine de perle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041816",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lithodora sp",
+  "eppoCode": "LTDSS"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.physicalProperty",
+  "listEntry": {
+    "entryId": "8",
+    "name": "HygroscopicWater",
+    "added": "2013-01-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "% vrij vocht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8",
+        "schemeId": "cl370"
+      }
+    ]
+  }
+}

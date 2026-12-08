@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20489",
+    "name": "Pleiade",
+    "added": "2021-07-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pleiade"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20489",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

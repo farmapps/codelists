@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "2_94",
+    "name": "Scherp-in",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Scherp-in"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "94",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "2",
+  "healingPeriodDays": 14
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBPZET",
+    "name": "Zetmeel in %",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zetmeel in %"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBPZET",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

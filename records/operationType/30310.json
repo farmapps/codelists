@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "30310",
+    "name": "Soil extracting",
+    "added": "2014-08-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grond verwijderen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "30310",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

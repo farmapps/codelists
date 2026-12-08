@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "131",
+    "name": "under cultivation",
+    "added": "2015-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onderteelt"
+      },
+      {
+        "lang": "fr",
+        "name": "culture associée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "131",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

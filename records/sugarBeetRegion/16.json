@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetRegion",
+  "listEntry": {
+    "entryId": "16",
+    "name": "Edelstein hersftlevering Nld",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Edelstein hersftlevering Nld"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16",
+        "schemeId": "cl044"
+      }
+    ]
+  }
+}

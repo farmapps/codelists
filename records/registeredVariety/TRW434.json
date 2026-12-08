@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.registeredVariety",
+  "listEntry": {
+    "entryId": "TRW434",
+    "name": "Baldus",
+    "added": "1991-01-01T00:00:00Z",
+    "deleted": "1990-10-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baldus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TRW434",
+        "schemeId": "cl375"
+      }
+    ]
+  },
+  "crop": "Tarwe"
+}

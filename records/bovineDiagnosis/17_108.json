@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "17_108",
+    "name": "Baarmoederdraaiing / Torsio uteri",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baarmoederdraaiing / Torsio uteri"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "108",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "17"
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010219",
+    "name": "Yellow wood sorrel",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele klaverzuring"
+      },
+      {
+        "lang": "fr",
+        "name": "Oseille jaune"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010219",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Oxalis flava",
+  "eppoCode": "OXAFV"
+}

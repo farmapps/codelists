@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003853",
+    "name": "Eerste kortingspunt in 36 maanden",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eerste kortingspunt in 36 maanden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003853",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

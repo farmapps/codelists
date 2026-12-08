@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7460",
+    "name": "Lebosol potassium TS 340",
+    "added": "2020-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lebosol Kalium TS 340"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7460",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

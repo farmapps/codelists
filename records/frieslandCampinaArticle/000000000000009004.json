@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000009004",
+    "name": "Grondslag Ureum",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grondslag Ureum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000009004",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

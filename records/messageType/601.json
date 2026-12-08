@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "601",
+    "name": "EDI-ZUIVEL LEVERING",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDI-ZUIVEL LEVERING"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "601",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

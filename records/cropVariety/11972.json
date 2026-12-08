@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11972",
+    "name": "Coeur de Boeuf",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Coeur de Boeuf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11972",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

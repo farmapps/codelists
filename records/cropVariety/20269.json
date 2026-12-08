@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20269",
+    "name": "Fighter",
+    "added": "2020-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fighter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20269",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

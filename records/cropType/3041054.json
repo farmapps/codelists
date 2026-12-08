@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041054",
+    "name": "Lingonberry",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mini veenbes"
+      },
+      {
+        "lang": "fr",
+        "name": "Mini canneberge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041054",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Vaccinium vitis-idaea subsp. minus",
+  "eppoCode": "VACVM"
+}

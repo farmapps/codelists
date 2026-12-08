@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.applicationArea",
+  "listEntry": {
+    "entryId": "912",
+    "name": "Permanent onbeteeld terrein",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Permanent onbeteeld terrein"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "912",
+        "schemeId": "cl278"
+      }
+    ]
+  }
+}

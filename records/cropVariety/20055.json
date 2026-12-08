@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20055",
+    "name": "Invigor L255PC",
+    "added": "2018-05-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Invigor L255PC"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20055",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

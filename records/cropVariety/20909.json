@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20909",
+    "name": "Danicia KWS",
+    "added": "2025-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Danicia KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20909",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

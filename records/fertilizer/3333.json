@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3333",
+    "name": "Very clean compost",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zeer schone compost"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3333",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

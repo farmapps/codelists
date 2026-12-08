@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "121600",
+    "name": "Ensilage",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Inkuilen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "121600",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

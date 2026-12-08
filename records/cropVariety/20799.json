@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20799",
+    "name": "Travolta",
+    "added": "2024-09-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Travolta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20799",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

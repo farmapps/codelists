@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.tradeMessageType",
+  "listEntry": {
+    "entryId": "31",
+    "name": "EDI-slacht handelaar-varkenshouder",
+    "added": "2019-10-21T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "31",
+        "schemeId": "cl601"
+      }
+    ]
+  }
+}

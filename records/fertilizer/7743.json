@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7743",
+    "name": "Agroleaf Power 11-5-19 + Ca + MgO + TE",
+    "added": "2024-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agroleaf Power 11-5-19 Ca MgO TE"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7743",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

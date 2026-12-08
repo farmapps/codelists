@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "70500",
+    "name": "Manure spreading",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaste mest verspreiden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "70500",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

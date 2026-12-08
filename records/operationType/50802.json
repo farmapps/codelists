@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "50802",
+    "name": "Leveling during frost",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Egaliseren over de vorst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "50802",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "268",
+    "name": "Maaien en weiden",
+    "added": "2024-02-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maaien en weiden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "268",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10581",
+    "name": "Articat",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Articat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10581",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

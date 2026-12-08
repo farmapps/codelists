@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7464",
+    "name": "Top Trace Vital N",
+    "added": "2020-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Trace vitaal N"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7464",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

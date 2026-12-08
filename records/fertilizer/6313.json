@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6313",
+    "name": "Finishing pig/ Market hog manure, filtrate",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vleesvarkens filtraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6313",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

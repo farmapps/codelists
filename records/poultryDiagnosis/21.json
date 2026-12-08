@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryDiagnosis",
+  "listEntry": {
+    "entryId": "21",
+    "name": "Joint inflammation",
+    "added": "2023-07-24T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "21",
+        "schemeId": "cl661"
+      }
+    ]
+  }
+}

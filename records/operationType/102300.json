@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "102300",
+    "name": "Loading chopping and transport",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oprapen en snijden en transport"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "102300",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

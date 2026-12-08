@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
+  "listEntry": {
+    "entryId": "PBP_CR",
+    "name": "Pr.crenatus_plt_25_IC",
+    "added": "2018-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pr.crenatus_plt_25_IC",
+        "description": "nieuw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PBP_CR",
+        "schemeId": "cl074"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LOR012"
+  }
+}

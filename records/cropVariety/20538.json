@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20538",
+    "name": "Heliotrope",
+    "added": "2022-02-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Heliotrope"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20538",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

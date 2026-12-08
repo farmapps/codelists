@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14186",
+    "name": "Interceptor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Interceptor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14186",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10990",
+    "name": "Belle du Monde",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Belle du Monde"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10990",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20800",
+    "name": "Vindika",
+    "added": "2024-09-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vindika"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20800",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

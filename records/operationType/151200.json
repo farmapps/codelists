@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "151200",
+    "name": "Site preparation andl Land survey",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uitzetten en opmeten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "151200",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

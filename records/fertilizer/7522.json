@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7522",
+    "name": "Kalibase (potassium hydroxide 33%)",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalibase (kaliumhydroxide 33%)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7522",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20811",
+    "name": "Garfield",
+    "added": "2024-09-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Garfield"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20811",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

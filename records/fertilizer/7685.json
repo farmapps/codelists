@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7685",
+    "name": "Pasture Blend calcium",
+    "added": "2021-12-01T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weide Blend Calcium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7685",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

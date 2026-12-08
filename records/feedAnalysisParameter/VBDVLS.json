@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBDVLS",
+    "name": "Schothorst: DarmVertbr.Lysine",
+    "added": "2021-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schothorst: DarmVertbr.Lysine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBDVLS",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

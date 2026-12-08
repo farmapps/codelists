@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860529",
+    "name": "Percentage klaver",
+    "added": "2016-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Percentage klaver"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860529",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

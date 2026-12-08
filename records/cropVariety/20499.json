@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20499",
+    "name": "Red Herald",
+    "added": "2021-07-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Herald"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20499",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

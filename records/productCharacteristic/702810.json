@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "702810",
+    "name": "Nutrient-FOSFAATP2O5",
+    "added": "2015-03-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutrient-FOSFAATP2O5"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702810",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

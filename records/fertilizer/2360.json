@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2360",
+    "name": "Pig manure, liquid fraction",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Varkensmest waterige fractie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2360",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

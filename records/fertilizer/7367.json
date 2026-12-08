@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7367",
+    "name": "ASN",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ASS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7367",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

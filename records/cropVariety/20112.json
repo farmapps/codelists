@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20112",
+    "name": "Dijkmanszoet",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dijkmanszoet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20112",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

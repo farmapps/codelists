@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.growthMedium",
+  "listEntry": {
+    "entryId": "7",
+    "name": "??",
+    "added": "2015-05-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "stekbak"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7",
+        "schemeId": "cl300"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16812",
+    "name": "Předzvěst",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Předzvěst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16812",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

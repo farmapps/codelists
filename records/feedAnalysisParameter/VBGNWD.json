@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBGNWD",
+    "name": "Schothorst: GNeiw",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schothorst: GNeiw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBGNWD",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

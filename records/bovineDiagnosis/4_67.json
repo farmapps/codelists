@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "4_67",
+    "name": "Anoestrus / Inactieve eierstokken",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Anoestrus / Inactieve eierstokken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "67",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "4",
+  "healingPeriodDays": 25
+}

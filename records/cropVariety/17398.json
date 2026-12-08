@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17398",
+    "name": "Reyellow",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reyellow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17398",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

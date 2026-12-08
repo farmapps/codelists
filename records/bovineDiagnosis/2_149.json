@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "2_149",
+    "name": "Bloederige diarree",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloederige diarree"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "149",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "2"
+}

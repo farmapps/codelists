@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigChargeOrPremium",
+  "listEntry": {
+    "entryId": "35",
+    "name": "combinatiekorting beren",
+    "added": "2023-06-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "combinatiekorting beren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "35",
+        "schemeId": "cl649"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20617",
+    "name": "Attis",
+    "added": "2022-07-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Attis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20617",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

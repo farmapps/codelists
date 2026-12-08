@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17412",
+    "name": "Riace",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Riace"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17412",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

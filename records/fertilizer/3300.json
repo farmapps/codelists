@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3300",
+    "name": "Green compost",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groencompost"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3300",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

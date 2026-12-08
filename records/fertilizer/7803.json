@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7803",
+    "name": "Clinospray",
+    "added": "2025-07-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Clinospray"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7803",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

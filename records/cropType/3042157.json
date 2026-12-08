@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042157",
+    "name": "Grass water plantain",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smalle waterweegbree"
+      },
+      {
+        "lang": "fr",
+        "name": "Alisma graminoïde"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042157",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Alisma gramineum",
+  "eppoCode": "ALSGR"
+}

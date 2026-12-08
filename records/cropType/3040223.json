@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040223",
+    "name": "Sweet Peas",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pronkerwt of Siererwt"
+      },
+      {
+        "lang": "fr",
+        "name": "Pois de neige"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040223",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lathyrus sp",
+  "eppoCode": "LTHSS"
+}

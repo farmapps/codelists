@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7723",
+    "name": "Nutrino Pro",
+    "added": "2024-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutrino Pro",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7723",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

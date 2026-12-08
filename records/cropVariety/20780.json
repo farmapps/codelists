@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20780",
+    "name": "Saratoga Russet",
+    "added": "2024-07-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Saratoga Russet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20780",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

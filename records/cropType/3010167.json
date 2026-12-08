@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010167",
+    "name": "Grass nut",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Triteleia"
+      },
+      {
+        "lang": "fr",
+        "name": "Triteleia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010167",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Triteleia laxa",
+  "eppoCode": "TIELA"
+}

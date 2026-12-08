@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041455",
+    "name": "Muriel's china cane",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bamboe"
+      },
+      {
+        "lang": "fr",
+        "name": "Fargesia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041455",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Fargesia murielae",
+  "eppoCode": "SIIMU"
+}

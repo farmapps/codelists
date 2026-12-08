@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20672",
+    "name": "Marnix",
+    "added": "2022-12-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Marnix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20672",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

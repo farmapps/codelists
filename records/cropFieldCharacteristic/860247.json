@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860247",
+    "name": "Aantasting fusarium",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantasting fusarium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860247",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

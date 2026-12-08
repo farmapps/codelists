@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11453",
+    "name": "Buttercup Burgess",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Buttercup Burgess"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11453",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

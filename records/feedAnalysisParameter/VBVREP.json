@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBVREP",
+    "name": "Ned paard: Verteerbr ruw eiwit",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned paard: Verteerbr ruw eiwit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBVREP",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14648",
+    "name": "Kordapt",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kordapt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14648",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

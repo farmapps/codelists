@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20129",
+    "name": "Burlat",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Burlat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20129",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

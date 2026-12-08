@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "248",
+    "name": "Blijvend grasland",
+    "added": "2024-03-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blijvend grasland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "248",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

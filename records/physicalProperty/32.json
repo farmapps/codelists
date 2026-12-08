@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.physicalProperty",
+  "listEntry": {
+    "entryId": "32",
+    "name": "Wettelijke werkingscoëfficiënt fosfaat",
+    "added": "2026-10-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wettelijke werkingscoëfficiënt fosfaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "32",
+        "schemeId": "cl370"
+      }
+    ]
+  }
+}

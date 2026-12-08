@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "259",
+    "name": "Mais, snij-",
+    "added": "1970-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mais, snij-"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "259",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860400",
+    "name": "Verticillium",
+    "added": "2013-04-10T00:00:00Z",
+    "modified": "2015-09-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verticillium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860400",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

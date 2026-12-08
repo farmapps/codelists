@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "152",
+    "name": "Zwenkgras",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwenkgras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "152",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

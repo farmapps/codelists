@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
+  "listEntry": {
+    "entryId": "NAAMPC",
+    "name": "Glob.CT_min_200",
+    "added": "2015-09-08T00:00:00Z",
+    "modified": "2018-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Glob.CT_min_200",
+        "description": "Gewijzigde omschrijving"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NAAMPC",
+        "schemeId": "cl074"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LOR002"
+  }
+}

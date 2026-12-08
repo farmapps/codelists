@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "42",
+    "name": "Path/organ change (without sepsis sympt)",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pathofysio of organoleptic."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "42",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

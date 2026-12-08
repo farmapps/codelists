@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "080403",
+    "name": "loin eye area(P3) at exit farrowing",
+    "added": "2025-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "080403",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

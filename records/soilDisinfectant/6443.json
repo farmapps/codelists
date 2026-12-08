@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "6443",
+    "name": "Luxan monam geconc.",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luxan monam geconc."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6443",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

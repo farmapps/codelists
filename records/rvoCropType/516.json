@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "516",
+    "name": "Miscanthus (olifantsgras)",
+    "added": "1970-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Miscanthus (olifantsgras)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "516",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

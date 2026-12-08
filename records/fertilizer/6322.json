@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6322",
+    "name": "Sow/ piglet slurry",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zeugen/biggen drijfmest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6322",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

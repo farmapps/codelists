@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20121",
+    "name": "Roblos",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roblos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20121",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

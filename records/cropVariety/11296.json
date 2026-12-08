@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11296",
+    "name": "Bossanova",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bossanova"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11296",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

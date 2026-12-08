@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3436",
+    "name": "Krypton",
+    "added": "2016-10-19T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Krypton"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3436",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

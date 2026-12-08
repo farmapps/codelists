@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13260",
+    "name": "Flanders",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flanders"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13260",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

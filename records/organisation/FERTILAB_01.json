@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "FERTILAB_01",
+    "name": "Fertilab, De Hunze 5, 8253 PX Dronten",
+    "added": "2026-03-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fertilab, De Hunze 5, 8253 PX Dronten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FERTILAB_01",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

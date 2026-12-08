@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "369",
+    "name": "Zuurgraad (pH)",
+    "added": "2020-07-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuurgraad (pH)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "369",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

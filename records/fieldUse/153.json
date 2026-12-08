@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "153",
+    "name": "Voederteelt",
+    "added": "2012-10-30T00:00:00Z",
+    "deleted": "2015-01-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voederteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

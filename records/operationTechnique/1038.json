@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1038",
+    "name": "Hopper unloading",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lossen in stortbak"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1038",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

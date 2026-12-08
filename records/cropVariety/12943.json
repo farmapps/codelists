@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12943",
+    "name": "Erntestolz",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Erntestolz"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12943",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

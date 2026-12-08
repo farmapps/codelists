@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "AKKERWEB",
+    "name": "Akkerweb",
+    "added": "2013-09-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Akkerweb"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AKKERWEB",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

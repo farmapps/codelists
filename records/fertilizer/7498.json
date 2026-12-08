@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7498",
+    "name": "Cuprum",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cuprum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7498",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

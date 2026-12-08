@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "RUINERWOLD_01",
+    "name": "Grasdrogerij Ruinerwold",
+    "added": "2025-02-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasdrogerij Ruinerwold",
+        "description": "Grasdrogerij Ruinerwold, Dr. Larijweg 81a, 7961 NP Ruinerwold"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "RUINERWOLD_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

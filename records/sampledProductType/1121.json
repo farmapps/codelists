@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1121",
+    "name": "Dadelpulp",
+    "added": "2023-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dadelpulp"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1121",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

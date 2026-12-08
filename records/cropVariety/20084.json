@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20084",
+    "name": "Frankenkorn",
+    "added": "2018-11-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Frankenkorn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20084",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

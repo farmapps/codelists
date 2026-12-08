@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20047",
+    "name": "Hilleshög 9895",
+    "added": "2018-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hilleshög 9895"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20047",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

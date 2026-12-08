@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "632",
+    "name": "Krachtvoer Herkauwers",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2020-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Krachtvoer Herkauwers",
+        "description": "Levering specifiek, tenzij handmatig of anders aangeleverd."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "632",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "40300",
+    "name": "Riged tine chisel ploughing",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cultivateren stijftand"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "40300",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

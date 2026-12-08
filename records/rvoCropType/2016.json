@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2016",
+    "name": "Aardappelen, poot TBM",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelen, poot TBM"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2016",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

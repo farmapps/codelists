@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14644",
+    "name": "Korbi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Korbi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14644",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

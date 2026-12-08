@@ -1,0 +1,15 @@
+{
+  "$type": "nl.agroconnect.codelist.animalIdType",
+  "listEntry": {
+    "entryId": "5",
+    "name": "birth tag piglet",
+    "added": "2019-10-21T00:00:00Z",
+    "modified": "2023-10-17T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl607"
+      }
+    ]
+  }
+}

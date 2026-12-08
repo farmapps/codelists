@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "645",
+    "name": "Stimuter",
+    "added": "2019-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stimuter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "645",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTRHAR"
+  }
+}

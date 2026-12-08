@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pointLocationType",
+  "listEntry": {
+    "entryId": "3",
+    "name": "zwaartepunt perceel",
+    "added": "2015-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "zwaartepunt perceel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl373"
+      }
+    ]
+  }
+}

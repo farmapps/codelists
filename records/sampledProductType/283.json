@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "283",
+    "name": "Koolrapen vers",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koolrapen vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "283",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

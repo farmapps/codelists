@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.greenlinqOperationType",
+  "listEntry": {
+    "entryId": "1005",
+    "name": "LVM",
+    "added": "2017-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "LVM"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1005",
+        "schemeId": "cl434"
+      }
+    ]
+  }
+}

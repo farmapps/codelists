@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1026",
+    "name": "Drilling",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zaaien met zaaipijpen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1026",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

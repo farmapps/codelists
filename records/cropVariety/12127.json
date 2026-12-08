@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12127",
+    "name": "Coryphee",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Coryphee"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12127",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

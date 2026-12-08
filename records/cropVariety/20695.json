@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20695",
+    "name": "Glutexo",
+    "added": "2023-01-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Glutexo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20695",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010378",
+    "name": "Winter aconite",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2018-01-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Winterakoniet"
+      },
+      {
+        "lang": "fr",
+        "name": "L'aconit de l'hiver"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010378",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Eranthis hyemalis",
+  "eppoCode": "ETHHI"
+}

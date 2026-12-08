@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9196",
+    "name": "Lactuca",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lactuca"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9196",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

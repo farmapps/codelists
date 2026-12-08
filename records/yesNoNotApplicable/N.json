@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.yesNoNotApplicable",
+  "listEntry": {
+    "entryId": "N",
+    "name": "Neen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Neen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "N",
+        "schemeId": "cl235"
+      }
+    ]
+  }
+}

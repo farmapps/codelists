@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16761",
+    "name": "Popcorn",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Popcorn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16761",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

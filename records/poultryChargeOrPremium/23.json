@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryChargeOrPremium",
+  "listEntry": {
+    "entryId": "23",
+    "name": "Overig",
+    "added": "2021-04-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "23",
+        "schemeId": "cl641"
+      }
+    ]
+  }
+}

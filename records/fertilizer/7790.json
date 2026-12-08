@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7790",
+    "name": "Super Sulfo VLB 600 SC",
+    "added": "2025-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Super Sulfo VLB 600 SC",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7790",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

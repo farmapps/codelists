@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041478",
+    "name": "Blue fescue",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauw schapengras"
+      },
+      {
+        "lang": "fr",
+        "name": "L'herbe à moutons bleus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041478",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Festuca glauca",
+  "eppoCode": "FESGL"
+}

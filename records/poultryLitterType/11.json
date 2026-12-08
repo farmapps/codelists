@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryLitterType",
+  "listEntry": {
+    "entryId": "11",
+    "name": "Peat",
+    "added": "2023-07-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Turf"
+      },
+      {
+        "lang": "de",
+        "name": "Torf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl674"
+      }
+    ]
+  }
+}

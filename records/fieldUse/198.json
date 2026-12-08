@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "198",
+    "name": "Potplantenproductie",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Potplantenproductie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "198",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

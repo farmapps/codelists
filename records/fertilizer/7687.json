@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7687",
+    "name": "Pasture Bulk Mix potassium",
+    "added": "2021-12-01T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weide Bulkmix Kali"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7687",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

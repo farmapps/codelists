@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9133",
+    "name": "Veldbeemdgras",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veldbeemdgras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9133",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

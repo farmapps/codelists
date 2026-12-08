@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19974",
+    "name": "Invigor L140P",
+    "added": "2017-06-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Invigor L140P"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19974",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

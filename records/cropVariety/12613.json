@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12613",
+    "name": "Donau",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Donau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12613",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

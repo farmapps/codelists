@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040695",
+    "name": "Ozark witch hazel",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amerikaanse voorjaarstoverhazelaar"
+      },
+      {
+        "lang": "fr",
+        "name": "Hamamelis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040695",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hamamelis vernalis",
+  "eppoCode": "HAMVE"
+}

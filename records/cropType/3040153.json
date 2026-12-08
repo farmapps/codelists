@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040153",
+    "name": "Corn marigold",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele ganzenbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Chénopode jaune"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040153",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Glebionis segetum",
+  "eppoCode": "CHYSE"
+}

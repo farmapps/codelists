@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.physicalProperty",
+  "listEntry": {
+    "entryId": "15",
+    "name": "StraightOrBlend",
+    "added": "2013-01-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "straight/blend"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15",
+        "schemeId": "cl370"
+      }
+    ]
+  }
+}

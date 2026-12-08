@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "BTNDEHAAS_01",
+    "name": "Osloweg 139, 9723 BK, Groningen, Netherlands",
+    "added": "2026-03-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Osloweg 139, 9723 BK, Groningen, Netherlands"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BTNDEHAAS_01",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

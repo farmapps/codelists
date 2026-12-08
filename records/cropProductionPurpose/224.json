@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "224",
+    "name": "Nat te oogsten",
+    "added": "2015-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nat te oogsten"
+      },
+      {
+        "lang": "fr",
+        "name": "récolte humide"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "224",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

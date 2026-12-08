@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13895",
+    "name": "Havanna",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Havanna"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13895",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

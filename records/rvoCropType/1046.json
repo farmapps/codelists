@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1046",
+    "name": "Vergeet mij nietje",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vergeet mij nietje"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1046",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

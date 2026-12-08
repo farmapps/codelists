@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16895",
+    "name": "Prinses Catharina-Amalia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Prinses Catharina-Amalia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16895",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

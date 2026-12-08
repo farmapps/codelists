@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11437",
+    "name": "Buren",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Buren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11437",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

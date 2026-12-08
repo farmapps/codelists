@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "440",
+    "name": "abscess spleen",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces milt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "440",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

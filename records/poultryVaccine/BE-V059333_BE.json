@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V059333_BE",
+    "name": "Nobilis ND Lasota",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis ND Lasota"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V059333",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

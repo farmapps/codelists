@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13324",
+    "name": "Forest Queen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Forest Queen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13324",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

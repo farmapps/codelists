@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7002",
+    "name": "Ammonium nitrate, low and medium dosage",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ammonitrate bas et moyen dosage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7002",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

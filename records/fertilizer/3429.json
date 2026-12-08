@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3429",
+    "name": "DCM Vivikali",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DCM Vivikali"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3429",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

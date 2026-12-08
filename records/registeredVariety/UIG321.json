@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.registeredVariety",
+  "listEntry": {
+    "entryId": "UIG321",
+    "name": "Adonis",
+    "added": "2005-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Adonis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "UIG321",
+        "schemeId": "cl375"
+      }
+    ]
+  },
+  "crop": "Ui"
+}

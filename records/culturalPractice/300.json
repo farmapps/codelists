@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPractice",
+  "listEntry": {
+    "entryId": "300",
+    "name": "Planting",
+    "added": "2014-07-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zaaien, poten, planten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "300",
+        "schemeId": "cl291"
+      }
+    ]
+  }
+}

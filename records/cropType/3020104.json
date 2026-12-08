@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3020104",
+    "name": "Lysimachia",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lysimachia"
+      },
+      {
+        "lang": "fr",
+        "name": "Lysimachie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3020104",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lysimachia sp",
+  "eppoCode": "LYSSS"
+}

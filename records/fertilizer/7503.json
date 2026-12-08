@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7503",
+    "name": "DCM NK Mix 10-0-8 + 3MgO",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DCM NK Mix 10-0-8 + 3MgO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7503",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14054",
+    "name": "Huizer's Late",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Huizer's Late"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14054",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

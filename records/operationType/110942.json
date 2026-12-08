@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110942",
+    "name": "Tendril or Positioning",
+    "added": "2018-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ranken leggen (wiedbed)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110942",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

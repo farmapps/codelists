@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040935",
+    "name": "Japanese red cedar",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japanse ceder"
+      },
+      {
+        "lang": "fr",
+        "name": "Cèdre du Japon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040935",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cryptomeria japonica",
+  "eppoCode": "CMYJA"
+}

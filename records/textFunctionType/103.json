@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.textFunctionType",
+  "listEntry": {
+    "entryId": "103",
+    "name": "DeliverInstruction",
+    "added": "2019-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "103",
+        "schemeId": "cl603"
+      }
+    ]
+  }
+}

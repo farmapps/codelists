@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20487",
+    "name": "Luneba",
+    "added": "2021-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luneba"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20487",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

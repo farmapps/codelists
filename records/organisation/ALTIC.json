@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "ALTIC",
+    "name": "Eurofins Altic B.V.",
+    "added": "2014-12-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eurofins Altic B.V."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ALTIC",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

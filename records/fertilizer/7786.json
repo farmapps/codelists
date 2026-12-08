@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7786",
+    "name": "Peters PowerP 9-41-25",
+    "added": "2025-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Peters Power P 9+41+25"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7786",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

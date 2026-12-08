@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7602",
+    "name": "NeOsol",
+    "added": "2021-02-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NeOsol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7602",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

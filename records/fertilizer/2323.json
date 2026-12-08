@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2323",
+    "name": "Goat manure, screened",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geitenmest rooster (60)",
+        "description": "Bron: Eurofins Agro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2323",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

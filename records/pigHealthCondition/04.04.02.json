@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "04.04.02",
+    "name": "Torsion of the intestines / stomach",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maag/darm draaiing"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "04.04.02",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

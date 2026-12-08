@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20461",
+    "name": "Thunder Dome",
+    "added": "2021-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Thunder Dome"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20461",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

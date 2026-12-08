@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10962",
+    "name": "Bedford",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bedford"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10962",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

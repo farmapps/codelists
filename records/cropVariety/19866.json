@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19866",
+    "name": "Larigot",
+    "added": "2017-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Larigot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19866",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

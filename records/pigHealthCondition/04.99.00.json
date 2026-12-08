@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "04.99.00",
+    "name": "Other problems with dgestion",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "04.99.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

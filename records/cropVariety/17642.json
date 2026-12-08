@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17642",
+    "name": "Royal Peace",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Royal Peace"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17642",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

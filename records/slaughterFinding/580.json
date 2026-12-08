@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "580",
+    "name": "Petechiae kidney",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Petechiën nier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "580",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

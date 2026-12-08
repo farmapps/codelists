@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7844",
+    "name": "ACS-Tribas 360",
+    "added": "2025-09-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ACS Tribas 360",
+        "description": "vloeibare koper bladmeststof, 24% Cu als tribase kopersulfaat (360 g/l)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7844",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

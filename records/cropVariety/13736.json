@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13736",
+    "name": "Green Express",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Green Express"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13736",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

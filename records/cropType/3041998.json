@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041998",
+    "name": "Bay willowherb",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wilgenroosje"
+      },
+      {
+        "lang": "fr",
+        "name": "Rose commune"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041998",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Epilobium angustifolium",
+  "eppoCode": "CHAAN"
+}

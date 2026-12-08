@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BERG_02",
+    "name": "Berg Fourage Bijvoeders te Doornspijk",
+    "added": "2016-04-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Berg Fourage Bijvoeders te Doornspijk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BERG_02",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12307",
+    "name": "Dark Weldon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dark Weldon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12307",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

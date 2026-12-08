@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040497",
+    "name": "Jasmine tobacco",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nachttabak"
+      },
+      {
+        "lang": "fr",
+        "name": "Nightshade"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040497",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Nicotiana alata",
+  "eppoCode": "NIOAL"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20384",
+    "name": "Banquise",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Banquise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20384",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

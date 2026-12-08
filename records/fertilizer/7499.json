@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7499",
+    "name": "Curamin",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Curamin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7499",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

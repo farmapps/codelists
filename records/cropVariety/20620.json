@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20620",
+    "name": "PigCorn Vroeg",
+    "added": "2022-07-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PigCorn Vroeg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20620",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

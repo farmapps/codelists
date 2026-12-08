@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBWSC",
+    "name": "Koolhydraten WSC",
+    "added": "2020-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koolhydraten WSC"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBWSC",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10843",
+    "name": "Bardot",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bardot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10843",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

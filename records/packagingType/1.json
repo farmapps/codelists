@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.packagingType",
+  "listEntry": {
+    "entryId": "1",
+    "name": "big bag",
+    "added": "2012-12-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "big bags"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl365"
+      }
+    ]
+  }
+}

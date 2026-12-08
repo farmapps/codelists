@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3370",
+    "name": "Magnitra",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "magnitra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3370",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

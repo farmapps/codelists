@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "503",
+    "name": "Growth regulation",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groeireguleren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "503",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

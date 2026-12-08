@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12736",
+    "name": "Durance",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Durance"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12736",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

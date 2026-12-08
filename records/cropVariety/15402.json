@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15402",
+    "name": "Masterfon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Masterfon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15402",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

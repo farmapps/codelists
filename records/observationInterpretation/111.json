@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observationInterpretation",
+  "listEntry": {
+    "entryId": "111",
+    "name": "Laag",
+    "added": "2021-08-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Laag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "111",
+        "schemeId": "cl424"
+      }
+    ]
+  }
+}

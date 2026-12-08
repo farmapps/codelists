@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "025",
+    "name": "Vitelco",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vitelco"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "025",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

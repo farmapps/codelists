@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860370",
+    "name": "Zaadsoort",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zaadsoort"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860370",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

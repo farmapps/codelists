@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.calamity",
+  "listEntry": {
+    "entryId": "HAGELS",
+    "name": "Hagel",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hagel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HAGELS",
+        "schemeId": "cl019"
+      }
+    ]
+  }
+}

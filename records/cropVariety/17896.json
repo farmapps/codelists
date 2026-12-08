@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17896",
+    "name": "Schiphol Airportcity",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schiphol Airportcity"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17896",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

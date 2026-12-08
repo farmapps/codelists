@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040816",
+    "name": "Allegheny serviceberry",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Drents krentenboompje"
+      },
+      {
+        "lang": "fr",
+        "name": "Le groseillier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040816",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Amelanchier laevis",
+  "eppoCode": "AMELA"
+}

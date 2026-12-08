@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514009",
+    "name": "Leveringstoeslag",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leveringstoeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514009",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12312",
+    "name": "Daroca",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Daroca"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12312",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "196",
+    "name": "Kruiden-zaad",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruiden-zaad",
+        "description": "Is Zaaizaad?"
+      },
+      {
+        "lang": "fr",
+        "name": "semences à base de plantes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "196",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

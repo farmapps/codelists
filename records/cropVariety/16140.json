@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16140",
+    "name": "Nun5009 Db",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nun5009 Db"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16140",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

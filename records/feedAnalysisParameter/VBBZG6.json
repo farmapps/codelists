@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBBZG6",
+    "name": "Best.zetmeel (g) 6 maanden",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Best.zetmeel (g) 6 maanden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBBZG6",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

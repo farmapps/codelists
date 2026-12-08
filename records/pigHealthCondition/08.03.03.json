@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "08.03.03",
+    "name": "Deviant teats",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afwijkende spenen"
+      },
+      {
+        "lang": "de",
+        "name": "Abweichende strichen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "08.03.03",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

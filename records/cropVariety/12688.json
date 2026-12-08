@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12688",
+    "name": "Drake",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Drake"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12688",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15501",
+    "name": "Mendel",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mendel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15501",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

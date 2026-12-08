@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13892",
+    "name": "Hâtif d'Aubervilliers",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hâtif d'Aubervilliers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13892",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_1311_NL",
+    "name": "Sulfadimidin-Na",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sulfadimidin-Na"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 1311",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

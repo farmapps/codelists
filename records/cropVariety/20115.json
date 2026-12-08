@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20115",
+    "name": "Karmijn de Sonnaville",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Karmijn de Sonnaville"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20115",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

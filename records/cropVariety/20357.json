@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20357",
+    "name": "Yazmin",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Yazmin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20357",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "60610",
+    "name": "Frigo planting",
+    "added": "2018-04-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Planten frigo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60610",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.compostSludgeParameter",
+  "listEntry": {
+    "entryId": "111",
+    "name": "Magnesium (Mg)",
+    "added": "2023-09-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Magnesium (Mg)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "111",
+        "schemeId": "cl499"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "GRMKGM"
+  }
+}

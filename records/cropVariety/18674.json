@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18674",
+    "name": "Tantal",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tantal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18674",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

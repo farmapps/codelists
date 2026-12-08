@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "067",
+    "name": "Pietrain v/d Linde (067)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pietrain v/d Linde (067)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "067",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

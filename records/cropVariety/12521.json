@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12521",
+    "name": "Diana Spur",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diana Spur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12521",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

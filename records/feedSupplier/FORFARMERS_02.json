@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "FORFARMERS_02",
+    "name": "ForFarmers DML",
+    "added": "2015-06-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ForFarmers DML"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FORFARMERS_02",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

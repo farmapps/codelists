@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_7276_NL",
+    "name": "Neomycinesulfaat",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Neomycinesulfaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 7276",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

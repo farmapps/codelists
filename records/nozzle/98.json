@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "98",
+    "name": "Hypro Guardian Air Twin AI 05",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hypro Guardian Air Twin AI 05"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "98",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

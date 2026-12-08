@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3418",
+    "name": "CuForte",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CuForte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3418",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

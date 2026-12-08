@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11334",
+    "name": "Bravissimo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bravissimo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11334",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

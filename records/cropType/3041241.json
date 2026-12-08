@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041241",
+    "name": "Bayberry",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wasgagel"
+      },
+      {
+        "lang": "fr",
+        "name": "Coup de vent de cire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041241",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Morella pensylvanica",
+  "eppoCode": "MYRPE"
+}

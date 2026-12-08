@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.scopeOfApplicationType",
+  "listEntry": {
+    "entryId": "20",
+    "name": "Grassland",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20",
+        "schemeId": "cl364"
+      }
+    ]
+  }
+}

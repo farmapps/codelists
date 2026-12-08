@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15696",
+    "name": "Monarchy",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monarchy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15696",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

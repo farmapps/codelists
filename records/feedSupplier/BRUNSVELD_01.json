@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BRUNSVELD_01",
+    "name": "Brunsveld Diervoeders Ijzerlo, Aalten",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brunsveld Diervoeders Ijzerlo, Aalten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BRUNSVELD_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

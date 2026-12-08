@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "644",
+    "name": "Fulvic",
+    "added": "2019-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fulvic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "644",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTRHAR"
+  }
+}

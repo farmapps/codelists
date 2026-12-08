@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6271",
+    "name": "Laying hen solid manure, manure belt",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Legkippen vaste mest - mestband"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6271",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

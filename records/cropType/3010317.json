@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010317",
+    "name": "Red frangipani",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Frangipani"
+      },
+      {
+        "lang": "fr",
+        "name": "Frangipani"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010317",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Plumeria rubra",
+  "eppoCode": "PLIRU"
+}

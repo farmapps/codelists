@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040488",
+    "name": "Mexican Zinnia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mexicaanse zinnia"
+      },
+      {
+        "lang": "fr",
+        "name": "Zinnia mexicaine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040488",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Zinnia haageana",
+  "eppoCode": "ZIIHA"
+}

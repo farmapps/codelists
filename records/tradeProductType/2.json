@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.tradeProductType",
+  "listEntry": {
+    "entryId": "2",
+    "name": "diervoeder",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "diervoeder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl416"
+      }
+    ]
+  }
+}

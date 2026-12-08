@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1117",
+    "name": "Appels",
+    "added": "2023-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Appels"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1117",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

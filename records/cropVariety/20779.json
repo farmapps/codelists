@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20779",
+    "name": "Theda",
+    "added": "2024-07-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Theda"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20779",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

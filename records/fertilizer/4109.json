@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "4109",
+    "name": "Ammonia, gas",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ammoniak-Gas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4109",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

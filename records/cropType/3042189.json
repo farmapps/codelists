@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042189",
+    "name": "Flowering rush",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwanebloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de cygne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042189",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Butomus umbellatus",
+  "eppoCode": "BUTUM"
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041935",
+    "name": "Western bleeding-heart",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tranend of Gebroken hartje"
+      },
+      {
+        "lang": "fr",
+        "name": "Cœur en larmes ou brisé"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041935",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Dicentra formosa",
+  "eppoCode": "DCTFO"
+}

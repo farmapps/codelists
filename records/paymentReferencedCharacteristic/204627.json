@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.paymentReferencedCharacteristic",
+  "listEntry": {
+    "entryId": "204627",
+    "name": "MonthlyAverageFatProductionUnit",
+    "added": "2018-08-31T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "204627",
+        "schemeId": "cl769"
+      }
+    ]
+  }
+}

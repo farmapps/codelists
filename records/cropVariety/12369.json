@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12369",
+    "name": "De Socodor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "De Socodor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12369",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

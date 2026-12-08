@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "7138",
+    "name": "Palmkool",
+    "added": "2025-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Palmkool"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7138",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

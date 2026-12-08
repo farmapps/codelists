@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17531",
+    "name": "Romanze",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Romanze"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17531",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

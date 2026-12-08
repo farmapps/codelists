@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17471",
+    "name": "Robin van Galen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Robin van Galen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17471",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

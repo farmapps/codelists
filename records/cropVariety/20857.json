@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20857",
+    "name": "Amarok",
+    "added": "2024-10-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amarok"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20857",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

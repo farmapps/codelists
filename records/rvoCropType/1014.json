@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1014",
+    "name": "Blauw druifje, droogbloemen",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauw druifje, droogbloemen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1014",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

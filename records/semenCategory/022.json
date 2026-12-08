@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "022",
+    "name": "TOPYORK (022)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TOPYORK (022)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "022",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

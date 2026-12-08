@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryChargeOrPremium",
+  "listEntry": {
+    "entryId": "16",
+    "name": "Delhaize",
+    "added": "2021-04-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Delhaize"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16",
+        "schemeId": "cl641"
+      }
+    ]
+  }
+}

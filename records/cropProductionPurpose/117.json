@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "117",
+    "name": "fauna bed",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Faunarand"
+      },
+      {
+        "lang": "fr",
+        "name": "littière"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "117",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

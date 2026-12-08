@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003771",
+    "name": "Verrekening voorschot",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verrekening voorschot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003771",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

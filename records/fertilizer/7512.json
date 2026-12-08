@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7512",
+    "name": "FertiFlow Green + S",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FertiFlow Green + S"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7512",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

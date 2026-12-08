@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "7399",
+    "name": "Temik 10g Gypsem",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Temik 10g Gypsem"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7399",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

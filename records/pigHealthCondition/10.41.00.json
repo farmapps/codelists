@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.41.00",
+    "name": "Waterbelly",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waterbuik"
+      },
+      {
+        "lang": "de",
+        "name": "Wasserbauch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.41.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

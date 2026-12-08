@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "41615",
+    "name": "Cultipacker",
+    "added": "2024-01-29T00:00:00Z",
+    "modified": "2024-05-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vorenpakker"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "41615",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

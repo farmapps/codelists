@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "411",
+    "name": "Incomplete bleeding",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onvolledig verbloed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "411",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

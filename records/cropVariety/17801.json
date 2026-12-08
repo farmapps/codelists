@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17801",
+    "name": "San Quisto",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "San Quisto"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17801",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

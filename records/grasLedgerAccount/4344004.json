@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4344004",
+    "name": "Diensten en abonnementen/nota",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diensten en abonnementen/nota"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4344004",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

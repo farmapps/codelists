@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "08.03.07",
+    "name": "Damaged teats",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afgesleten speen"
+      },
+      {
+        "lang": "de",
+        "name": "Str.verlet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "08.03.07",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

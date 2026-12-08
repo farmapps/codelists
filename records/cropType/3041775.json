@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041775",
+    "name": "Blue grama",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Muskietengras"
+      },
+      {
+        "lang": "fr",
+        "name": "Muscadelle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041775",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Bouteloua gracilis",
+  "eppoCode": "BOBGR"
+}

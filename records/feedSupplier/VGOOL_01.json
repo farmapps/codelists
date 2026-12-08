@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VGOOL_01",
+    "name": "Jac van Gool BV, Hilvarenbeek",
+    "added": "2016-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jac van Gool BV, Hilvarenbeek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VGOOL_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
+  "listEntry": {
+    "entryId": "121",
+    "name": "pH-water",
+    "added": "2021-02-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "pH-water"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "121",
+        "schemeId": "cl445"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "199",
+    "name": "Trekheesterproductie",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Trekheesterproductie"
+      },
+      {
+        "lang": "fr",
+        "name": "production d'arbustres"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "199",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

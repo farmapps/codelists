@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040163",
+    "name": "Celosia",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hanekam"
+      },
+      {
+        "lang": "fr",
+        "name": "Hanekam"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040163",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Celosia argentea",
+  "eppoCode": "CEOAR"
+}

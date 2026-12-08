@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "138",
+    "name": "Kleur-rood",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kleur-rood"
+      },
+      {
+        "lang": "fr",
+        "name": "coloris rouge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "138",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

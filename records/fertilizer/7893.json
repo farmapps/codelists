@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7893",
+    "name": "Profi Koolzaad",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Profi Koolzaad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7893",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

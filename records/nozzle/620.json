@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "620",
+    "name": "Albuz EXA Rood",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Albuz EXA Rood"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "620",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

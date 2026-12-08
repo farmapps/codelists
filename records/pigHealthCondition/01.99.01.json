@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "01.99.01",
+    "name": "Abcesses on the legs and/or claws",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abcessen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "01.99.01",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

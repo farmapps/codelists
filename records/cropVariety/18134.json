@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18134",
+    "name": "Soaring",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Soaring"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18134",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

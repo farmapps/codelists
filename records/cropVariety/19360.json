@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19360",
+    "name": "Voltaire",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voltaire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19360",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

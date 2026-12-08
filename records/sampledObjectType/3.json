@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectType",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Crop",
+    "added": "2013-12-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl403"
+      }
+    ]
+  }
+}

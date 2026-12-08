@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13379",
+    "name": "Freebird",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Freebird"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13379",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

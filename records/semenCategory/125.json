@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "125",
+    "name": "FF-Duroc (125)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FF-Duroc (125)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "125",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "3505",
+    "name": "Deder",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Deder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3505",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "150028",
+    "name": "Carcass code",
+    "added": "2020-11-18T00:00:00Z",
+    "modified": "2023-10-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaskas-code"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150028",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11157",
+    "name": "Blanc Hâtif du Jura",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blanc Hâtif du Jura"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11157",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

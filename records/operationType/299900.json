@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "299900",
+    "name": "Other transport",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Transport overig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "299900",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

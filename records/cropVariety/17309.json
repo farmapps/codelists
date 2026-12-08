@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17309",
+    "name": "Reichensteiner",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reichensteiner"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17309",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

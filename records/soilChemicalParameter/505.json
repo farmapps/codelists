@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "505",
+    "name": "Ca/Mg-ratio",
+    "added": "2026-05-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ca/Mg-ratio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "505",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

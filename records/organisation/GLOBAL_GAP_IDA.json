@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "GLOBAL_GAP_IDA",
+    "name": "GlobalGAP IDA-module",
+    "added": "2020-12-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GlobalGAP IDA-module"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GLOBAL_GAP_IDA",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

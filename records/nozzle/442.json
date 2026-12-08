@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "442",
+    "name": "Lechler IS 80-06",
+    "added": "2019-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lechler IS 80-06"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "442",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

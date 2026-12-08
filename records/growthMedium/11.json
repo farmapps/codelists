@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.growthMedium",
+  "listEntry": {
+    "entryId": "11",
+    "name": "compost with soil",
+    "added": "2015-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "compost met dekaarde"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl300"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17094",
+    "name": "Ranka",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ranka"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17094",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

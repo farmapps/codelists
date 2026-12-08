@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20285",
+    "name": "Juventa",
+    "added": "2020-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Juventa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20285",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

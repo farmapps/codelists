@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860327",
+    "name": "Opkomstdatum",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Opkomstdatum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860327",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

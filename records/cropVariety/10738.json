@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10738",
+    "name": "Bacalan grande",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bacalan grande"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10738",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

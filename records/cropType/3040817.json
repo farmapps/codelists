@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040817",
+    "name": "Rough-barked maple",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Driebloemige esdoorn"
+      },
+      {
+        "lang": "fr",
+        "name": "Erable à trois fleurs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040817",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Acer triflorum",
+  "eppoCode": "ACRTF"
+}

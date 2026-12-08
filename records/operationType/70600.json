@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "70600",
+    "name": "Liquid manure spreading",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bovengrondsverspreiden vloeibare mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "70600",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

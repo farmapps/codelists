@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "50301",
+    "name": "Spring tine cultivating and crumbling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cultivateren triltand en verkruimelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "50301",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

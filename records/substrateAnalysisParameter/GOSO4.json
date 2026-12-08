@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.substrateAnalysisParameter",
+  "listEntry": {
+    "entryId": "GOSO4",
+    "name": "SO4",
+    "added": "2022-04-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SO4"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GOSO4",
+        "schemeId": "cl447"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "M33"
+  }
+}

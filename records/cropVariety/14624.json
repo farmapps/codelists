@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14624",
+    "name": "Kompliment",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kompliment"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14624",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

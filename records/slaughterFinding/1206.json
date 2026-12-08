@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1206",
+    "name": "abscess abdomen",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces buik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1206",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "467",
+    "name": "Aanvulpunt (pF 3,3)",
+    "added": "2026-05-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aanvulpunt (pF 3,3)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "467",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

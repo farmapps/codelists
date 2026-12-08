@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010221",
+    "name": "German iris",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwaardlelie of Baardiris"
+      },
+      {
+        "lang": "fr",
+        "name": "Lys d'épée ou iris barbu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010221",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Iris germanica",
+  "eppoCode": "IRIGE"
+}

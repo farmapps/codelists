@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "250300",
+    "name": "Turn over",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Omzetten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "250300",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

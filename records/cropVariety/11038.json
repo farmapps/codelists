@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11038",
+    "name": "Berkeley",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Berkeley"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11038",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

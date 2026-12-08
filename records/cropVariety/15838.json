@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15838",
+    "name": "Mundo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mundo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15838",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

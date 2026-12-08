@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "8",
+    "name": "EDTA bloed",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDTA bloed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

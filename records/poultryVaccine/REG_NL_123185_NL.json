@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_123185_NL",
+    "name": "Gumbohatch",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gumbohatch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 123185",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

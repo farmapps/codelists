@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010115",
+    "name": "Galtonia",
+    "added": "2015-01-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaapse hyacint"
+      },
+      {
+        "lang": "fr",
+        "name": "La jacinthe du Cap"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010115",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Galtonia candicans",
+  "eppoCode": "GAOCA"
+}

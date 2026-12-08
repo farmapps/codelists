@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042172",
+    "name": "Arrow arum",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wateraronskelk"
+      },
+      {
+        "lang": "fr",
+        "name": "Fritillaire à l'eau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042172",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Peltandra virginica",
+  "eppoCode": "PETVI"
+}

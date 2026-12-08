@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2104",
+    "name": "Urean 30 N",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Urean 30 N"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2104",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

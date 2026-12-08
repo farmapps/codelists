@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "410",
+    "name": "FrieslandCampina NV",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FrieslandCampina NV",
+        "description": "Belgische leveranciers en per 1-1-2021 ook de leden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "410",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

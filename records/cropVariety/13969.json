@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13969",
+    "name": "Herrera",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Herrera"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13969",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

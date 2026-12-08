@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17514",
+    "name": "Roi des Milans",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roi des Milans"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17514",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

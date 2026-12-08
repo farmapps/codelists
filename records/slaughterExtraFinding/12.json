@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "12",
+    "name": "Ontst. Ham",
+    "added": "2021-09-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontst. Ham"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

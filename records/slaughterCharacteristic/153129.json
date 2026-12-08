@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153129",
+    "name": "Odor deviation",
+    "added": "2021-07-09T00:00:00Z",
+    "modified": "2021-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geurafwijking vlees"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153129",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

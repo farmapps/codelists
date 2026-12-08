@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1008",
+    "name": "abnormal waist circumference",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afwijkende buikomvang"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1008",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

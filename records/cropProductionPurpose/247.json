@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "247",
+    "name": "Tagetes erecta (Afrikaantje)",
+    "added": "2015-07-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tagetes erecta (Afrikaantje)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "247",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

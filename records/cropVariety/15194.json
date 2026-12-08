@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15194",
+    "name": "Magnolia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Magnolia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15194",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3408",
+    "name": "FoliPlus Potash",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foliplus Kali"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3408",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

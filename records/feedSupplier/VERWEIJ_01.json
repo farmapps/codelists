@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VERWEIJ_01",
+    "name": "E. Verweij & Zn. B.V., Oudewater",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "E. Verweij & Zn. B.V., Oudewater"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VERWEIJ_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

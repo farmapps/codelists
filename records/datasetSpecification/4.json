@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.datasetSpecification",
+  "listEntry": {
+    "entryId": "4",
+    "name": "bodemgezondheidsanalyses",
+    "added": "2012-11-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "bodemgezondheidsanalyses"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl258"
+      }
+    ]
+  }
+}

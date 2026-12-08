@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10000",
+    "name": "Ras onbekend",
+    "added": "2013-09-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ras onbekend"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10000",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

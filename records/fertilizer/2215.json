@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2215",
+    "name": "Chelal Mn, liquid",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chelal Mn (vloeibaar)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2215",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

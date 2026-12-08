@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "99",
+    "name": "Fazanten en patrijzen: Vaste mest",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fazanten en patrijzen: Vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "99",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "32.6",
+  "phosphatePerTon": "17.7"
+}

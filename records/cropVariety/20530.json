@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20530",
+    "name": "BTS Smart 1645 N",
+    "added": "2022-01-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS Smart 1645 N"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20530",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

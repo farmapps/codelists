@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11487",
+    "name": "Caio",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Caio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11487",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

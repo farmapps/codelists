@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20132",
+    "name": "Frühe Rote Meckenheimer",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Frühe Rote Meckenheimer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20132",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

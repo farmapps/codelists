@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryDiagnosis",
+  "listEntry": {
+    "entryId": "14",
+    "name": "Mycoplasma infection",
+    "added": "2022-01-23T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "14",
+        "schemeId": "cl661"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20814",
+    "name": "Hyreal",
+    "added": "2024-09-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hyreal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20814",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20344",
+    "name": "Inca",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Inca"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20344",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

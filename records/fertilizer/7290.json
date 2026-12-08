@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7290",
+    "name": "Top Mix Sports",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Mix sport"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7290",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "013",
+    "name": "Compaxo Vlees Zevenaar",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Compaxo Vlees Zevenaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "013",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

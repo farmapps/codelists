@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "05.03.01",
+    "name": "Aggression towards humans",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agressie naar mensen"
+      },
+      {
+        "lang": "de",
+        "name": "Aggression gegenüber Menschen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "05.03.01",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

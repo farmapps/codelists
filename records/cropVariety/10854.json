@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10854",
+    "name": "Barforma",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barforma"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10854",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

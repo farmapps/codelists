@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "218",
+    "name": "TPP growth Laagenhof (8218)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TPP growth Laagenhof (8218)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "218",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

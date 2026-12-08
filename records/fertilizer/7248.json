@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7248",
+    "name": "FoliPlus",
+    "added": "2016-08-22T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foliplus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7248",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

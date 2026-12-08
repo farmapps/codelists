@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.physicalProperty",
+  "listEntry": {
+    "entryId": "28",
+    "name": "langzaam werkende meststof",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "langzaam werkende meststof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "28",
+        "schemeId": "cl370"
+      }
+    ]
+  }
+}

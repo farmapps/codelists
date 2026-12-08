@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HILKENS_01",
+    "name": "Hilkens Diervoeders, Swalmen",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hilkens Diervoeders, Swalmen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HILKENS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

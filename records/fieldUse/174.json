@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "174",
+    "name": "Snijderij",
+    "added": "2016-03-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snijderij"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "174",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

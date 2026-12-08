@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.samplingProtocol",
+  "listEntry": {
+    "entryId": "FOSRE",
+    "name": "Fosfaatreparatie",
+    "added": "2018-03-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fosfaatreparatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FOSRE",
+        "schemeId": "cl269"
+      }
+    ]
+  }
+}

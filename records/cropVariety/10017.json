@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10017",
+    "name": "Abacus",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abacus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10017",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

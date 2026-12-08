@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "320",
+    "name": "Robusto St (0320)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Robusto St (0320)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "320",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

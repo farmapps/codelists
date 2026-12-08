@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20248",
+    "name": "Campesino",
+    "added": "2020-01-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Campesino"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20248",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15185",
+    "name": "Magenta Sunset",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Magenta Sunset"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15185",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

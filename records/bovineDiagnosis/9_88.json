@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "9_88",
+    "name": "Selenium tekort (Se)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Selenium tekort (Se)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "88",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "9",
+  "healingPeriodDays": 42
+}

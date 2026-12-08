@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1102",
+    "name": "Tapiocazetmeel",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tapiocazetmeel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1102",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

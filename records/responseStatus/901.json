@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.responseStatus",
+  "listEntry": {
+    "entryId": "901",
+    "name": "Vrije meldingen",
+    "added": "2015-08-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vrije meldingen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "901",
+        "schemeId": "cl410"
+      }
+    ]
+  }
+}

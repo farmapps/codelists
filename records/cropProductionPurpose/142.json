@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "142",
+    "name": "Spillen",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spillen"
+      },
+      {
+        "lang": "fr",
+        "name": "Broches"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "142",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

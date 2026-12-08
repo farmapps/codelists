@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19145",
+    "name": "Valentina",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Valentina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19145",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

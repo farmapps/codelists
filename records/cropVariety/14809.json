@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14809",
+    "name": "Lambado",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lambado"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14809",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

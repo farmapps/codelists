@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "443",
+    "name": "SensiSpray in combinatie met Lechler VarioSelect dophouder met spuitdoppen Lechler IDK 120-01, 120-…",
+    "description": "SensiSpray in combinatie met Lechler VarioSelect dophouder met spuitdoppen Lechler IDK 120-01, 120-015, 120-02 en 120-25",
+    "added": "2019-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SensiSpray in combinatie met Lechler VarioSelect dophouder met spuitdoppen Lechler IDK 120-01, 120-…"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "443",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

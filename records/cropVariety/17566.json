@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17566",
+    "name": "Roodnerf",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roodnerf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17566",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

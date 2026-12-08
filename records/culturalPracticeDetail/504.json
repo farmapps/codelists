@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "504",
+    "name": "Halm killing",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Loofdoden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "504",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

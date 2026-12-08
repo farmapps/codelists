@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041344",
+    "name": "Common larch",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Europese lork of Larix"
+      },
+      {
+        "lang": "fr",
+        "name": "Mélèze européen ou mélèze"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041344",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Larix decidua",
+  "eppoCode": "LAXDE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19251",
+    "name": "Versailles",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Versailles"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19251",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

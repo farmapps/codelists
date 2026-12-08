@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_MAB",
+    "name": "Mother ability",
+    "added": "2024-08-23T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "EBV_MAB",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

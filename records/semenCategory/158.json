@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "158",
+    "name": "Talent OUD (158)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Talent OUD (158)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "158",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

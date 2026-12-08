@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedType",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Met insecticiden",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Met insecticiden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl036"
+      }
+    ]
+  }
+}

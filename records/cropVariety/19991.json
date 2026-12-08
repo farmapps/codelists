@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19991",
+    "name": "Nandi",
+    "added": "2017-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nandi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19991",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

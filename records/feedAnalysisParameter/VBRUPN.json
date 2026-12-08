@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBRUPN",
+    "name": "Fra rund: RUP",
+    "added": "2020-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fra rund: RUP"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBRUPN",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

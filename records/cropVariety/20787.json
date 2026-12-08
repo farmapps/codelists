@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20787",
+    "name": "Dounia",
+    "added": "2024-09-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dounia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20787",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

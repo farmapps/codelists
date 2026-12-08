@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "112",
+    "name": "Onbedekt substraat biologisch",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbedekt substraat biologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "112",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

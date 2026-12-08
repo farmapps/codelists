@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBZAND",
+    "name": "Zand of berekend zand (RAS-120)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zand of berekend zand (RAS-120)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBZAND",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

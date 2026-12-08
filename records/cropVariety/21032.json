@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21032",
+    "name": "Hydra",
+    "added": "2026-05-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hydra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21032",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

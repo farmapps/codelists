@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17696",
+    "name": "Ruibotant",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruibotant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17696",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

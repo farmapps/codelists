@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042176",
+    "name": "Water mint",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Watermunt"
+      },
+      {
+        "lang": "fr",
+        "name": "Menthe aquatique"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042176",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Mentha aquatica",
+  "eppoCode": "MENAQ"
+}

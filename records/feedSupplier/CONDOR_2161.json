@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_2161",
+    "name": "B. Fiets, Wenum Wiesel",
+    "added": "2015-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "B. Fiets, Wenum Wiesel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_2161",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

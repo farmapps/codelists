@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "150340",
+    "name": "Meat branding classification",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Merkvleesclassificatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150340",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

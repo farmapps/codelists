@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "OperationTechnique",
+    "name": "OperationTechnique (ENG)",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "OperationTechnique (NL)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "OperationTechnique",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

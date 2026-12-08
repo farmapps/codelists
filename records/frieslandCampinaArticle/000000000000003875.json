@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003875",
+    "name": "Terugbetaling kosten nazending herstel",
+    "added": "2026-02-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Terugbetaling kosten nazending herstel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003875",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

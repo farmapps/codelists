@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "456",
+    "name": "Multiple abscess gastrointestinal tract",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Multipele abcessen maagdarm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "456",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19501",
+    "name": "White Touch",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "White Touch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19501",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

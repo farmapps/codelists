@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBPRE",
+    "name": "Ruw eiwit in % DS",
+    "added": "2015-12-05T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruw eiwit in % DS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBPRE",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

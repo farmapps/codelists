@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "151",
+    "name": "Noors Landras (151)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Noors Landras (151)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "151",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

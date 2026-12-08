@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "612",
+    "name": "Albuz ESI 04",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Albuz ESI 04"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "612",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

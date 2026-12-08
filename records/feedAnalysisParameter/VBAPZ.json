@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBAPZ",
+    "name": "Azijn- + propionzuur (berekend)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Azijn- + propionzuur (berekend)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBAPZ",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

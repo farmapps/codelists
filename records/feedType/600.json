@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedType",
+  "listEntry": {
+    "entryId": "600",
+    "name": "Grasland oogstproducten",
+    "added": "2015-03-09T00:00:00Z",
+    "modified": "2025-03-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasland oogstproducten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "600",
+        "schemeId": "cl419"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "236",
+    "name": "Luzerne-Mais pellets",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luzerne-Mais pellets"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "236",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

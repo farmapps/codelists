@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10151",
+    "name": "Albany",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Albany"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10151",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

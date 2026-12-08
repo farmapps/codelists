@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "591",
+    "name": "Rear leg injection site",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spuitplek achterpoot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "591",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryBreed",
+  "listEntry": {
+    "entryId": "17",
+    "name": "Rustic Classic",
+    "added": "2021-11-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rustic Classic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17",
+        "schemeId": "cl659"
+      }
+    ]
+  }
+}

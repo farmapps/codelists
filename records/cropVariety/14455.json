@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14455",
+    "name": "Kangoo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kangoo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14455",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

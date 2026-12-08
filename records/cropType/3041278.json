@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041278",
+    "name": "Silver maple",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte esdoorn"
+      },
+      {
+        "lang": "fr",
+        "name": "Erable argenté"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041278",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Acer saccharinum",
+  "eppoCode": "ACRSA"
+}

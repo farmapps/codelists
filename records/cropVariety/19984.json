@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19984",
+    "name": "BTS 3480 N",
+    "added": "2017-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS 3480 N"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19984",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

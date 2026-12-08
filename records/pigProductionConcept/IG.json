@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "IG",
+    "name": "Internationaal Global",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Internationaal Global"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "IG",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

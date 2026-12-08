@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "29",
+    "name": "Plantaardige materialen (niet voer)",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Plantaardige materialen (niet voer)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "29",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

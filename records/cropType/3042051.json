@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042051",
+    "name": "Indian blanket flower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kokardebloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur à tête noire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042051",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Gaillardia x grandiflora",
+  "eppoCode": "GAIGR"
+}

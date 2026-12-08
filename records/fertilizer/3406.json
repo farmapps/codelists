@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3406",
+    "name": "FoliPlus Mg nitrate",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foliplus Magnesiumnitraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3406",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

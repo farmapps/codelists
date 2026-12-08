@@ -1,0 +1,16 @@
+{
+  "$type": "nl.agroconnect.codelist.animalIdType",
+  "listEntry": {
+    "entryId": "9",
+    "name": "earmark at birth",
+    "added": "2019-10-21T00:00:00Z",
+    "modified": "2023-07-30T00:00:00Z",
+    "deleted": "2023-10-17T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "9",
+        "schemeId": "cl607"
+      }
+    ]
+  }
+}

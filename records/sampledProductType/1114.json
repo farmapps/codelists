@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1114",
+    "name": "Erwtenhullen",
+    "added": "2022-11-02T00:00:00Z",
+    "modified": "2024-03-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Erwtenhullen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1114",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

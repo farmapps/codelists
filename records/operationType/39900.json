@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "39900",
+    "name": "Other seed and propagation product handling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige uitgangsmateriaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "39900",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

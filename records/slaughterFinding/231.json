@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "231",
+    "name": "SPRAY NECK / 71",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spuitnek / 71"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "231",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

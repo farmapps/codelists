@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042036",
+    "name": "Oxeye",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zonneoog"
+      },
+      {
+        "lang": "fr",
+        "name": "Oeil du soleil"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042036",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Heliopsis helianthoides",
+  "eppoCode": "HEFHE"
+}

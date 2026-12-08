@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "GS",
+    "name": "Good Farming Groene Star",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Good Farming Groene Star"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GS",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

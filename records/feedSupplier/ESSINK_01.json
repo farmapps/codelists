@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "ESSINK_01",
+    "name": "Essink Veevoeders BV te Halle",
+    "added": "2016-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Essink Veevoeders BV te Halle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ESSINK_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

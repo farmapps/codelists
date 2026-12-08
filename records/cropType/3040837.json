@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040837",
+    "name": "Common jasmine",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Echte jasmijn"
+      },
+      {
+        "lang": "fr",
+        "name": "Jasmin commun"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040837",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Jasminum officinale",
+  "eppoCode": "IASOF"
+}

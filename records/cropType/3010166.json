@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010166",
+    "name": "Pheasant's eye daffodil",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte narcis"
+      },
+      {
+        "lang": "fr",
+        "name": "Narcisse blanc"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010166",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Narcissus poeticus",
+  "eppoCode": "NARPO"
+}

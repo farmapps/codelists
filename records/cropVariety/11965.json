@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11965",
+    "name": "Cocarde",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cocarde"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11965",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

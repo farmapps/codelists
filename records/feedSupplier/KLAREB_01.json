@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KLAREB_01",
+    "name": "Klaremelk B.V., Speuld",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klaremelk B.V., Speuld"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KLAREB_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

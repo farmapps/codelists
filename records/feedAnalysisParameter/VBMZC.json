@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBMZC",
+    "name": "Melkzuur tbv Samplinq",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melkzuur tbv Samplinq"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBMZC",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

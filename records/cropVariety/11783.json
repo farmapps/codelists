@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11783",
+    "name": "Ceves",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ceves"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11783",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

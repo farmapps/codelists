@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "248",
+    "name": "cover crop",
+    "added": "2017-12-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dekteelt"
+      },
+      {
+        "lang": "fr",
+        "name": "Couvert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "248",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

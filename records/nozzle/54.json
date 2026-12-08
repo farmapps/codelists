@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "54",
+    "name": "Agrotop AM 110-03",
+    "added": "2019-03-28T00:00:00Z",
+    "modified": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrotop AM 110-03"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "54",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

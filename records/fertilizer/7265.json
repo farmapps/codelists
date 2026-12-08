@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7265",
+    "name": "Zinc EDTA chelate, 15% granules",
+    "added": "2018-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zinkchelaat EDTA 15% Gran"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7265",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

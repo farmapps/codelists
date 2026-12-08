@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "293",
+    "name": "Witlofwortels niet getrokken",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2025-11-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witlofwortels niet getrokken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "293",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

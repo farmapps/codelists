@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000000254",
+    "name": "Bijdrage MilkBE",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bijdrage MilkBE"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000000254",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

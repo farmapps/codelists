@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "365",
+    "name": "B-min vv",
+    "added": "2015-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "B-min vv"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "365",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MCLTR"
+  }
+}

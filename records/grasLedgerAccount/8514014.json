@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514014",
+    "name": "Vrije rekening",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vrije rekening"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514014",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

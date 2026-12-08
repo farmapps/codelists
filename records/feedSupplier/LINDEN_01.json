@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "LINDEN_01",
+    "name": "Van der Linden Diervoeders B.V., Beringe",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van der Linden Diervoeders B.V., Beringe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LINDEN_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

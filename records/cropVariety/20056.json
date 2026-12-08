@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20056",
+    "name": "Merenco",
+    "added": "2018-06-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Merenco"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20056",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7292",
+    "name": "Top Mix Vegetables optimal",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Mix groente optimaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7292",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

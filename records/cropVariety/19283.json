@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19283",
+    "name": "Vigor Max",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vigor Max"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19283",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

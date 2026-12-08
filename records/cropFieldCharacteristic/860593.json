@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860593",
+    "name": "Interne naam toevoegmiddel ruwvoer.",
+    "added": "2021-01-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Interne naam toevoegmiddel ruwvoer."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860593",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "423",
+    "name": "Druif",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Druif"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "423",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

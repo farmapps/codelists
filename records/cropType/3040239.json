@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040239",
+    "name": "Coleus",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Siernetel"
+      },
+      {
+        "lang": "fr",
+        "name": "Ortie ornementale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040239",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Plectranthus scutellarioides",
+  "eppoCode": "CXUBL"
+}

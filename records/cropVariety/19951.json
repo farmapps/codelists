@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19951",
+    "name": "ACH RR228",
+    "added": "2017-05-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ACH RR228"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19951",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

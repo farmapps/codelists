@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.mplCharacteristicDomain",
+  "listEntry": {
+    "entryId": "112",
+    "name": "DDD (Dierdagdosering, MediRund)",
+    "added": "2018-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DDD (Dierdagdosering, MediRund)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "112",
+        "schemeId": "cl770"
+      }
+    ]
+  }
+}

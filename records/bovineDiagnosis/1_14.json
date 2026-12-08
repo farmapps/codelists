@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "1_14",
+    "name": "Longworm",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Longworm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "1",
+  "healingPeriodDays": 42
+}

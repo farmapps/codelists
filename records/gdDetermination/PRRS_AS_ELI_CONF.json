@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdDetermination",
+  "listEntry": {
+    "entryId": "PRRS_AS_ELI_CONF",
+    "name": "PRRS antistoffen ELISA confirmatie",
+    "added": "2026-06-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PRRS antistoffen ELISA confirmatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PRRS_AS_ELI_CONF",
+        "schemeId": "cl703"
+      }
+    ]
+  }
+}

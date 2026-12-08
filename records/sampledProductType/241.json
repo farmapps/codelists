@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "241",
+    "name": "Gras kruidenrijk vers",
+    "added": "2022-08-17T00:00:00Z",
+    "modified": "2026-04-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gras kruidenrijk vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "241",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

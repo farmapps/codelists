@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1030204",
+    "name": "Soy bean",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sojaboon"
+      },
+      {
+        "lang": "fr",
+        "name": "Soja"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1030204",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Glycine max",
+  "eppoCode": "GLXMA"
+}

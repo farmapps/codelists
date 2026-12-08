@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.influenceReason",
+  "listEntry": {
+    "entryId": "12",
+    "name": "Onkruidbestrijding",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onkruidbestrijding"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl037"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18119",
+    "name": "Snow Grace",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snow Grace"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18119",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "COPPENS_02",
+    "name": "Coppens International, Helmond",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Coppens International, Helmond"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "COPPENS_02",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

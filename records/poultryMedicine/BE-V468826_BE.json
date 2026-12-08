@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V468826_BE",
+    "name": "Doxx-Sol",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Doxx-Sol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V468826",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

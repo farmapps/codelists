@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7838",
+    "name": "YaraVita Croplift",
+    "added": "2025-08-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "YaraVita Croplift",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7838",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

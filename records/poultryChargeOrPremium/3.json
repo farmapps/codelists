@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryChargeOrPremium",
+  "listEntry": {
+    "entryId": "3",
+    "name": "AB vrij",
+    "added": "2021-04-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AB vrij"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl641"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0670",
+    "name": "A.C. van Westrienen",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "A.C. van Westrienen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0670",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "65000",
+    "name": "Transport of seed and propagation products",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aanvoeren of transporteren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "65000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

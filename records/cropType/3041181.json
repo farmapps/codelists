@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041181",
+    "name": "Spanish heath",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spaanse boomheide"
+      },
+      {
+        "lang": "fr",
+        "name": "La bruyère espagnole"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041181",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Erica lusitanica",
+  "eppoCode": "EIALU"
+}

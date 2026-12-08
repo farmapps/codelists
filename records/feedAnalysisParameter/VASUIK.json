@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VASUIK",
+    "name": "Suiker",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Suiker"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VASUIK",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17099",
+    "name": "Rapido",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rapido"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17099",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

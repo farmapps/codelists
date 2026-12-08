@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "157",
+    "name": "Delta (157)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Delta (157)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "157",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20738",
+    "name": "Cristalina",
+    "added": "2023-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cristalina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20738",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

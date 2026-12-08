@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "70912",
+    "name": "Fertilizing by fertigation",
+    "added": "2019-03-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bemesten via fertigatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "70912",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17955",
+    "name": "Sequoia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sequoia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17955",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

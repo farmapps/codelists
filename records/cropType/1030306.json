@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1030306",
+    "name": "Red clover",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rode klaver"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle rouge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1030306",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Trifolium pratense",
+  "eppoCode": "TRFPR"
+}

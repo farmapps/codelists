@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3180",
+    "name": "NK 17-17 (premix)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NK 17+17 (preimix)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3180",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

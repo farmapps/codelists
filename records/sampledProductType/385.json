@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "385",
+    "name": "Havervoermeel",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Havervoermeel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "385",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

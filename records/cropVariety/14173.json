@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14173",
+    "name": "INLP 444",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "INLP 444"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14173",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

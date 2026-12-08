@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterEventCharacteristic",
+  "listEntry": {
+    "entryId": "108",
+    "name": "BackfatThickness",
+    "added": "2019-11-06T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "108",
+        "schemeId": "cl610"
+      }
+    ]
+  }
+}

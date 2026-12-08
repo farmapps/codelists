@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "APPSFORAGRI",
+    "name": "AppsforAgri",
+    "added": "2015-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AppsforAgri"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "APPSFORAGRI",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

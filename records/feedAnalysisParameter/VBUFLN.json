@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBUFLN",
+    "name": "Fra rund: UFL",
+    "added": "2020-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fra rund: UFL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBUFLN",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

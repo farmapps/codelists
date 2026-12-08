@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BOSGOED_01",
+    "name": "Bosgoed Graanhandel B.V., Wilp",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bosgoed Graanhandel B.V., Wilp"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BOSGOED_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

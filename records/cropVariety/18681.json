@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18681",
+    "name": "Tanziewsim",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tanziewsim"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18681",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

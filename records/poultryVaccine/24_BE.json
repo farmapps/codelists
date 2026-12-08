@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "24_BE",
+    "name": "Nobilis RTV 8544",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis RTV 8544"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "24",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

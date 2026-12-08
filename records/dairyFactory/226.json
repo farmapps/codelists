@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "226",
+    "name": "Aware Belgie",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aware Belgie",
+        "description": "belgische veehouders"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "226",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

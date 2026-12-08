@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_125094_NL",
+    "name": "Dophexine 20 mg/g",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dophexine 20 mg/g"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 125094",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

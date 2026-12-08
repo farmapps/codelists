@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040811",
+    "name": "Deutzia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Deutzia"
+      },
+      {
+        "lang": "fr",
+        "name": "Deutzia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040811",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Deutzia sp.",
+  "eppoCode": "DEZSS"
+}

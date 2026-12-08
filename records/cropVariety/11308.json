@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11308",
+    "name": "Bourgondia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bourgondia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11308",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

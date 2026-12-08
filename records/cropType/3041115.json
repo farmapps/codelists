@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041115",
+    "name": "Red-flowered currant",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rode ribes"
+      },
+      {
+        "lang": "fr",
+        "name": "Les ribes rouges"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041115",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ribes sanguineum",
+  "eppoCode": "RIBSA"
+}

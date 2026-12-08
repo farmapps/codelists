@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17762",
+    "name": "Salmon Pride",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Salmon Pride"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17762",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

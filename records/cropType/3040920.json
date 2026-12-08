@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040920",
+    "name": "Magnolia hybrid",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hybride magnolia"
+      },
+      {
+        "lang": "fr",
+        "name": "Magnolia hybride"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040920",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Magnolia x brooklynensis",
+  "eppoCode": "MAGBR"
+}

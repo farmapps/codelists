@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19837",
+    "name": "Xaviera KWS",
+    "added": "2017-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Xaviera KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19837",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

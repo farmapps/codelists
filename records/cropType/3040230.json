@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040230",
+    "name": "Mignonette / Wild Woad",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wouw / Reseda"
+      },
+      {
+        "lang": "fr",
+        "name": "Cerf-volant / Reseda"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040230",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Reseda luteola",
+  "eppoCode": "RESLT"
+}

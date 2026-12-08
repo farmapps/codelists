@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "326",
+    "name": "Overige-bezetting",
+    "added": "2015-04-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige-bezetting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "326",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

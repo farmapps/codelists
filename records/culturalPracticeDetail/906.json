@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "906",
+    "name": "Compressing in storage",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Samenpersen bij opslaan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "906",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

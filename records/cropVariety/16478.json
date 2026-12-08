@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16478",
+    "name": "Parizade",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Parizade"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16478",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

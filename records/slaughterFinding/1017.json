@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1017",
+    "name": "animal welfare",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dierwelzijn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1017",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

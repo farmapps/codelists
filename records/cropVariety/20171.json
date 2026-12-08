@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20171",
+    "name": "Queen Forelle",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Queen Forelle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20171",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

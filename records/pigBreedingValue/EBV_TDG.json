@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_TDG",
+    "name": "Standardized test daily gain at 40 to 120 kg",
+    "added": "2024-08-23T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "EBV_TDG",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

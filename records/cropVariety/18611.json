@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18611",
+    "name": "Takanishiki",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Takanishiki"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18611",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

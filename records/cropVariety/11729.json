@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11729",
+    "name": "Ceb 0802",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ceb 0802"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11729",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

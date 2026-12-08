@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "40910",
+    "name": "Deep spading",
+    "added": "2019-03-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diepspitten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "40910",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

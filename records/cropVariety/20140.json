@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20140",
+    "name": "Merchant",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Merchant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20140",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

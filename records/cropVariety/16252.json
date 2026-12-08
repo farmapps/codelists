@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16252",
+    "name": "Opus One",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Opus One"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16252",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

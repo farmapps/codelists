@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17773",
+    "name": "Salsar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Salsar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17773",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

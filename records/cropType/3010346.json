@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010346",
+    "name": "Dwarf tree fern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dwerg-boomvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Fougère arborescente naine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010346",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Blechnum gibbum",
+  "eppoCode": "BLEGI"
+}

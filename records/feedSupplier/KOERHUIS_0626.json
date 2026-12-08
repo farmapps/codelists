@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0626",
+    "name": "Vitalvé B.V., Rijkevoort",
+    "added": "2024-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vitalvé B.V., Rijkevoort"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0626",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

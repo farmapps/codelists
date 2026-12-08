@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "230a-97_DE",
+    "name": "Gallivac IB88",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gallivac IB88"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "230a/97",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

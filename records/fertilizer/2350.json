@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2350",
+    "name": "Broiler manure, slatted floor (37)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vleeskippenmest rst. (37)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2350",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

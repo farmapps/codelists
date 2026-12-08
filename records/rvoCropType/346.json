@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "346",
+    "name": "Tagetes erecta (Afrikaantje)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tagetes erecta (Afrikaantje)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "346",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

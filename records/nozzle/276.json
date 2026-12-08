@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "276",
+    "name": "Agrotop Air+C235Mix 80.025 Hollow Cone",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrotop Air+C235Mix 80.025 Hollow Cone"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "276",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

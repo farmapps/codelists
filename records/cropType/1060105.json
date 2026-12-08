@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1060105",
+    "name": "Whorled Caraway",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kranskarwij"
+      },
+      {
+        "lang": "fr",
+        "name": "Couronne de carvi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1060105",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Carum verticillatum",
+  "eppoCode": "CRYVE"
+}

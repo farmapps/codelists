@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9114",
+    "name": "Rabarber",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rabarber"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9114",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

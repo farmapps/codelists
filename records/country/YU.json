@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.country",
+  "listEntry": {
+    "entryId": "YU",
+    "name": "Yugoslavia",
+    "added": "2015-01-01T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "YU",
+        "schemeId": "cl250"
+      }
+    ]
+  }
+}

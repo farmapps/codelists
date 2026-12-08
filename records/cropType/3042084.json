@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042084",
+    "name": "Gray clubrush",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonte mattenbies"
+      },
+      {
+        "lang": "fr",
+        "name": "Piedmontedge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042084",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Schoenoplectus tabernaemontani",
+  "eppoCode": "SCPTA"
+}

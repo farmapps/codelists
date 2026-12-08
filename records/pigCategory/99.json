@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigCategory",
+  "listEntry": {
+    "entryId": "99",
+    "name": "unknown",
+    "added": "2022-01-28T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "99",
+        "schemeId": "cl663"
+      }
+    ]
+  }
+}

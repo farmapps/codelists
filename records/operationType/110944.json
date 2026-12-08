@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110944",
+    "name": "Cuttings harvesting",
+    "added": "2018-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stek plukken (wiedbed)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110944",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

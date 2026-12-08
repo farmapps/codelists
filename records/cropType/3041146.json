@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041146",
+    "name": "Flat-stalked Spindle Tree",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Siberische kardinaalshoed"
+      },
+      {
+        "lang": "fr",
+        "name": "Chapeau de cardinal sibérien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041146",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Euonymus planipes",
+  "eppoCode": "EUOPL"
+}

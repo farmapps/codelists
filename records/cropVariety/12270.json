@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12270",
+    "name": "Damara",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Damara"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12270",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

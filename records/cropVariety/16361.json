@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16361",
+    "name": "Ov. koolraap",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ov. koolraap"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16361",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

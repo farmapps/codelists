@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02040800",
+    "name": "Stapelbare overige organische meststof",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stapelbare overige organische meststof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02040800",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.determinationRating",
+  "listEntry": {
+    "entryId": "12",
+    "name": "vrij hoog",
+    "added": "2017-05-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "vrij hoog"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl432"
+      }
+    ]
+  }
+}

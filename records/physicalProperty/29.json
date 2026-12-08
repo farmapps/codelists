@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.physicalProperty",
+  "listEntry": {
+    "entryId": "29",
+    "name": "gecontroleerd vrijkomende meststof",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "gecontroleerd vrijkomende meststof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "29",
+        "schemeId": "cl370"
+      }
+    ]
+  }
+}

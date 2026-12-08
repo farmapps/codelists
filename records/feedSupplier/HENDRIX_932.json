@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_932",
+    "name": "Politiek, Fa. K.",
+    "added": "2012-10-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Politiek, Fa. K."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_932",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

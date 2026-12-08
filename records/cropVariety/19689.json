@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19689",
+    "name": "Zenia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zenia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19689",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

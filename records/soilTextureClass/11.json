@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilTextureClass",
+  "listEntry": {
+    "entryId": "11",
+    "name": "Clayey peat",
+    "added": "2014-01-21T00:00:00Z",
+    "modified": "2023-07-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kleiig veen"
+      },
+      {
+        "lang": "fr",
+        "name": "Argile tourbeuse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl405"
+      }
+    ]
+  }
+}

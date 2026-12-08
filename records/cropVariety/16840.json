@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16840",
+    "name": "Presto",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Presto"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16840",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

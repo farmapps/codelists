@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7669",
+    "name": "GroGrass Start liquid",
+    "added": "2021-12-01T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GroGrass Start Liquid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7669",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

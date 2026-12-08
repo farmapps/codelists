@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "4099",
+    "name": "Dairy cattle manure 8%",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Milchviehgülle 8%",
+        "description": "werkingscoeffficient N = 50%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4099",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

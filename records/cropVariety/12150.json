@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12150",
+    "name": "Cox Orange Pippin",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cox Orange Pippin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12150",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

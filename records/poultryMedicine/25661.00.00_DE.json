@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "25661.00.00_DE",
+    "name": "Duphamycin Meta",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Duphamycin Meta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "25661.00.00",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "DE"
+}

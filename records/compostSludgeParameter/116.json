@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.compostSludgeParameter",
+  "listEntry": {
+    "entryId": "116",
+    "name": "pH-water",
+    "added": "2023-09-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "pH-water"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "116",
+        "schemeId": "cl499"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "BLNC"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02041300",
+    "name": "Bewerkte overige organische meststof",
+    "added": "2016-01-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bewerkte overige organische meststof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02041300",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

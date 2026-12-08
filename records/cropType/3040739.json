@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040739",
+    "name": "Bladder senna",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blazenstruik"
+      },
+      {
+        "lang": "fr",
+        "name": "Myrtille"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040739",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Colutea arborescens",
+  "eppoCode": "CXIAR"
+}

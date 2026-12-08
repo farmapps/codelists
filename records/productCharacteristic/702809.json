@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "702809",
+    "name": "Nutrient-RE",
+    "added": "2015-03-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutrient-RE"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702809",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

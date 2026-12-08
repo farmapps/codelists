@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "204",
+    "name": "DEATH IN STABLE / DS",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dood op stal / DS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "204",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

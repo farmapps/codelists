@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003781",
+    "name": "Kwaliteitsbericht per fax",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kwaliteitsbericht per fax"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003781",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

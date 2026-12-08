@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000000104",
+    "name": "Bijdrage ZuivelNL",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bijdrage ZuivelNL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000000104",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "FARMFEED_01",
+    "name": "FarmFeed Hedimix B.V., Boxmeer",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FarmFeed Hedimix B.V., Boxmeer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FARMFEED_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

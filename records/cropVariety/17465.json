@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17465",
+    "name": "Robelja",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Robelja"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17465",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

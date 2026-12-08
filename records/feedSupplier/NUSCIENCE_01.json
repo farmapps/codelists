@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "NUSCIENCE_01",
+    "name": "Nuscience, Utrecht",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nuscience, Utrecht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NUSCIENCE_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

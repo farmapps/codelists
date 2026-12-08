@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12750",
+    "name": "Dutch Design",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dutch Design"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12750",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

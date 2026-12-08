@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "124",
+    "name": "Talent (124)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Talent (124)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "124",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

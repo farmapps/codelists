@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VV_VROOYEN",
+    "name": "Veevoeders W. van Rooyen te Voorschoten",
+    "added": "2016-06-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veevoeders W. van Rooyen te Voorschoten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VV_VROOYEN",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

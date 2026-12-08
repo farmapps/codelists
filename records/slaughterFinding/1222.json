@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1222",
+    "name": "wound foreleg",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wond voorpoot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1222",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

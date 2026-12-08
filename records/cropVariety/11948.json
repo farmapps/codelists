@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11948",
+    "name": "Climbing Dancing Butterfly",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Climbing Dancing Butterfly"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11948",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

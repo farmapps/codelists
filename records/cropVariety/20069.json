@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20069",
+    "name": "Siletina",
+    "added": "2018-07-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Siletina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20069",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

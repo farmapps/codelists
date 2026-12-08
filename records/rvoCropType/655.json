@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "655",
+    "name": "Zwarte mosterd",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwarte mosterd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "655",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12942",
+    "name": "Ermosa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ermosa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12942",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

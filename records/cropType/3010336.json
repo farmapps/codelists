@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010336",
+    "name": "African evergreen",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonte syngonium"
+      },
+      {
+        "lang": "fr",
+        "name": "Syngonium du Piémont"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010336",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Syngonium podophyllum",
+  "eppoCode": "SYNPO"
+}

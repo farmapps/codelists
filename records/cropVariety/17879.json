@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17879",
+    "name": "Sayuri",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sayuri"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17879",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2951",
+    "name": "Aardappelen, consumptie, op klei/lössgrond",
+    "added": "2011-01-01T00:00:00Z",
+    "deleted": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelen, consumptie, op klei/lössgrond"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2951",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

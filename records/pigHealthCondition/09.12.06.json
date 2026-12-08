@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.12.06",
+    "name": "Insemination in first heat",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "1ste berigheid"
+      },
+      {
+        "lang": "de",
+        "name": "1.rausche"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.12.06",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

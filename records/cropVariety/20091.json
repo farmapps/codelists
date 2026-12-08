@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20091",
+    "name": "BTS 4235",
+    "added": "2018-12-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS 4235"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20091",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

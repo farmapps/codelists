@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010106",
+    "name": "Daffodil",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Narcis"
+      },
+      {
+        "lang": "fr",
+        "name": "Narcisse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010106",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Narcissus sp",
+  "eppoCode": "NARSS"
+}

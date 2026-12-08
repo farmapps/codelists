@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.tuberDisease",
+  "listEntry": {
+    "entryId": "6",
+    "name": "Schurft",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schurft"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6",
+        "schemeId": "cl028"
+      }
+    ]
+  }
+}

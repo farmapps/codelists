@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040149",
+    "name": "Banket Flower",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kokardebloem of Goblin"
+      },
+      {
+        "lang": "fr",
+        "name": "Cuisiner une fleur ou un lutin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040149",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Gaillardia aristata",
+  "eppoCode": "GAIAR"
+}

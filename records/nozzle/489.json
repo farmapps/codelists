@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "489",
+    "name": "Agrotop TurboDrop TDXL 110-02",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrotop TurboDrop TDXL 110-02"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "489",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

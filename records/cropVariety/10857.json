@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10857",
+    "name": "Bargreen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bargreen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10857",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

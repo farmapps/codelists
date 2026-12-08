@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18581",
+    "name": "Synaeda Dream",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Synaeda Dream"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18581",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

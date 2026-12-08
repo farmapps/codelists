@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "FRANSENG_01",
+    "name": "Fransen Gerrits B.V., Erp",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fransen Gerrits B.V., Erp"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FRANSENG_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

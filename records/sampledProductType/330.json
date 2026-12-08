@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "330",
+    "name": "Maisglutenvoer kunstm.gedr.",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maisglutenvoer kunstm.gedr."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "330",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

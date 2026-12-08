@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierTypeLegacy",
+  "listEntry": {
+    "entryId": "BSLGNR",
+    "name": "Beslagnummer (BE, Sanitel)",
+    "added": "2020-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beslagnummer (BE, Sanitel)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BSLGNR",
+        "schemeId": "cl707"
+      }
+    ]
+  }
+}

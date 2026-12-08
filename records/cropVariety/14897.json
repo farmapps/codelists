@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14897",
+    "name": "Lefeber's Memory",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lefeber's Memory"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14897",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

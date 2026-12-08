@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19253",
+    "name": "Verte de Cambrai",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verte de Cambrai"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19253",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

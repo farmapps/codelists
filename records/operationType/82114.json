@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82114",
+    "name": "Torsion weeding",
+    "added": "2019-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Torsiewieden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82114",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

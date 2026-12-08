@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observerIdType",
+  "listEntry": {
+    "entryId": "3",
+    "name": "identifier of a device",
+    "added": "2023-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "identifier of a device"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl677"
+      }
+    ]
+  }
+}

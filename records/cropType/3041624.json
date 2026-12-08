@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041624",
+    "name": "St Bernard's lily",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Graslelie"
+      },
+      {
+        "lang": "fr",
+        "name": "Phalangère à fleurs de Lis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041624",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Anthericum liliago",
+  "eppoCode": "ATELI"
+}

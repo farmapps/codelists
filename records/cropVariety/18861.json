@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18861",
+    "name": "Tipika",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tipika"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18861",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

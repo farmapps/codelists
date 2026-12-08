@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VAUNDN",
+    "name": "Cncps: UNDF NIRS",
+    "added": "2025-12-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cncps: UNDF NIRS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAUNDN",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1NDF"
+  }
+}

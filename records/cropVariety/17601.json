@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17601",
+    "name": "Rosy Bouquet",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rosy Bouquet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17601",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "536",
+    "name": "HYPRO Guardian AIR Twin GAT110-03",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "HYPRO Guardian AIR Twin GAT110-03"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "536",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

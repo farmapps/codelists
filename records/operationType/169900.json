@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "169900",
+    "name": "Other field and drainage maintenance",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overig perceel en afwatering"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "169900",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9012",
+    "name": "Grove-/winter-/breekpeen",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grove-/winter-/breekpeen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9012",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

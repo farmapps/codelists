@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7151",
+    "name": "Duck manure",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fumier - Canard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7151",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

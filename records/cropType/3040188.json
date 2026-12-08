@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040188",
+    "name": "Thistle",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kogeldistel"
+      },
+      {
+        "lang": "fr",
+        "name": "Bulrush"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040188",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Echinops sp",
+  "eppoCode": "ECPSS"
+}

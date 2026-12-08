@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "702770",
+    "name": "Autovak nummer",
+    "added": "2015-06-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Autovak nummer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702770",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

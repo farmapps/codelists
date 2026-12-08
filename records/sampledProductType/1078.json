@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1078",
+    "name": "Kool (mergkool)",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kool (mergkool)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1078",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

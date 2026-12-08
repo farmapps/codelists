@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "NAKAGRO",
+    "name": "NAKagro",
+    "added": "2012-10-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NAKagro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NAKAGRO",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

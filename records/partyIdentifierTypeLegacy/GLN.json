@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierTypeLegacy",
+  "listEntry": {
+    "entryId": "GLN",
+    "name": "Global Location Number GS1",
+    "added": "2018-02-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Global Location Number GS1"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GLN",
+        "schemeId": "cl707"
+      }
+    ]
+  }
+}

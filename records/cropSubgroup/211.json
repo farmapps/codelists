@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "211",
+    "name": "Sla",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sla"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "211",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

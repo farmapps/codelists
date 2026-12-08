@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16781",
+    "name": "Powell",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Powell"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16781",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

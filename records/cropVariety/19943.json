@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19943",
+    "name": "GES 05-435",
+    "added": "2017-05-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GES 05-435"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19943",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

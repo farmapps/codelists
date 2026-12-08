@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBNEBF",
+    "name": "Schothorst: NE Beef",
+    "added": "2021-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schothorst: NE Beef"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBNEBF",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

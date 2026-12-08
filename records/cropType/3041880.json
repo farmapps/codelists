@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041880",
+    "name": "Russian sage",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Russische salie"
+      },
+      {
+        "lang": "fr",
+        "name": "Le sage russe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041880",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Perovskia atriplicifolia",
+  "eppoCode": "PEKAT"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18660",
+    "name": "Tanezamor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tanezamor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18660",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

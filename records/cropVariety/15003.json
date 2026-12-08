@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15003",
+    "name": "Limousine",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Limousine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15003",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "701",
+    "name": "Sprinkling",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beregenen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "701",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

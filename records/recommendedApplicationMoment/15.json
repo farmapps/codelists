@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.recommendedApplicationMoment",
+  "listEntry": {
+    "entryId": "15",
+    "name": "augustus",
+    "added": "2021-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "augustus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15",
+        "schemeId": "cl082"
+      }
+    ]
+  }
+}

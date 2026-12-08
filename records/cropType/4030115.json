@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4030115",
+    "name": "Assai palm",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Açai"
+      },
+      {
+        "lang": "fr",
+        "name": "Açaï"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4030115",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Euterpe oleracea",
+  "eppoCode": "ETQOL"
+}

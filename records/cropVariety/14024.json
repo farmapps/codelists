@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14024",
+    "name": "Holland Emotions",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Holland Emotions"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14024",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

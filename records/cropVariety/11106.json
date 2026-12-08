@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11106",
+    "name": "Billiken",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Billiken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11106",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

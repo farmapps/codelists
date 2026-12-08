@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20709",
+    "name": "Nazca",
+    "added": "2023-06-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nazca"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20709",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

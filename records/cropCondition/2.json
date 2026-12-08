@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropCondition",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Afgehard gewas",
+    "added": "2013-09-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afgehard gewas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl272"
+      }
+    ]
+  }
+}

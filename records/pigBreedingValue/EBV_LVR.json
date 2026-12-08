@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_LVR",
+    "name": "Litter variation",
+    "added": "2024-08-23T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "EBV_LVR",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "215",
+    "name": "Bedekt plantenkwekerskist",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bedekt plantenkwekerskist"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "215",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

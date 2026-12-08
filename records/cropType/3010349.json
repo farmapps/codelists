@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010349",
+    "name": "Belgian evergreen",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geluksbamboe"
+      },
+      {
+        "lang": "fr",
+        "name": "Le bambou chanceux"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010349",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Dracaena sanderiana",
+  "eppoCode": "DRNSA"
+}

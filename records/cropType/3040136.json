@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040136",
+    "name": "Sweet William",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Duizendschoon"
+      },
+      {
+        "lang": "fr",
+        "name": "Centipède"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040136",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Dianthus barbatus",
+  "eppoCode": "DINBA"
+}

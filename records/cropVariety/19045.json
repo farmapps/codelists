@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19045",
+    "name": "Turdus",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Turdus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19045",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

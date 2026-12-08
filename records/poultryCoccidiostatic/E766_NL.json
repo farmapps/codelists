@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "E766_NL",
+    "name": "Koksican 120 G (Salinomycine-Na)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koksican 120 G (Salinomycine-Na)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "E766",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "NL"
+}

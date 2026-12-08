@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20468",
+    "name": "Mooskrause 2",
+    "added": "2021-03-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mooskrause 2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20468",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

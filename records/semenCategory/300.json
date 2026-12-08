@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "300",
+    "name": "TEE muscle St (0300)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TEE muscle St (0300)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "300",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

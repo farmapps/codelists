@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860070",
+    "name": "Herkomst water",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Herkomst water"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860070",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20282",
+    "name": "Cleozil",
+    "added": "2020-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cleozil"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20282",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

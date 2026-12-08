@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042034",
+    "name": "Cup plant",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zonnekroon"
+      },
+      {
+        "lang": "fr",
+        "name": "Tournesol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042034",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Silphium perfoliatum",
+  "eppoCode": "SIPPE"
+}

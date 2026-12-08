@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040457",
+    "name": "Viola hybrids",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hangviooltjes"
+      },
+      {
+        "lang": "fr",
+        "name": "Les pensées suspendues"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040457",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Viola hybrids",
+  "eppoCode": "VIOHY"
+}

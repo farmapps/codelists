@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040667",
+    "name": "Spike winterhazel",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aarcorylopsis"
+      },
+      {
+        "lang": "fr",
+        "name": "Noisetier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040667",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Corylopsis spicata",
+  "eppoCode": "CYVSP"
+}

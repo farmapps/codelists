@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040582",
+    "name": "Rose sunray",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zonnestrobloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Tournesol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040582",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Helipterum roseum",
+  "eppoCode": "HLQRO"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "GREEN_ORGANICS",
+    "name": "Green Organics",
+    "added": "2019-03-04T00:00:00Z",
+    "modified": "2019-03-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Green Organics"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GREEN_ORGANICS",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

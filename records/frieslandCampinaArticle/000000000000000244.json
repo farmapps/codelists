@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000000244",
+    "name": "Vaste bijdrage MCC",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaste bijdrage MCC"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000000244",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

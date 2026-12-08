@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "NMVOEDERS_01",
+    "name": "NM Voeders B.V., Zwammerdam",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NM Voeders B.V., Zwammerdam"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NMVOEDERS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

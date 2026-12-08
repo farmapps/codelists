@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "576",
+    "name": "Bleeding udder",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloeding uier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "576",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

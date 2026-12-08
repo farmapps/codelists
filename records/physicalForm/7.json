@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.physicalForm",
+  "listEntry": {
+    "entryId": "7",
+    "name": "Crystaline",
+    "added": "2012-12-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kristallijn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7",
+        "schemeId": "cl361"
+      }
+    ]
+  }
+}

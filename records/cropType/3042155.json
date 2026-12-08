@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042155",
+    "name": "Marshhay cordgrass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slijkgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Herbe à corail commune"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042155",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Spartina patens",
+  "eppoCode": "SPTPA"
+}

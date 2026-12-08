@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19978",
+    "name": "Snowden",
+    "added": "2017-07-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snowden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19978",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

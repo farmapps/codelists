@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "095",
+    "name": "Thesing Duitsland",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Thesing Duitsland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "095",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

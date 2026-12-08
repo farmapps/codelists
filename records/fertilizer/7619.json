@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7619",
+    "name": "TerraPulse",
+    "added": "2021-05-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TerraPulse",
+        "description": "PHC"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7619",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

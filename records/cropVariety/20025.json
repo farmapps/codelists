@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20025",
+    "name": "Vista",
+    "added": "2018-04-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vista"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20025",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3161",
+    "name": "Ferti-chel iron",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fertichel IJzer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3161",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

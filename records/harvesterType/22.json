@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.harvesterType",
+  "listEntry": {
+    "entryId": "22",
+    "name": "4-rijig getrokken wagenrooier",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "4-rijig getrokken wagenrooier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "22",
+        "schemeId": "cl040"
+      }
+    ]
+  }
+}

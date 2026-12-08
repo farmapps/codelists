@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10377",
+    "name": "Andean Sunrise",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Andean Sunrise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10377",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

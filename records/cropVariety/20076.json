@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20076",
+    "name": "BHN 785",
+    "added": "2018-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BHN 785",
+        "description": "oud: 20069"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20076",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

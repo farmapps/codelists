@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20277",
+    "name": "Arienzo",
+    "added": "2020-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Arienzo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20277",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

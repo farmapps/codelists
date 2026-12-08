@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3166",
+    "name": "EPSO combitop",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EPSO Combitop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3166",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

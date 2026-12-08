@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "JVISSER_01",
+    "name": "J. Visser",
+    "added": "2016-01-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "J. Visser"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "JVISSER_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

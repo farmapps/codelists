@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBBZG8",
+    "name": "Best.zetmeel (g) 8 maanden",
+    "added": "2015-12-05T00:00:00Z",
+    "deleted": "2020-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Best.zetmeel (g) 8 maanden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBBZG8",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

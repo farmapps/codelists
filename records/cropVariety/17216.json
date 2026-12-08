@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17216",
+    "name": "Red Impression",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Impression"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17216",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBAPEU",
+    "name": "APDE UFA AG",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "APDE UFA AG"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBAPEU",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

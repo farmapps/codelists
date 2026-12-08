@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20452",
+    "name": "Ecusson SU",
+    "added": "2021-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ecusson SU"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20452",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

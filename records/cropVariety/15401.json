@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15401",
+    "name": "Master Brutus",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Master Brutus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15401",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

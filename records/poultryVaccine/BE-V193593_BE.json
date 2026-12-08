@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V193593_BE",
+    "name": "Hipraviar NDV Clone",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hipraviar NDV Clone"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V193593",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

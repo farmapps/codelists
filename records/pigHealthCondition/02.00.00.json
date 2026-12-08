@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "02.00.00",
+    "name": "Skin problems",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Huidaandoeningen"
+      },
+      {
+        "lang": "de",
+        "name": "Hautprobl."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02.00.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

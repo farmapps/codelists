@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19772",
+    "name": "Erasmus",
+    "added": "2014-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Erasmus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19772",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

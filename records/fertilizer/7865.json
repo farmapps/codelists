@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7865",
+    "name": "Grasmaster Start",
+    "added": "2026-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasmaster Start"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7865",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

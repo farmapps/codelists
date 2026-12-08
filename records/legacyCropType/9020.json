@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9020",
+    "name": "Snijmais",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snijmais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9020",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

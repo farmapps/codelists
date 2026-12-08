@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "168",
+    "name": "Haver (GPS) ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Haver (GPS) ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "168",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

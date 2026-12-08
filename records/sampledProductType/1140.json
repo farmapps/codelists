@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1140",
+    "name": "Citruspulp vers",
+    "added": "2024-01-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Citruspulp vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1140",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

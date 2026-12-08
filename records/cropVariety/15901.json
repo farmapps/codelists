@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15901",
+    "name": "Napier",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Napier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15901",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

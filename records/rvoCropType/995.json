@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "995",
+    "name": "Amaryllis, droogbloemen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amaryllis, droogbloemen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "995",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

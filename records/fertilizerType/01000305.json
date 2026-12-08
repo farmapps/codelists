@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "01000305",
+    "name": "Vochtige kalk",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vochtige kalk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "01000305",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

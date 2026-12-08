@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20326",
+    "name": "Babilon",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Babilon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20326",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

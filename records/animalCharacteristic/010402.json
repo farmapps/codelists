@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "010402",
+    "name": "Weight at insemination",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "010402",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

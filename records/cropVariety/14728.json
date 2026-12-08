@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14728",
+    "name": "Kuroda",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kuroda"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14728",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

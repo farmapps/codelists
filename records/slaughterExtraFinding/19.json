@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "19",
+    "name": "Abces Nek",
+    "added": "2021-09-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces Nek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "GREENHSUSTAI",
+    "name": "Greenhouse sustainability (https://greenhouse-sustainability.com/)",
+    "added": "2023-11-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Greenhouse sustainability (https://greenhouse-sustainability.com/)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GREENHSUSTAI",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

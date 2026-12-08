@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02010400",
+    "name": "Vaste stapelbare mest en dikke fractie",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaste stapelbare mest en dikke fractie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02010400",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

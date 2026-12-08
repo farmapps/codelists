@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20849",
+    "name": "Imposanto LG",
+    "added": "2024-10-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Imposanto LG"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20849",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

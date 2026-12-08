@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11540",
+    "name": "Campus",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Campus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11540",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

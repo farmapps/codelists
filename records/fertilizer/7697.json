@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7697",
+    "name": "Optima Leaf-MnZn",
+    "added": "2022-07-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Optima Leaf Mn Zn",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7697",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

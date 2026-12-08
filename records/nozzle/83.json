@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "83",
+    "name": "Hardi Injet 120-03",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hardi Injet 120-03"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "83",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

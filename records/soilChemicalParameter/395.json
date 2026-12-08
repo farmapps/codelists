@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "395",
+    "name": "D60/D10 ratio",
+    "added": "2020-10-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "D60/D10 ratio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "395",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

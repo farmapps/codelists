@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "760080",
+    "name": "Afstand in de rij",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afstand in de rij"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "760080",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

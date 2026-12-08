@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20225",
+    "name": "Chipsona",
+    "added": "2019-09-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chipsona"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20225",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

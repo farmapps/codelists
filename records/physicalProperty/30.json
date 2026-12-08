@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.physicalProperty",
+  "listEntry": {
+    "entryId": "30",
+    "name": "Coating type",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "coatingsoort"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "30",
+        "schemeId": "cl370"
+      }
+    ]
+  }
+}

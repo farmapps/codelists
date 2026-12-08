@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7408",
+    "name": "GrowSol 23-12",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GS 23-12"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7408",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

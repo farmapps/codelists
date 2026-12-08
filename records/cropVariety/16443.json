@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16443",
+    "name": "Paltar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paltar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16443",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

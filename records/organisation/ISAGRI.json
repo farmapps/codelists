@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "ISAGRI",
+    "name": "Isagri",
+    "added": "2013-09-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Isagri"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ISAGRI",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

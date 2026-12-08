@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20186",
+    "name": "Lollo Rossa",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lollo Rossa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20186",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

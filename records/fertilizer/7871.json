@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7871",
+    "name": "Herbosol",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Herbosol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7871",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

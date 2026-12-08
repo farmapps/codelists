@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1098",
+    "name": "Sojabonen verhit",
+    "added": "2021-09-06T00:00:00Z",
+    "deleted": "2021-11-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sojabonen verhit",
+        "description": "Is komen te vervallen omdat bleek dat Eurofins Agro hier intern reeds code 579 voor gebruikt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1098",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "6_129",
+    "name": "Staphylococ. aureus pen.ongevoelig(SAU PO)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Staphylococ. aureus pen.ongevoelig(SAU PO)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "129",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "6",
+  "healingPeriodDays": 14
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "139900",
+    "name": "Other means of soil disinfection",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige grondontsmetten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "139900",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

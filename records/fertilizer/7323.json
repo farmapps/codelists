@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7323",
+    "name": "Maxistart Microgranules",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maxistart Microgranulaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7323",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

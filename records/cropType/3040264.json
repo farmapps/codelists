@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040264",
+    "name": "Zinnia",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zinnia"
+      },
+      {
+        "lang": "fr",
+        "name": "Zinnia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040264",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Zinnia sp",
+  "eppoCode": "ZIISS"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7570",
+    "name": "Soil Impact",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Soil Impact"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7570",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

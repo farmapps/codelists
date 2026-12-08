@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5010118",
+    "name": "Marjoram",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Majoraan"
+      },
+      {
+        "lang": "fr",
+        "name": "Marjolaine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5010118",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Origanum majorana",
+  "eppoCode": "MAJHO"
+}

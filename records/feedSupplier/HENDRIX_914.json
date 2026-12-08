@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_914",
+    "name": "Agri Focus Rundvee B.V.",
+    "added": "2010-04-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agri Focus Rundvee B.V."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_914",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

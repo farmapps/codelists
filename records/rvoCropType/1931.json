@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1931",
+    "name": "Uien, poot- en plant- (incl. sjalotten)",
+    "added": "2005-01-01T00:00:00Z",
+    "deleted": "2019-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uien, poot- en plant- (incl. sjalotten)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1931",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

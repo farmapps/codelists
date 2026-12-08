@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "119",
+    "name": "chips",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chips"
+      },
+      {
+        "lang": "fr",
+        "name": "Chips"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "119",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

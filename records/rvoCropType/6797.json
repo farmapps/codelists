@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6797",
+    "name": "Liatris, overige bloemkwekerijgewassen",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Liatris, overige bloemkwekerijgewassen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6797",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

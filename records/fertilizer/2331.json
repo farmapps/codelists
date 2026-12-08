@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2331",
+    "name": "Cattle slurry",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2025-04-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Runderdrijfmest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2331",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

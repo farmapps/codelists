@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16461",
+    "name": "Paraat",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16461",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010234",
+    "name": "Pleione",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardorchidee"
+      },
+      {
+        "lang": "fr",
+        "name": "Orchidée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010234",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pleione sp",
+  "eppoCode": "PLKSS"
+}

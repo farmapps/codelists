@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "70602",
+    "name": "Rotary flail manure spreading",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bovengrondsverspreiden schijvensysteem"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "70602",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

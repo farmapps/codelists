@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0210",
+    "name": "Fa. Evers Veevoeders",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fa. Evers Veevoeders"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0210",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

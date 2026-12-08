@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1005",
+    "name": "Mais, geplet",
+    "added": "2021-09-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mais, geplet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1005",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

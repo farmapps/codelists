@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0665",
+    "name": "Van der Wal, Creil",
+    "added": "2015-12-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van der Wal, Creil"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0665",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860588",
+    "name": "Hoeveelheid droge stof per ha.",
+    "added": "2021-01-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hoeveelheid droge stof per ha."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860588",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

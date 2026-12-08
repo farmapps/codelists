@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10956",
+    "name": "Beauty of Spring",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beauty of Spring"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10956",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

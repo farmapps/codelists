@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15118",
+    "name": "Lucretius",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lucretius"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15118",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

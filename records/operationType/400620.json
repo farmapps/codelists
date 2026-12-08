@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "400620",
+    "name": "Crop stage scouting",
+    "added": "2026-12-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waarnemen gewasstadium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "400620",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

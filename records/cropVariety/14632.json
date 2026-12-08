@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14632",
+    "name": "Koning der Belgen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koning der Belgen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14632",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

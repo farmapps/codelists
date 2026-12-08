@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBRVET",
+    "name": "Ruw vet (berekend)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruw vet (berekend)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBRVET",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

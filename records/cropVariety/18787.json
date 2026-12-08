@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18787",
+    "name": "Texas grano 502",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Texas grano 502"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18787",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

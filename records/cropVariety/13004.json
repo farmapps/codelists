@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13004",
+    "name": "Euro Dream",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Euro Dream"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13004",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

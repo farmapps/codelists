@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0522",
+    "name": "Fouragehandel Roeke V.O.F.",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fouragehandel Roeke V.O.F."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0522",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14729",
+    "name": "Kurola",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kurola"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14729",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

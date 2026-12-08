@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042066",
+    "name": "Shin dagger",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agave"
+      },
+      {
+        "lang": "fr",
+        "name": "Agave"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042066",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Agave lechuguilla",
+  "eppoCode": "AGVLE"
+}

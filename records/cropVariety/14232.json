@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14232",
+    "name": "Irem",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Irem"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14232",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

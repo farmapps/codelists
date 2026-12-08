@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13277",
+    "name": "Fletcher",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fletcher"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13277",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

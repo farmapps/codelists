@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20955",
+    "name": "Tokai",
+    "added": "2025-06-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tokai"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20955",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.yesNoNotApplicable",
+  "listEntry": {
+    "entryId": "NVT",
+    "name": "Niet van toepassing",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Niet van toepassing"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NVT",
+        "schemeId": "cl235"
+      }
+    ]
+  }
+}

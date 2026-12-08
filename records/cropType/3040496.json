@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040496",
+    "name": "Sweet Four O'Clock",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nachtschone"
+      },
+      {
+        "lang": "fr",
+        "name": "Nightshade"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040496",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Mirabilis longiflora",
+  "eppoCode": "MIBLO"
+}

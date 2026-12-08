@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VARC",
+    "name": "Ruwe celstof",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruwe celstof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VARC",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

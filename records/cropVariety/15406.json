@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15406",
+    "name": "Masterpiece Stringless",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Masterpiece Stringless"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15406",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

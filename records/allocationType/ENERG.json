@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.allocationType",
+  "listEntry": {
+    "entryId": "ENERG",
+    "name": "Energie",
+    "added": "2017-11-17T00:00:00Z",
+    "modified": "2020-02-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Energie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ENERG",
+        "schemeId": "cl271"
+      }
+    ]
+  }
+}

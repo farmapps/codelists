@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.allocationType",
+  "listEntry": {
+    "entryId": "BIOLOG",
+    "name": "Biologische bestrijders",
+    "added": "2017-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Biologische bestrijders"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BIOLOG",
+        "schemeId": "cl271"
+      }
+    ]
+  }
+}

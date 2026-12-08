@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15080",
+    "name": "Looming",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Looming"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15080",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14711",
+    "name": "Krona",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Krona"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14711",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1018",
+    "name": "Circular entre pivot",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beregenen met pivot-installatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1018",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

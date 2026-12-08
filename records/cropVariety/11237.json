@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11237",
+    "name": "Bolroyal Night",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bolroyal Night"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11237",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

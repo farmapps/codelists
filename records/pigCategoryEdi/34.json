@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigCategoryEdi",
+  "listEntry": {
+    "entryId": "34",
+    "name": "dry or lactationg sow",
+    "added": "2019-10-21T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "34",
+        "schemeId": "cl608"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.12.05",
+    "name": "Semen quality below standard",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slecht sperma"
+      },
+      {
+        "lang": "de",
+        "name": "Schl.sperm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.12.05",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "35",
+    "name": "Spoelsel",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spoelsel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "35",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

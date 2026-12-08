@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "de.vvvo",
+    "name": "VVVO-number",
+    "added": "2019-12-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "vvvo-nummer Duitsland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "de.vvvo",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

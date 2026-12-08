@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.harvestedProductType",
+  "listEntry": {
+    "entryId": "5",
+    "name": "Tarwestro",
+    "added": "2014-08-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tarwestro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl295"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19664",
+    "name": "Zanmumina",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zanmumina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19664",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

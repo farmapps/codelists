@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7937",
+    "name": "Basfoliar Kelp SL",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Basfoliar Kelp SL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7937",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20977",
+    "name": "Elata Kws",
+    "added": "2025-09-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Elata Kws"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20977",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

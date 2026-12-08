@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003826",
+    "name": "Weidemelk-VLOG toeslag",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weidemelk-VLOG toeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003826",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

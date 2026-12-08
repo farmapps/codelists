@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.registeredVariety",
+  "listEntry": {
+    "entryId": "UIG322",
+    "name": "Ailsae",
+    "added": "1998-03-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ailsae"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "UIG322",
+        "schemeId": "cl375"
+      }
+    ]
+  },
+  "crop": "Ui"
+}

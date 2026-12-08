@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040411",
+    "name": "Bluebeard",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonte salie"
+      },
+      {
+        "lang": "fr",
+        "name": "Sauge douce"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040411",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Salvia viridis",
+  "eppoCode": "SALVI"
+}

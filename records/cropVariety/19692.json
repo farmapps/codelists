@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19692",
+    "name": "Zenon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zenon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19692",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

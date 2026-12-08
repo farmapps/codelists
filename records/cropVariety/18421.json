@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18421",
+    "name": "Summit",
+    "added": "2019-09-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Summit",
+        "description": "had dubbele nummer 18094"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18421",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

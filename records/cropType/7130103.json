@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "7130103",
+    "name": "Hen-of-the-woods",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eikhaas"
+      },
+      {
+        "lang": "fr",
+        "name": "Lièvre de chêne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7130103",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Grifola frondosa",
+  "eppoCode": "GRIFFR"
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042068",
+    "name": "Houseleek",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Huislook"
+      },
+      {
+        "lang": "fr",
+        "name": "Maison Ciboulette"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042068",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Sempervivum wulfenii",
+  "eppoCode": "SEPWU"
+}

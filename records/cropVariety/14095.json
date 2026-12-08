@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14095",
+    "name": "Ialomița 1",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ialomița 1"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14095",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

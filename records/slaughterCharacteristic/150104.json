@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "150104",
+    "name": "SEUROP classification",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SEUROP"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150104",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

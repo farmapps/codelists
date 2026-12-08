@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15077",
+    "name": "Longpod",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Longpod"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15077",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

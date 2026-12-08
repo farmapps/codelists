@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860243",
+    "name": "Aantasting meeldauw",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantasting meeldauw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860243",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

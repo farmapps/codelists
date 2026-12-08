@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13901",
+    "name": "Hawaii",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hawaii"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13901",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

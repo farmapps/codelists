@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040405",
+    "name": "Pale madwort",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bleek schildzaad"
+      },
+      {
+        "lang": "fr",
+        "name": "Alysson"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040405",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Alyssum alyssoides",
+  "eppoCode": "AYSAL"
+}

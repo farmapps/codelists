@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040271",
+    "name": "Mountain Ash",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lijsterbes"
+      },
+      {
+        "lang": "fr",
+        "name": "Rowan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040271",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Sorbus sp",
+  "eppoCode": "SOUSS"
+}

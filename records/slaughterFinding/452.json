@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "452",
+    "name": "Multiple kidney abscesses",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Multipele abcessen nier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "452",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041665",
+    "name": "Horned violet",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hoornviooltje"
+      },
+      {
+        "lang": "fr",
+        "name": "Violet cornu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041665",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Viola cornuta",
+  "eppoCode": "VIOCO"
+}

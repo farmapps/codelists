@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigCategory",
+  "listEntry": {
+    "entryId": "13",
+    "name": "removed sow",
+    "added": "2023-07-04T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "13",
+        "schemeId": "cl663"
+      }
+    ]
+  }
+}

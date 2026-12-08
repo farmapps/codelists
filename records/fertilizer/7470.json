@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7470",
+    "name": "Plant Based Nitro N13",
+    "added": "2020-11-12T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Plant Based Nitro N13"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7470",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

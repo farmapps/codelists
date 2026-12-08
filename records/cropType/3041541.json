@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041541",
+    "name": "Dragonmouth",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Drakenbek"
+      },
+      {
+        "lang": "fr",
+        "name": "Dragonberry"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041541",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Horminum pyrenaicum",
+  "eppoCode": "HOIPY"
+}

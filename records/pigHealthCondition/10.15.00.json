@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.15.00",
+    "name": "Hypothermia",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onderkoeld"
+      },
+      {
+        "lang": "de",
+        "name": "Unterkuhlt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.15.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

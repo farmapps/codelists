@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041638",
+    "name": "Hartweg's beardtongue",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grootbloemige slangenkop"
+      },
+      {
+        "lang": "fr",
+        "name": "Tête de serpent à grandes fleurs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041638",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Penstemon hartwegii",
+  "eppoCode": "PEEHA"
+}

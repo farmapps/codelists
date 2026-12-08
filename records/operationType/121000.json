@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "121000",
+    "name": "Bagging",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Opzakken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "121000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

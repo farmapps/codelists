@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "BRANCHES",
+    "name": "Branches & Trends",
+    "added": "2014-04-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Branches & Trends"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BRANCHES",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

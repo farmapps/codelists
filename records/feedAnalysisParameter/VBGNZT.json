@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBGNZT",
+    "name": "Schothorst: GNzet",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schothorst: GNzet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBGNZT",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

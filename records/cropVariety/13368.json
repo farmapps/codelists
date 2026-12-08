@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13368",
+    "name": "Frebo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Frebo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13368",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

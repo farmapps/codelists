@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_FCR",
+    "name": "Feed conversion rate",
+    "added": "2020-01-30T00:00:00Z",
+    "modified": "2024-08-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fokwaarde voeder conversie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EBV_FCR",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

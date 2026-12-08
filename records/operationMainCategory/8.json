@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationMainCategory",
+  "listEntry": {
+    "entryId": "8",
+    "name": "Gewasbeschermen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewasbeschermen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8",
+        "schemeId": "cl018"
+      }
+    ]
+  }
+}

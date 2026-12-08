@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20164",
+    "name": "Bon Chretien William",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bon Chretien William"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20164",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

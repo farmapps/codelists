@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7031",
+    "name": "ESTA Kieserite, fine",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Esta Kiesérite (fine)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7031",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

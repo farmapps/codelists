@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042175",
+    "name": "Boneset",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waterhennep"
+      },
+      {
+        "lang": "fr",
+        "name": "Chanvre d'eau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042175",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Eupatorium perfoliatum",
+  "eppoCode": "EUPPE"
+}

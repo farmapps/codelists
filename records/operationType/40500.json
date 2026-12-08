@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "40500",
+    "name": "Ploughing",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ploegen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "40500",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

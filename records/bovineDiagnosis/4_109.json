@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "4_109",
+    "name": "Baarmoeder eruit / Prolapsus uteri",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baarmoeder eruit / Prolapsus uteri"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "109",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "4"
+}

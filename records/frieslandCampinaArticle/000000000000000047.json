@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000000047",
+    "name": "Kwantumtoeslag",
+    "added": "2026-02-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kwantumtoeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000000047",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

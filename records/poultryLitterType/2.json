@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryLitterType",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Lignocellulose",
+    "added": "2023-07-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lignocellulose"
+      },
+      {
+        "lang": "de",
+        "name": "Lignocellulose"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl674"
+      }
+    ]
+  }
+}

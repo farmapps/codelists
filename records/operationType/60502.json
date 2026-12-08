@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "60502",
+    "name": "Reciprocating power harrowing and planting",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schudeggen en poten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60502",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

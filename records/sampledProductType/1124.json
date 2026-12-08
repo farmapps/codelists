@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1124",
+    "name": "Vlaslemen (strooisel)",
+    "added": "2023-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vlaslemen (strooisel)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1124",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

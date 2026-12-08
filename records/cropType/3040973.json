@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040973",
+    "name": "Burning bush",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kardinaalshoed"
+      },
+      {
+        "lang": "fr",
+        "name": "Chapeau cardinal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040973",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Euonymus alatus",
+  "eppoCode": "EUOAL"
+}

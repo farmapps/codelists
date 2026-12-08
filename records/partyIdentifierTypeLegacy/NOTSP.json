@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierTypeLegacy",
+  "listEntry": {
+    "entryId": "NOTSP",
+    "name": "Not specified",
+    "added": "2019-10-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Not specified"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NOTSP",
+        "schemeId": "cl707"
+      }
+    ]
+  }
+}

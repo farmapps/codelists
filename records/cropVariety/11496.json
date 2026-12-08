@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11496",
+    "name": "Calata",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Calata"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11496",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

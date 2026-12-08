@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_111",
+    "name": "De Groot v.o.f.",
+    "added": "2010-04-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "De Groot v.o.f."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_111",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

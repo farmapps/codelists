@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14239",
+    "name": "Iron",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Iron"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14239",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

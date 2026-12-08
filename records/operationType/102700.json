@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "102700",
+    "name": "Big round baling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Persen grote ronde balen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "102700",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

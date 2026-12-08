@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1223",
+    "name": "chest wound",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wond borstkast"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1223",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

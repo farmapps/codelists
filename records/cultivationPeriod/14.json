@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationPeriod",
+  "listEntry": {
+    "entryId": "14",
+    "name": "middle, late",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "midden laat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14",
+        "schemeId": "cl253"
+      }
+    ]
+  }
+}

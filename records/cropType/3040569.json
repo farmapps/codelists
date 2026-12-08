@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040569",
+    "name": "Mountain sandwort",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zandmuur"
+      },
+      {
+        "lang": "fr",
+        "name": "Sabline à grandes fleurs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040569",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Arenaria grandiflora",
+  "eppoCode": "ARIGR"
+}

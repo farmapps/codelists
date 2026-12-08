@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observationInterpretation",
+  "listEntry": {
+    "entryId": "114",
+    "name": "Basis schema",
+    "added": "2021-08-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Basis schema"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "114",
+        "schemeId": "cl424"
+      }
+    ]
+  }
+}

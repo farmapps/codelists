@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "SLINGERLAND",
+    "name": "Slingerland Agri Consultancy, Nijkerkerveen",
+    "added": "2024-04-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slingerland Agri Consultancy, Nijkerkerveen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SLINGERLAND",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

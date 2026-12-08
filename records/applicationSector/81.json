@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.applicationSector",
+  "listEntry": {
+    "entryId": "81",
+    "name": "Bosbouw",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bosbouw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "81",
+        "schemeId": "cl277"
+      }
+    ]
+  }
+}

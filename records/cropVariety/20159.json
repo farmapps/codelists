@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20159",
+    "name": "Pied de Mouton",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pied de Mouton"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20159",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

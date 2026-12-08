@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2020101",
+    "name": "French Bean",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sperzieboon of Stamslaboon"
+      },
+      {
+        "lang": "fr",
+        "name": "Haricot vert ou haricot vert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2020101",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Phaseolus vulgaris subsp. nanus",
+  "eppoCode": "PHSVN"
+}

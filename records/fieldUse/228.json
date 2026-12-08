@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "228",
+    "name": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit blijvend gr…",
+    "description": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit blijvend gras",
+    "added": "2015-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit blijvend gr…"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "228",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

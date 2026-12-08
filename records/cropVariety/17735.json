@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17735",
+    "name": "Sagitta",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sagitta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17735",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationContainer",
+  "listEntry": {
+    "entryId": "3",
+    "name": "shelving",
+    "added": "2015-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "stellingen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl891"
+      }
+    ]
+  }
+}

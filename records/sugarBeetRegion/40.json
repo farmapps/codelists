@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetRegion",
+  "listEntry": {
+    "entryId": "40",
+    "name": "Zuid",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "40",
+        "schemeId": "cl044"
+      }
+    ]
+  }
+}

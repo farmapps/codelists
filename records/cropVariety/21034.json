@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21034",
+    "name": "Smart Herma KWS",
+    "added": "2026-05-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smart Herma KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21034",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

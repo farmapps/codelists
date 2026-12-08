@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20072",
+    "name": "Double Sparky",
+    "added": "2018-07-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Double Sparky"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20072",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

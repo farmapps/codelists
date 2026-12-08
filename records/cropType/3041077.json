@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041077",
+    "name": "Paper mulberry",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Papiermoerbei"
+      },
+      {
+        "lang": "fr",
+        "name": "Mûrier de papier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041077",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Broussonetia papyrifera",
+  "eppoCode": "BRNPA"
+}

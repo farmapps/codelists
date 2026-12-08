@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3428",
+    "name": "FytoFert-S",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FytoFert-S"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3428",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

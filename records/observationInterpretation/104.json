@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observationInterpretation",
+  "listEntry": {
+    "entryId": "104",
+    "name": "Waardering",
+    "added": "2016-11-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waardering"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "104",
+        "schemeId": "cl424"
+      }
+    ]
+  }
+}

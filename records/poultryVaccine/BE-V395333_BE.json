@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V395333_BE",
+    "name": "Hipra Gumboro CW",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hipra Gumboro CW"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V395333",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

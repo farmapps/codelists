@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "60600",
+    "name": "Planting",
+    "added": "2018-04-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Planten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60600",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

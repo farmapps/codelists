@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2050208",
+    "name": "Winter carrot",
+    "added": "2014-07-03T00:00:00Z",
+    "modified": "2024-03-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Winterpeen",
+        "description": "Moet eigenlijk als Peen (2050201) geregistreerd worden met een specifiek teeltdoel uit CL251."
+      },
+      {
+        "lang": "fr",
+        "name": "Carottes d'hiver"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2050208",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Daucus carota subsp. sativus",
+  "eppoCode": "DAUCS"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17855",
+    "name": "Satelite",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Satelite"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17855",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

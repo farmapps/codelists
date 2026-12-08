@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041674",
+    "name": "Dwarf lilyturf",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japans slangengras"
+      },
+      {
+        "lang": "fr",
+        "name": "Herbe à serpent japonaise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041674",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ophiopogon japonicus",
+  "eppoCode": "OPPJA"
+}

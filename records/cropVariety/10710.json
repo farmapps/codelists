@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10710",
+    "name": "Avola",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avola"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10710",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

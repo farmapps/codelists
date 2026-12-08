@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20235",
+    "name": "Hemma KWS",
+    "added": "2020-01-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hemma KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20235",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

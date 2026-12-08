@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15235",
+    "name": "Mamora",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mamora"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15235",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

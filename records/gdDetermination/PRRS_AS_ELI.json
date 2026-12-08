@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdDetermination",
+  "listEntry": {
+    "entryId": "PRRS_AS_ELI",
+    "name": "PRRS antistoffen ELISA",
+    "added": "2026-06-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PRRS antistoffen ELISA"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PRRS_AS_ELI",
+        "schemeId": "cl703"
+      }
+    ]
+  }
+}

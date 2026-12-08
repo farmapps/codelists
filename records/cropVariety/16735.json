@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16735",
+    "name": "Polar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Polar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16735",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

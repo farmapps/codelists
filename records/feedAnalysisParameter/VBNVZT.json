@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBNVZT",
+    "name": "Digestible Starch 7 hours gram",
+    "added": "2016-03-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Digestible Starch 7 hours gram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBNVZT",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6305",
+    "name": "Veal calf slurry, pink meat",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vleeskalveren drijfmest - roze vlees",
+        "description": "Bron: Eurofins Agro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6305",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

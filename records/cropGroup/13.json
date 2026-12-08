@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropGroup",
+  "listEntry": {
+    "entryId": "13",
+    "name": "Vlinderbloemigen",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vlinderbloemigen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13",
+        "schemeId": "cl260"
+      }
+    ]
+  }
+}

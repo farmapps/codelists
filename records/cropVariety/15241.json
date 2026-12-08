@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15241",
+    "name": "Mandigo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mandigo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15241",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

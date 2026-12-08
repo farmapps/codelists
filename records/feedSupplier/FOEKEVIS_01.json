@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "FOEKEVIS_01",
+    "name": "Foeke Visser Fourage- en kunstmesthandel B.V., Heeg",
+    "added": "2015-07-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foeke Visser Fourage- en kunstmesthandel B.V., Heeg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FOEKEVIS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

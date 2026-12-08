@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "06.01.03",
+    "name": "Only one eye present",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eén oog"
+      },
+      {
+        "lang": "de",
+        "name": "Ein auge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "06.01.03",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

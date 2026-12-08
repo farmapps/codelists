@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "13_141",
+    "name": "Abces (etterbult)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces (etterbult)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "141",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "13"
+}

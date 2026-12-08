@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12710",
+    "name": "Dubbele Witte zonder draad",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dubbele Witte zonder draad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12710",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

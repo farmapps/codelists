@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "51776_BE",
+    "name": "Monensin-Nicarbazine (Monimax)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monensin-Nicarbazine (Monimax)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "51776",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "BE"
+}

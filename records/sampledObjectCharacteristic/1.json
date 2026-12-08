@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectCharacteristic",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Lengte",
+    "added": "2014-10-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lengte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl408"
+      }
+    ]
+  }
+}

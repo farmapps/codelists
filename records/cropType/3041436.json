@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041436",
+    "name": "Circaea",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alpenheksenkruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Circée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041436",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Circaea alpina",
+  "eppoCode": "CJIAL"
+}

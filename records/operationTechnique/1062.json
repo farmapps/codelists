@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1062",
+    "name": "Pickup wagon",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Transport met opraapwagen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1062",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

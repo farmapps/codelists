@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "2_96",
+    "name": "Diarree (onbekend)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diarree (onbekend)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "96",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "2"
+}

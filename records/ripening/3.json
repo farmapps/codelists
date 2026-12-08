@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.ripening",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Afrijpend",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afrijpend"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl014"
+      }
+    ]
+  }
+}

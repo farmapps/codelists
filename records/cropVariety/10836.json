@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10836",
+    "name": "Barcelona",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barcelona"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10836",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

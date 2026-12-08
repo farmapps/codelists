@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20906",
+    "name": "Annedora KWS",
+    "added": "2025-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Annedora KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20906",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

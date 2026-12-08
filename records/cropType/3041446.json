@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041446",
+    "name": "Round-leaved mint",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Appelmunt of Witte munt"
+      },
+      {
+        "lang": "fr",
+        "name": "Menthe odorante"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041446",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Mentha suaveolens",
+  "eppoCode": "MENSU"
+}

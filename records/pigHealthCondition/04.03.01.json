@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "04.03.01",
+    "name": "Diarrhoea in the first week after birth due to e.coli",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geboortediarree (coli)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "04.03.01",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

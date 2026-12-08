@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigChargeOrPremium",
+  "listEntry": {
+    "entryId": "22",
+    "name": "kwantum (cumulatief kwantum)",
+    "added": "2023-06-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kwantum (cumulatief kwantum)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "22",
+        "schemeId": "cl649"
+      }
+    ]
+  }
+}

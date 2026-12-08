@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "187",
+    "name": "CCM ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CCM ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "187",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

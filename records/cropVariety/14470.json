@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14470",
+    "name": "Karesa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Karesa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14470",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

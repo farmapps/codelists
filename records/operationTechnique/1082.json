@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1082",
+    "name": "Selective thinning",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dunnen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1082",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

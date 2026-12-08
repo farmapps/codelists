@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "185",
+    "name": "Bosui",
+    "added": "2014-10-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bosui"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "185",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

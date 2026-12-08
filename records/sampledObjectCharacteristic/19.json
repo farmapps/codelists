@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectCharacteristic",
+  "listEntry": {
+    "entryId": "19",
+    "name": "Hoeveelheid (ton) (droge stof)",
+    "added": "2014-11-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hoeveelheid (ton) (droge stof)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19",
+        "schemeId": "cl408"
+      }
+    ]
+  }
+}

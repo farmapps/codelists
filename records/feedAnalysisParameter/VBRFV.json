@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBRFV",
+    "name": "Relative Feed Value",
+    "added": "2016-03-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Relative Feed Value"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBRFV",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "NONE"
+  }
+}

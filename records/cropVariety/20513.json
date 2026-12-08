@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20513",
+    "name": "Ragnar",
+    "added": "2021-08-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ragnar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20513",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

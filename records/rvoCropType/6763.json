@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6763",
+    "name": "Klaver, rode, klaverzaad",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klaver, rode, klaverzaad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6763",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

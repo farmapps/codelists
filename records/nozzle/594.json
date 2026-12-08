@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "594",
+    "name": "Albuz CVI 80-02",
+    "added": "2025-01-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Albuz CVI 80-02"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "594",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

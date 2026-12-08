@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17799",
+    "name": "San Moreno",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "San Moreno"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17799",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

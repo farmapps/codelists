@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "046",
+    "name": "Topigs B-lijn 30 (046)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Topigs B-lijn 30 (046)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "046",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

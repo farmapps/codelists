@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040756",
+    "name": "Calico bush",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Breedbladige lepelboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Cuillerée à larges feuilles"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040756",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Kalmia latifolia",
+  "eppoCode": "KAMLA"
+}

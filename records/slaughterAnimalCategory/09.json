@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterAnimalCategory",
+  "listEntry": {
+    "entryId": "09",
+    "name": "ongeklaste zeug",
+    "added": "2020-11-18T00:00:00Z",
+    "deleted": "2023-06-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ongeklaste zeug"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09",
+        "schemeId": "cl651"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12321",
+    "name": "Darwin",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Darwin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12321",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.growthEnvironment",
+  "listEntry": {
+    "entryId": "2",
+    "name": "protected",
+    "added": "2015-05-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "bedekt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl299"
+      }
+    ]
+  }
+}

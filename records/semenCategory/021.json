@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "021",
+    "name": "Topigs F-lijn (021)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Topigs F-lijn (021)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "021",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

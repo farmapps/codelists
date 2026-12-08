@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18283",
+    "name": "Stallion Yellow",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stallion Yellow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18283",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

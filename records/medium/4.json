@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.medium",
+  "listEntry": {
+    "entryId": "4",
+    "name": "blad",
+    "added": "2013-01-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "blad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl368"
+      }
+    ]
+  }
+}

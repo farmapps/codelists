@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12209",
+    "name": "Crown Mark",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crown Mark"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12209",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

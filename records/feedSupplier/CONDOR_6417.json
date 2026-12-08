@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_6417",
+    "name": "Agri - V.A.K., Lemelerveld",
+    "added": "2018-02-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agri - V.A.K., Lemelerveld"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_6417",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

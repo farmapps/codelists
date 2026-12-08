@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19429",
+    "name": "Webers Parrot Spectrum",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Webers Parrot Spectrum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19429",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

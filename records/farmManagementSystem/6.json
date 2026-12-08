@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.farmManagementSystem",
+  "listEntry": {
+    "entryId": "6",
+    "name": "Alphi",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alphi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6",
+        "schemeId": "cl011"
+      }
+    ]
+  }
+}

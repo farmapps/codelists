@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.textFunctionType",
+  "listEntry": {
+    "entryId": "101",
+    "name": "ShipToCommunication",
+    "added": "2019-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "101",
+        "schemeId": "cl603"
+      }
+    ]
+  }
+}

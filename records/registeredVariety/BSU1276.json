@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.registeredVariety",
+  "listEntry": {
+    "entryId": "BSU1276",
+    "name": "Annegreta KWS",
+    "added": "2015-03-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Annegreta KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BSU1276",
+        "schemeId": "cl375"
+      }
+    ]
+  },
+  "crop": "Suikerbiet"
+}

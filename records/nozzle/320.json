@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "320",
+    "name": "TeeJet AI 80-03",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet AI 80-03"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "320",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10098",
+    "name": "Advantage",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Advantage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10098",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13513",
+    "name": "Genius",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Genius"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13513",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

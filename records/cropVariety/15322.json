@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15322",
+    "name": "Maris Piper",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maris Piper"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15322",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

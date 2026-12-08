@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "657",
+    "name": "Neccal",
+    "added": "2019-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Neccal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "657",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTRHAR"
+  }
+}

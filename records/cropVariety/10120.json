@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10120",
+    "name": "Agressor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agressor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10120",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

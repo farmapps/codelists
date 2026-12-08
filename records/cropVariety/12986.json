@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12986",
+    "name": "Estica",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Estica"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12986",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

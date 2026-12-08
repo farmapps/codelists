@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "223",
+    "name": "Hyproca Dairy",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hyproca Dairy",
+        "description": "losplaats administr."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "223",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15681",
+    "name": "Mokari",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mokari"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15681",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

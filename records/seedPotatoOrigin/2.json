@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedPotatoOrigin",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Aangekocht (NAK gekeurd)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aangekocht (NAK gekeurd)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl004"
+      }
+    ]
+  }
+}

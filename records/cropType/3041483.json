@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041483",
+    "name": "Cupid's dart",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauwe strobloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de paille bleue"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041483",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Catananche caerulea",
+  "eppoCode": "CTCCA"
+}

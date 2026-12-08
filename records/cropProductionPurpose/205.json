@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "205",
+    "name": "Vaste plantenproductie",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaste plantenproductie"
+      },
+      {
+        "lang": "fr",
+        "name": "production de plantes vivaces"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "205",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

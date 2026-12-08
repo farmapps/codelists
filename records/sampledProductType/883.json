@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "883",
+    "name": "Melkpoeder vol",
+    "added": "2019-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melkpoeder vol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "883",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

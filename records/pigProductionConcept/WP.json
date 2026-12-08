@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "WP",
+    "name": "GF Welfare Borgen Pilot.",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GF Welfare Borgen Pilot."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WP",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

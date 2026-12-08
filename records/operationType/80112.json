@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80112",
+    "name": "Ecoridger",
+    "added": "2026-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ecoridger"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80112",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

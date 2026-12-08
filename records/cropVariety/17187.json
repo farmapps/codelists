@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17187",
+    "name": "Red Coat",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Coat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17187",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

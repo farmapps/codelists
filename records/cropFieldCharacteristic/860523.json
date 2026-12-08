@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860523",
+    "name": "Stemphylium (gele vlekjes)",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stemphylium (gele vlekjes)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860523",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

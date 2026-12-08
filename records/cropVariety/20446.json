@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20446",
+    "name": "Bacano",
+    "added": "2021-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bacano"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20446",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860359",
+    "name": "Aantasting rhizoctonia",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantasting rhizoctonia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860359",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

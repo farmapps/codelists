@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20217",
+    "name": "Mulberry beauty",
+    "added": "2019-07-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mulberry beauty"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20217",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V199157_BE",
+    "name": "Dokamax 80%",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dokamax 80%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V199157",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "209",
+    "name": "Bedekt gangbaar biologisch",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bedekt gangbaar biologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "209",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

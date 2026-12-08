@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1096",
+    "name": "Sugar beet harvesting /windrowing",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bietenrooien in zwad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1096",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

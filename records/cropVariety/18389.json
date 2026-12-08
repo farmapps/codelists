@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18389",
+    "name": "Subito",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Subito"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18389",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010337",
+    "name": "Mother-in-law plant",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dieffenbachia"
+      },
+      {
+        "lang": "fr",
+        "name": "Dieffenbachia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010337",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Dieffenbachia seguine",
+  "eppoCode": "DIFSE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBDVLP",
+    "name": "Ned rund: Darmverteerbaar Lysine Blgg2007",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: Darmverteerbaar Lysine Blgg2007"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBDVLP",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

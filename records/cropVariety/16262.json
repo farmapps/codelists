@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16262",
+    "name": "Orange Dazzle",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Orange Dazzle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16262",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "240",
+    "name": "medicinal",
+    "added": "2015-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Medicijn"
+      },
+      {
+        "lang": "fr",
+        "name": "Médicinal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "240",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

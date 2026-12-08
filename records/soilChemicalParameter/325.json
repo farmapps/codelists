@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "325",
+    "name": "H-bezetting",
+    "added": "2015-04-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "H-bezetting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "325",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

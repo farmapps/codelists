@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1059",
+    "name": "No-tillage precision planting",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaste grond zaaien met precisiezaaier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1059",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

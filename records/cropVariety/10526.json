@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10526",
+    "name": "Ariane",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ariane"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10526",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

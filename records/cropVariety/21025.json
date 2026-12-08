@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21025",
+    "name": "Foribo",
+    "added": "2026-02-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foribo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21025",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

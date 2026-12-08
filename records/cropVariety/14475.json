@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14475",
+    "name": "Kariyer",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kariyer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14475",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

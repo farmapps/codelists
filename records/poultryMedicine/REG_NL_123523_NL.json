@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_123523_NL",
+    "name": "Coccibal 200mg/ml",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Coccibal 200mg/ml"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 123523",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

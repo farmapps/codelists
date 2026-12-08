@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13844",
+    "name": "Hakuun",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hakuun"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13844",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

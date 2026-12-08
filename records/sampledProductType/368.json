@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "368",
+    "name": "Soedangras ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2026-03-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Soedangras ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "368",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

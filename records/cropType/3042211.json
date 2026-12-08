@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042211",
+    "name": "Chasmanthe floribunda",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-01-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afrikaanse vlag"
+      },
+      {
+        "lang": "fr",
+        "name": "Chasmanthe floribunda"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042211",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Chasmanthe floribunda"
+}

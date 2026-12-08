@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20451",
+    "name": "Dorset KWS",
+    "added": "2021-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dorset KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20451",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

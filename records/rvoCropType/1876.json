@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1876",
+    "name": "Snijgroen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snijgroen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1876",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

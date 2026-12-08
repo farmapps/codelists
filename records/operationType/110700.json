@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110700",
+    "name": "Stubble tillage",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stoppelbewerken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110700",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

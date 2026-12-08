@@ -1,0 +1,15 @@
+{
+  "$type": "nl.agroconnect.codelist.aggregationLevel",
+  "listEntry": {
+    "entryId": "207",
+    "name": "progressiveYearAverageLactose_BIO",
+    "added": "2023-07-13T00:00:00Z",
+    "deleted": "2023-07-17T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "207",
+        "schemeId": "cl780"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBNCB3",
+    "name": "B3: Insoluble available fiber (als % DS)",
+    "added": "2016-03-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "B3: Insoluble available fiber (als % DS)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBNCB3",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

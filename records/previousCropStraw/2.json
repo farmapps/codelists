@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.previousCropStraw",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Gehakseld en ondergewerkt",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gehakseld en ondergewerkt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl002"
+      }
+    ]
+  }
+}

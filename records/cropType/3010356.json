@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010356",
+    "name": "Bird's-nest fern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vogelnestvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Asplénie nid-d'oiseau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010356",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Asplenium nidus",
+  "eppoCode": "ASLNI"
+}

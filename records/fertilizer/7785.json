@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7785",
+    "name": "Myco-Siertuin",
+    "added": "2025-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Myco-Siertuin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7785",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

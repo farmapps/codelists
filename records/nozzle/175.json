@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "175",
+    "name": "Lechler IDKT 120-032",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lechler IDKT 120-032"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "175",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

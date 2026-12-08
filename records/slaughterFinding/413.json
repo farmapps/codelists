@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "413",
+    "name": "Contamination of slaughter error",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bezoedeling slachtfout"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "413",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

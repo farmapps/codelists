@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "001",
+    "name": "potato fries",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Friet"
+      },
+      {
+        "lang": "fr",
+        "name": "Frites"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "001",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

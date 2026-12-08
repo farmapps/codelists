@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11752",
+    "name": "Celtic",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Celtic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11752",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

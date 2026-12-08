@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18870",
+    "name": "Titurel",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Titurel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18870",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

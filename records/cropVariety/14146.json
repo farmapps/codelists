@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14146",
+    "name": "Imperia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Imperia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14146",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

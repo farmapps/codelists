@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "621",
+    "name": "Albuz EXA Wit",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Albuz EXA Wit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "621",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

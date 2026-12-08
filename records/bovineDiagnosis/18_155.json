@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "18_155",
+    "name": "Sepsis",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sepsis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "155",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "18"
+}

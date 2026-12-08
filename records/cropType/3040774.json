@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040774",
+    "name": "Chenault coralberry",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chenault sneeuwbes"
+      },
+      {
+        "lang": "fr",
+        "name": "La symphorine de Chenault"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040774",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Symphoricarpos chenaultii",
+  "eppoCode": "SYPCH"
+}

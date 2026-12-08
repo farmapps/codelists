@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20244",
+    "name": "Durand",
+    "added": "2020-01-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Durand"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20244",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

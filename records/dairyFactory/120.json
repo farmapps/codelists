@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "120",
+    "name": "FrieslandCampina Leveranciers Zuid-Duitsland",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FrieslandCampina Leveranciers Zuid-Duitsland",
+        "description": "FrieslandCampina Leveranciers Zuid-Duitsland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "120",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

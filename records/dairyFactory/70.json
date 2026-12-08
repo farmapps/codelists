@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "70",
+    "name": "BBZ, koe",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BBZ, koe",
+        "description": "geen mga"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "70",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

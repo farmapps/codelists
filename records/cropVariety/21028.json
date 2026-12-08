@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21028",
+    "name": "Allurion",
+    "added": "2026-03-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Allurion"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21028",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

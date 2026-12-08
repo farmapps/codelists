@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "KM_LIQUREA",
+    "name": "Liquid urea-ammonium nitrate solution",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Urean (vloeibaar)",
+        "description": "Liquid urea-ammonium nitrate solution (NPK 30-0-0), market mix, at regional storage/RER Economic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KM_LIQUREA",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

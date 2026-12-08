@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040248",
+    "name": "Snowberry, Coralberry",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sneeuwbes"
+      },
+      {
+        "lang": "fr",
+        "name": "Snowberry"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040248",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Symphoricarpos doorenbosii",
+  "eppoCode": "SYPDO"
+}

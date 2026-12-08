@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "500072",
+    "name": "Water: verbruik oppervlakte water",
+    "added": "2020-02-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Water: verbruik oppervlakte water"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "500072",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

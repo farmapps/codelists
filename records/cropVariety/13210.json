@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13210",
+    "name": "Fire Queen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fire Queen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13210",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

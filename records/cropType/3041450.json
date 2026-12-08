@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041450",
+    "name": "Small adder's tongue",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Azorische addertong"
+      },
+      {
+        "lang": "fr",
+        "name": "Ophioglosse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041450",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ophioglossum azoricum",
+  "eppoCode": "OPGAZ"
+}

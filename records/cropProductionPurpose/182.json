@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "182",
+    "name": "food",
+    "added": "2014-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voedingsmiddel"
+      },
+      {
+        "lang": "fr",
+        "name": "aliment"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "182",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

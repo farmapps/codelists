@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "200",
+    "name": "TPP muscle St (0200)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TPP muscle St (0200)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "200",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

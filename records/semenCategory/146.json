@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "146",
+    "name": "DBW/F (146)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DBW/F (146)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "146",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

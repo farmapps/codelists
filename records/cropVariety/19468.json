@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19468",
+    "name": "White Force Reagan",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "White Force Reagan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19468",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

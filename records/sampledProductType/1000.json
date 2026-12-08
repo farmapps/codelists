@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1000",
+    "name": "Foodco",
+    "added": "2020-06-29T00:00:00Z",
+    "modified": "2020-07-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foodco",
+        "description": "Foodco: komt vrij bij de productie van aardappelvlokken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1000",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

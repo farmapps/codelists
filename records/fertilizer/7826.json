@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7826",
+    "name": "Green On Corn",
+    "added": "2025-08-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Green On Mais",
+        "description": "hoeveelheid uitgedrukt in kg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7826",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

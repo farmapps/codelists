@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010358",
+    "name": "Chinese evergreen",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zeemanstroost"
+      },
+      {
+        "lang": "fr",
+        "name": "Alglaonema"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010358",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Aglaonema commutatum",
+  "eppoCode": "AGLCM"
+}

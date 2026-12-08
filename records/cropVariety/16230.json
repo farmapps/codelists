@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16230",
+    "name": "Onbekend",
+    "added": "2012-12-13T00:00:00Z",
+    "deleted": "2013-09-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbekend",
+        "description": "vervallen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16230",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

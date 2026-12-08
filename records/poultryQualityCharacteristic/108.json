@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryQualityCharacteristic",
+  "listEntry": {
+    "entryId": "108",
+    "name": "uniformiteit (%)",
+    "added": "2019-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "uniformiteit (%)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "108",
+        "schemeId": "cl640"
+      }
+    ]
+  }
+}

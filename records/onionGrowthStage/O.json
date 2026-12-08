@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.onionGrowthStage",
+  "listEntry": {
+    "entryId": "O",
+    "name": "20% groen",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "20% groen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "O",
+        "schemeId": "cl039"
+      }
+    ]
+  }
+}

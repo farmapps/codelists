@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "011",
+    "name": "Swelm Nuy",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Swelm Nuy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "011",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KREKELS_01",
+    "name": "Handelsonderneming Krekels B.V. te Grashoek",
+    "added": "2018-12-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Handelsonderneming Krekels B.V. te Grashoek",
+        "description": "Handelsonderneming Krekels B.V., Spiesberg 25, 5985 NP Grashoek, KvK: 12018670."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KREKELS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

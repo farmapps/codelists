@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "237",
+    "name": "Oppervlakte die productie oplevert",
+    "added": "2015-07-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oppervlakte die productie oplevert"
+      },
+      {
+        "lang": "fr",
+        "name": "superficie cultivée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "237",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

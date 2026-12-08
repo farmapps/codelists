@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17491",
+    "name": "Rode Daresa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rode Daresa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17491",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

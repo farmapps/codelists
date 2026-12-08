@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "210",
+    "name": "nv Capra sa",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "nv Capra sa",
+        "description": "belgische veehouders"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "210",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

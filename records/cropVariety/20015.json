@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20015",
+    "name": "Leonella",
+    "added": "2018-02-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leonella"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20015",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

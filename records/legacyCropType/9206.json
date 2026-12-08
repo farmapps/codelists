@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9206",
+    "name": "Knoflook",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Knoflook"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9206",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

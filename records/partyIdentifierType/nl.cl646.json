@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "nl.cl646",
+    "name": "slaughterhoudeID",
+    "added": "2020-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "slachterij identifier, ePOULTRY"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "nl.cl646",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

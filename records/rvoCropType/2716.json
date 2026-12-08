@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2716",
+    "name": "Boerenkool, zaden en opkweekmateriaal",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boerenkool, zaden en opkweekmateriaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2716",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

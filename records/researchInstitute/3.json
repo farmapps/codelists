@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.researchInstitute",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Nak Agro",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nak Agro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl003"
+      }
+    ]
+  }
+}

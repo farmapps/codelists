@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "537",
+    "name": "Contamination pathological back",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bezoedeling pathologisch rug"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "537",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

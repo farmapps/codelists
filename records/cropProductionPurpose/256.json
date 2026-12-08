@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "256",
+    "name": "Naweiden",
+    "added": "2021-01-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Naweiden"
+      },
+      {
+        "lang": "fr",
+        "name": "pâturage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "256",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

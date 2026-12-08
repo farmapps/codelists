@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000009003",
+    "name": "Ureum",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ureum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000009003",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17249",
+    "name": "Red Rum",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Rum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17249",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

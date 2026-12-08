@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16808",
+    "name": "Precocissimo di Napoli",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Precocissimo di Napoli"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16808",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

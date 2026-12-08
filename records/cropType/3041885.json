@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041885",
+    "name": "False anemone",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schijnanemooon"
+      },
+      {
+        "lang": "fr",
+        "name": "Anémone fausse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041885",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Anemonopsis macrophylla",
+  "eppoCode": "BMOMA"
+}

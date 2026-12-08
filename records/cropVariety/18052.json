@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18052",
+    "name": "Silverwhale",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Silverwhale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18052",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

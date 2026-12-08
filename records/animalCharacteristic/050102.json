@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "050102",
+    "name": "Number of teats right before navel",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "050102",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

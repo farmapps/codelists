@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18110",
+    "name": "Smash",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smash"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18110",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

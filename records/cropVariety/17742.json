@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17742",
+    "name": "Saint-Esprit Ä… oeil rouge",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Saint-Esprit Ä… oeil rouge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17742",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

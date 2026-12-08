@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1221",
+    "name": "shoulder wound",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wond schouder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1221",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

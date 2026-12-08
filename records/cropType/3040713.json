@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040713",
+    "name": "Haired dog rose",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beklierde heggenroos"
+      },
+      {
+        "lang": "fr",
+        "name": "Eglaniter aux pholiolles obtueses"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040713",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rosa obtusifolia",
+  "eppoCode": "ROSOB"
+}

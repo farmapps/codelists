@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2020401",
+    "name": "Bean sprouts",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "deleted": "2015-01-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Taugé"
+      },
+      {
+        "lang": "fr",
+        "name": "Les germes de haricots"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2020401",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Vigna radiata",
+  "eppoCode": "PHSAU"
+}

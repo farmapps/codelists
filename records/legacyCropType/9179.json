@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9179",
+    "name": "Boerenkool (winter)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boerenkool (winter)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9179",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

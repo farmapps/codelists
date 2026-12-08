@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "90.01.04",
+    "name": "Regumate use to synchronise",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Regumate (synchronisatie)"
+      },
+      {
+        "lang": "de",
+        "name": "Geburtssynchronisation"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "90.01.04",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

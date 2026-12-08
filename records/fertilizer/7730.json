@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7730",
+    "name": "Lime-Life Organic",
+    "added": "2024-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lime-Life",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7730",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

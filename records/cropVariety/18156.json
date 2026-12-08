@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18156",
+    "name": "Soleiado",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Soleiado"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18156",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

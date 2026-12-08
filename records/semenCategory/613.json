@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "613",
+    "name": "Deense Duroc 248797 (613)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Deense Duroc 248797 (613)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "613",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20252",
+    "name": "Goldspring",
+    "added": "2020-01-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Goldspring"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20252",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

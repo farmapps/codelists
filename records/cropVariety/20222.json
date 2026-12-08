@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20222",
+    "name": "SY Galileoo",
+    "added": "2019-08-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SY Galileoo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20222",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

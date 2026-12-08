@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "671",
+    "name": "Change pos. gastrointestinal tract liver",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ligging maagdarmkanaal lever"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "671",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

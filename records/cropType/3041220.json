@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041220",
+    "name": "Lilac",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tuinsering"
+      },
+      {
+        "lang": "fr",
+        "name": "Osier de jardin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041220",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Syringa Hyacinthiflora",
+  "eppoCode": "SYRHC"
+}

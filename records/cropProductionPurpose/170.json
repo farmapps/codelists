@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "170",
+    "name": "Boon-wasboon",
+    "added": "2012-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boon-wasboon"
+      },
+      {
+        "lang": "fr",
+        "name": "haricot jaune"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "170",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

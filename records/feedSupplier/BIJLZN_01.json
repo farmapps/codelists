@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BIJLZN_01",
+    "name": "Fa. G. v.d. Bijl & Zn, Alphen ad Rijn",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fa. G. v.d. Bijl & Zn, Alphen ad Rijn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BIJLZN_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

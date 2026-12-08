@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12661",
+    "name": "Double Lion",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Double Lion"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12661",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

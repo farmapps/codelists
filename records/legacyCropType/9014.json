@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9014",
+    "name": "Hennep",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hennep"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9014",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

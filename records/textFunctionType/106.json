@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.textFunctionType",
+  "listEntry": {
+    "entryId": "106",
+    "name": "PaymentTerm",
+    "added": "2019-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "106",
+        "schemeId": "cl603"
+      }
+    ]
+  }
+}

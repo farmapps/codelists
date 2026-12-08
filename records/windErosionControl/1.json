@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.windErosionControl",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Organische mest",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Organische mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl027"
+      }
+    ]
+  }
+}

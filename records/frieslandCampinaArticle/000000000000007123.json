@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000007123",
+    "name": "Correctie garantieprijs eiwit 2020",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Correctie garantieprijs eiwit 2020"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000007123",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "471",
+    "name": "Agrotop AirMix 110-02",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrotop AirMix 110-02"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "471",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

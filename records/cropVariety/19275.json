@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19275",
+    "name": "Vidra 187",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vidra 187"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19275",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16916",
+    "name": "Professor Parrot",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Professor Parrot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16916",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "70900",
+    "name": "Full field fertizer spraying",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spuiten vloeibare mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "70900",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

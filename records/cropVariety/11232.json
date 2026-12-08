@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11232",
+    "name": "Bolray Vivi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bolray Vivi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11232",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

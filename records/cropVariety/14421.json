@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14421",
+    "name": "Jurassic",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jurassic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14421",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

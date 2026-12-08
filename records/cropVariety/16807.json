@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16807",
+    "name": "Précoce de Louviers",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Précoce de Louviers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16807",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

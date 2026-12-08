@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "101",
+    "name": "Turning profile",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diepploegen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "101",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

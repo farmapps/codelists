@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20740",
+    "name": "Folfer",
+    "added": "2023-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Folfer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20740",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

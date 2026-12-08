@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13437",
+    "name": "Furor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Furor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13437",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

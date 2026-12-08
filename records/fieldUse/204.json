@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "204",
+    "name": "Vruchtbomen en -struiken",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vruchtbomen en -struiken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "204",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

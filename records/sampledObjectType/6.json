@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectType",
+  "listEntry": {
+    "entryId": "6",
+    "name": "Water",
+    "added": "2013-12-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Water"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6",
+        "schemeId": "cl403"
+      }
+    ]
+  }
+}

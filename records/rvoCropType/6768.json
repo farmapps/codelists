@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6768",
+    "name": "Overig graszaad",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overig graszaad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6768",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

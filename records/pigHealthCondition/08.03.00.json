@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "08.03.00",
+    "name": "Quality of udder and teats",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kwaliteit uier/spenen"
+      },
+      {
+        "lang": "de",
+        "name": "Qualität striche"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "08.03.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

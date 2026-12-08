@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18422",
+    "name": "Sun Green",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sun Green"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18422",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

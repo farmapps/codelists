@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12690",
+    "name": "Dreadnought",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dreadnought"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12690",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110968",
+    "name": "Mechanican weed control",
+    "added": "2018-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kiek hakken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110968",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

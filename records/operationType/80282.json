@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80282",
+    "name": "Full field spraying with 95% drift reduction",
+    "added": "2026-04-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Volvelds met 95% driftreductie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80282",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

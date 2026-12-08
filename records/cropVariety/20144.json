@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20144",
+    "name": "Oktavia",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oktavia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20144",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

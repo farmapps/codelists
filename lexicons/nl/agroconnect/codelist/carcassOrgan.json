@@ -1,0 +1,32 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.carcassOrgan",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Carcass and organ code (Vion) (AgroConnect code list CL782)",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          },
+          "codeType": {
+            "type": "string",
+            "maxLength": 1000,
+            "description": "Whether the code is a carcass code or an organ code",
+            "knownValues": [
+              "carcass",
+              "organ"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

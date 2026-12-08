@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectType",
+  "listEntry": {
+    "entryId": "18",
+    "name": "Pool sample",
+    "added": "2026-06-23T00:00:00Z",
+    "modified": "2026-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Poolmonster"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18",
+        "schemeId": "cl403"
+      }
+    ]
+  }
+}

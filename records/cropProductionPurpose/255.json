@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "255",
+    "name": "Kuilen",
+    "added": "2021-01-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kuilen"
+      },
+      {
+        "lang": "fr",
+        "name": "fosses"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "255",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

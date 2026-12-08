@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15963",
+    "name": "Nerate",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nerate"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15963",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

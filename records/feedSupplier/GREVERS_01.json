@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "GREVERS_01",
+    "name": "Chr. Grevers Molenaarsbedrijf B.V., Sinderen",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chr. Grevers Molenaarsbedrijf B.V., Sinderen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GREVERS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

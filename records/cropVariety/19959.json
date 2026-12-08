@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19959",
+    "name": "SES RR747",
+    "added": "2017-05-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SES RR747"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19959",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

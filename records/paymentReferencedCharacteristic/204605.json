@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.paymentReferencedCharacteristic",
+  "listEntry": {
+    "entryId": "204605",
+    "name": "CumulatedPaymentUreum",
+    "added": "2018-08-31T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "204605",
+        "schemeId": "cl769"
+      }
+    ]
+  }
+}

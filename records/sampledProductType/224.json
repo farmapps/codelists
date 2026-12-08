@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "224",
+    "name": "Kaf (graan)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaf (graan)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "224",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

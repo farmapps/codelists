@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "320",
+    "name": "Bemonsterde laag",
+    "added": "2015-04-08T00:00:00Z",
+    "modified": "2015-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bemonsterde laag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "320",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "CME"
+  }
+}

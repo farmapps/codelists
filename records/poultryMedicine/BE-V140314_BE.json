@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V140314_BE",
+    "name": "Baytril 10% oral oplosbaar",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baytril 10% oral oplosbaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V140314",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

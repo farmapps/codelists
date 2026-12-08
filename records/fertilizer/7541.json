@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7541",
+    "name": "N-xt NP 12-16 + B Zn",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "N-xt NP 12-16 B Zn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7541",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

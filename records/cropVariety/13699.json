@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13699",
+    "name": "Gran Paradiso",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gran Paradiso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13699",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

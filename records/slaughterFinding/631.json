@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "631",
+    "name": "Infarct spleen",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Infarct milt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "631",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

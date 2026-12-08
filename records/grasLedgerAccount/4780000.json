@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4780000",
+    "name": "Zuivelbereiding",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuivelbereiding"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4780000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

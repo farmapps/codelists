@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pointLocationType",
+  "listEntry": {
+    "entryId": "5",
+    "name": "drainagemonding",
+    "added": "2015-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "drainagemonding"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl373"
+      }
+    ]
+  }
+}

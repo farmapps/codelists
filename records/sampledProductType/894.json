@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "894",
+    "name": "Snijmais kuil",
+    "added": "2019-05-01T00:00:00Z",
+    "deleted": "2020-09-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snijmais kuil",
+        "description": "Verwijderd; was dubbel met 178."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "894",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

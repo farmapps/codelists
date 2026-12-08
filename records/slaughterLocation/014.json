@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "014",
+    "name": "Slachthuis Geleen",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slachthuis Geleen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "014",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2128",
+    "name": "Multi-K Mg",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Multi-K Mg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2128",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

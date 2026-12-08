@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030120",
+    "name": "Alder",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Els"
+      },
+      {
+        "lang": "fr",
+        "name": "Aulne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030120",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Alnus sp",
+  "eppoCode": "ALUSS"
+}

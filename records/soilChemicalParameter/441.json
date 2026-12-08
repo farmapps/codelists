@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "441",
+    "name": "Ca-voorraad",
+    "added": "2021-02-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ca-voorraad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "441",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "D87"
+  }
+}

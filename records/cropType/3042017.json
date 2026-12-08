@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042017",
+    "name": "Bristle holly fern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zachte naaldvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Fougère à aiguilles souples"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042017",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Polystichum setiferum",
+  "eppoCode": "POISE"
+}

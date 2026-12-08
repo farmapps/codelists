@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VACR",
+    "name": "Chroom",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chroom"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VACR",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

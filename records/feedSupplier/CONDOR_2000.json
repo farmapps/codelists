@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_2000",
+    "name": "JL Agro Fourage | Heistraat 1 | 5445 AR Landhorst",
+    "added": "2015-08-19T00:00:00Z",
+    "modified": "2026-11-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "JL Agro Fourage | Heistraat 1 | 5445 AR Landhorst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_2000",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

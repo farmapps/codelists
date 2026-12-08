@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1105",
+    "name": "GOS after AM inspection",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GOS na AM keuring"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1105",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

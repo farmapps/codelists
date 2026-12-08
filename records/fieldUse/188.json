@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "188",
+    "name": "Zaaisjalot",
+    "added": "2014-10-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zaaisjalot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "188",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

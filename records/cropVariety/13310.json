@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13310",
+    "name": "Földeák 97",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Földeák 97"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13310",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

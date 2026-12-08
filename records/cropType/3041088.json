@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041088",
+    "name": "Flowering ash",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pluimes"
+      },
+      {
+        "lang": "fr",
+        "name": "Pluimes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041088",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Fraxinus ornus",
+  "eppoCode": "FRXOR"
+}

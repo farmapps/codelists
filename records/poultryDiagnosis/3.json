@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryDiagnosis",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Respiratory disorder",
+    "added": "2022-01-23T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl661"
+      }
+    ]
+  }
+}

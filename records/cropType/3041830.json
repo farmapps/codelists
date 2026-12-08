@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041830",
+    "name": "Broadleaf uniola",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Plataargras"
+      },
+      {
+        "lang": "fr",
+        "name": "L'herbe de figuier de Barbarie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041830",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Chasmanthium latifolium",
+  "eppoCode": "UNILA"
+}

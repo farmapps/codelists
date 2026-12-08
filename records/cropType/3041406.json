@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041406",
+    "name": "Hicks's yew",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Venijnboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Foxglove"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041406",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Taxus x media",
+  "eppoCode": "TAXME"
+}

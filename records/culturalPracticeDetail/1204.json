@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "1204",
+    "name": "Meteorological observation",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waarnemen weer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1204",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

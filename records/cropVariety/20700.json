@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20700",
+    "name": "Wild Rocket",
+    "added": "2023-01-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wild Rocket"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20700",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VPCDMK",
+    "name": "Partijber: Methodekuilen (1-2-3)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Partijber: Methodekuilen (1-2-3)",
+        "description": "1 = gehakseld + aangereden met shovel, 2 = gehakseld materiaal, 3 = aangereden met shovel,"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VPCDMK",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

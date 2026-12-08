@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nitrogenTestType",
+  "listEntry": {
+    "entryId": "BM",
+    "name": "Bladsteeltjesmethode in mg/kg",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bladsteeltjesmethode in mg/kg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BM",
+        "schemeId": "cl024"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16370",
+    "name": "Ov. suikerbiet",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ov. suikerbiet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16370",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

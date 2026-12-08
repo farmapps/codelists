@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigSkinColour",
+  "listEntry": {
+    "entryId": "11",
+    "name": "White & Greyish patches",
+    "added": "2020-01-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl645"
+      }
+    ]
+  }
+}

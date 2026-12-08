@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040872",
+    "name": "Weeping willow",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele treurwilg"
+      },
+      {
+        "lang": "fr",
+        "name": "Saule pleureur jaune"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040872",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Salix x sepulcralis",
+  "eppoCode": "SAXSC"
+}

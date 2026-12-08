@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20624",
+    "name": "SY Silverbull",
+    "added": "2022-07-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SY Silverbull"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20624",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

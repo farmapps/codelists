@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041743",
+    "name": "Lavender",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lavendel"
+      },
+      {
+        "lang": "fr",
+        "name": "Lavande"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041743",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lavandula intermedia",
+  "eppoCode": "LAVIN"
+}

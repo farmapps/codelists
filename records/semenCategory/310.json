@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "310",
+    "name": "TEE growth St (0310)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TEE growth St (0310)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "310",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

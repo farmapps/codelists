@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2794",
+    "name": "Overige niet genoemde groenten, zaden en opkweekmateriaal",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige niet genoemde groenten, zaden en opkweekmateriaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2794",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

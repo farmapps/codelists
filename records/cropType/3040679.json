@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040679",
+    "name": "Cane ash",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amerikaanse es"
+      },
+      {
+        "lang": "fr",
+        "name": "Chêne franc"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040679",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Fraxinus americana",
+  "eppoCode": "FRXAM"
+}

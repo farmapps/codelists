@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalSubcategory",
+  "listEntry": {
+    "entryId": "999",
+    "name": "animal subtype onbekend",
+    "added": "2023-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "animal subtype onbekend"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "999",
+        "schemeId": "cl460"
+      }
+    ]
+  }
+}

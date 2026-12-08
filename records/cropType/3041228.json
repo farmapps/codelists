@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041228",
+    "name": "Baby rose",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veelbloemige roos"
+      },
+      {
+        "lang": "fr",
+        "name": "Rose à grande fleur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041228",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rosa multiflora",
+  "eppoCode": "ROSMU"
+}

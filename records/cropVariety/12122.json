@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12122",
+    "name": "Corus",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Corus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12122",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

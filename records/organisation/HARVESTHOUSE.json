@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "HARVESTHOUSE",
+    "name": "Harvest house",
+    "added": "2023-11-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Harvest house"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HARVESTHOUSE",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19401",
+    "name": "Wadi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wadi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19401",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

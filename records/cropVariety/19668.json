@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19668",
+    "name": "Zantucot",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zantucot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19668",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

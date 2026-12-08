@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "44",
+    "name": "Vlees",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vlees"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "44",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigChargeOrPremium",
+  "listEntry": {
+    "entryId": "03",
+    "name": "type",
+    "added": "2023-06-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "type"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "03",
+        "schemeId": "cl649"
+      }
+    ]
+  }
+}

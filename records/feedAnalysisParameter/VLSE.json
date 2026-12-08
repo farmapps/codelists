@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VLSE",
+    "name": "NorFor: Se lds (mg)",
+    "added": "2015-12-05T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NorFor: Se lds (mg)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VLSE",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MGMKG"
+  }
+}

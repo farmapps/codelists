@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "072",
+    "name": "Family Farmers Piëtrain",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Family Farmers Piëtrain"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "072",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

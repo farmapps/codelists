@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19717",
+    "name": "Zora",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zora"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19717",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

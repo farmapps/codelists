@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3362",
+    "name": "Master beet salt",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Masterbietenzout"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3362",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

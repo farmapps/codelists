@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18188",
+    "name": "Sonnet",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sonnet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18188",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

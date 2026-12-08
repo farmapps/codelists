@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12763",
+    "name": "Early Belle",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Early Belle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12763",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

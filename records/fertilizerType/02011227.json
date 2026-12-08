@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02011227",
+    "name": "Digistaat",
+    "added": "2016-01-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Digistaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02011227",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3055",
+    "name": "NP 26-8 + 10SO3",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NP 26+8 + 10SO3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3055",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

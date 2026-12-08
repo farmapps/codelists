@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.comparisonOperator",
+  "listEntry": {
+    "entryId": "12",
+    "name": "True value",
+    "added": "2014-10-22T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl407"
+      }
+    ]
+  }
+}

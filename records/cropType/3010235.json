@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010235",
+    "name": "Green Dragon",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groene draak"
+      },
+      {
+        "lang": "fr",
+        "name": "Le dragon vert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010235",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pinellia pedatisecta",
+  "eppoCode": "PINPE"
+}

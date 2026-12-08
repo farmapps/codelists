@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigCategory",
+  "listEntry": {
+    "entryId": "8",
+    "name": "weaned sow",
+    "added": "2022-01-28T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "8",
+        "schemeId": "cl663"
+      }
+    ]
+  }
+}

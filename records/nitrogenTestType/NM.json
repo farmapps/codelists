@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nitrogenTestType",
+  "listEntry": {
+    "entryId": "NM",
+    "name": "N-mineraal in kg/ha",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "N-mineraal in kg/ha"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NM",
+        "schemeId": "cl024"
+      }
+    ]
+  }
+}

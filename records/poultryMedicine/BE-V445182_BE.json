@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V445182_BE",
+    "name": "Enroxal (HDPE fles)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Enroxal (HDPE fles)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V445182",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

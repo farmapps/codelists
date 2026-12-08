@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003873",
+    "name": "Vergoeding voeradditief",
+    "added": "2026-02-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vergoeding voeradditief"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003873",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

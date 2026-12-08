@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10285",
+    "name": "Amalia Rodrigues",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amalia Rodrigues"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10285",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

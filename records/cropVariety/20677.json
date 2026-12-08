@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20677",
+    "name": "Surprix",
+    "added": "2022-12-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Surprix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20677",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

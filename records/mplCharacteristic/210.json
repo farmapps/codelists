@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.mplCharacteristic",
+  "listEntry": {
+    "entryId": "210",
+    "name": "Broeikasgasuitstoot (kg CO2-eq/kg FPCM)",
+    "added": "2020-12-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Broeikasgasuitstoot (kg CO2-eq/kg FPCM)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "210",
+        "schemeId": "cl771"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "CO2EQFPCM"
+  }
+}

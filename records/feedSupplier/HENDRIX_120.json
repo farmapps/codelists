@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_120",
+    "name": "Landwaard Agri Business Woudrichem",
+    "added": "2010-04-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Landwaard Agri Business Woudrichem"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_120",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

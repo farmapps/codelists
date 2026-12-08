@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "181",
+    "name": "Agrotop F 110-08",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrotop F 110-08"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "181",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_39356",
+    "name": "Firma Vos, Nederhemert",
+    "added": "2025-08-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Firma Vos, Nederhemert",
+        "description": "Firma Vos, Molenstraat 83, 5317 JE, Nederhemert, NL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_39356",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.allocationType",
+  "listEntry": {
+    "entryId": "BIOCID",
+    "name": "Biocide (los, staat nu bij RUB-lijst)",
+    "added": "2017-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Biocide (los, staat nu bij RUB-lijst)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BIOCID",
+        "schemeId": "cl271"
+      }
+    ]
+  }
+}

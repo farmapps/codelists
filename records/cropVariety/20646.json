@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20646",
+    "name": "Skyway",
+    "added": "2022-11-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Skyway"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20646",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

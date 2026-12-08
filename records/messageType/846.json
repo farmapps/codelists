@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "846",
+    "name": "FeedIngredientsProvenance",
+    "added": "2022-10-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FeedIngredientsProvenance"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "846",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

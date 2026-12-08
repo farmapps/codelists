@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V371935_BE",
+    "name": "Doxyveto-Citrix (Zak)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Doxyveto-Citrix (Zak)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V371935",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

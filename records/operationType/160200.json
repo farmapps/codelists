@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "160200",
+    "name": "Trench rotovating",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Greppelfrezen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "160200",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7912",
+    "name": "NP 11/27",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NP 11/27"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7912",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

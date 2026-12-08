@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11856",
+    "name": "Chevy",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chevy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11856",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

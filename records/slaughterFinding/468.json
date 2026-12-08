@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "468",
+    "name": "Shoulder inflammation",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontsteking schouder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "468",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

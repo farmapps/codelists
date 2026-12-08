@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10565",
+    "name": "Arnesa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Arnesa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10565",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

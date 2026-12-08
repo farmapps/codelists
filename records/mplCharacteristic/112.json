@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.mplCharacteristic",
+  "listEntry": {
+    "entryId": "112",
+    "name": "Gemiddelde levensduur in dagen van maand",
+    "added": "2020-12-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gemiddelde levensduur in dagen van maand"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "112",
+        "schemeId": "cl771"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "DAY"
+  }
+}

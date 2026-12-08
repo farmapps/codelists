@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040818",
+    "name": "Multicolored morning glory",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Driekleurige winde"
+      },
+      {
+        "lang": "fr",
+        "name": "Liseron tricolore"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040818",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ipomoea tricolor",
+  "eppoCode": "IPOTO"
+}

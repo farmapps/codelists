@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18094",
+    "name": "Skeena",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Skeena"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18094",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

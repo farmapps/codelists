@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82040",
+    "name": "Fumigate",
+    "added": "2018-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verdampen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82040",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

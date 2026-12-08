@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18278",
+    "name": "Stabilo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stabilo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18278",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

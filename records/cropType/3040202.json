@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040202",
+    "name": "Lobelia",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lobelia"
+      },
+      {
+        "lang": "fr",
+        "name": "Lobelia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040202",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lobelia sp",
+  "eppoCode": "LOBSS"
+}

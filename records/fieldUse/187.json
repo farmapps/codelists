@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "187",
+    "name": "Plantsjalot",
+    "added": "2014-10-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Plantsjalot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "187",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

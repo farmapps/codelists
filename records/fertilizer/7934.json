@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7934",
+    "name": "Basfoliar ReSist SL",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Basfoliar ReSist SL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7934",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

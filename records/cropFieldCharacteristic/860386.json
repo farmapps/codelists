@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860386",
+    "name": "Teeltfrequentie",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Teeltfrequentie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860386",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

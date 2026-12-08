@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10370",
+    "name": "Anastasia Öko Biopil",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Anastasia Öko Biopil"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10370",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

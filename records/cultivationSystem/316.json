@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "316",
+    "name": "Tijdelijk bedekt niet kerende grondbewerking biologisch",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt niet kerende grondbewerking biologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "316",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

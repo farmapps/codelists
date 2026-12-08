@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14763",
+    "name": "Lady Aggie",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lady Aggie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14763",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

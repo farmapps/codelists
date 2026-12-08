@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.greenlinqOperationType",
+  "listEntry": {
+    "entryId": "55",
+    "name": "plaatsen",
+    "added": "2017-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "plaatsen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "55",
+        "schemeId": "cl434"
+      }
+    ]
+  }
+}

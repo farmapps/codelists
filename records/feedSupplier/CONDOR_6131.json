@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_6131",
+    "name": "De Bruijn Agri Made, Made",
+    "added": "2015-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "De Bruijn Agri Made, Made"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_6131",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

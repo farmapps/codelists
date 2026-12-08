@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "cusnr",
+    "name": "customer number",
+    "added": "2019-12-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "customer number"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "cusnr",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

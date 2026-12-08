@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17426",
+    "name": "Rigoléto",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rigoléto"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17426",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

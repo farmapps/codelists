@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalSubcategory",
+  "listEntry": {
+    "entryId": "401",
+    "name": "biggen",
+    "added": "2023-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "biggen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "401",
+        "schemeId": "cl460"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19732",
+    "name": "Dukaat",
+    "added": "2013-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dukaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19732",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

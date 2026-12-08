@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12220",
+    "name": "Csardas",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Csardas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12220",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19960",
+    "name": "Monterrey",
+    "added": "2017-05-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monterrey"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19960",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

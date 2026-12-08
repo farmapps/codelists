@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "227",
+    "name": "Steegro Belgie",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Steegro Belgie",
+        "description": "belgische veehouders"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "227",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

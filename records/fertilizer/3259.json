@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3259",
+    "name": "Calvin HF",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Calvin HF"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3259",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

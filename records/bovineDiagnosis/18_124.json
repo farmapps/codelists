@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "18_124",
+    "name": "Oorontsteking",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oorontsteking"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "124",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "18",
+  "healingPeriodDays": 21
+}

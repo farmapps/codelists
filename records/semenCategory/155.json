@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "155",
+    "name": "Target OUD (155)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Target OUD (155)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "155",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

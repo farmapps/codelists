@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10793",
+    "name": "Balsas",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Balsas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10793",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

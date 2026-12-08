@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observationInterpretation",
+  "listEntry": {
+    "entryId": "116",
+    "name": "Water + drain",
+    "added": "2021-08-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Water + drain"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "116",
+        "schemeId": "cl424"
+      }
+    ]
+  }
+}

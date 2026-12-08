@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11519",
+    "name": "Calvo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Calvo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11519",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

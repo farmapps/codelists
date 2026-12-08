@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82139",
+    "name": "Thermic weed control by robot",
+    "added": "2019-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onkruidrobot Thermisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82139",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

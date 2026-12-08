@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040170",
+    "name": "Hydrangea",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hortensia"
+      },
+      {
+        "lang": "fr",
+        "name": "Hortensia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040170",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hydrangea macrophylla",
+  "eppoCode": "HYEMA"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V473173_BE",
+    "name": "Tylogran (Combi-tin)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tylogran (Combi-tin)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V473173",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

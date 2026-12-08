@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_119058_NL",
+    "name": "Phenocillin 800 mg/g poeder",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Phenocillin 800 mg/g poeder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 119058",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

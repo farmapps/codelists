@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041773",
+    "name": "Creeping muelenbeckia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Muehlenbeckia"
+      },
+      {
+        "lang": "fr",
+        "name": "Muehlenbeckia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041773",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Muehlenbeckia axillaris",
+  "eppoCode": "MUEAX"
+}

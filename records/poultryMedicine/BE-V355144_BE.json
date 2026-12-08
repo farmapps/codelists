@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V355144_BE",
+    "name": "Floxamax 10%",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Floxamax 10%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V355144",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

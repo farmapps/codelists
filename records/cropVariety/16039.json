@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16039",
+    "name": "Niz 37-02",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Niz 37-02"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16039",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

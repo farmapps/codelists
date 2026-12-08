@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.qualityResult",
+  "listEntry": {
+    "entryId": "1",
+    "name": "double analyses",
+    "added": "2015-09-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "in duplo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl892"
+      }
+    ]
+  }
+}

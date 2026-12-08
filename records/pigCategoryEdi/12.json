@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigCategoryEdi",
+  "listEntry": {
+    "entryId": "12",
+    "name": "rearing piglet",
+    "added": "2019-10-21T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl608"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18096",
+    "name": "Skinado",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Skinado"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18096",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

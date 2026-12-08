@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17101",
+    "name": "Rapier",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rapier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17101",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

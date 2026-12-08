@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "104",
+    "name": "energy",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bioenergie"
+      },
+      {
+        "lang": "fr",
+        "name": "énergie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "104",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

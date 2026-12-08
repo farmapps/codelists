@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBGSPR",
+    "name": "Weisbach: BiogasopbrLiter/kg pr",
+    "added": "2018-09-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weisbach: BiogasopbrLiter/kg pr"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBGSPR",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "H83"
+  }
+}

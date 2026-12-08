@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040225",
+    "name": "Sage / Phlomis",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brandkruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Épilobe à feuilles étroites"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040225",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Phlomis fruticosa",
+  "eppoCode": "PLMFR"
+}

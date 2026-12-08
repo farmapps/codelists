@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "422",
+    "name": "John Deere PSULDQ 2003A",
+    "added": "2019-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "John Deere PSULDQ 2003A"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "422",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

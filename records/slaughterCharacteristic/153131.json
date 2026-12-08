@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153131",
+    "name": "% IMF",
+    "added": "2021-07-09T00:00:00Z",
+    "modified": "2021-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "% Intramusculair vet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153131",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

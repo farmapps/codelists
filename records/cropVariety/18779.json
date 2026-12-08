@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18779",
+    "name": "Tete a Tete",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tete a Tete"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18779",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

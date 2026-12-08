@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20831",
+    "name": "Bebop",
+    "added": "2024-09-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bebop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20831",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

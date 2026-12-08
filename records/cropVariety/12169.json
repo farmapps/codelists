@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12169",
+    "name": "Crespo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crespo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12169",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

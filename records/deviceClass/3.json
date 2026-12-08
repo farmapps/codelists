@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.deviceClass",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Secondary Tillage",
+    "added": "2014-08-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Secondary Tillage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl294"
+      }
+    ]
+  }
+}

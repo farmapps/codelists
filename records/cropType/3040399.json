@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040399",
+    "name": "Lemon bee balm",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bergamotplant"
+      },
+      {
+        "lang": "fr",
+        "name": "Monarde citron"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040399",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Monarda citriodora",
+  "eppoCode": "MOACI"
+}

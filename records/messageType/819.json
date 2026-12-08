@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "819",
+    "name": "getSlaughterResults",
+    "added": "2021-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "getSlaughterResults"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "819",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

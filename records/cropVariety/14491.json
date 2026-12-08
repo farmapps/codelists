@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14491",
+    "name": "Kasjer",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kasjer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14491",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

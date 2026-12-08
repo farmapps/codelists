@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010207",
+    "name": "Kahili garland lily",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Siergember"
+      },
+      {
+        "lang": "fr",
+        "name": "Gingembre ornemental"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010207",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hedychium gardnerianum",
+  "eppoCode": "HEYGA"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7579",
+    "name": "Top Mix Lily",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Mix Lelie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7579",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

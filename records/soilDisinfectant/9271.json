@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "9271",
+    "name": "Mocap 20 gs",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mocap 20 gs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9271",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

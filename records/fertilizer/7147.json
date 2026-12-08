@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7147",
+    "name": "Laying hen manure, straw",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fiente de pondeuse - paille"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7147",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

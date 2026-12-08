@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3269",
+    "name": "FLEX Cabbage NP 22-5 + B Mg",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flex Kool NP 22+5 B Mg",
+        "description": "en alle sporenelementen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3269",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

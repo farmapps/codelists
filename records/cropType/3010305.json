@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010305",
+    "name": "Christ's thorn",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Christusdoorn"
+      },
+      {
+        "lang": "fr",
+        "name": "L'érable du Christ"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010305",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Euphorbia milii",
+  "eppoCode": "EPHML"
+}

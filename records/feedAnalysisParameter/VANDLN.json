@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VANDLN",
+    "name": "Cncps: LagTime NDF NIRS",
+    "added": "2025-12-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cncps: LagTime NDF NIRS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VANDLN",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "HUR"
+  }
+}

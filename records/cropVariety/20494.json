@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20494",
+    "name": "Adventure",
+    "added": "2021-07-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Adventure"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20494",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

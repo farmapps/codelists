@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041433",
+    "name": "Elecampane",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alant"
+      },
+      {
+        "lang": "fr",
+        "name": "Inule"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041433",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Inula magnifica",
+  "eppoCode": "INUMA"
+}

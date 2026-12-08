@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514083",
+    "name": "Corr. eiwopbrengst voorg. per.",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Corr. eiwopbrengst voorg. per."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514083",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

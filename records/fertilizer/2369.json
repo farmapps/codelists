@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2369",
+    "name": "Liquid pig slurry (53A)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vl.varkensdrijfmest (53A)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2369",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

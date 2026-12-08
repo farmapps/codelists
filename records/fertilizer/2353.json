@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2353",
+    "name": "Liquid pig manure, solid fraction (40A)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vl.varkensmest vast(40A)",
+        "description": "Bron: Eurofins Agro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2353",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

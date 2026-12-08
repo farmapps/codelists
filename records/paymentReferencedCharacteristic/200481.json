@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.paymentReferencedCharacteristic",
+  "listEntry": {
+    "entryId": "200481",
+    "name": "AverageFatDairyCompany",
+    "added": "2018-08-31T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "200481",
+        "schemeId": "cl769"
+      }
+    ]
+  }
+}

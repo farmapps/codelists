@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.greenManure",
+  "listEntry": {
+    "entryId": "BK",
+    "name": "Bladkool",
+    "added": "2024-01-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bladkool",
+        "description": "was dubbel met BL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BK",
+        "schemeId": "cl104"
+      }
+    ]
+  }
+}

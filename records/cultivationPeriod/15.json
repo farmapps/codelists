@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationPeriod",
+  "listEntry": {
+    "entryId": "15",
+    "name": "late",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "laat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15",
+        "schemeId": "cl253"
+      }
+    ]
+  }
+}

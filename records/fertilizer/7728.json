@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7728",
+    "name": "Struvite",
+    "added": "2024-10-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Struviet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7728",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

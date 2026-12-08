@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "ZLTO",
+    "name": "ZLTO",
+    "added": "2017-10-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ZLTO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ZLTO",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80400",
+    "name": "Shielded inter row band spraying",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kappenbespuiting (tussen rij)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80400",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

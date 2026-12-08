@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBOK",
+    "name": "Overige koolhydraten",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige koolhydraten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBOK",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

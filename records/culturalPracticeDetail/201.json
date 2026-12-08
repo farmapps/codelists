@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "201",
+    "name": "Stubble tillage",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grondbewerken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "201",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

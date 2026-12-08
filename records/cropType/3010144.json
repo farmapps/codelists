@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010144",
+    "name": "Hyacinth",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hyacint"
+      },
+      {
+        "lang": "fr",
+        "name": "Jacinthe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010144",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hyacinthus sp",
+  "eppoCode": "HYASS"
+}

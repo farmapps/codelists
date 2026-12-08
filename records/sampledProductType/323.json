@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "323",
+    "name": "Raapzaad-/koolzaadschilfers",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Raapzaad-/koolzaadschilfers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "323",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

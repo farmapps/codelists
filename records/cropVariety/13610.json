@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13610",
+    "name": "Gluhwein",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gluhwein"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13610",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

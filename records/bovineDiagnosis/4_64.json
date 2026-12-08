@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "4_64",
+    "name": "Witvuilen (> 14 dgn, niet helder)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witvuilen (> 14 dgn, niet helder)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "64",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "4",
+  "healingPeriodDays": 25
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VPVM22",
+    "name": "Ned rund: Voeder Eenheid Melk 2022 in product",
+    "added": "2023-07-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: Voeder Eenheid Melk 2022 in product"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VPVM22",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "VEMKGM"
+  }
+}

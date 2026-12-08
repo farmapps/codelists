@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.calamity",
+  "listEntry": {
+    "entryId": "WINDHO",
+    "name": "Windhoos",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Windhoos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WINDHO",
+        "schemeId": "cl019"
+      }
+    ]
+  }
+}

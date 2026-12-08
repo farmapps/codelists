@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7301",
+    "name": "Grasmix Kali Se",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasmix Kali Se"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7301",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

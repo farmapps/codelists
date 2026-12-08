@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000000209",
+    "name": "Deelweidegangtoeslag",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Deelweidegangtoeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000000209",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

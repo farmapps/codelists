@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1085",
+    "name": "Maisvoerschroot",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maisvoerschroot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1085",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

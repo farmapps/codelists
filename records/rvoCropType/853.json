@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "853",
+    "name": "Bonen, tuin- (droog te oogsten) (geen consumptie)",
+    "added": "1970-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonen, tuin- (droog te oogsten) (geen consumptie)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "853",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

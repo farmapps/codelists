@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1107",
+    "name": "Zig-zag harrowing",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schudeggen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1107",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

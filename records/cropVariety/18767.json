@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18767",
+    "name": "Terminillo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Terminillo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18767",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

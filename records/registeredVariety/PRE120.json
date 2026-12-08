@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.registeredVariety",
+  "listEntry": {
+    "entryId": "PRE120",
+    "name": "Bell",
+    "added": "2004-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bell"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PRE120",
+        "schemeId": "cl375"
+      }
+    ]
+  },
+  "crop": "Prei"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7689",
+    "name": "TopCote Onion 27-0-13.5",
+    "added": "2021-12-03T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TopCote Ui 27+0+13,5"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7689",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

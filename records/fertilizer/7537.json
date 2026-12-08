@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7537",
+    "name": "Nutri-Key Shuttle Seven",
+    "added": "2020-11-12T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutri-Key Shuttle Seven"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7537",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

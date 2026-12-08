@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0570",
+    "name": "Van het Spijker, Vriezeveen",
+    "added": "2015-12-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van het Spijker, Vriezeveen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0570",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

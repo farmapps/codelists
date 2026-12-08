@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observationInterpretation",
+  "listEntry": {
+    "entryId": "110",
+    "name": "Bij EC 3,70",
+    "added": "2021-08-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bij EC 3,70"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110",
+        "schemeId": "cl424"
+      }
+    ]
+  }
+}

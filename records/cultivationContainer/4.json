@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationContainer",
+  "listEntry": {
+    "entryId": "4",
+    "name": "tray",
+    "added": "2015-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "tray"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl891"
+      }
+    ]
+  }
+}

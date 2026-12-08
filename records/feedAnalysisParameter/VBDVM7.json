@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBDVM7",
+    "name": "Ned rund: Darmverteerbaar Methionine CVB2007",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: Darmverteerbaar Methionine CVB2007"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBDVM7",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

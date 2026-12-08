@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "104000",
+    "name": "Grazing",
+    "added": "2022-03-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beweiden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "104000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

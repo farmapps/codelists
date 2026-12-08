@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17867",
+    "name": "Savona",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Savona"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17867",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

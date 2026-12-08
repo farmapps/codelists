@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "370",
+    "name": "Van Boerdonk (370)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Boerdonk (370)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "370",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

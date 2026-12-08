@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "160",
+    "name": "Zetmeel-namalers",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zetmeel-namalers"
+      },
+      {
+        "lang": "fr",
+        "name": "Amidon / namalers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "160",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041240",
+    "name": "Geraldton wax flower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wasbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Waxflower"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041240",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Chamelaucium uncinatum",
+  "eppoCode": "CQAUN"
+}

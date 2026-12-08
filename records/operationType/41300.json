@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "41300",
+    "name": "Chisel ploughing and packing",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cultivateren en vorenpakken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "41300",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

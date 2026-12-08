@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19792",
+    "name": "Paramount",
+    "added": "2015-02-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paramount"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19792",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

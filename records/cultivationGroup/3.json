@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationGroup",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Ornamentals",
+    "added": "2012-11-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sierteeltgewassen"
+      },
+      {
+        "lang": "fr",
+        "name": "Plantes ornementales"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl259"
+      }
+    ]
+  }
+}

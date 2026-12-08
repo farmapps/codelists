@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17384",
+    "name": "Revanche",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Revanche"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17384",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

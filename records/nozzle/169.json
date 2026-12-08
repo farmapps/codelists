@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "169",
+    "name": "TeeJet AIXR 110-03",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet AIXR 110-03"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "169",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

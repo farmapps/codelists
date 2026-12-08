@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationGroup",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Arable crops",
+    "added": "2012-11-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Akkerbouwgewassen"
+      },
+      {
+        "lang": "fr",
+        "name": "Terre arable"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl259"
+      }
+    ]
+  }
+}

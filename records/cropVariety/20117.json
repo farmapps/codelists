@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20117",
+    "name": "Maribelle",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maribelle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20117",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

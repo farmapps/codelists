@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1253",
+    "name": "Edema vulva/scrotum",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oedeem vulva/scrotum (vs)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1253",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

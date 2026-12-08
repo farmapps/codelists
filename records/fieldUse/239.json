@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "239",
+    "name": "Op stellingen productie",
+    "added": "2015-07-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Op stellingen productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "239",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

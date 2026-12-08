@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17827",
+    "name": "Santiago",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Santiago"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17827",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VARVHN",
+    "name": "Ruw vet na hydrolyse NIRS",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruw vet na hydrolyse NIRS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VARVHN",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

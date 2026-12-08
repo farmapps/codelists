@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBP_BE",
+    "name": "Beschikbaar fosfor berekend",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beschikbaar fosfor berekend"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBP_BE",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

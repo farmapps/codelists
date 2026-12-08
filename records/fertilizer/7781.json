@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7781",
+    "name": "Multicote 8M 17-11-11 + 2MgO",
+    "added": "2025-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Multicote 8M 17+11+11 + 2MgO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7781",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

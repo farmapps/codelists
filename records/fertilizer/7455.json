@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7455",
+    "name": "Potassium chloride, liquid",
+    "added": "2020-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaliumchloride vlb.",
+        "description": "Royal Brinkman"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7455",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

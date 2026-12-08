@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3108",
+    "name": "NK 15-20 + 5MgO",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NK 15+20+5MgO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3108",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

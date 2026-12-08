@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "50000",
+    "name": "Seedbed preparation",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bereiden zaai-, poot-, plantbed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "50000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

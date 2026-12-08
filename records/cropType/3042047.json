@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042047",
+    "name": "African Daisy",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gerbera"
+      },
+      {
+        "lang": "fr",
+        "name": "Gerbera"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042047",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Gerbera jamesonii",
+  "eppoCode": "GEBJA"
+}

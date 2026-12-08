@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040904",
+    "name": "California privet",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Haagliguster"
+      },
+      {
+        "lang": "fr",
+        "name": "Charme commun"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040904",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ligustrum ovalifolium",
+  "eppoCode": "LIGOV"
+}

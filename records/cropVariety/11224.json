@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11224",
+    "name": "Bolesta",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bolesta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11224",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

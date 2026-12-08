@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "526",
+    "name": "Contamination forelimb slaughter process",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bezoedeling slachtproces voorpoot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "526",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

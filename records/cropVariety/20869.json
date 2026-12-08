@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20869",
+    "name": "Inspector",
+    "added": "2025-01-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Inspector"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20869",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

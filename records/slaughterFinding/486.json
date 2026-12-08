@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "486",
+    "name": "Inflammation lung",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontsteking long"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "486",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

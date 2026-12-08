@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "151",
+    "name": "John Deere Twin Fluid 042",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "John Deere Twin Fluid 042"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "151",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

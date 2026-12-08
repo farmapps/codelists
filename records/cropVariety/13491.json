@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13491",
+    "name": "Gaudry 3",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gaudry 3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13491",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

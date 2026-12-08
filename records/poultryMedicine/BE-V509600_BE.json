@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V509600_BE",
+    "name": "Doxyveto-Citrix (Pot)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Doxyveto-Citrix (Pot)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V509600",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "309",
+    "name": "Fokbeer (309)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fokbeer (309)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "309",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

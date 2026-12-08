@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "388",
+    "name": "Zaad (bestraald)",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2026-03-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zaad (bestraald)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "388",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

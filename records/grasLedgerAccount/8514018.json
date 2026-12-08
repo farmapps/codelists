@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514018",
+    "name": "Beslaglegging",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beslaglegging"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514018",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

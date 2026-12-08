@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "41",
+    "name": "Sepsis/Generalized Disease",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sepsis / Gegeneraliseerde ziekte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "41",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

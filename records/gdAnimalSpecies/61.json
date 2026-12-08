@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "61",
+    "name": "Pauw",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pauw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "61",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

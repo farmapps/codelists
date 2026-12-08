@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "305",
+    "name": "Tarwe (korrel, DS=860 g/kg)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tarwe (korrel, DS=860 g/kg)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "305",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

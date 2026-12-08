@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "312",
+    "name": "TEE growth Groei 3 (8312)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TEE growth Groei 3 (8312)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "312",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

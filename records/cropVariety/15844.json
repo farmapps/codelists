@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15844",
+    "name": "Music Art",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Music Art"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15844",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

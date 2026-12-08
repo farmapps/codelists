@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20846",
+    "name": "Barranco",
+    "added": "2024-10-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barranco"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20846",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilStructure",
+  "listEntry": {
+    "entryId": "SL",
+    "name": "Slecht",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slecht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SL",
+        "schemeId": "cl209"
+      }
+    ]
+  }
+}

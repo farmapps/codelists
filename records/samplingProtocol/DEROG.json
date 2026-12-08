@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.samplingProtocol",
+  "listEntry": {
+    "entryId": "DEROG",
+    "name": "Derogatie",
+    "added": "2016-02-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Derogatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "DEROG",
+        "schemeId": "cl269"
+      }
+    ]
+  }
+}

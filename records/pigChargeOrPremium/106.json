@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigChargeOrPremium",
+  "listEntry": {
+    "entryId": "106",
+    "name": "basisprijs",
+    "added": "2020-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "basisprijs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "106",
+        "schemeId": "cl649"
+      }
+    ]
+  }
+}

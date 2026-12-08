@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "098",
+    "name": "Slachthuis Ebergen",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slachthuis Ebergen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "098",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

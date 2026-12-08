@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041988",
+    "name": "Lady fern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wijfjesvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Fougère rouge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041988",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Athyrium filix-femina",
+  "eppoCode": "ATUFF"
+}

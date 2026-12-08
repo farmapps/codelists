@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7383",
+    "name": "Entec perfect",
+    "added": "2019-08-01T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Entec perfect"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7383",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

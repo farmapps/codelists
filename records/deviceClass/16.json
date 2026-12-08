@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.deviceClass",
+  "listEntry": {
+    "entryId": "16",
+    "name": "Skidders",
+    "added": "2014-08-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Skidders"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16",
+        "schemeId": "cl294"
+      }
+    ]
+  }
+}

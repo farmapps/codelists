@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7440",
+    "name": "TopCote Pootgoed N35",
+    "added": "2019-08-01T00:00:00Z",
+    "modified": "2019-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TopCote Pootgoed N35"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7440",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

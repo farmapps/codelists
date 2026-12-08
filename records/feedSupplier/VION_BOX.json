@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VION_BOX",
+    "name": "Vion Boxtel BV, Boseind 10, Boxtel",
+    "added": "2020-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vion Boxtel BV, Boseind 10, Boxtel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VION_BOX",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

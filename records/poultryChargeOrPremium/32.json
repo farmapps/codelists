@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryChargeOrPremium",
+  "listEntry": {
+    "entryId": "32",
+    "name": "Organen afkeur",
+    "added": "2021-04-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Organen afkeur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "32",
+        "schemeId": "cl641"
+      }
+    ]
+  }
+}

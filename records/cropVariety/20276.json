@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20276",
+    "name": "Aprista",
+    "added": "2020-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aprista"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20276",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

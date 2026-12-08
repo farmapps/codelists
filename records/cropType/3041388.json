@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041388",
+    "name": "Glorybower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pindakaasplant"
+      },
+      {
+        "lang": "fr",
+        "name": "Usine de beurre d'arachide"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041388",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Clerodendrum bungei",
+  "eppoCode": "CLZBU"
+}

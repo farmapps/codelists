@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17047",
+    "name": "Racoon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Racoon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17047",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

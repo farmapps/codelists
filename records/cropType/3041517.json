@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041517",
+    "name": "Milky bellflower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Celtisbladklokje"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle des feuilles de Celtis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041517",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Campanula lactiflora",
+  "eppoCode": "CMPLA"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3190",
+    "name": "Gafsa soft natural phosphate",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gafsa zacht natuurfosfaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3190",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

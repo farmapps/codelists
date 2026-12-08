@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19739",
+    "name": "Orangina",
+    "added": "2013-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Orangina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19739",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

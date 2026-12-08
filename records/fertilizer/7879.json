@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7879",
+    "name": "VITALo SOL GOLD SC",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "VITALo SOL GOLD SC"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7879",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

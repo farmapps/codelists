@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7424",
+    "name": "Maismaster 26-5 + 0.2 B, liquid",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maismaster vlb 26-5 +0.2 B"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7424",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

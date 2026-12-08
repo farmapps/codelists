@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11206",
+    "name": "Bodillis",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bodillis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11206",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

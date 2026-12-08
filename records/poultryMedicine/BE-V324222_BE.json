@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V324222_BE",
+    "name": "Tilmovet 25% Oral Solution",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tilmovet 25% Oral Solution"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V324222",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

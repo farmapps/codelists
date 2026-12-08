@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10341",
+    "name": "Amoroso",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amoroso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10341",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

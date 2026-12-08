@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "SAMENWERKING_01",
+    "name": "De Samenwerking, Haastrecht",
+    "added": "2012-02-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "De Samenwerking, Haastrecht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SAMENWERKING_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

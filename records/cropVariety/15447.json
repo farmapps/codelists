@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15447",
+    "name": "Mayline",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mayline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15447",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

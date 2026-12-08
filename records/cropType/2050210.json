@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2050210",
+    "name": "Washed carrots",
+    "added": "2014-12-11T00:00:00Z",
+    "modified": "2024-03-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waspeen",
+        "description": "Moet eigenlijk als Peen (2050201) geregistreerd worden met een specifiek teeltdoel uit CL251."
+      },
+      {
+        "lang": "fr",
+        "name": "Carotte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2050210",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Daucus carota subsp. sativus",
+  "eppoCode": "DAUCS"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "3736",
+    "name": "Vlas, vezel-",
+    "added": "2011-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vlas, vezel-"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3736",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

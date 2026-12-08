@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7466",
+    "name": "Citrocal",
+    "added": "2020-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Citrocal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7466",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

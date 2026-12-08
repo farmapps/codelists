@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14037",
+    "name": "Honky Tonk",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Honky Tonk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14037",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

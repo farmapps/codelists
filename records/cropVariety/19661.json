@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19661",
+    "name": "Zambezi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zambezi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19661",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

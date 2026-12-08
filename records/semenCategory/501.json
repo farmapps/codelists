@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "501",
+    "name": "TDD muscle E (0501)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TDD muscle E (0501)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "501",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

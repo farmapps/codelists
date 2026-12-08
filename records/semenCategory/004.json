@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "004",
+    "name": "Topigs N-lijn (004)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Topigs N-lijn (004)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "004",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

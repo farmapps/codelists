@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19609",
+    "name": "Yellow Flash",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Yellow Flash"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19609",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

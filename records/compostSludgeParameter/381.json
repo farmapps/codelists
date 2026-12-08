@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.compostSludgeParameter",
+  "listEntry": {
+    "entryId": "381",
+    "name": "Electric Conductivity",
+    "added": "2023-09-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geleidingsvermogen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "381",
+        "schemeId": "cl499"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MSCME"
+  }
+}

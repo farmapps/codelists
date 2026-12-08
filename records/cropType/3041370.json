@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041370",
+    "name": "Korean pine",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koreaanse den"
+      },
+      {
+        "lang": "fr",
+        "name": "Le pin coréen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041370",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pinus koraiensis",
+  "eppoCode": "PIUKO"
+}

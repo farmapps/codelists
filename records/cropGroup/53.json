@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropGroup",
+  "listEntry": {
+    "entryId": "53",
+    "name": "Medicinale kruidgewassen",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Medicinale kruidgewassen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "53",
+        "schemeId": "cl260"
+      }
+    ]
+  }
+}

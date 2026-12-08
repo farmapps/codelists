@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "KM_UREA",
+    "name": "Ureum",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ureum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KM_UREA",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

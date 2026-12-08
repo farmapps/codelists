@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectCharacteristic",
+  "listEntry": {
+    "entryId": "40",
+    "name": "Veldomstandigheden / field condition",
+    "added": "2026-09-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veldomstandigheden / field condition"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "40",
+        "schemeId": "cl408"
+      }
+    ]
+  }
+}

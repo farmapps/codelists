@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBGFKH",
+    "name": "Schothorst: GFKH",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schothorst: GFKH"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBGFKH",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

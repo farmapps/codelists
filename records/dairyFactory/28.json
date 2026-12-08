@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "28",
+    "name": "BK Kinderdijk",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BK Kinderdijk",
+        "description": "stop per 1-5-2023"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "28",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

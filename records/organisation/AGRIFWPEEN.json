@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "AGRIFWPEEN",
+    "name": "Agrif-Wpeen",
+    "added": "2012-02-14T00:00:00Z",
+    "deleted": "2016-02-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrif-Wpeen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AGRIFWPEEN",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

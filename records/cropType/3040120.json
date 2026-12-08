@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040120",
+    "name": "Jessamine",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cestrum"
+      },
+      {
+        "lang": "fr",
+        "name": "Cestrum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040120",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cestrum sp",
+  "eppoCode": "CEMSS"
+}

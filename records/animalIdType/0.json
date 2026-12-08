@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalIdType",
+  "listEntry": {
+    "entryId": "0",
+    "name": "not identified",
+    "added": "2019-10-21T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "0",
+        "schemeId": "cl607"
+      }
+    ]
+  }
+}

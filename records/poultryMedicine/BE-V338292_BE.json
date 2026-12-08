@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V338292_BE",
+    "name": "Unisol",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Unisol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V338292",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

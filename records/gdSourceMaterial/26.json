@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "26",
+    "name": "Overige dierlijke materialen",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige dierlijke materialen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "26",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

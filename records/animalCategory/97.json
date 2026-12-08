@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCategory",
+  "listEntry": {
+    "entryId": "97",
+    "name": "Middeneuropees edelhert",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Middeneuropees edelhert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "97",
+        "schemeId": "cl418"
+      }
+    ]
+  }
+}

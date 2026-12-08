@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3467",
+    "name": "Granular gypsum",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Korrelgips"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3467",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

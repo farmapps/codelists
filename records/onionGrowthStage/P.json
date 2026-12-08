@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.onionGrowthStage",
+  "listEntry": {
+    "entryId": "P",
+    "name": "volledig afgestorven",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "volledig afgestorven"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "P",
+        "schemeId": "cl039"
+      }
+    ]
+  }
+}

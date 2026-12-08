@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VAVZNW",
+    "name": "n-Valeriaanzuur (Wageningen)",
+    "added": "2016-03-01T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "n-Valeriaanzuur (Wageningen)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAVZNW",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

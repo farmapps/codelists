@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "IandRMLD",
+    "name": "I&RVL Varkens Verplaatsing (niet in WS)",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "I&RVL Varkens Verplaatsing (niet in WS)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "I&RMLD",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18225",
+    "name": "Spectra",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spectra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18225",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

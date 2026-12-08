@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041961",
+    "name": "Wing-stem",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verbesina"
+      },
+      {
+        "lang": "fr",
+        "name": "Verbesina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041961",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Verbesina alternifolia",
+  "eppoCode": "VEEAT"
+}

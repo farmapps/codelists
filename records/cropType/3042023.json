@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042023",
+    "name": "Masterwort",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zeeuws knoopje"
+      },
+      {
+        "lang": "fr",
+        "name": "La renouée de Zélande"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042023",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Astrantia major",
+  "eppoCode": "ASNMA"
+}

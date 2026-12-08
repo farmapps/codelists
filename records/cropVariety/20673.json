@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20673",
+    "name": "Ombline",
+    "added": "2022-12-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ombline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20673",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

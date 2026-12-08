@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.registeredVariety",
+  "listEntry": {
+    "entryId": "PRE255",
+    "name": "Aylton",
+    "added": "2013-01-22T00:00:00Z",
+    "deleted": "2013-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aylton"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PRE255",
+        "schemeId": "cl375"
+      }
+    ]
+  },
+  "crop": "Prei"
+}

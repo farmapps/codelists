@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V320625_BE",
+    "name": "Hipracox Broilers",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hipracox Broilers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V320625",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

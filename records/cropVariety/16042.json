@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16042",
+    "name": "NK Falkone",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NK Falkone"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16042",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "244",
+    "name": "Open grond, vermeerdering",
+    "added": "2015-07-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Open grond, vermeerdering"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "244",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

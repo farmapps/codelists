@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010331",
+    "name": "Peruvian old-man cactus",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Espostoa"
+      },
+      {
+        "lang": "fr",
+        "name": "Espostoa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010331",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Espostoa lanata",
+  "eppoCode": "EPOLA"
+}

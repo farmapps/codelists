@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1025",
+    "name": "Overig zaadgewas",
+    "added": "2021-09-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overig zaadgewas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1025",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

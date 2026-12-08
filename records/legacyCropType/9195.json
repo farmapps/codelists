@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9195",
+    "name": "Korianderblad",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Korianderblad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9195",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

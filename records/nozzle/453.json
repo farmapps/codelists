@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "453",
+    "name": "Albuz AVI 110-08",
+    "added": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Albuz AVI 110-08"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "453",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

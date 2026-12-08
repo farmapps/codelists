@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11326",
+    "name": "Braňo PK",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Braňo PK"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11326",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

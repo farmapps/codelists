@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13608",
+    "name": "Glossy Wings",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Glossy Wings"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13608",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

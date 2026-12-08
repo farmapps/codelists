@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "712",
+    "name": "Oesterzwam",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oesterzwam"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "712",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

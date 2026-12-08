@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1276",
+    "name": "Tumor vulva/scrotum",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tumor vulva/scrotum (vs)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1276",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

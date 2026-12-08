@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "639",
+    "name": "Lechler FD 06",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lechler FD 06"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "639",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

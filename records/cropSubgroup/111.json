@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "111",
+    "name": "Aardappelen",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "111",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

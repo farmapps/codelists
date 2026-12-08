@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_3095_NL",
+    "name": "Lincomycine 20%",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lincomycine 20%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 3095",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

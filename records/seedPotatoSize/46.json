@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedPotatoSize",
+  "listEntry": {
+    "entryId": "46",
+    "name": "60 - 65",
+    "added": "2019-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "60 - 65"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "46",
+        "schemeId": "cl001"
+      }
+    ]
+  }
+}

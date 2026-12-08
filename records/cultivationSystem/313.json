@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "313",
+    "name": "Tijdelijk bedekt hydrocultuur biologisch",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt hydrocultuur biologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "313",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1305",
+    "name": "43.5 Verboden stoffen of Residuen",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "43.5 Verboden stoffen of Residuen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1305",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

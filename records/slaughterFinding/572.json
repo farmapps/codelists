@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "572",
+    "name": "Hemorrhage liver",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloeding lever"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "572",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

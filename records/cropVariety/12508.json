@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12508",
+    "name": "Di Verona",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Di Verona"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12508",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040396",
+    "name": "Balfour's touch-me-not",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Balsemien"
+      },
+      {
+        "lang": "fr",
+        "name": "Impatiens"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040396",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Impatiens balfourii",
+  "eppoCode": "IPABF"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "862",
+    "name": "Graanbostel",
+    "added": "2017-12-04T00:00:00Z",
+    "modified": "2020-07-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Graanbostel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "862",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7497",
+    "name": "Actiron Cul 900",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cul 900 Actiron"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7497",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

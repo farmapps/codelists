@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "200a-97_DE",
+    "name": "AviPro ND LaSota",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AviPro ND LaSota"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "200a/97",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

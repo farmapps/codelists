@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17546",
+    "name": "Roncina",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roncina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17546",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

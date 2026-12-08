@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "DOBS",
+    "name": "Dobs Automatisering",
+    "added": "2013-09-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dobs Automatisering"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "DOBS",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7925",
+    "name": "PK 7-21",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PK 7-21"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7925",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

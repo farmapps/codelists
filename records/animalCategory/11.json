@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCategory",
+  "listEntry": {
+    "entryId": "11",
+    "name": "Witvleeskalveren",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witvleeskalveren",
+        "description": "Code 11 is specifiek bestemd voor Witvleeskalveren. Dit zijn binnen de categorie rundvee de enige soort die staldieren genoemd worden."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl418"
+      }
+    ]
+  }
+}

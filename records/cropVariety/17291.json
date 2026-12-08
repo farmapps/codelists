@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17291",
+    "name": "Reflex",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reflex"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17291",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

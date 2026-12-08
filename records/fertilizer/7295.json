@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7295",
+    "name": "Grasmix/ Corn Mix NK",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gras/mais mix NK"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7295",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

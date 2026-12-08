@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13393",
+    "name": "Friese gele",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Friese gele"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13393",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

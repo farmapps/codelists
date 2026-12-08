@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1232",
+    "name": "bleeding head",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloeding kop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1232",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

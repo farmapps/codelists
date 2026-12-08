@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "633",
+    "name": "lung infarct",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Infarct long"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "633",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

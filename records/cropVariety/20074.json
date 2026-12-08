@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20074",
+    "name": "Alegria",
+    "added": "2018-08-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alegria",
+        "description": "oud: 20067"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20074",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

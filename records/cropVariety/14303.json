@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14303",
+    "name": "Jannekes Orange",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jannekes Orange"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14303",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

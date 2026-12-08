@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2729",
+    "name": "Komkommer, productie",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Komkommer, productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2729",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

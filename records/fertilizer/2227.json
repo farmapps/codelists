@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2227",
+    "name": "Solafos",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Solafos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2227",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2101",
+    "name": "Chilean saltpeter (sodium nitrate)",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chilisalpeter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2101",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

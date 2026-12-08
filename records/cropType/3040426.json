@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040426",
+    "name": "Rose twinspur",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diascia"
+      },
+      {
+        "lang": "fr",
+        "name": "Diascia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040426",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Diascia barberae",
+  "eppoCode": "DJSBA"
+}

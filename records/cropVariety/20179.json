@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20179",
+    "name": "Monsieur Hatif",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monsieur Hatif"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20179",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

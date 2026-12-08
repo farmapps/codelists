@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "653",
+    "name": "Teunisbloem",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Teunisbloem"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "653",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82143",
+    "name": "Pulling weed, mechanical",
+    "added": "2021-05-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onkruid trekken met machine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82143",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

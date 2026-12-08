@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20692",
+    "name": "Meluseen",
+    "added": "2023-01-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Meluseen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20692",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

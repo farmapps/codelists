@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationFrequency",
+  "listEntry": {
+    "entryId": "28",
+    "name": "once every 7 weeks",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "1 op 7 weken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "28",
+        "schemeId": "cl043"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7567",
+    "name": "Powerstart Pelona 440 Seed potatoes",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Powerstart Pelona / 440 pootgoed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7567",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

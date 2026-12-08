@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBPWAT",
+    "name": "Vocht (%)",
+    "added": "2023-03-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vocht (%)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBPWAT",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

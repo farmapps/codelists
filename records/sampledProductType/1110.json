@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1110",
+    "name": "Zonnebl.zaadschilfers niet ontdopt",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zonnebl.zaadschilfers niet ontdopt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1110",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

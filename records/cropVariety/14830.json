@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14830",
+    "name": "Langedijker Dauer",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Langedijker Dauer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14830",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

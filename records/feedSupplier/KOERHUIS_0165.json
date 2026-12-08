@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0165",
+    "name": "C.A.V.V. Zuid Oost Salland U.A.",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "C.A.V.V. Zuid Oost Salland U.A."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0165",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

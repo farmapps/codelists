@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19867",
+    "name": "Barite",
+    "added": "2017-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barite"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19867",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

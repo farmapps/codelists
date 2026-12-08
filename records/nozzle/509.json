@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "509",
+    "name": "HARDI INJET 110-03",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "HARDI INJET 110-03"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "509",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

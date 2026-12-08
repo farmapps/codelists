@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.01.17",
+    "name": "Phimosis (defect in young boars)",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Phimosis (afwijking bij jonge beren)"
+      },
+      {
+        "lang": "de",
+        "name": "Phimose (Defect bei jungen Ebern)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.01.17",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

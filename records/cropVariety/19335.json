@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19335",
+    "name": "Vitel",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vitel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19335",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10036",
+    "name": "Abruzzi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abruzzi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10036",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

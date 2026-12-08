@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.responseStatus",
+  "listEntry": {
+    "entryId": "102",
+    "name": "Geen gegevens aanwezig voor deze administratie",
+    "added": "2015-08-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geen gegevens aanwezig voor deze administratie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "102",
+        "schemeId": "cl410"
+      }
+    ]
+  }
+}

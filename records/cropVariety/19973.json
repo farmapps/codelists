@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19973",
+    "name": "Torreon",
+    "added": "2017-06-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Torreon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19973",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13447",
+    "name": "Fylking",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fylking"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13447",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

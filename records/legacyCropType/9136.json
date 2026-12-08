@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9136",
+    "name": "Waalse bonen",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waalse bonen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9136",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

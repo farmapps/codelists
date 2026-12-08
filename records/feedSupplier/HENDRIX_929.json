@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_929",
+    "name": "Maasland Agri Service B.V.",
+    "added": "2012-10-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maasland Agri Service B.V."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_929",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

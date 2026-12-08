@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "360",
+    "name": "Graan+Erwten korrel",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2026-03-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Graan+Erwten korrel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "360",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sprayingMoment",
+  "listEntry": {
+    "entryId": "MIDDAG",
+    "name": "middag",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "middag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MIDDAG",
+        "schemeId": "cl134"
+      }
+    ]
+  }
+}

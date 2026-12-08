@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "410",
+    "name": "Liv (410)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Liv (410)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "410",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

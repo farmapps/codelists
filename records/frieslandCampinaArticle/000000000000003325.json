@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003325",
+    "name": "Zelfzuivelaar/Thuisverkoop",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zelfzuivelaar/Thuisverkoop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003325",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

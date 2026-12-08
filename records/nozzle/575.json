@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "575",
+    "name": "TeeJet TTI (Turbo TeeJet Induction) 110-025",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet TTI (Turbo TeeJet Induction) 110-025"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "575",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

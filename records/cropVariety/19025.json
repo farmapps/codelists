@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19025",
+    "name": "Trumpf",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Trumpf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19025",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

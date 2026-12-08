@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V483306_BE",
+    "name": "Avinew Neo",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avinew Neo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V483306",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82140",
+    "name": "Weed mowing",
+    "added": "2019-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onkruid (af)maaien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82140",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

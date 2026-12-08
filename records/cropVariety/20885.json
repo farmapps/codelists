@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20885",
+    "name": "Montis",
+    "added": "2025-03-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Montis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20885",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

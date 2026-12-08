@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "703297",
+    "name": "Nutrient-Ureum",
+    "added": "2015-03-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutrient-Ureum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "703297",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

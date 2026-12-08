@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9068",
+    "name": "Digitalis lanata",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Digitalis lanata"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9068",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

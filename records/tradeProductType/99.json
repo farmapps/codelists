@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.tradeProductType",
+  "listEntry": {
+    "entryId": "99",
+    "name": "overige",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "overige"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "99",
+        "schemeId": "cl416"
+      }
+    ]
+  }
+}

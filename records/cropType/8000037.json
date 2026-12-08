@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "8000037",
+    "name": "Turnip",
+    "added": "2015-01-22T00:00:00Z",
+    "modified": "2024-03-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stoppelknol"
+      },
+      {
+        "lang": "fr",
+        "name": "Navet fourrager"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8000037",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Brassica rapa",
+  "eppoCode": "BRSRR"
+}

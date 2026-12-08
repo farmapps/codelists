@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18677",
+    "name": "Tantumleh",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tantumleh"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18677",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

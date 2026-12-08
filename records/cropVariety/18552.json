@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18552",
+    "name": "Sweet Wonder",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sweet Wonder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18552",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

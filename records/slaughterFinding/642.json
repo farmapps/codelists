@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "642",
+    "name": "Pelvic fracture",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fractuur bekken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "642",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

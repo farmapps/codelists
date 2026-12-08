@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "13",
+    "name": "Rundvee: Koek na mestscheiding",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rundvee: Koek na mestscheiding"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "9.2",
+  "phosphatePerTon": "9.2"
+}

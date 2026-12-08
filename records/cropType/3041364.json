@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041364",
+    "name": "Common juniper",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jeneverbes"
+      },
+      {
+        "lang": "fr",
+        "name": "Juniper"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041364",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Juniperus communis",
+  "eppoCode": "IUPCO"
+}

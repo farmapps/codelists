@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16260",
+    "name": "Orange County",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Orange County"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16260",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1246",
+    "name": "Hernia bag",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hernia zak"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1246",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

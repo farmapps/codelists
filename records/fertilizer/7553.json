@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7553",
+    "name": "Phylgreen Mira",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Phylgreen Mira"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7553",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

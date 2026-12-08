@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80702",
+    "name": "Crop protection by fertigation",
+    "added": "2019-03-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewasbeschermen via fertigatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80702",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

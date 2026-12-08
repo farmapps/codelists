@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20438",
+    "name": "Bellarosa",
+    "added": "2021-01-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bellarosa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20438",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

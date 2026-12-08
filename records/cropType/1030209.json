@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1030209",
+    "name": "Black turtle bean",
+    "added": "2017-05-16T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwarte schilpadboon"
+      },
+      {
+        "lang": "fr",
+        "name": "Haricot vert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1030209",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Phaseolus vulgaris",
+  "eppoCode": "PHSVX"
+}

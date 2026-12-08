@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20848",
+    "name": "Fontas KWS",
+    "added": "2024-10-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fontas KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20848",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

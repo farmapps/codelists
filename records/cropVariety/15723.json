@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15723",
+    "name": "Monopoly nou",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monopoly nou"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15723",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

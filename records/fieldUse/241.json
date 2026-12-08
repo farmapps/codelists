@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "241",
+    "name": "Op stellingen, vermeerdering",
+    "added": "2015-07-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Op stellingen, vermeerdering"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "241",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

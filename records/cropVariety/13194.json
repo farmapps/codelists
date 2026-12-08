@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13194",
+    "name": "Finch",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Finch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13194",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

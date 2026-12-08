@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3049",
+    "name": "NK 9-9 + 13.5SO3",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NK 9+9+13,5SO3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3049",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

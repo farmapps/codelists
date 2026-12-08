@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12038",
+    "name": "Conference",
+    "added": "2012-12-13T00:00:00Z",
+    "deleted": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Conference",
+        "description": "vervallen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12038",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

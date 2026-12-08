@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19975",
+    "name": "Agro Polis",
+    "added": "2017-06-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agro Polis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19975",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

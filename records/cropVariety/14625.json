@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14625",
+    "name": "Kompolti",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kompolti"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14625",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

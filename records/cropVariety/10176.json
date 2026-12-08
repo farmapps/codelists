@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10176",
+    "name": "Aldrin",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aldrin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10176",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

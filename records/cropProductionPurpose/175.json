@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "175",
+    "name": "Groene braak",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groene braak"
+      },
+      {
+        "lang": "fr",
+        "name": "jachère verte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "175",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

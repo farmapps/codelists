@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "GAC",
+    "name": "Groen Agro Controle",
+    "added": "2020-12-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groen Agro Controle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GAC",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

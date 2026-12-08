@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041976",
+    "name": "Foxtail grass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vossenstaart"
+      },
+      {
+        "lang": "fr",
+        "name": "Vulpin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041976",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Alopecurus sp",
+  "eppoCode": "ALOSS"
+}

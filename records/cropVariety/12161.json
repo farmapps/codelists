@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12161",
+    "name": "Creme de Lite",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Creme de Lite"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12161",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

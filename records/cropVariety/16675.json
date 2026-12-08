@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16675",
+    "name": "Pipeline",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pipeline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16675",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "479",
+    "name": "Actinomyceten",
+    "added": "2026-05-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Actinomyceten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "479",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MGMKG"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6636",
+    "name": "Naakte haver",
+    "added": "2021-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Naakte haver"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6636",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

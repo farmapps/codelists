@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationMainCategory",
+  "listEntry": {
+    "entryId": "18",
+    "name": "Loofdoding",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Loofdoding"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18",
+        "schemeId": "cl018"
+      }
+    ]
+  }
+}

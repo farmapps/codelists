@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "73",
+    "name": "Carcass Div Abscess",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Karkas div abces"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "73",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

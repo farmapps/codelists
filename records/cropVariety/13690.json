@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13690",
+    "name": "Gourmetessa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gourmetessa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13690",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "226",
+    "name": "Appel-/perenpulp",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Appel-/perenpulp"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "226",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

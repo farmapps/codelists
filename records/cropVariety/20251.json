@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20251",
+    "name": "Scarpa",
+    "added": "2020-01-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Scarpa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20251",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

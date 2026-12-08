@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3273",
+    "name": "NK Mix 15-0-31",
+    "added": "2016-10-19T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NK Mix 15+0+31"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3273",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

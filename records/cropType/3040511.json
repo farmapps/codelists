@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040511",
+    "name": "Chinese amaranth",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rode klaroen of Kattestaart"
+      },
+      {
+        "lang": "fr",
+        "name": "Amarante tricolore"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040511",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Amaranthus tricolor",
+  "eppoCode": "AMATR"
+}

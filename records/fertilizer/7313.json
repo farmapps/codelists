@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7313",
+    "name": "Top Cote arborlente",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Cote arborlente"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7313",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

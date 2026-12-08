@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigCategoryEdi",
+  "listEntry": {
+    "entryId": "40",
+    "name": "rearing boar",
+    "added": "2019-10-21T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "40",
+        "schemeId": "cl608"
+      }
+    ]
+  }
+}

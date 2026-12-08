@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropCheckParameter",
+  "listEntry": {
+    "entryId": "GPB",
+    "name": "Borium",
+    "added": "2022-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Borium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GPB",
+        "schemeId": "cl448"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MGMKG"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82125",
+    "name": "Thermic intra row weed control",
+    "added": "2019-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Thermisch in de rij"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82125",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

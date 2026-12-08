@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1138",
+    "name": "Wortelbietenstamp",
+    "added": "2023-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wortelbietenstamp"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1138",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

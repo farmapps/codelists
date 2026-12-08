@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "148",
+    "name": "Vermeerdering kralen",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vermeerdering kralen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "148",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

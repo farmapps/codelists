@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15830",
+    "name": "Multi Vivi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Multi Vivi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15830",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

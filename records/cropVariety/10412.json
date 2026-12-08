@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10412",
+    "name": "Annecy Yellow",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Annecy Yellow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10412",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

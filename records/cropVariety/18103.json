@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18103",
+    "name": "Sława z Gołębiewa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sława z Gołębiewa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18103",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

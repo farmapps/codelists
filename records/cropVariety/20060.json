@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20060",
+    "name": "Compana",
+    "added": "2018-06-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Compana"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20060",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

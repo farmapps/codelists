@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10930",
+    "name": "Basin R",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Basin R"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10930",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

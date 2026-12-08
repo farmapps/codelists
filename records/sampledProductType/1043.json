@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1043",
+    "name": "Aardappeleiwit",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappeleiwit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1043",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

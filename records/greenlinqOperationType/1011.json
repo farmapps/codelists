@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.greenlinqOperationType",
+  "listEntry": {
+    "entryId": "1011",
+    "name": "overig",
+    "added": "2017-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "overig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1011",
+        "schemeId": "cl434"
+      }
+    ]
+  }
+}

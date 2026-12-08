@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "52",
+    "name": "Muis",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Muis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "52",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

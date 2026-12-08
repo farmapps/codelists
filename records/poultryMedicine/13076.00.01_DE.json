@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "13076.00.01_DE",
+    "name": "Pyanosid Pulver",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pyanosid Pulver"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13076.00.01",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "DE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.climateControlMethod",
+  "listEntry": {
+    "entryId": "5",
+    "name": "Mech. Ventilatie plus middelen obv kiemremmers",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mech. Ventilatie plus middelen obv kiemremmers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl007"
+      }
+    ]
+  }
+}

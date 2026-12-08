@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0173",
+    "name": "Isidorus U.A.",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Isidorus U.A."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0173",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

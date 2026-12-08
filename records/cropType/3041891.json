@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041891",
+    "name": "Heart-leaved bergenia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schoenlappersplant"
+      },
+      {
+        "lang": "fr",
+        "name": "La plante de Cobbler"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041891",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Bergenia cordifolia",
+  "eppoCode": "BENCO"
+}

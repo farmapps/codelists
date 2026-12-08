@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "FM",
+    "name": "Good Farming Milieu",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Good Farming Milieu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FM",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

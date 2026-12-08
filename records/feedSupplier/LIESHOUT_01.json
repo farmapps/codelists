@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "LIESHOUT_01",
+    "name": "Van Lieshout Dier & Tuin, Heeswijk Dinther",
+    "added": "2015-11-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Lieshout Dier & Tuin, Heeswijk Dinther"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LIESHOUT_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1269",
+    "name": "Hind Leg Tumor",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tumor achterpoot (ap)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1269",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

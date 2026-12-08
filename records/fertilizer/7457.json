@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7457",
+    "name": "Lebosol-Ammonium TS 200",
+    "added": "2020-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lebosol Ammonium TS 200"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7457",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

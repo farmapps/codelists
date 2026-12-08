@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7691",
+    "name": "Granular gypsum",
+    "added": "2022-03-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Granugips"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7691",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

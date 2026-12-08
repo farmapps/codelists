@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1050413",
+    "name": "Golden oat",
+    "added": "2015-01-19T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Goudhaver"
+      },
+      {
+        "lang": "fr",
+        "name": "L'avoine dorée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1050413",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Trisetum flavescens",
+  "eppoCode": "TRXFL"
+}

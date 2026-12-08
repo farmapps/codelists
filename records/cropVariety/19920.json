@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19920",
+    "name": "Hilleshög 9517RR",
+    "added": "2017-04-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hilleshög 9517RR"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19920",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.schemeIdType",
+  "listEntry": {
+    "entryId": "SERIAL",
+    "name": "serial number",
+    "added": "2019-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "SERIAL",
+        "schemeId": "cl604"
+      }
+    ]
+  }
+}

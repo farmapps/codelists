@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "239",
+    "name": "Boterbloem",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boterbloem"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "239",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

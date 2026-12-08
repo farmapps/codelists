@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18939",
+    "name": "Toulouse",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Toulouse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18939",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "NIJSENG_01",
+    "name": "Nijsen/Granico B.V., Veulen",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nijsen/Granico B.V., Veulen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NIJSENG_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

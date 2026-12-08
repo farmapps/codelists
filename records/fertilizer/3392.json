@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3392",
+    "name": "Mag500",
+    "added": "2012-10-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mag500"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3392",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

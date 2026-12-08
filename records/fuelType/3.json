@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fuelType",
+  "listEntry": {
+    "entryId": "3",
+    "name": "HVO diesel",
+    "added": "2025-07-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "HVO diesel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl902"
+      }
+    ]
+  }
+}

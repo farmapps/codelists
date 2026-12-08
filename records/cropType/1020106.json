@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1020106",
+    "name": "Canary grass",
+    "added": "2013-10-02T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kanariegras of Kanariezaad",
+        "description": "DTG 2015"
+      },
+      {
+        "lang": "fr",
+        "name": "L'alpiste des Canaries ou l'alpiste des Canaries"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1020106",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Phalaris canariensis",
+  "eppoCode": "PHACA"
+}

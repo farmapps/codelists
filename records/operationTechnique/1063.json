@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1063",
+    "name": "Pick-Up-Combining",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dorsen met opraper"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1063",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11475",
+    "name": "Caddilac",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Caddilac"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11475",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sproutType",
+  "listEntry": {
+    "entryId": "6",
+    "name": "Witte kiemen 2 - 4 cm",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte kiemen 2 - 4 cm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6",
+        "schemeId": "cl009"
+      }
+    ]
+  }
+}

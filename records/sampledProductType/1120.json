@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1120",
+    "name": "Citrusschillen Vochtrijk",
+    "added": "2023-12-20T00:00:00Z",
+    "modified": "2023-12-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Citrusschillen Vochtrijk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1120",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

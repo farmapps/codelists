@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3020105",
+    "name": "Goldenrods",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Guldenroede"
+      },
+      {
+        "lang": "fr",
+        "name": "Verge d'or"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3020105",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Solidago sp",
+  "eppoCode": "SOOSS"
+}

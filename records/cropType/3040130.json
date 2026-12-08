@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040130",
+    "name": "African Daisy",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Satijnbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de satin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040130",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Dimorphotheca sinuata",
+  "eppoCode": "DMPSI"
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040489",
+    "name": "Mexican sunflower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mexicaanse zonnebloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Tournesol mexicain"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040489",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Tithonia rotundifolia",
+  "eppoCode": "TITRO"
+}

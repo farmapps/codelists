@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860599",
+    "name": "Eindverantwoordelijke",
+    "added": "2021-04-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eindverantwoordelijke"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860599",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

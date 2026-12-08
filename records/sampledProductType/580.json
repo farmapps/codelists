@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "580",
+    "name": "Sojabonen niet verhit",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sojabonen niet verhit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "580",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

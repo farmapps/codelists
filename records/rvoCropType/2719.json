@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2719",
+    "name": "Broccoli, productie",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Broccoli, productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2719",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

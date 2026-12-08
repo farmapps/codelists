@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "TERRA_AB",
+    "name": "Terra Agribusiness",
+    "added": "2016-05-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Terra Agribusiness"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TERRA_AB",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

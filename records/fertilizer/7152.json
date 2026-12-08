@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7152",
+    "name": "Goat manure, straw",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fumier - Chèvre - paille"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7152",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

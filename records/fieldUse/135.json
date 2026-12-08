@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "135",
+    "name": "Vermeerdering ATR",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vermeerdering ATR"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "135",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

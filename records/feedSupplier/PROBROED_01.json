@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "PROBROED_01",
+    "name": "Probroed & Sloot Langenboom",
+    "added": "2022-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Probroed & Sloot Langenboom",
+        "description": "Probroed & Sloot Langenboom"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PROBROED_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

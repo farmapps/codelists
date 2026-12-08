@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBTOFA",
+    "name": "Total Fatty Acids",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Total Fatty Acids"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBTOFA",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

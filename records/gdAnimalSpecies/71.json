@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "71",
+    "name": "Tijger",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijger"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "71",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

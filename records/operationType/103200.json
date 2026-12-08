@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "103200",
+    "name": "Digging/lifting field corners",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hoeken rooien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "103200",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

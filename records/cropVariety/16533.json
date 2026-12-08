@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16533",
+    "name": "Paul Scherer",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paul Scherer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16533",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

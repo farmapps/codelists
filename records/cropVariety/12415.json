@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12415",
+    "name": "Deligo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Deligo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12415",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

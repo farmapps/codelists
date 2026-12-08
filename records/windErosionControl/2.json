@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.windErosionControl",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Gerst",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gerst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl027"
+      }
+    ]
+  }
+}

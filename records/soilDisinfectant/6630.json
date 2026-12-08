@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "6630",
+    "name": "Trimaton gc",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Trimaton gc"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6630",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1040109",
+    "name": "Merrow stem kale",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mergkool"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou à moelle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1040109",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Brassica oleracea var. acephala subvar. medullosa",
+  "eppoCode": "BRSOM"
+}

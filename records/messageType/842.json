@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "842",
+    "name": "deleteHeatDetection",
+    "added": "2021-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "deleteHeatDetection"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "842",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

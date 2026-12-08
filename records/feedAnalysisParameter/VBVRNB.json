@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBVRNB",
+    "name": "Dld rund: VerbRNB",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dld rund: VerbRNB"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBVRNB",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

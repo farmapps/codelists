@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20082",
+    "name": "Pixel",
+    "added": "2018-11-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pixel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20082",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

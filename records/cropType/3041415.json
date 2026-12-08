@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041415",
+    "name": "Bournemouth pine",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zeeden"
+      },
+      {
+        "lang": "fr",
+        "name": "Le pin maritime"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041415",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pinus pinaster",
+  "eppoCode": "PIUPL"
+}

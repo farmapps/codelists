@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20079",
+    "name": "Bennington",
+    "added": "2018-11-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bennington",
+        "description": "oud: 20072"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20079",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

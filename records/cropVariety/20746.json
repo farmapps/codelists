@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20746",
+    "name": "Fertard",
+    "added": "2023-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fertard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20746",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

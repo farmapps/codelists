@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryQualityCharacteristic",
+  "listEntry": {
+    "entryId": "115",
+    "name": "vleugelbeschadiging",
+    "added": "2019-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "vleugelbeschadiging"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "115",
+        "schemeId": "cl640"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040791",
+    "name": "Kashmir rowan",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chinese lijsterbes"
+      },
+      {
+        "lang": "fr",
+        "name": "Sorbier chinois"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040791",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Sorbus cashmiriana",
+  "eppoCode": "SOUCA"
+}

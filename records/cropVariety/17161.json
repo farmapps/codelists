@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17161",
+    "name": "Rebara",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rebara"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17161",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

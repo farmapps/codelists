@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1009",
+    "name": "Band granulate application",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Granulaat toedienen in de rij"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1009",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

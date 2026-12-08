@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16676",
+    "name": "Piramide",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Piramide"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16676",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

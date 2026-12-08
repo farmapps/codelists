@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3387",
+    "name": "Masterkali 13-0-25",
+    "added": "2012-10-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Masterkali 13-0-25"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3387",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

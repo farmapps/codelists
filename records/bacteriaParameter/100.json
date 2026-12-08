@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.bacteriaParameter",
+  "listEntry": {
+    "entryId": "100",
+    "name": "Agrobacterium tumef. Ti-plasmid",
+    "added": "2022-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrobacterium tumef. Ti-plasmid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "100",
+        "schemeId": "cl551"
+      }
+    ]
+  }
+}

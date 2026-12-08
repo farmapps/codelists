@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7736",
+    "name": "Blaukorn Classic 12-8-16",
+    "added": "2024-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blaukorn Classic 12-8-16"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7736",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

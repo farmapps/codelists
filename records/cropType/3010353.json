@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010353",
+    "name": "Pepper face",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Peperplantje"
+      },
+      {
+        "lang": "fr",
+        "name": "Pepperplant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010353",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Peperomia obtusifolia",
+  "eppoCode": "PEOOB"
+}

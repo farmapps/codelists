@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13997",
+    "name": "Hinova",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hinova"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13997",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10287",
+    "name": "Amaradia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amaradia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10287",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

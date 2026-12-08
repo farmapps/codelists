@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "119900",
+    "name": "Other cultural practises",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige teeltmaatregelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "119900",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

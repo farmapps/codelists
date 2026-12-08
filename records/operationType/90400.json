@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "90400",
+    "name": "Irrigation with irrigation boom",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beregenen met beregeningsboom"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "90400",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

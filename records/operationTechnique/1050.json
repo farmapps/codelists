@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1050",
+    "name": "Manual observation",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Handmatig ziekten waarnemen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1050",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

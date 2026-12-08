@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16599",
+    "name": "Pernille",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pernille"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16599",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

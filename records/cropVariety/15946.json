@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15946",
+    "name": "Negrita Double",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Negrita Double"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15946",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

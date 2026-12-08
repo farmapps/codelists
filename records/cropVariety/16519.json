@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16519",
+    "name": "Passionale King",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Passionale King"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16519",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

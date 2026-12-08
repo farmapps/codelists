@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19854",
+    "name": "Fairplay",
+    "added": "2017-02-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fairplay"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19854",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

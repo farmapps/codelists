@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BRANDENB_01",
+    "name": "Brandenburch Holding B.V.",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brandenburch Holding B.V."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BRANDENB_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16410",
+    "name": "Paceba",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paceba"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16410",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

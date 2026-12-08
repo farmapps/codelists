@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9106",
+    "name": "Mergkool",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mergkool"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9106",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

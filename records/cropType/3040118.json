@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040118",
+    "name": "Senna",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Indische goudenregen"
+      },
+      {
+        "lang": "fr",
+        "name": "La ruée vers l'or des Indiens"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040118",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cassia fistula",
+  "eppoCode": "CASFI"
+}

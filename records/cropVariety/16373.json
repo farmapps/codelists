@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16373",
+    "name": "Ov. wasbonen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ov. wasbonen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16373",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

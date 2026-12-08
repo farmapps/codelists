@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "NUTRIVICE_01",
+    "name": "Nutrivice Consultancy B.V.",
+    "added": "2024-11-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutrivice Consultancy B.V.",
+        "description": "Nutrivice Consultancy B.V., Heikantsebaan 7, 5507 PJ Veldhoven, The Netherlands"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NUTRIVICE_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "161",
+    "name": "Zetmeel/voormalers",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zetmeel/voormalers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "161",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

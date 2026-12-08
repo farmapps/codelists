@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "51",
+    "name": "Agrifac D3-21",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrifac D3-21"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "51",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

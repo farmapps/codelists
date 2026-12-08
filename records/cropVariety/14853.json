@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14853",
+    "name": "Larissa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Larissa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14853",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

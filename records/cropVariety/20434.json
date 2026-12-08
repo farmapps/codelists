@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20434",
+    "name": "Rhuburb Chard",
+    "added": "2020-12-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rhuburb Chard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20434",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

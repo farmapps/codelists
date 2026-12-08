@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040884",
+    "name": "Bird cherry",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewone vogelkers"
+      },
+      {
+        "lang": "fr",
+        "name": "Cerisier des oiseaux"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040884",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Prunus padus",
+  "eppoCode": "PRNPA"
+}

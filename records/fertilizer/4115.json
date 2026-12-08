@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "4115",
+    "name": "Hydromag 500",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hydromag 500"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4115",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

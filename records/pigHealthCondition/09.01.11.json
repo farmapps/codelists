@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.01.11",
+    "name": "Semen quality / quantity",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slechte spermakwaliteit"
+      },
+      {
+        "lang": "de",
+        "name": "Samen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.01.11",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

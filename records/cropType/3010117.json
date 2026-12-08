@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010117",
+    "name": "Autumn Crocus",
+    "added": "2015-01-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Herfststijlloos"
+      },
+      {
+        "lang": "fr",
+        "name": "Stylus d'automne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010117",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Colchicum autumnale",
+  "eppoCode": "CXHAU"
+}

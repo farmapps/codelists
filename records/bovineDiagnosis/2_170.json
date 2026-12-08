@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "2_170",
+    "name": "Urine drinken",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Urine drinken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "170",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "2"
+}

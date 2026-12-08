@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6026",
+    "name": "Ammonium thiosulfate (ATS)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ATS (Ammoniumthiosulfaat)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6026",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

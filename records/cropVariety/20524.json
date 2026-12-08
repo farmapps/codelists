@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20524",
+    "name": "Kratos",
+    "added": "2021-11-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kratos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20524",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

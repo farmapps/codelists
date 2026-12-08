@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "263",
+    "name": "ornamental",
+    "added": "2024-02-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloemen (hoge RVO norm)"
+      },
+      {
+        "lang": "fr",
+        "name": "plantes ornementales"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "263",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

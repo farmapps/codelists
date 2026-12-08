@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18691",
+    "name": "Tarifa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tarifa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18691",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

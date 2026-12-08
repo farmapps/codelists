@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationContainer",
+  "listEntry": {
+    "entryId": "7",
+    "name": "tidle system",
+    "added": "2015-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "eb en vloed systeem"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7",
+        "schemeId": "cl891"
+      }
+    ]
+  }
+}

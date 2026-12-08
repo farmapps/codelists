@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "131",
+    "name": "Erwten",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Erwten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "131",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

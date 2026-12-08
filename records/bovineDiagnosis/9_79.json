@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "9_79",
+    "name": "Melkziekte (Calcium tekort) (Ca)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melkziekte (Calcium tekort) (Ca)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "79",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "9",
+  "healingPeriodDays": 14
+}

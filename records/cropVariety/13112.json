@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13112",
+    "name": "Fantasy",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fantasy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13112",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

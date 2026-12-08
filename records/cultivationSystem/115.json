@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "115",
+    "name": "Onbedekt plantenkwekerskist",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbedekt plantenkwekerskist"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "115",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

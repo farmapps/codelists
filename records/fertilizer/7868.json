@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7868",
+    "name": "Haspagras",
+    "added": "2026-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Haspagras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7868",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

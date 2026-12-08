@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.manureAdditiveType",
+  "listEntry": {
+    "entryId": "VIZURA",
+    "name": "Vizura",
+    "added": "2022-12-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vizura"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VIZURA",
+        "schemeId": "cl451"
+      }
+    ]
+  }
+}

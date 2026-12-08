@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFFGP",
+    "name": "ForFarmers: GP",
+    "added": "2020-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ForFarmers: GP"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFFGP",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

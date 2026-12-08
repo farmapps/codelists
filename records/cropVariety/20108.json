@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20108",
+    "name": "Evie",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Evie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20108",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

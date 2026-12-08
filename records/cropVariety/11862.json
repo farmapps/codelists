@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11862",
+    "name": "Chigiana",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chigiana"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11862",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

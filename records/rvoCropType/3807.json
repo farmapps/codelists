@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "3807",
+    "name": "Rietzwenkgras, anders dan voor industriegras",
+    "added": "2017-01-01T00:00:00Z",
+    "deleted": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rietzwenkgras, anders dan voor industriegras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3807",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1056",
+    "name": "Mowing / Windrowing",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maaien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1056",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

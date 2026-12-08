@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1076",
+    "name": "Komkommer",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Komkommer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1076",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20238",
+    "name": "Nevis",
+    "added": "2020-01-14T00:00:00Z",
+    "deleted": "2020-09-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nevis",
+        "description": "Dubbel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20238",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

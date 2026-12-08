@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19828",
+    "name": "Sangre",
+    "added": "2016-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sangre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19828",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

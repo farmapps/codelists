@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "36",
+    "name": "Kardinaal",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kardinaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "36",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

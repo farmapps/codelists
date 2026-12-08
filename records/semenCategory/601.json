@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "601",
+    "name": "Duroc * Hampshire (601)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Duroc * Hampshire (601)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "601",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

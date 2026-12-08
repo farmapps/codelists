@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010231",
+    "name": "Dogtooth",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hondstand"
+      },
+      {
+        "lang": "fr",
+        "name": "Tordeuse des chiens"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010231",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Erythronium dens-canis",
+  "eppoCode": "EYRDC"
+}

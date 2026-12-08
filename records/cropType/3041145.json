@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041145",
+    "name": "Siberian elm",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Siberische iep"
+      },
+      {
+        "lang": "fr",
+        "name": "Orme de Sibérie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041145",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ulmus pumila",
+  "eppoCode": "ULMPU"
+}

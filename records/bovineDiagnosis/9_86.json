@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "9_86",
+    "name": "Koper tekort (Cu)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koper tekort (Cu)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "86",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "9",
+  "healingPeriodDays": 42
+}

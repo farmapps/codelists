@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V438051_BE",
+    "name": "Poulvac IB QX",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Poulvac IB QX"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V438051",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

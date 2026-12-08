@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20243",
+    "name": "Curie",
+    "added": "2020-01-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Curie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20243",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

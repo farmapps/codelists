@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1030303",
+    "name": "Medick",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hopklaver"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle du houblon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1030303",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Medicago lupulina",
+  "eppoCode": "MEDLU"
+}

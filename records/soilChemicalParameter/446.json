@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "446",
+    "name": "org-N drg",
+    "added": "2021-04-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "org-N drg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "446",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

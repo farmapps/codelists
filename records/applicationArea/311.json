@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.applicationArea",
+  "listEntry": {
+    "entryId": "311",
+    "name": "Gewassen van bloembollen- en bloemknollen",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewassen van bloembollen- en bloemknollen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "311",
+        "schemeId": "cl278"
+      }
+    ]
+  }
+}

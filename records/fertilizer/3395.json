@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3395",
+    "name": "Homostart",
+    "added": "2012-10-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Homostart"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3395",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

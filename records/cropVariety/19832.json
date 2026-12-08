@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19832",
+    "name": "Neena KWS",
+    "added": "2017-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Neena KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19832",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

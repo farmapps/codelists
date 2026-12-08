@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9018",
+    "name": "Prei",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Prei"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9018",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042077",
+    "name": "Purple iris",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amerikaanse blauwe lis"
+      },
+      {
+        "lang": "fr",
+        "name": "Iris versicolore"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042077",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Iris versicolor",
+  "eppoCode": "IRIVE"
+}

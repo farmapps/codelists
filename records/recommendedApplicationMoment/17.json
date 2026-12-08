@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.recommendedApplicationMoment",
+  "listEntry": {
+    "entryId": "17",
+    "name": "volgende snedes",
+    "added": "2021-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "volgende snedes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17",
+        "schemeId": "cl082"
+      }
+    ]
+  }
+}

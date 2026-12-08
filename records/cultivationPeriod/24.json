@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationPeriod",
+  "listEntry": {
+    "entryId": "24",
+    "name": "from May 15th upto at least October 15th",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "vanaf 15 mei tot minstens 15 oktober"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "24",
+        "schemeId": "cl253"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18850",
+    "name": "Tingko",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tingko"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18850",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

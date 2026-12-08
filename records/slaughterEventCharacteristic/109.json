@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterEventCharacteristic",
+  "listEntry": {
+    "entryId": "109",
+    "name": "FinishingWeight",
+    "added": "2019-11-06T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "109",
+        "schemeId": "cl610"
+      }
+    ]
+  }
+}

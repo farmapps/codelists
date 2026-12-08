@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6784",
+    "name": "Roodzwenkgras, graszaad",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roodzwenkgras, graszaad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6784",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

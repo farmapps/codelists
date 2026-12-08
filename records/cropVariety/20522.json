@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20522",
+    "name": "Dulcima",
+    "added": "2021-11-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dulcima"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20522",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

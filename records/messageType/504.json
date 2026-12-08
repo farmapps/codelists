@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "504",
+    "name": "EDI-NRS ERV",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDI-NRS ERV"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "504",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21053",
+    "name": "Hemingway",
+    "added": "2026-10-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hemingway"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21053",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "02.04.04",
+    "name": "Swine pox virus infection",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Varkenspokken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02.04.04",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

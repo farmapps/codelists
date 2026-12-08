@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14194",
+    "name": "Intergoudia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Intergoudia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14194",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7830",
+    "name": "Green On Oilseed rape",
+    "added": "2025-08-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Green On Raps",
+        "description": "hoeveelheid uitgedrukt in kg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7830",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

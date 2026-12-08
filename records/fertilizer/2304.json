@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2304",
+    "name": "Cattle slurry, composition no. 18",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2025-04-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Runderdrijfmest, samenstelling nr 18"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2304",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

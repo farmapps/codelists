@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "127",
+    "name": "fauna, grass for mowing",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natuur maaigrasland"
+      },
+      {
+        "lang": "fr",
+        "name": "prairie fauchée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "127",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

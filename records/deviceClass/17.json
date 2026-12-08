@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.deviceClass",
+  "listEntry": {
+    "entryId": "17",
+    "name": "Sensor Systems",
+    "added": "2014-08-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sensor Systems"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17",
+        "schemeId": "cl294"
+      }
+    ]
+  }
+}

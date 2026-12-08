@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_1503_NL",
+    "name": "Sulfaquinoxaline Natrium",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sulfaquinoxaline Natrium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 1503",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

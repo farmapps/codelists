@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13811",
+    "name": "GSS3287",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GSS3287"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13811",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

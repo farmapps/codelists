@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "557",
+    "name": "Haemorrhage hind leg",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloeding achterpoot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "557",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

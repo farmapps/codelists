@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalIdType",
+  "listEntry": {
+    "entryId": "3",
+    "name": "stunning hammer number and weighing serial number",
+    "added": "2019-10-21T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl607"
+      }
+    ]
+  }
+}

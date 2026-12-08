@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.12.12",
+    "name": "Mucosa colour is not optimal at mating",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slijmkleur"
+      },
+      {
+        "lang": "de",
+        "name": "Farbe schl"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.12.12",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

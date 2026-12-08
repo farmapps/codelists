@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9194",
+    "name": "Driekleurig viooltjeskruid",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Driekleurig viooltjeskruid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9194",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

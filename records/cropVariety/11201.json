@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11201",
+    "name": "Boa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11201",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

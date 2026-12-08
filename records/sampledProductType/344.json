@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "344",
+    "name": "Tarwezetmeel",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2020-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tarwezetmeel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "344",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

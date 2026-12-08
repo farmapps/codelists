@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041490",
+    "name": "Silver spikegrass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloedgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Red Baron"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041490",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Imperata cylindrica",
+  "eppoCode": "IMPCY"
+}

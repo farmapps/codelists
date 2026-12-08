@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10737",
+    "name": "Bacalan de Rennes",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bacalan de Rennes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10737",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectType",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Silage",
+    "added": "2013-12-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kuilvoer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl403"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "E766_BE",
+    "name": "Salinomycine (Sacox)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Salinomycine (Sacox)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "E766",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "BE"
+}

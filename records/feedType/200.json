@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedType",
+  "listEntry": {
+    "entryId": "200",
+    "name": "Natte bijproducten",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natte bijproducten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "200",
+        "schemeId": "cl419"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4020405",
+    "name": "Dewberry",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dauwbramen"
+      },
+      {
+        "lang": "fr",
+        "name": "Mûres sauvages"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4020405",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rubus caesius",
+  "eppoCode": "RUBCA"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13701",
+    "name": "Gran Yellow Reagan",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gran Yellow Reagan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13701",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

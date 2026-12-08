@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82080",
+    "name": "Anointing",
+    "added": "2018-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Insmeren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82080",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010334",
+    "name": "Silver Torch",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grijsaard"
+      },
+      {
+        "lang": "fr",
+        "name": "Greybeard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010334",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cleistocactus strausii",
+  "eppoCode": "CSXST"
+}

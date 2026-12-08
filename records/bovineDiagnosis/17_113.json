@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "17_113",
+    "name": "Zware geboorte",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zware geboorte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "113",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "17"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10807",
+    "name": "Bandola",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bandola"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10807",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

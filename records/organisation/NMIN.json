@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "NMIN",
+    "name": "Nmin-tool BO Akkerbouw",
+    "added": "2026-10-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nmin-tool BO Akkerbouw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NMIN",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

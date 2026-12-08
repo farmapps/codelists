@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "REUDINK_01",
+    "name": "Reudink BV",
+    "added": "2015-06-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reudink BV"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REUDINK_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

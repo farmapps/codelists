@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "145",
+    "name": "Vermeerdering fijnbollige cultivars",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vermeerdering fijnbollige cultivars"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "145",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

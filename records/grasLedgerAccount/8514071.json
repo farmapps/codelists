@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514071",
+    "name": "Cor. vaste inhouding",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cor. vaste inhouding"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514071",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

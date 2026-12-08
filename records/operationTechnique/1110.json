@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1110",
+    "name": "Strip rotovating",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rijenfrezen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1110",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

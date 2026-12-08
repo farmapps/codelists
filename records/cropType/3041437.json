@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041437",
+    "name": "Lychnis",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alpenpekanjer of Koekoeksbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Lychnis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041437",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lychnis alpina",
+  "eppoCode": "LYHAL"
+}

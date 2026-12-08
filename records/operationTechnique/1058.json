@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1058",
+    "name": "No-tillage drilling",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaste grond zaaien met zaaipijpen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1058",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

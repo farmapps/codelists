@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80802",
+    "name": "Spray boom spraying",
+    "added": "2021-01-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spuiten met spuitboom"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80802",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

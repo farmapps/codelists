@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6751",
+    "name": "Engels raaigras, groenbemesting, vanggewas",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Engels raaigras, groenbemesting, vanggewas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6751",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

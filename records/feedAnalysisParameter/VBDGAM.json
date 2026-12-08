@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBDGAM",
+    "name": "Aantal dagen na 1 april",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantal dagen na 1 april"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBDGAM",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

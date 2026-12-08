@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.applicationArea",
+  "listEntry": {
+    "entryId": "811",
+    "name": "Loofhout",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Loofhout"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "811",
+        "schemeId": "cl278"
+      }
+    ]
+  }
+}

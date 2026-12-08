@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "81800",
+    "name": "Machine spot spraying",
+    "added": "2026-01-01T00:00:00Z",
+    "modified": "2025-01-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Machinaal pleksgewijs spuiten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "81800",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

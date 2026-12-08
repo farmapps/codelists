@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.paymentReferencedCharacteristic",
+  "listEntry": {
+    "entryId": "202424",
+    "name": "PaymentCorrectionFat",
+    "added": "2018-08-31T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "202424",
+        "schemeId": "cl769"
+      }
+    ]
+  }
+}

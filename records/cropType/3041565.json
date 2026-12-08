@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041565",
+    "name": "Hardy twinspur",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Elfenspoor"
+      },
+      {
+        "lang": "fr",
+        "name": "Elfspoor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041565",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Diascia fetcaniensis",
+  "eppoCode": "DJSFE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1069",
+    "name": "Potato planting",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappels poten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1069",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

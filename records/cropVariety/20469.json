@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20469",
+    "name": "Sombre",
+    "added": "2021-03-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sombre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20469",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

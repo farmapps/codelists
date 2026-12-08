@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "150332",
+    "name": "Correction weight",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Correctie-gewicht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150332",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

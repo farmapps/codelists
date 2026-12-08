@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040943",
+    "name": "Wintercreeper",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japanse kardinaalsmuts"
+      },
+      {
+        "lang": "fr",
+        "name": "Touffes de fuseau japonais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040943",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Euonymus fortunei",
+  "eppoCode": "EUOFO"
+}

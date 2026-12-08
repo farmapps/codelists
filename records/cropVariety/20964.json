@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20964",
+    "name": "Illumine",
+    "added": "2025-07-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Illumine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20964",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

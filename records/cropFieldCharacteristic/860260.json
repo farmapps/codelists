@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860260",
+    "name": "Stro of Bietenblad ondergewerkt",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stro of Bietenblad ondergewerkt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860260",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

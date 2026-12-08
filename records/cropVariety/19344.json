@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19344",
+    "name": "Vivace",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vivace"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19344",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

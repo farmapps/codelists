@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20805",
+    "name": "Artman",
+    "added": "2024-09-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Artman"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20805",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

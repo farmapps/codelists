@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010246",
+    "name": "Good-luck leaf",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geluksklavertje"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle porte-bonheur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010246",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Oxalis deppei",
+  "eppoCode": "OXADP"
+}

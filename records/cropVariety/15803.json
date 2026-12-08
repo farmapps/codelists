@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15803",
+    "name": "Moskrul 2-Krausa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Moskrul 2-Krausa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15803",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

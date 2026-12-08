@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "02.02.10",
+    "name": "Colour: black spots with black hairs",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kleur: zwarte vlekken met zwarte haren"
+      },
+      {
+        "lang": "de",
+        "name": "Farbe: schwarze Flecken mit schwarzen Haaren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02.02.10",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

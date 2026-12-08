@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13703",
+    "name": "Granada Ivory",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Granada Ivory"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13703",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20338",
+    "name": "Helenor",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Helenor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20338",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860235",
+    "name": "Fase perceel",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fase perceel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860235",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1094",
+    "name": "Roggegries",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roggegries"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1094",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

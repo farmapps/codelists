@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldStatus",
+  "listEntry": {
+    "entryId": "13",
+    "name": "Completed",
+    "added": "2022-02-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Compleet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13",
+        "schemeId": "cl431"
+      }
+    ]
+  }
+}

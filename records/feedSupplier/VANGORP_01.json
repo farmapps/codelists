@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VANGORP_01",
+    "name": "Van Gorp Biologische Voeders, Schalkwijk",
+    "added": "2015-11-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Gorp Biologische Voeders, Schalkwijk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VANGORP_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

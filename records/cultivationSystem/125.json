@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "125",
+    "name": "Onbedekt winterteelt",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbedekt winterteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "125",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

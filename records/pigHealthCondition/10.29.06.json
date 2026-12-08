@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.29.06",
+    "name": "Inacceptable shape of the hams",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hamvorm"
+      },
+      {
+        "lang": "de",
+        "name": "Schinkenform"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.29.06",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

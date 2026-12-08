@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "400300",
+    "name": "Insect trapping",
+    "added": "2014-08-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Insecten vangen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "400300",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

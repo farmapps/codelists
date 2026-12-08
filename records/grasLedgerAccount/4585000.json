@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4585000",
+    "name": "Kosten grond/hulpst. zuivelber",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kosten grond/hulpst. zuivelber"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4585000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

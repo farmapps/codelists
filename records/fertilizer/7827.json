@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7827",
+    "name": "Green On Cereals",
+    "added": "2025-08-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Green On Getreide",
+        "description": "hoeveelheid uitgedrukt in kg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7827",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

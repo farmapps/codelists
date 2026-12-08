@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19811",
+    "name": "Benulite",
+    "added": "2016-02-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Benulite"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19811",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

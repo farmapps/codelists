@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_LBW",
+    "name": "Litter birthweight",
+    "added": "2020-01-30T00:00:00Z",
+    "modified": "2024-08-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fokwaarde worp geboorte gewicht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EBV_LBW",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

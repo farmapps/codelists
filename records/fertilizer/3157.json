@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3157",
+    "name": "FLEX leaf N 18 + Mg Ca Mn",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flex Blad N 18 Mg Ca Mn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3157",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.airHumidity",
+  "listEntry": {
+    "entryId": "70RV",
+    "name": "70% RV",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "70% RV"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "70RV",
+        "schemeId": "cl136"
+      }
+    ]
+  }
+}

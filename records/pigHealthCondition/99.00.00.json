@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "99.00.00",
+    "name": "free codes (free use)",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vrije codes (vrij gebruik)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "99.00.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

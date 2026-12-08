@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2025",
+    "name": "Aardappelen, bestrijdingsmaatregel AM",
+    "added": "2006-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelen, bestrijdingsmaatregel AM"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2025",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

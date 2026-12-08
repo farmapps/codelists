@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.advisedFertilizerElement",
+  "listEntry": {
+    "entryId": "BCOSGT",
+    "name": "Total input eff. OM crops",
+    "added": "2022-02-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Totale eos-aanvoer gewassen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BCOSGT",
+        "schemeId": "cl080"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

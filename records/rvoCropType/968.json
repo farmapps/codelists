@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "968",
+    "name": "Gladiool, droogbloemen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gladiool, droogbloemen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "968",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

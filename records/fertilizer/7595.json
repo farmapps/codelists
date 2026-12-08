@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7595",
+    "name": "Top organic flower bulbs",
+    "added": "2021-01-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Organic Bloembollen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7595",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

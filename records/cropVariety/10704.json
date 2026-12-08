@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10704",
+    "name": "Aviso",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aviso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10704",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

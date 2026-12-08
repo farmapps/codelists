@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860248",
+    "name": "Aantasting bladluizen",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantasting bladluizen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860248",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

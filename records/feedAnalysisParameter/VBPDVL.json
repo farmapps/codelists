@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBPDVL",
+    "name": "Provimi: DV lysine",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Provimi: DV lysine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBPDVL",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

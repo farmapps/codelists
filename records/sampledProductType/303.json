@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "303",
+    "name": "Maïs (korrel, DS=860 g/kg)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maïs (korrel, DS=860 g/kg)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "303",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

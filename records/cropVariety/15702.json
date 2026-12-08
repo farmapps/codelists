@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15702",
+    "name": "Mondibel",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mondibel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15702",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

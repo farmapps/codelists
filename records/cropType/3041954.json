@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041954",
+    "name": "Perennial honesty",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaste judaspenning"
+      },
+      {
+        "lang": "fr",
+        "name": "Médaille permanente de judas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041954",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lunaria rediviva",
+  "eppoCode": "LUNRE"
+}

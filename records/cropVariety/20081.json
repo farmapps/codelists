@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20081",
+    "name": "Memento",
+    "added": "2018-11-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Memento"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20081",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

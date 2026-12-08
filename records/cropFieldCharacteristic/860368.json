@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860368",
+    "name": "Vorstbescherming voet vd hoop",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vorstbescherming voet vd hoop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860368",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

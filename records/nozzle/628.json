@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "628",
+    "name": "John Deere PSAULDCQ20025",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "John Deere PSAULDCQ20025"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "628",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

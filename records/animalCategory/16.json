@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCategory",
+  "listEntry": {
+    "entryId": "16",
+    "name": "Tamme muis",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tamme muis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16",
+        "schemeId": "cl418"
+      }
+    ]
+  }
+}

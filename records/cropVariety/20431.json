@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20431",
+    "name": "Smart Tomma KWS",
+    "added": "2020-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smart Tomma KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20431",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

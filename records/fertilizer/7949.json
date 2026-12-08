@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7949",
+    "name": "High stability biowaste compost after digestion",
+    "added": "2026-10-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hoog stabiele compost na vergisting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7949",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

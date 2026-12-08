@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observerType",
+  "listEntry": {
+    "entryId": "2",
+    "name": "climate control system",
+    "added": "2023-07-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "climate control system"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl675"
+      }
+    ]
+  }
+}

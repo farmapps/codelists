@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.08.00",
+    "name": "Not pregnant although tested positive",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gust na positieve test"
+      },
+      {
+        "lang": "de",
+        "name": "Leer nach pos. test"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.08.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

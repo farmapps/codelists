@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13031",
+    "name": "Evesham Special",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Evesham Special"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13031",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

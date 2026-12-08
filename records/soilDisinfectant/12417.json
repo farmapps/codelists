@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "12417",
+    "name": "Nemathorin",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nemathorin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12417",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

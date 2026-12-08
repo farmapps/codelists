@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010179",
+    "name": "Eremurus",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Naald van Cleopatra"
+      },
+      {
+        "lang": "fr",
+        "name": "L'aiguille de Cléopâtre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010179",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Eremurus himalaicus",
+  "eppoCode": "EMUHI"
+}

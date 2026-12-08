@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BAM_VERM_01",
+    "name": "BAM Vermeer te Biezenmortel",
+    "added": "2017-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BAM Vermeer te Biezenmortel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BAM_VERM_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

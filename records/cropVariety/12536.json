@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12536",
+    "name": "Dinnet",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dinnet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12536",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

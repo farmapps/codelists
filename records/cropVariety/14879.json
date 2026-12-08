@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14879",
+    "name": "Lavon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lavon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14879",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

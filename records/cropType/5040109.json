@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5040109",
+    "name": "Laurel",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Laurier"
+      },
+      {
+        "lang": "fr",
+        "name": "Laurier de baie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5040109",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Laurus nobilis",
+  "eppoCode": "LURNO"
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040224",
+    "name": "Petunia",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Petunia"
+      },
+      {
+        "lang": "fr",
+        "name": "Pétunia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040224",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Petunia sp",
+  "eppoCode": "PEUSS"
+}

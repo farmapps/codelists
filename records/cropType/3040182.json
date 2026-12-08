@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040182",
+    "name": "Christmas Rose",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kerstroos"
+      },
+      {
+        "lang": "fr",
+        "name": "Rose de Noël"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040182",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Helleborus niger",
+  "eppoCode": "HLLNI"
+}

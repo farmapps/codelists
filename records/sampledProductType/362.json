@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "362",
+    "name": "Rogge (GPS) ingekuild",
+    "added": "2021-11-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rogge (GPS) ingekuild",
+        "description": "Gehele plant silage."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "362",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

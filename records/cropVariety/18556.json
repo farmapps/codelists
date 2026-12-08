@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18556",
+    "name": "Sweetstar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sweetstar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18556",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

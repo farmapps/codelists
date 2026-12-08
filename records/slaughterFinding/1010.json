@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1010",
+    "name": "bag break",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zakbreuk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1010",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "323",
+    "name": "Tijdelijk bedekt zomerteelt",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt zomerteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "323",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

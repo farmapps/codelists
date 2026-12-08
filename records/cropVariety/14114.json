@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14114",
+    "name": "Iceni",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Iceni"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14114",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

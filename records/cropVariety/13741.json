@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13741",
+    "name": "Green Magic",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Green Magic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13741",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

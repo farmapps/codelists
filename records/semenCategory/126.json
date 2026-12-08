@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "126",
+    "name": "Talent vlees (126)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Talent vlees (126)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "126",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

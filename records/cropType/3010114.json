@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010114",
+    "name": "Camassia",
+    "added": "2015-01-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Indianenbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur indienne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010114",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Camassia cusickii",
+  "eppoCode": "CDSCU"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_1270",
+    "name": "Voerwaarts te Sinderen",
+    "added": "2024-01-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voerwaarts te Sinderen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_1270",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

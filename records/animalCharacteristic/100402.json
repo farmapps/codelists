@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "100402",
+    "name": "Shoulder Lesions",
+    "added": "2021-12-21T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "100402",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

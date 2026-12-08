@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "100400",
+    "name": "Foliage removal and tanker harvesting",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontbladeren en bunkerrooien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "100400",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

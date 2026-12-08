@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VAPRPL",
+    "name": "Propanol",
+    "added": "2015-12-05T00:00:00Z",
+    "deleted": "2020-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Propanol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAPRPL",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

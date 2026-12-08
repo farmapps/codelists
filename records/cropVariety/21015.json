@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21015",
+    "name": "Koros",
+    "added": "2026-01-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koros"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21015",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigChargeOrPremium",
+  "listEntry": {
+    "entryId": "999",
+    "name": "overige",
+    "added": "2020-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "overige"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "999",
+        "schemeId": "cl649"
+      }
+    ]
+  }
+}

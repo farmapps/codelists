@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041975",
+    "name": "Leopard's bane",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voorjaarszonnebloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Solstice de printemps"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041975",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Doronicum orientale",
+  "eppoCode": "DOROR"
+}

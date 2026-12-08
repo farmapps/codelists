@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "KLW",
+    "name": "De Kringloopwijzer",
+    "added": "2014-12-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "De Kringloopwijzer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KLW",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

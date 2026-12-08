@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17982",
+    "name": "SG 2374",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SG 2374"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17982",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

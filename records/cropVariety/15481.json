@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15481",
+    "name": "Meipoque",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Meipoque"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15481",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

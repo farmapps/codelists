@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041426",
+    "name": "Bracken",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Adelaarsvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Fougère"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041426",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pteridium aquilinum",
+  "eppoCode": "PTEAQ"
+}

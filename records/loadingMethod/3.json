@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.loadingMethod",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Stortbak",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stortbak"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl051"
+      }
+    ]
+  }
+}

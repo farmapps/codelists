@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.presproutingHzpc",
+  "listEntry": {
+    "entryId": "4",
+    "name": "Systeem Joppe",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Systeem Joppe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl138"
+      }
+    ]
+  }
+}

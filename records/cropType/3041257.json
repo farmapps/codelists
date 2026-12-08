@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041257",
+    "name": "Common privet",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wilde liguster"
+      },
+      {
+        "lang": "fr",
+        "name": "Le troène sauvage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041257",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ligustrum vulgare",
+  "eppoCode": "LIGVU"
+}

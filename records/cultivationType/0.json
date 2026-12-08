@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationType",
+  "listEntry": {
+    "entryId": "0",
+    "name": "Undefined",
+    "added": "2015-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Niet in de lijst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "0",
+        "schemeId": "cl298"
+      }
+    ]
+  }
+}

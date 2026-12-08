@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860389",
+    "name": "Oogstopbrengst in euro",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oogstopbrengst in euro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860389",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

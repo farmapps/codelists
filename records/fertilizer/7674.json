@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7674",
+    "name": "GroMaize 25-0 + 0.2B",
+    "added": "2021-12-01T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GroMaize 25-0 + 0.2B"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7674",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

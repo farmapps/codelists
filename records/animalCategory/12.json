@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCategory",
+  "listEntry": {
+    "entryId": "12",
+    "name": "Rose en rood vleesvee",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rose en rood vleesvee",
+        "description": "(Toegevoegd). Voer met code 12 kan in het VJO gerapporteerd worden onder code 56."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl418"
+      }
+    ]
+  }
+}

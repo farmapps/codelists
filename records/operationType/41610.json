@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "41610",
+    "name": "Bed forming",
+    "added": "2018-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bedden leggen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "41610",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

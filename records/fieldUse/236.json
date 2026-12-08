@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "236",
+    "name": "Oppervlakte die nog geen productie oplevert",
+    "added": "2015-07-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oppervlakte die nog geen productie oplevert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "236",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

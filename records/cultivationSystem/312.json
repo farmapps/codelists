@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "312",
+    "name": "Tijdelijk bedekt substraat biologisch",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt substraat biologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "312",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

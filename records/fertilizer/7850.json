@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7850",
+    "name": "Chicken (80%)-fish (20%) manure mixture",
+    "added": "2025-11-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kip (80%)-vismest (20%) mengsel",
+        "description": "alleen N is bepaald"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7850",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V092242_BE",
+    "name": "Poulvac ND Hitchner B1",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Poulvac ND Hitchner B1"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V092242",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

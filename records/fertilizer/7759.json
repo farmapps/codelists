@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7759",
+    "name": "KaliMag-Flow",
+    "added": "2024-12-17T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "KaliMag-Flow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7759",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationType",
+  "listEntry": {
+    "entryId": "4",
+    "name": "Transitional",
+    "added": "2015-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "In omschakeling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl298"
+      }
+    ]
+  }
+}

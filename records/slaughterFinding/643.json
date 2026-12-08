@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "643",
+    "name": "vertebral fracture",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fractuur wervel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "643",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

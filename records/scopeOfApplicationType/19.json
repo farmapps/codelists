@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.scopeOfApplicationType",
+  "listEntry": {
+    "entryId": "19",
+    "name": "Field ornamentals production",
+    "added": "2013-02-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vollegrondssierteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19",
+        "schemeId": "cl364"
+      }
+    ]
+  }
+}

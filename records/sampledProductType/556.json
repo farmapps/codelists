@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "556",
+    "name": "Magere melkpoeder",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Magere melkpoeder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "556",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

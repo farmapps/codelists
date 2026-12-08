@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V279194_BE",
+    "name": "Octacilline",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Octacilline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V279194",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

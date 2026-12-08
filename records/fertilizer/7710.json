@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7710",
+    "name": "Astelis",
+    "added": "2022-09-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Astelis",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7710",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

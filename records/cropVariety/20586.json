@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20586",
+    "name": "Aurea",
+    "added": "2022-06-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aurea"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20586",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

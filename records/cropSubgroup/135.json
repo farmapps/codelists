@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "135",
+    "name": "Wikke",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wikke"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "135",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

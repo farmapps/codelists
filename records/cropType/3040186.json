@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040186",
+    "name": "Clustered Bellflower",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kluwenklokje"
+      },
+      {
+        "lang": "fr",
+        "name": "Campanule"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040186",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Campanula glomerata",
+  "eppoCode": "CMPGL"
+}

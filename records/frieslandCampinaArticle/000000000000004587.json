@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000004587",
+    "name": "Onderzoekosten Oxytetracycline",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onderzoekosten Oxytetracycline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000004587",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

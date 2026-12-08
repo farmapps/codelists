@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9102",
+    "name": "Luzerne 1st jaar",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luzerne 1st jaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9102",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

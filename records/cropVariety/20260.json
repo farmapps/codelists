@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20260",
+    "name": "Gerona",
+    "added": "2020-03-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gerona"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20260",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

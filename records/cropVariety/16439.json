@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16439",
+    "name": "Palmares",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Palmares"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16439",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

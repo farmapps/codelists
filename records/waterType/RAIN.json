@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.waterType",
+  "listEntry": {
+    "entryId": "RAIN",
+    "name": "Rain",
+    "added": "2021-08-03T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "RAIN",
+        "schemeId": "cl060"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.advisedFertilizerElement",
+  "listEntry": {
+    "entryId": "BBOSPC",
+    "name": "Calcul. %OM in OM picture",
+    "added": "2022-02-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Berek. % os in os-figuur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BBOSPC",
+        "schemeId": "cl080"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

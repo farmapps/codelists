@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.farmManagementSystem",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Agrifirm actie-fax",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrifirm actie-fax"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl011"
+      }
+    ]
+  }
+}

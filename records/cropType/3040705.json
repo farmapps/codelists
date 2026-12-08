@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040705",
+    "name": "Blue Sausage Fruit",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Augurkenstruik"
+      },
+      {
+        "lang": "fr",
+        "name": "Decaisnea"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040705",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Decaisnea fargesii",
+  "eppoCode": "DEAFA"
+}

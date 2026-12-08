@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.containerType",
+  "listEntry": {
+    "entryId": "DRUM",
+    "name": "drum",
+    "added": "2013-01-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "vat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "DRUM",
+        "schemeId": "cl380"
+      }
+    ]
+  }
+}

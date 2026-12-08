@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11632",
+    "name": "Cariance",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cariance"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11632",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

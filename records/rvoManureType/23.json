@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "23",
+    "name": "Kalkoenen: Mest, alle systemen",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalkoenen: Mest, alle systemen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "23",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "30.1",
+  "phosphatePerTon": "22.9"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "760595",
+    "name": "Datum toepassing warmtestoot",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Datum toepassing warmtestoot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "760595",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

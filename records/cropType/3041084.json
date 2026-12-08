@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041084",
+    "name": "Persian lilac",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Perzische sering"
+      },
+      {
+        "lang": "fr",
+        "name": "Lilas de Perse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041084",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Syringa persica",
+  "eppoCode": "SYRPS"
+}

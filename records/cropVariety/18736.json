@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18736",
+    "name": "Téléphone nain",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Téléphone nain"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18736",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0650",
+    "name": "V.M.B.",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "V.M.B."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0650",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

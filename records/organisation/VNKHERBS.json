@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "VNKHERBS",
+    "name": "VNK Herbs",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "VNK Herbs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VNKHERBS",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

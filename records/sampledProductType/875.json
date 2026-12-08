@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "875",
+    "name": "Natrium-bicarbonaat",
+    "added": "2019-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natrium-bicarbonaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "875",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

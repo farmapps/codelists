@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observationInterpretation",
+  "listEntry": {
+    "entryId": "109",
+    "name": "AdviesTekst (landbouwkundige opmerking)",
+    "added": "2017-01-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AdviesTekst (landbouwkundige opmerking)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "109",
+        "schemeId": "cl424"
+      }
+    ]
+  }
+}

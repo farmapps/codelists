@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19865",
+    "name": "Innovator Russet",
+    "added": "2017-03-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Innovator Russet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19865",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

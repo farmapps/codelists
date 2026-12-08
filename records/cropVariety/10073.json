@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10073",
+    "name": "Adeline",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Adeline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10073",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

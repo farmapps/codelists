@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "351",
+    "name": "Agrotop TD OC 04",
+    "added": "2019-03-28T00:00:00Z",
+    "modified": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrotop TD OC 04"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "351",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

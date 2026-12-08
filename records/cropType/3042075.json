@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042075",
+    "name": "Spiked water milfoil",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardvederkruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Myriophylle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042075",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Myriophyllum spicatum",
+  "eppoCode": "MYPSP"
+}

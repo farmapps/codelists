@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.mplCharacteristic",
+  "listEntry": {
+    "entryId": "233",
+    "name": "Blijvend grasland (%)",
+    "added": "2020-12-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blijvend grasland (%)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "233",
+        "schemeId": "cl771"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

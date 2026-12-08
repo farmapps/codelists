@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nematodeTest",
+  "listEntry": {
+    "entryId": "5",
+    "name": "Vrij zwaar",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vrij zwaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl045"
+      }
+    ]
+  }
+}

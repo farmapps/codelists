@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040258",
+    "name": "Vriesea",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vriesea"
+      },
+      {
+        "lang": "fr",
+        "name": "Vriesea"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040258",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Vriesea sp",
+  "eppoCode": "VRISS"
+}

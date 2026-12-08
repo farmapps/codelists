@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBBZG0",
+    "name": "Bestendig zetmeel (g) 0 mnd (=VBBZTM)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bestendig zetmeel (g) 0 mnd (=VBBZTM)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBBZG0",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

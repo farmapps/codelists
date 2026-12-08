@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "GI",
+    "name": "Good Farming Global",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Good Farming Global"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GI",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

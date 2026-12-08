@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1072",
+    "name": "Katoenzaadschroot ged ontdopt",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Katoenzaadschroot ged ontdopt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1072",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

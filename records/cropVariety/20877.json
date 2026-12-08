@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20877",
+    "name": "Bismark",
+    "added": "2025-01-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bismark"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20877",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

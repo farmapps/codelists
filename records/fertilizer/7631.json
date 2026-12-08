@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7631",
+    "name": "Super Sulfo",
+    "added": "2021-07-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Super Sulfo",
+        "description": "vaste zwavel meststof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7631",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

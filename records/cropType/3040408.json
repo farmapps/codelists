@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040408",
+    "name": "Signet marigold",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bol-afrikaantje"
+      },
+      {
+        "lang": "fr",
+        "name": "Globe Afrique"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040408",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Tagetes tenuifolia",
+  "eppoCode": "TAGTE"
+}

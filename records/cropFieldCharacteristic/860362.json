@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860362",
+    "name": "Aantasting roest",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantasting roest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860362",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

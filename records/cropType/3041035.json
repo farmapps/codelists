@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041035",
+    "name": "Leyland cypress",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leylandcipres"
+      },
+      {
+        "lang": "fr",
+        "name": "Cyprès de Leyland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041035",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cuprocyparis leylandii",
+  "eppoCode": "CUYLE"
+}

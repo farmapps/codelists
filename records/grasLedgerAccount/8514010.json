@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514010",
+    "name": "Inhouding ledenreserverekening",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Inhouding ledenreserverekening"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514010",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

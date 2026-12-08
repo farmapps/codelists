@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "76",
+    "name": "Sanimel",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sanimel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "76",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

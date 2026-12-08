@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12351",
+    "name": "De Croissy",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "De Croissy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12351",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

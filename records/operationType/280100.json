@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "280100",
+    "name": "Accounting and technical administration",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Financiele en technische administratie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "280100",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

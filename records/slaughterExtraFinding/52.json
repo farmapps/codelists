@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "52",
+    "name": "Petechiën nier",
+    "added": "2007-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Petechiën nier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "52",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

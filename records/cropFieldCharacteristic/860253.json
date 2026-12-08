@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860253",
+    "name": "Merk wortelrooier",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Merk wortelrooier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860253",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

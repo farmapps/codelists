@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "90300",
+    "name": "Irrigating with irrigation pipes",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beregenen met buizeninstallatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "90300",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

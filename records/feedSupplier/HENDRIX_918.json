@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_918",
+    "name": "Agri Service Rivierenland",
+    "added": "2010-04-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agri Service Rivierenland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_918",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

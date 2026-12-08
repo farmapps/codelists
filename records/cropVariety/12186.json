@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12186",
+    "name": "Crispy Christmas",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crispy Christmas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12186",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

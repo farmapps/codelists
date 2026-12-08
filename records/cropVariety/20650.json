@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20650",
+    "name": "Ice Party",
+    "added": "2022-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ice Party"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20650",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1049",
+    "name": "Manual counting",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Handmatig tellen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1049",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

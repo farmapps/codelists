@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1108",
+    "name": "DAG, Vion",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DAG Vion"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1108",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

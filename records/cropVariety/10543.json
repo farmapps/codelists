@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10543",
+    "name": "Arkwright",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Arkwright"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10543",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

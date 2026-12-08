@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "60100",
+    "name": "Drilling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "In rijen zaaien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60100",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

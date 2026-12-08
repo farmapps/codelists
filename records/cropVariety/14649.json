@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14649",
+    "name": "Kordesa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kordesa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14649",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

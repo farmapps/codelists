@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18803",
+    "name": "The Prince",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "The Prince"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18803",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

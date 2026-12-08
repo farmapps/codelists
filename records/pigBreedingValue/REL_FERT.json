@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "REL_FERT",
+    "name": "Reliability fertility",
+    "added": "2020-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Betrouwbaarheid vruchtbaarheid eigenschappen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REL_FERT",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "380",
+    "name": "Subfok beer (380)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Subfok beer (380)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "380",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

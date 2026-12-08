@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514015",
+    "name": "Ledenkapitaal+10-jarige lening",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ledenkapitaal+10-jarige lening"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514015",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

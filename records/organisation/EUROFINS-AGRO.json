@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "EUROFINS-AGRO",
+    "name": "Eurofins Agro",
+    "added": "2016-04-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eurofins Agro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EUROFINS-AGRO",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

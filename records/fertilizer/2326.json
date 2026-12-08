@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2326",
+    "name": "Duck slurry (81)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eendendrijfmest (81)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2326",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

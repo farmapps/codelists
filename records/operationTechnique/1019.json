@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1019",
+    "name": "Combining",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maaidorsen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1019",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20354",
+    "name": "Lagorai",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lagorai"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20354",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

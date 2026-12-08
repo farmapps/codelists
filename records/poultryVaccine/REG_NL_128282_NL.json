@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_128282_NL",
+    "name": "evanovo",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "evanovo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 128282",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19741",
+    "name": "Maya",
+    "added": "2013-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maya"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19741",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

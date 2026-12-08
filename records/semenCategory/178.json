@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "178",
+    "name": "Topigs P-lijn NN groei (178)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Topigs P-lijn NN groei (178)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "178",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "NAK",
+    "name": "NAK",
+    "added": "2012-02-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NAK"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NAK",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

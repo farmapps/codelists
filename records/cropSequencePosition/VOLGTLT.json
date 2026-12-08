@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSequencePosition",
+  "listEntry": {
+    "entryId": "VOLGTLT",
+    "name": "succeding crop",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "volgteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VOLGTLT",
+        "schemeId": "cl252"
+      }
+    ]
+  }
+}

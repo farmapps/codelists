@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "7130107",
+    "name": "Lingzhi mushroom",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lakzwam"
+      },
+      {
+        "lang": "fr",
+        "name": "Articles en laque"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7130107",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ganoderma lucidum",
+  "eppoCode": "GANOLU"
+}

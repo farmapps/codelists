@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15825",
+    "name": "Mulcano",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mulcano"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15825",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

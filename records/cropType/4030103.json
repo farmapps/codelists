@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4030103",
+    "name": "Walnut tree",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Walnoot"
+      },
+      {
+        "lang": "fr",
+        "name": "Noix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4030103",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Juglans regia",
+  "eppoCode": "IUGRE"
+}

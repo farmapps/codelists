@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20330",
+    "name": "Cervoise",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cervoise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20330",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

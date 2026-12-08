@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.samplingProtocol",
+  "listEntry": {
+    "entryId": "STAND",
+    "name": "Standaard",
+    "added": "2013-06-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Standaard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "STAND",
+        "schemeId": "cl269"
+      }
+    ]
+  }
+}

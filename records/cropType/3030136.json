@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030136",
+    "name": "Hawthorn / Thorn Aplle",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Meidoorn"
+      },
+      {
+        "lang": "fr",
+        "name": "Aubépine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030136",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Crataegus sp",
+  "eppoCode": "CSCSS"
+}

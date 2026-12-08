@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9059",
+    "name": "Bosbeemdgras",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bosbeemdgras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9059",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

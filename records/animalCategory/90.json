@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCategory",
+  "listEntry": {
+    "entryId": "90",
+    "name": "Konijn",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Konijn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "90",
+        "schemeId": "cl418"
+      }
+    ]
+  }
+}

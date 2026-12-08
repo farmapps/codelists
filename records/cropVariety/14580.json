@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14580",
+    "name": "Kingstonia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kingstonia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14580",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "70800",
+    "name": "Open slot or trailing shoe manure injection",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zodebemesten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "70800",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

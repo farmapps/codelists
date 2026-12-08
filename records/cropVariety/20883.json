@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20883",
+    "name": "Camillo",
+    "added": "2025-03-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Camillo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20883",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

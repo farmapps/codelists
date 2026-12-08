@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "606",
+    "name": "Tumor abdomen",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tumor buik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "606",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

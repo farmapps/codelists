@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "1201",
+    "name": "Remote sensing",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waarnemen op afstand"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1201",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

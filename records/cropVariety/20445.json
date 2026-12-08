@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20445",
+    "name": "Pompei Vera Prima",
+    "added": "2021-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pompei Vera Prima"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20445",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

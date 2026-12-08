@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedType",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Combinatie",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Combinatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl036"
+      }
+    ]
+  }
+}

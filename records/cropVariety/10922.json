@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10922",
+    "name": "Bartombo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bartombo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10922",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

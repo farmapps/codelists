@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041165",
+    "name": "Narrow-leaved barberry",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smalbladige zuurbes"
+      },
+      {
+        "lang": "fr",
+        "name": "Sourberole à petites feuilles"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041165",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Berberis x stenophylla",
+  "eppoCode": "BEBST"
+}

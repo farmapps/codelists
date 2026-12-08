@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040960",
+    "name": "Japanese wing nut",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japanse vleugelnoot"
+      },
+      {
+        "lang": "fr",
+        "name": "Le wingnut japonais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040960",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pterocarya rhoifolia",
+  "eppoCode": "PTFRH"
+}

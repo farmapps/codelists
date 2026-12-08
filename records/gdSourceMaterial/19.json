@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "19",
+    "name": "Melk Ongeconserveerd",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melk Ongeconserveerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

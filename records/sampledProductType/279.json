@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "279",
+    "name": "Aardappelschillen vers",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelschillen vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "279",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

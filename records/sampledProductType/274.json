@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "274",
+    "name": "Aardappelsnippers vers",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelsnippers vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "274",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

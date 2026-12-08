@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041231",
+    "name": "Virginia creeper",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vijfbladige wingerd"
+      },
+      {
+        "lang": "fr",
+        "name": "Vigne à cinq feuilles"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041231",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Parthenocissus quinquefolia",
+  "eppoCode": "PRTQU"
+}

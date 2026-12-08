@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VPTNPD",
+    "name": "Hoeveelheid volgens opgave (ton)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hoeveelheid volgens opgave (ton)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VPTNPD",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "TNE"
+  }
+}

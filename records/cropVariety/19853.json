@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19853",
+    "name": "Dickens",
+    "added": "2017-02-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dickens"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19853",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

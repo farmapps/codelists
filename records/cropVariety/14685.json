@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14685",
+    "name": "Korschwama",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Korschwama"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14685",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

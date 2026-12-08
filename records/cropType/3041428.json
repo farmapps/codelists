@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041428",
+    "name": "Colorado blue columbine",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Akelei"
+      },
+      {
+        "lang": "fr",
+        "name": "Ancolie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041428",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Aquilegia caerulea",
+  "eppoCode": "AQICA"
+}

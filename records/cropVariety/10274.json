@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10274",
+    "name": "Alzira",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alzira"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10274",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "AGRUNIEK_03",
+    "name": "AR Paard B.V. | Marsdijk 31, 4033 CC, Lienden",
+    "added": "2026-10-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AR Paard B.V. | Marsdijk 31, 4033 CC, Lienden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AGRUNIEK_03",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

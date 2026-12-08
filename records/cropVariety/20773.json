@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20773",
+    "name": "Antora",
+    "added": "2024-05-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Antora"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20773",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

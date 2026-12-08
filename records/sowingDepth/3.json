@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sowingDepth",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Diep (> 1,0 cm)",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diep (> 1,0 cm)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl050"
+      }
+    ]
+  }
+}

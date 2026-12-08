@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalGroupChargeOrPremium",
+  "listEntry": {
+    "entryId": "02",
+    "name": "vleespercentage",
+    "added": "2020-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "vleespercentage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02",
+        "schemeId": "cl650"
+      }
+    ]
+  }
+}

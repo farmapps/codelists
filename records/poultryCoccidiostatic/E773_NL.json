@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "E773_NL",
+    "name": "Aviax 5 % (Semduramicin-Na)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aviax 5 % (Semduramicin-Na)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "E773",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "NL"
+}

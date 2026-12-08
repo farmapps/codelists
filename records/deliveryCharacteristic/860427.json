@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.deliveryCharacteristic",
+  "listEntry": {
+    "entryId": "860427",
+    "name": "860427 LVR_Percentage koptarra",
+    "added": "2013-04-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "860427 LVR_Percentage koptarra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860427",
+        "schemeId": "cl267"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "109900",
+    "name": "Other harvesting activities",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige oogstwerkzaamheden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "109900",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

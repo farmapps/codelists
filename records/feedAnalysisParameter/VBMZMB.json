@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBMZMB",
+    "name": "Melkzuur (berekend met formule MB)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melkzuur (berekend met formule MB)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBMZMB",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8512001",
+    "name": "Voorschot nabetaling",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voorschot nabetaling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8512001",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

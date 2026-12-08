@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "10858",
+    "name": "Telone - sis",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Telone - sis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10858",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

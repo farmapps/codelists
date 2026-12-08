@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7716",
+    "name": "Powerbasic Manaro 940 SeCo",
+    "added": "2022-10-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Powerbasic Manaro 940 SeCo",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7716",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.farmClassification",
+  "listEntry": {
+    "entryId": "5",
+    "name": "beweiding",
+    "added": "2012-08-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "beweiding"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl254"
+      }
+    ]
+  }
+}

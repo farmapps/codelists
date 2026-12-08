@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041463",
+    "name": "Italian aster",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bergaster"
+      },
+      {
+        "lang": "fr",
+        "name": "Aster amelle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041463",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Aster amellus",
+  "eppoCode": "ASTAM"
+}

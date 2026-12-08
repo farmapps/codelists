@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "PEI.V.04331.01.1_DE",
+    "name": "Nemovac",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nemovac"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PEI.V.04331.01.1",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11059",
+    "name": "Besapara",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Besapara"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11059",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

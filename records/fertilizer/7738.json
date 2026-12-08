@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7738",
+    "name": "N-xt FertiPhos + Mn Zn",
+    "added": "2024-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "N-xt FertiPhos Mn Zn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7738",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19799",
+    "name": "BTS 5270 N",
+    "added": "2016-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS 5270 N"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19799",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

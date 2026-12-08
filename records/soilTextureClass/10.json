@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilTextureClass",
+  "listEntry": {
+    "entryId": "10",
+    "name": "Sandy peat",
+    "added": "2014-01-21T00:00:00Z",
+    "modified": "2022-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zandige veen"
+      },
+      {
+        "lang": "fr",
+        "name": "Sable tourbeux"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10",
+        "schemeId": "cl405"
+      }
+    ]
+  }
+}

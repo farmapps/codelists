@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilTextureClass",
+  "listEntry": {
+    "entryId": "2",
+    "name": "loamy sand",
+    "added": "2014-01-21T00:00:00Z",
+    "modified": "2022-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lemig zand"
+      },
+      {
+        "lang": "fr",
+        "name": "Sablo-limoneux"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl405"
+      }
+    ]
+  }
+}

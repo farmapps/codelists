@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.ublItemProperty",
+  "listEntry": {
+    "entryId": "204586",
+    "name": "Gehalte P",
+    "added": "2021-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gehalte P"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "204586",
+        "schemeId": "cl800"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilTextureClass",
+  "listEntry": {
+    "entryId": "5",
+    "name": "Loam",
+    "added": "2014-01-21T00:00:00Z",
+    "modified": "2023-07-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zavel"
+      },
+      {
+        "lang": "fr",
+        "name": "Limon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl405"
+      }
+    ]
+  }
+}

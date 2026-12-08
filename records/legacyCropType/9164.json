@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9164",
+    "name": "Blauwe bessen",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauwe bessen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9164",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

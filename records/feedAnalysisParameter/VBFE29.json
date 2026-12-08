@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFE29",
+    "name": "Farmix: SFP (was: FREt2-9)",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Farmix: SFP (was: FREt2-9)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFE29",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

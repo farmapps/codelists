@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "212",
+    "name": "TeeJet XR 04",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet XR 04"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "212",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

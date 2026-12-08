@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "151010",
+    "name": "Extended research",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uitgebreid onderzoek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "151010",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

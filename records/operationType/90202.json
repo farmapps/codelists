@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "90202",
+    "name": "Flooding",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bevloeien, stroken irrigatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "90202",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "175",
+    "name": "Groene braak",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groene braak"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "175",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

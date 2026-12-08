@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3072",
+    "name": "FLEX NP 15-10 + Na B",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flex NP 15+10 Na B"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3072",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

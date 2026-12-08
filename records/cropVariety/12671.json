@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12671",
+    "name": "Double Viri",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Double Viri"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12671",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

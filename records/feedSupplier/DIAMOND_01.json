@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "DIAMOND_01",
+    "name": "Diamond V Europe, Assen",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diamond V Europe, Assen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "DIAMOND_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

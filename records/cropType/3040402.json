@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040402",
+    "name": "Australian lace flower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauwe kantbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de dentelle bleue"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040402",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Trachymene caerulea",
+  "eppoCode": "TAHCO"
+}

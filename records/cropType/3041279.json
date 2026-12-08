@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041279",
+    "name": "Korean abeleaf",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte forsythia"
+      },
+      {
+        "lang": "fr",
+        "name": "Forsythia blanche"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041279",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Abeliophyllum distichum",
+  "eppoCode": "ABLDI"
+}

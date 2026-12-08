@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17032",
+    "name": "Questar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Questar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17032",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

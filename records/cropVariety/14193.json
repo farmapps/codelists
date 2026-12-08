@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14193",
+    "name": "Intergatbu",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Intergatbu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14193",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

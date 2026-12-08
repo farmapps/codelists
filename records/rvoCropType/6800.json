@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6800",
+    "name": "Ruigtes op landbouwpercelen",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruigtes op landbouwpercelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6800",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

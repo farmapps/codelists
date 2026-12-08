@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7285",
+    "name": "Top Mix Arboriculture arbores",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Mix boomteelt arbores"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7285",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.certificateType",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Aardappelen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl049"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "597",
+    "name": "Vismeel",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vismeel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "597",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

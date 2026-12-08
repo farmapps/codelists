@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040850",
+    "name": "Campanulate enkianthus",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Enkianthus of Pronkklokje"
+      },
+      {
+        "lang": "fr",
+        "name": "Enkianthus ou carillon de l'œil d'oiseau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040850",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Enkianthus campanulatus",
+  "eppoCode": "ENKCA"
+}

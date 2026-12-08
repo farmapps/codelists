@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17551",
+    "name": "Ronde Rode Broei en Vollegronds 2",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ronde Rode Broei en Vollegronds 2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17551",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

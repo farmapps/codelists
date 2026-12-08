@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8518001",
+    "name": "Wei",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wei"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8518001",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20383",
+    "name": "Augusta",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Augusta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20383",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

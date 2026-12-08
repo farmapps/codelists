@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16317",
+    "name": "Orphee",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Orphee"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16317",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

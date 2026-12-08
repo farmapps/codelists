@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040804",
+    "name": "Old-fashioned weigela",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chinese weigelia"
+      },
+      {
+        "lang": "fr",
+        "name": "La pesée chinoise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040804",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Weigela florida",
+  "eppoCode": "WEGFL"
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041898",
+    "name": "Frost grass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Siberisch siergras"
+      },
+      {
+        "lang": "fr",
+        "name": "Herbe ornementale de Sibérie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041898",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Spodiopogon sibiricus",
+  "eppoCode": "SOGSI"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9211",
+    "name": "Asperge wit",
+    "added": "2015-09-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Asperge wit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9211",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

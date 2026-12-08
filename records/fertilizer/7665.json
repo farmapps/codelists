@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7665",
+    "name": "GroGrass Start",
+    "added": "2021-12-01T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GroGrass Start"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7665",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

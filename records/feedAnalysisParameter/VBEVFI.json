@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBEVFI",
+    "name": "VRE varkens (Finland)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "VRE varkens (Finland)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBEVFI",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

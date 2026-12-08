@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "018",
+    "name": "Hilckmann Nymegen",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hilckmann Nymegen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "018",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

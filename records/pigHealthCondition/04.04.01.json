@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "04.04.01",
+    "name": "Gastric ulcer",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maagzweer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "04.04.01",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "299",
+    "name": "Aardappelstoomschillen vers",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2020-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelstoomschillen vers",
+        "description": "Incl. aardappelstoomschillen steekvast (mengsel aardappelstoomschillen en bietenpulp)."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "299",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

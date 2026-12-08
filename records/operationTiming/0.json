@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTiming",
+  "listEntry": {
+    "entryId": "0",
+    "name": "Geen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "0",
+        "schemeId": "cl046"
+      }
+    ]
+  }
+}

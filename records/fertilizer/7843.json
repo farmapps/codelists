@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7843",
+    "name": "YaraVita ACTISIL",
+    "added": "2025-08-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "YaraVita ACTISIL",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7843",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

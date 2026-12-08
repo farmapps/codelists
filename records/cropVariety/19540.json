@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19540",
+    "name": "Wintergreen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wintergreen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19540",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

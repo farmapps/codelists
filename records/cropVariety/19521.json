@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19521",
+    "name": "Winchester",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Winchester"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19521",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

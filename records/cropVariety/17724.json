@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17724",
+    "name": "Sabinal",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sabinal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17724",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041600",
+    "name": "Giant buttercup",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gevulde boterbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Bouton d'or fourré"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041600",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ranunculus acris",
+  "eppoCode": "RANAC"
+}

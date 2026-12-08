@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.deviceClass",
+  "listEntry": {
+    "entryId": "8",
+    "name": "Root Harvesters",
+    "added": "2014-08-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Root Harvesters"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8",
+        "schemeId": "cl294"
+      }
+    ]
+  }
+}

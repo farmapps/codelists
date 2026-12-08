@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18688",
+    "name": "Tardo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tardo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18688",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13371",
+    "name": "Fredo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fredo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13371",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

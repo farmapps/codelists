@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18631",
+    "name": "Tamaris",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tamaris"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18631",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "319",
+    "name": "Lijnzaadschilfers",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lijnzaadschilfers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "319",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

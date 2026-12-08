@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7139",
+    "name": "Heather compost",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Compost - Bruyère"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7139",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "125",
+    "name": "grinding",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maalderij"
+      },
+      {
+        "lang": "fr",
+        "name": "moulin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "125",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

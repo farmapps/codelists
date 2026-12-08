@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040220",
+    "name": "Pernettya",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Parelbes"
+      },
+      {
+        "lang": "fr",
+        "name": "Pearlberry"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040220",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Gaultheria mucronata",
+  "eppoCode": "PEYMU"
+}

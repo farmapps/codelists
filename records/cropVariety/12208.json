@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12208",
+    "name": "Crossover",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crossover"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12208",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

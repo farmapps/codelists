@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20927",
+    "name": "Valzer",
+    "added": "2025-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Valzer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20927",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

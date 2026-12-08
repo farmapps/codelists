@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12935",
+    "name": "Erdeno",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Erdeno"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12935",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

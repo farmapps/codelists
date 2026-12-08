@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3404",
+    "name": "FoliPlus Cu",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foliplus Koper"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3404",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

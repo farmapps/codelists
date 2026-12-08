@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.weatherCondition",
+  "listEntry": {
+    "entryId": "304",
+    "name": "Wind: Krachtige wind (> 4 m/s)",
+    "added": "2022-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wind: Krachtige wind (> 4 m/s)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "304",
+        "schemeId": "cl285"
+      }
+    ]
+  }
+}

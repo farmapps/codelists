@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.responseStatus",
+  "listEntry": {
+    "entryId": "5",
+    "name": "Nog een request in bewerking",
+    "added": "2014-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nog een request in bewerking"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl410"
+      }
+    ]
+  }
+}

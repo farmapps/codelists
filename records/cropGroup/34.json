@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropGroup",
+  "listEntry": {
+    "entryId": "34",
+    "name": "Vaste planten",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaste planten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "34",
+        "schemeId": "cl260"
+      }
+    ]
+  }
+}

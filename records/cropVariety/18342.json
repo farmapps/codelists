@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18342",
+    "name": "Sterna",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sterna"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18342",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

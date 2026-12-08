@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "120100",
+    "name": "Loading into store",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stapelen en inschuren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "120100",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

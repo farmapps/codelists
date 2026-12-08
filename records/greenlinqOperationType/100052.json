@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.greenlinqOperationType",
+  "listEntry": {
+    "entryId": "100052",
+    "name": "druppelen",
+    "added": "2017-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "druppelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "100052",
+        "schemeId": "cl434"
+      }
+    ]
+  }
+}

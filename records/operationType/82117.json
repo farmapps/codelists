@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82117",
+    "name": "Tined harrow",
+    "added": "2019-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wiedeggen met Treffler eg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82117",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

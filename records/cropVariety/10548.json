@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10548",
+    "name": "Arlo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Arlo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10548",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

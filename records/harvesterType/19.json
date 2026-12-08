@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.harvesterType",
+  "listEntry": {
+    "entryId": "19",
+    "name": "2-rijig zelfrijdende wagenrooier",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "2-rijig zelfrijdende wagenrooier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19",
+        "schemeId": "cl040"
+      }
+    ]
+  }
+}

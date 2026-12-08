@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V192272_BE",
+    "name": "Promycine 4.800 I.U./mg (Zak)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Promycine 4.800 I.U./mg (Zak)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V192272",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

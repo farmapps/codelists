@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13945",
+    "name": "Hercules F1",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hercules F1"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13945",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

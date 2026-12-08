@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17126",
+    "name": "Ras pim",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ras pim"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17126",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

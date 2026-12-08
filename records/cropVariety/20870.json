@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20870",
+    "name": "Badensonne",
+    "added": "2025-01-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Badensonne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20870",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

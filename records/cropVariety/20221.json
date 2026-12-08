@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20221",
+    "name": "SY Baracooda",
+    "added": "2019-08-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SY Baracooda"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20221",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

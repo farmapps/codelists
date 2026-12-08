@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17453",
+    "name": "River Princess",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "River Princess"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17453",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

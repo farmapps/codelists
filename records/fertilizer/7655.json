@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7655",
+    "name": "Plant Health Cure OLF Ag",
+    "added": "2021-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PHC OLF Ag",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7655",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

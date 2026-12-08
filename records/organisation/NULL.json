@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "NULL",
+    "name": "LTO vgg.net,NULL",
+    "added": "2017-07-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "LTO vgg.net,NULL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NULL",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

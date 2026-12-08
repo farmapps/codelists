@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040848",
+    "name": "Devil's trumpet",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Engelentrompet"
+      },
+      {
+        "lang": "fr",
+        "name": "La trompette des anges"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040848",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Datura metel",
+  "eppoCode": "DATME"
+}

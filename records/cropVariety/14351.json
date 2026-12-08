@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14351",
+    "name": "Jizera",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jizera"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14351",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

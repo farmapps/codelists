@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "41200",
+    "name": "Rolling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rollen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "41200",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

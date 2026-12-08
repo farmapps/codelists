@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16464",
+    "name": "Paradiso",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paradiso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16464",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

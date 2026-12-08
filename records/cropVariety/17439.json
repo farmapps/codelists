@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17439",
+    "name": "Rio",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17439",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

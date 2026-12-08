@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010319",
+    "name": "Arabian coffee",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koffieplant"
+      },
+      {
+        "lang": "fr",
+        "name": "Usine de café"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010319",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Coffea arabica",
+  "eppoCode": "COFAR"
+}

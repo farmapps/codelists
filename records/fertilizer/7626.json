@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7626",
+    "name": "TerraNature Gold 23-0-25 + K",
+    "added": "2021-05-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TerraNature Gold + K (23-0-25)",
+        "description": "Ten Brinke"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7626",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

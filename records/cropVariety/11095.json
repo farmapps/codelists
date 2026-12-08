@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11095",
+    "name": "Big Smile",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Big Smile"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11095",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

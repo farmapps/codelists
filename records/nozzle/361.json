@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "361",
+    "name": "Billericay Air Bubble Jet 025",
+    "added": "2019-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Billericay Air Bubble Jet 025"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "361",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

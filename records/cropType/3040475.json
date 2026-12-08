@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040475",
+    "name": "Creeping Daisy",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kleine margriet"
+      },
+      {
+        "lang": "fr",
+        "name": "La petite marguerite"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040475",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Mauranthemum paludosum",
+  "eppoCode": "CHYPD"
+}

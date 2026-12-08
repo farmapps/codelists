@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBAPDN",
+    "name": "APDN Zwi Algemeen",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "APDN Zwi Algemeen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBAPDN",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

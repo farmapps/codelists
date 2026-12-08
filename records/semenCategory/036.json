@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "036",
+    "name": "Topigs T-lijn (036)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Topigs T-lijn (036)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "036",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

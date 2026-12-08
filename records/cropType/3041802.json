@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041802",
+    "name": "Opposite-leaved golden saxifrage",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paarbladig goudveil"
+      },
+      {
+        "lang": "fr",
+        "name": "Voile d'or à feuilles violettes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041802",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Chrysosplenium oppositifolium",
+  "eppoCode": "CPUOP"
+}

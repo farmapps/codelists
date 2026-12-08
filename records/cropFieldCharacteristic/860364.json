@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860364",
+    "name": "Type rooimachine",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Type rooimachine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860364",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

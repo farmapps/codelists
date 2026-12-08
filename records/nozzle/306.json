@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "306",
+    "name": "Lechler ID-120-05 C",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lechler ID-120-05 C"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "306",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

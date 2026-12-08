@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17263",
+    "name": "Red Wing",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Wing"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17263",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "VAA",
+    "name": "Van Aaken Automatisering",
+    "added": "2017-11-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Aaken Automatisering"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAA",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

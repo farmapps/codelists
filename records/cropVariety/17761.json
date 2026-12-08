@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17761",
+    "name": "Salmon Impression",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Salmon Impression"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17761",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

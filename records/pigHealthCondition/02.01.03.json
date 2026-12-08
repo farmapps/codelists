@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "02.01.03",
+    "name": "Parakeratosis, scaly skin",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Parakeratose"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02.01.03",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

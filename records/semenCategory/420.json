@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "420",
+    "name": "PIETRAIN GENE+",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PIETRAIN GENE+"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "420",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

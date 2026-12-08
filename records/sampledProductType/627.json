@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "627",
+    "name": "Kippenbijproducten",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kippenbijproducten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "627",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

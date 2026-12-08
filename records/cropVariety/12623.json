@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12623",
+    "name": "Dorato gigante a canna piena",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dorato gigante a canna piena"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12623",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

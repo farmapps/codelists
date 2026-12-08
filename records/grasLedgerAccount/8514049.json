@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514049",
+    "name": "Correctie tekorten",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Correctie tekorten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514049",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

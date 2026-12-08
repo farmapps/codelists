@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "167",
+    "name": "Tempo midden (167)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tempo midden (167)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "167",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

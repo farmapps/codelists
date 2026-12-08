@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042130",
+    "name": "Garlic mustard",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Look-zonder-look"
+      },
+      {
+        "lang": "fr",
+        "name": "Alliaire officinale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042130",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Alliaria petiolata",
+  "eppoCode": "ALAPE"
+}

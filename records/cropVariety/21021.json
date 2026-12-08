@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21021",
+    "name": "Elicieuse",
+    "added": "2026-02-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Elicieuse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21021",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

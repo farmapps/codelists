@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "84",
+    "name": "Zwaluw",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwaluw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "84",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

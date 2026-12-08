@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.carcassOrgan",
+  "listEntry": {
+    "entryId": "organ_1",
+    "name": "Lever Aangetast",
+    "added": "2023-10-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lever Aangetast"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl782"
+      }
+    ]
+  },
+  "codeType": "organ"
+}

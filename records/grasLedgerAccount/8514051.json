@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514051",
+    "name": "Cor. afrek. bezorgdienst bed.",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cor. afrek. bezorgdienst bed."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514051",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

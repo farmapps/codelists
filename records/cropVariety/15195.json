@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15195",
+    "name": "Magnum",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Magnum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15195",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BOSWERGER_01",
+    "name": "Boswerger Diervoeders te Geesteren",
+    "added": "2016-08-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boswerger Diervoeders te Geesteren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BOSWERGER_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

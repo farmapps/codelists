@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "554",
+    "name": "Back bleeding",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloeding rug"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "554",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

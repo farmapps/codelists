@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20882",
+    "name": "Cayman",
+    "added": "2025-03-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cayman"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20882",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1020308",
+    "name": "One-grained wheat",
+    "added": "2017-02-06T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eenkoorn"
+      },
+      {
+        "lang": "fr",
+        "name": "Maïs unique"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1020308",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Triticum monococcum",
+  "eppoCode": "TRZMO"
+}

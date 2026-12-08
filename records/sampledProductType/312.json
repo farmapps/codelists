@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "312",
+    "name": "Bonen (gedr)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonen (gedr)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "312",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

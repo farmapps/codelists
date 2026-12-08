@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "45",
+    "name": "Veterinarian's opinion: Health risk",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NVWA: risico gezondheid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "45",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VANO3",
+    "name": "Nitraat",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nitraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VANO3",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

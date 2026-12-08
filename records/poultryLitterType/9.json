@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryLitterType",
+  "listEntry": {
+    "entryId": "9",
+    "name": "Straw meal",
+    "added": "2023-07-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Meel van stro"
+      },
+      {
+        "lang": "de",
+        "name": "Strohmehl"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9",
+        "schemeId": "cl674"
+      }
+    ]
+  }
+}

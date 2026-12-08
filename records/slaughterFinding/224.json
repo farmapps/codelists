@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "224",
+    "name": "FRACTURE_ / 61",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fraktuur / 61"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "224",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

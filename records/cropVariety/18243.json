@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18243",
+    "name": "Spinnaker",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spinnaker"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18243",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

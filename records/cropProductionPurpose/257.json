@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "257",
+    "name": "Onbeperkt weiden",
+    "added": "2021-01-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbeperkt weiden"
+      },
+      {
+        "lang": "fr",
+        "name": "pâturage illimité"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "257",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

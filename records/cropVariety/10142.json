@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10142",
+    "name": "Alacarte",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alacarte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10142",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

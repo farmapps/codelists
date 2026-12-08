@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2769",
+    "name": "Sla, radicchio rosso, productie",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sla, radicchio rosso, productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2769",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

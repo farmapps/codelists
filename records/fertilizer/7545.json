@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7545",
+    "name": "Perfect Leaf",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Perfect Leaf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7545",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

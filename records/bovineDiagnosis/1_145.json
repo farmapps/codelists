@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "1_145",
+    "name": "Ernstige longontsteking (pompers, benauwd)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ernstige longontsteking (pompers, benauwd)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "145",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "1",
+  "healingPeriodDays": 21
+}

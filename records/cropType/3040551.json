@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040551",
+    "name": "Annual moonwort",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tuinjudaspenning"
+      },
+      {
+        "lang": "fr",
+        "name": "Radis de jardin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040551",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lunaria annua",
+  "eppoCode": "LUNAN"
+}

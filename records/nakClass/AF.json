@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nakClass",
+  "listEntry": {
+    "entryId": "AF",
+    "name": "Afgekeurd",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afgekeurd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AF",
+        "schemeId": "cl079"
+      }
+    ]
+  }
+}

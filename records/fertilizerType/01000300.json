@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "01000300",
+    "name": "Minerale kalkmeststof",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Minerale kalkmeststof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "01000300",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

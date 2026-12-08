@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20198",
+    "name": "Maribo MA717",
+    "added": "2019-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maribo MA717"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20198",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

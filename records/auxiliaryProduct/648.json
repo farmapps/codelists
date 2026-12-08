@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "648",
+    "name": "Alasso",
+    "added": "2019-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alasso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "648",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTRHAR"
+  }
+}

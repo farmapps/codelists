@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "E773_BE",
+    "name": "Semduramicin (Aviax)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Semduramicin (Aviax)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "E773",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "BE"
+}

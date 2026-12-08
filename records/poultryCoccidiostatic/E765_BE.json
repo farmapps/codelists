@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "E765_BE",
+    "name": "Narasin (Monteban)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Narasin (Monteban)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "E765",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "BE"
+}

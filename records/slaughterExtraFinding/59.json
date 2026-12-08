@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "59",
+    "name": "Koortsbeenderen",
+    "added": "2007-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koortsbeenderen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "59",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

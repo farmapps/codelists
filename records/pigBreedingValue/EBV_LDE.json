@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_LDE",
+    "name": "Loin depth T-end",
+    "added": "2020-01-30T00:00:00Z",
+    "modified": "2024-08-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fokwaarde spierdikte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EBV_LDE",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

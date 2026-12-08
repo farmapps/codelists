@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.gdDetermination",
+  "listEntry": {
+    "entryId": "BVD_IS_EP",
+    "name": "BVD isolatie met extra passage",
+    "added": "2017-12-26T00:00:00Z",
+    "modified": "2018-01-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BVD isolatie met extra passage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BVD_IS_EP",
+        "schemeId": "cl703"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.schemeIdType",
+  "listEntry": {
+    "entryId": "GTIN",
+    "name": "global trade item number",
+    "added": "2019-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "GTIN",
+        "schemeId": "cl604"
+      }
+    ]
+  }
+}

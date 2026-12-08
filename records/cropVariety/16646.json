@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16646",
+    "name": "Pink Banana Jumbo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pink Banana Jumbo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16646",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

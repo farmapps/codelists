@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.harvestYieldType",
+  "listEntry": {
+    "entryId": "B",
+    "name": "Bijproduct",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bijproduct"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "B",
+        "schemeId": "cl023"
+      }
+    ]
+  }
+}

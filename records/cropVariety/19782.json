@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19782",
+    "name": "BTS 750",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS 750"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19782",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

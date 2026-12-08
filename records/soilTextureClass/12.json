@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilTextureClass",
+  "listEntry": {
+    "entryId": "12",
+    "name": "Peat",
+    "added": "2014-01-21T00:00:00Z",
+    "modified": "2022-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veen"
+      },
+      {
+        "lang": "fr",
+        "name": "Tourbe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl405"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7735",
+    "name": "DCM Green-Lime",
+    "added": "2024-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DCM Groen-Kalk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7735",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

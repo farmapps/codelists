@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13908",
+    "name": "Headstart",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Headstart"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13908",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

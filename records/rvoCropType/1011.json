@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1011",
+    "name": "Sierui, droogbloemen",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sierui, droogbloemen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1011",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

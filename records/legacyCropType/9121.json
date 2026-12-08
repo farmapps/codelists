@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9121",
+    "name": "Savooiekool",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Savooiekool"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9121",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

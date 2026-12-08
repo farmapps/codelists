@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041489",
+    "name": "Red thistle",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bleekdistel"
+      },
+      {
+        "lang": "fr",
+        "name": "Chardon des bois"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041489",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cirsium rivulare",
+  "eppoCode": "CIRRI"
+}

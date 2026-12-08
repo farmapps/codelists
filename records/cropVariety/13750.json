@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13750",
+    "name": "Green Valley",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Green Valley"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13750",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

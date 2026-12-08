@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterhouse",
+  "listEntry": {
+    "entryId": "107",
+    "name": "Esbro BV WEHL",
+    "added": "2020-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Esbro BV WEHL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "107",
+        "schemeId": "cl646"
+      }
+    ]
+  }
+}

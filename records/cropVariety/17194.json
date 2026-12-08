@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17194",
+    "name": "Red Deer",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Deer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17194",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

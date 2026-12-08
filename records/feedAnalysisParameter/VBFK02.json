@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFK02",
+    "name": "Farmix: RFC (was: FKHt0-2)",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Farmix: RFC (was: FKHt0-2)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFK02",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

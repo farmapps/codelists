@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "124",
+    "name": "mowing",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maaien"
+      },
+      {
+        "lang": "fr",
+        "name": "Tondre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "124",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

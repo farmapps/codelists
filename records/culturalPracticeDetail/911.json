@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "911",
+    "name": "Sampling",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bemonsteren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "911",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

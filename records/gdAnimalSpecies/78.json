@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "78",
+    "name": "Waterbuffel",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waterbuffel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "78",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

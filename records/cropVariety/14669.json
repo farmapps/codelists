@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14669",
+    "name": "Kormarec",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kormarec"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14669",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

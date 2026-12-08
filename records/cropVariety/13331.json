@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13331",
+    "name": "Fortaleza",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fortaleza"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13331",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

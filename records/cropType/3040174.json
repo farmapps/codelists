@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040174",
+    "name": "Iceplant",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ijskruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Iceberg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040174",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Mesembryanthemum crystallinum",
+  "eppoCode": "MEKCR"
+}

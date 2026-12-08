@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.tuberQuality",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Gemiddeld (1 - 5%)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gemiddeld (1 - 5%)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl012"
+      }
+    ]
+  }
+}

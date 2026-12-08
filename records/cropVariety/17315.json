@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17315",
+    "name": "Reinstar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reinstar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17315",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

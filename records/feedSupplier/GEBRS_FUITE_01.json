@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "GEBRS_FUITE_01",
+    "name": "Rovecom: Gebrs Fuite, Genemuiden",
+    "added": "2010-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rovecom: Gebrs Fuite, Genemuiden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GEBRS_FUITE_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

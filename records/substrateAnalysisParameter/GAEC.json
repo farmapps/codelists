@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.substrateAnalysisParameter",
+  "listEntry": {
+    "entryId": "GAEC",
+    "name": "EC",
+    "added": "2022-04-04T00:00:00Z",
+    "modified": "2022-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EC"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GAEC",
+        "schemeId": "cl447"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MSCME"
+  }
+}

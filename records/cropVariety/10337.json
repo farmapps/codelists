@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10337",
+    "name": "Amora",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amora"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10337",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

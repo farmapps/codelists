@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectCharacteristic",
+  "listEntry": {
+    "entryId": "6",
+    "name": "Diameter",
+    "added": "2014-10-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diameter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6",
+        "schemeId": "cl408"
+      }
+    ]
+  }
+}

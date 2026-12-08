@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7889",
+    "name": "Profi Mais",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Profi Mais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7889",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "233",
+    "name": "Luzerne kunstmatig gedroogd (balen)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luzerne kunstmatig gedroogd (balen)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "233",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

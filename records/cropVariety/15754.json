@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15754",
+    "name": "Monte Sweet",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monte Sweet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15754",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

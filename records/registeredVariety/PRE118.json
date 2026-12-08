@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.registeredVariety",
+  "listEntry": {
+    "entryId": "PRE118",
+    "name": "Artemis",
+    "added": "2003-07-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Artemis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PRE118",
+        "schemeId": "cl375"
+      }
+    ]
+  },
+  "crop": "Prei"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9077",
+    "name": "Gewoon struisgras",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewoon struisgras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9077",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

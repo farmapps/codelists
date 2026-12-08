@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_920",
+    "name": "Agri Combi Oost",
+    "added": "2012-10-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agri Combi Oost"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_920",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7148",
+    "name": "Cattle manure",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fumier - Bovin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7148",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

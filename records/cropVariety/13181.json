@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13181",
+    "name": "Fiji Orange Deep",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fiji Orange Deep"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13181",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

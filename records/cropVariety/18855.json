@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18855",
+    "name": "Tiny Double You",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tiny Double You"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18855",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

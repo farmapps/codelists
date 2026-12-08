@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153120",
+    "name": "Auto FOM Ham deboned (Kg)",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Auto FOM ham uitgebeend (Kg)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153120",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11245",
+    "name": "Bomb R",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bomb R"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11245",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

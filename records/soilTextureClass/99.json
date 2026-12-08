@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilTextureClass",
+  "listEntry": {
+    "entryId": "99",
+    "name": "Unknown",
+    "added": "2014-10-16T00:00:00Z",
+    "modified": "2022-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbekend"
+      },
+      {
+        "lang": "fr",
+        "name": "Inconnu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "99",
+        "schemeId": "cl405"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16115",
+    "name": "Novores",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Novores"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16115",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

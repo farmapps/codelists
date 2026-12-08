@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V278406_BE",
+    "name": "Nobilis Rismavac + CA 126 (Glas)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis Rismavac + CA 126 (Glas)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V278406",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

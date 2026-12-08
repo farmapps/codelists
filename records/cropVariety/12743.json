@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12743",
+    "name": "Durham Elf",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Durham Elf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12743",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

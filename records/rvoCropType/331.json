@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "331",
+    "name": "Grasland, natuurlijk. Met landbouwactiviteiten.",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasland, natuurlijk. Met landbouwactiviteiten."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "331",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

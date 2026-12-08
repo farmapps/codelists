@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "990",
+    "name": "DBS (990)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DBS (990)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "990",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

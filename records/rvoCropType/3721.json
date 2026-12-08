@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "3721",
+    "name": "Faunaranden, bouwland",
+    "added": "2011-01-01T00:00:00Z",
+    "deleted": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Faunaranden, bouwland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3721",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

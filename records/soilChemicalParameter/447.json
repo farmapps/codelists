@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "447",
+    "name": "Bulkdichtheid",
+    "added": "2021-07-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bulkdichtheid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "447",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KMQ"
+  }
+}

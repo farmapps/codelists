@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003609",
+    "name": "Proeven voor FC Innovation (GIGA)",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Proeven voor FC Innovation (GIGA)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003609",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040875",
+    "name": "Wing-stem passionflower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gevleugelde passiebloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Passiflore ailée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040875",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Passiflora alata",
+  "eppoCode": "PAQAA"
+}

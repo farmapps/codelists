@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "101600",
+    "name": "Combine harvesting",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maaidorsen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "101600",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "1_134",
+    "name": "Hoesten",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hoesten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "134",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "1"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPractice",
+  "listEntry": {
+    "entryId": "900",
+    "name": "Product handling",
+    "added": "2014-07-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Product behandelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "900",
+        "schemeId": "cl291"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VANPN",
+    "name": "Non Protein Nitrogen",
+    "added": "2018-09-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Non Protein Nitrogen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VANPN",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

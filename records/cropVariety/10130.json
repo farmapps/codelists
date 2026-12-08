@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10130",
+    "name": "Ail d'Arleux",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ail d'Arleux"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10130",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

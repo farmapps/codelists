@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20071",
+    "name": "Nemamix",
+    "added": "2018-07-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nemamix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20071",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

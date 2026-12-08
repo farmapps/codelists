@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "186",
+    "name": "Lenteui",
+    "added": "2014-10-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lenteui"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "186",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

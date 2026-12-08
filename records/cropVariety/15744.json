@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15744",
+    "name": "Monte Carlo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monte Carlo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15744",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

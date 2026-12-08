@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80111",
+    "name": "Ridging",
+    "added": "2013-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aanaarden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80111",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4030104",
+    "name": "Hazelnut",
+    "added": "2015-01-22T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hazelaar"
+      },
+      {
+        "lang": "fr",
+        "name": "Hazel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4030104",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Corylus avellana",
+  "eppoCode": "CYLAV"
+}

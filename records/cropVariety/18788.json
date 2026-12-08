@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18788",
+    "name": "Texla",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Texla"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18788",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

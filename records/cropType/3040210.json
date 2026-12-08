@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040210",
+    "name": "Feverfew / Matricaria",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Moederkruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Feverfew"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040210",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Tanacetum parthenium",
+  "eppoCode": "CHYPA"
+}

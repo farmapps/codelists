@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18524",
+    "name": "SW Tataros",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SW Tataros"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18524",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

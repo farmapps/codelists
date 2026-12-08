@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18994",
+    "name": "Triomphe de Farcy",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Triomphe de Farcy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18994",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2356",
+    "name": "Pig manure, filtrate",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Varkensmest filtraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2356",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

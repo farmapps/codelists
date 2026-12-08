@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17342",
+    "name": "Renoir",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Renoir"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17342",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

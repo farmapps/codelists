@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12698",
+    "name": "Drifter",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Drifter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12698",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

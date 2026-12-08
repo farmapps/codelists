@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1040",
+    "name": "Snoepsiroop",
+    "added": "2021-09-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snoepsiroop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1040",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

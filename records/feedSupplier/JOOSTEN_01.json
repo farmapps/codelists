@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "JOOSTEN_01",
+    "name": "Joosten Products B.V., Weert",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Joosten Products B.V., Weert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "JOOSTEN_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

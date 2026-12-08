@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12765",
+    "name": "Early Extra Sweet",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Early Extra Sweet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12765",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

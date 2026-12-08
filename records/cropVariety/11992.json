@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11992",
+    "name": "Coloradoro",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Coloradoro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11992",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

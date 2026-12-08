@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "885",
+    "name": "Weipoeder (nat 60%)",
+    "added": "2019-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weipoeder (nat 60%)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "885",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

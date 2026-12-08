@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041966",
+    "name": "Snow-in-summer",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Viltige hoornbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Bleuet feutré"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041966",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cerastium tomentosum",
+  "eppoCode": "CERTO"
+}

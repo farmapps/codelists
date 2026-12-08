@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7667",
+    "name": "GroGrass potassium, mowing",
+    "added": "2021-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GroGrass Kali Maaien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7667",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12029",
+    "name": "Concurrent",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Concurrent"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12029",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

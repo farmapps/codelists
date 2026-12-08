@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.reasonForRemoval",
+  "listEntry": {
+    "entryId": "3",
+    "name": "pig(-let) internal movement",
+    "added": "2022-01-28T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl664"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11696",
+    "name": "Casitor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Casitor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11696",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

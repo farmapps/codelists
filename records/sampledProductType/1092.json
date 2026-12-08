@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1092",
+    "name": "Rijst met dop",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rijst met dop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1092",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

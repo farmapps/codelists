@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7841",
+    "name": "YaraVita BRASSITREL",
+    "added": "2025-08-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "YaraVita Brassitrel SL",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7841",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

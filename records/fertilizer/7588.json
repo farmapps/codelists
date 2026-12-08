@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7588",
+    "name": "Top Trace Arborfruta",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Trace Arborfruta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7588",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

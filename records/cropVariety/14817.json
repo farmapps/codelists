@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14817",
+    "name": "Landal",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Landal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14817",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6520",
+    "name": "Azolla",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Azolla"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6520",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

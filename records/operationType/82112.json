@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82112",
+    "name": "Axial flow fan spraying",
+    "added": "2019-02-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blower-axiaalstroomspuiten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82112",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

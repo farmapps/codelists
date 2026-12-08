@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1256",
+    "name": "Inflamination head",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontsteking Kop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1256",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "540",
+    "name": "Pathological hind leg contamination",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bezoedeling pathologisch achterpoot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "540",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

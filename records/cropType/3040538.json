@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040538",
+    "name": "Dog fennel",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stinkende kamille"
+      },
+      {
+        "lang": "fr",
+        "name": "Camomille odorante"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040538",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Anthemis cotula",
+  "eppoCode": "ANTCO"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20355",
+    "name": "Maravilla",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maravilla"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20355",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

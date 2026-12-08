@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11185",
+    "name": "Blue Eyes",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blue Eyes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11185",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

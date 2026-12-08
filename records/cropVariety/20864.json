@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20864",
+    "name": "Sallinia KWS",
+    "added": "2024-12-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sallinia KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20864",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

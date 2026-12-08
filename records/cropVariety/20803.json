@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20803",
+    "name": "Hysoon",
+    "added": "2024-09-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hysoon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20803",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KRUYT_01",
+    "name": "C. Kruyt, Gouda",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "C. Kruyt, Gouda"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KRUYT_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

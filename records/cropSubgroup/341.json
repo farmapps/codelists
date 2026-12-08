@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "341",
+    "name": "Vetplanten",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vetplanten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "341",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "654",
+    "name": "Edema shoulder",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oedeem schouder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "654",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

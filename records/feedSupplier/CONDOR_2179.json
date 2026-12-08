@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_2179",
+    "name": "Deuka Feed BV, Wageningen",
+    "added": "2018-07-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Deuka Feed BV, Wageningen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_2179",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

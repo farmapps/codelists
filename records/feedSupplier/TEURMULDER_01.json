@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "TEURMULDER_01",
+    "name": "Teurlings De Mulder, Casteren",
+    "added": "2016-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Teurlings De Mulder, Casteren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TEURMULDER_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

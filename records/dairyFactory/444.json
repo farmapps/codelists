@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "444",
+    "name": "Belgian Milk Comp",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Belgian Milk Comp",
+        "description": "belgische veehouders"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "444",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

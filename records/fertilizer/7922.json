@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7922",
+    "name": "Kalisop gran.",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalisop gran."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7922",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

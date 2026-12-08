@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "102600",
+    "name": "Big baling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Persen grote hoekige balen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "102600",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

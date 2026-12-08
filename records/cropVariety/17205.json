@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17205",
+    "name": "Red Empire",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Empire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17205",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

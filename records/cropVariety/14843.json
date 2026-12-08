@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14843",
+    "name": "Lanzarote",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lanzarote"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14843",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

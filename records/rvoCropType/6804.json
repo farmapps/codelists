@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6804",
+    "name": "Sneeuwklokje, droogbloemen",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sneeuwklokje, droogbloemen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6804",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

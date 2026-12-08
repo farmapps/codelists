@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80851",
+    "name": "Tuber treatment",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Knolbehandeling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80851",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18830",
+    "name": "Tiburon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tiburon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18830",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

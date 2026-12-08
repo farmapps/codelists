@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "100653",
+    "name": "Manual root harvesting, pulling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Handmatig, trekken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "100653",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1030302",
+    "name": "Hybrid clover",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bastaard klaver"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle bâtard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1030302",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Trifolium hybridum",
+  "eppoCode": "TRFHY"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
+  "listEntry": {
+    "entryId": "NAPAMA",
+    "name": "Palo.maximus_min?",
+    "added": "2018-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Palo.maximus_min?",
+        "description": "nieuw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NAPAMA",
+        "schemeId": "cl074"
+      }
+    ]
+  }
+}

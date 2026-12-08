@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "306",
+    "name": "Duitse Pietrain (306)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Duitse Pietrain (306)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "306",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

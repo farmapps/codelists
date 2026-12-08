@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "3520",
+    "name": "Spurrie",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spurrie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3520",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

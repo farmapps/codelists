@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7576",
+    "name": "Top Flow Kaliflow",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Flow Kaliflow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7576",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

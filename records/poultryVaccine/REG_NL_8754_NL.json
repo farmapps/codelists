@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_8754_NL",
+    "name": "Nobilis Gumboro 228E",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis Gumboro 228E"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 8754",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

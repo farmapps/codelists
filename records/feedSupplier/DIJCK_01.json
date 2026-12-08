@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "DIJCK_01",
+    "name": "Van Dijck B.V., Tilburg",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Dijck B.V., Tilburg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "DIJCK_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

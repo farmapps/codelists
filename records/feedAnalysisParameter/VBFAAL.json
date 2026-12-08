@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFAAL",
+    "name": "Farmix: Acid load",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Farmix: Acid load"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFAAL",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

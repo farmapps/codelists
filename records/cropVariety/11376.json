@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11376",
+    "name": "Brilliant Star Delight",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brilliant Star Delight"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11376",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

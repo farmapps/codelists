@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_6413",
+    "name": "Heuvelland Voeders, Beutenaker",
+    "added": "2015-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Heuvelland Voeders, Beutenaker"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_6413",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

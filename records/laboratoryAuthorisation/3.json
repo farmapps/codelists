@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.laboratoryAuthorisation",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Bodemgezondheid",
+    "added": "2014-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bodemgezondheid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl409"
+      }
+    ]
+  }
+}

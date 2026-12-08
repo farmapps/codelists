@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20731",
+    "name": "Tobix",
+    "added": "2023-07-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tobix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20731",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

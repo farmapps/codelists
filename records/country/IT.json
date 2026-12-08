@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.country",
+  "listEntry": {
+    "entryId": "IT",
+    "name": "Italy",
+    "added": "2015-01-01T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "IT",
+        "schemeId": "cl250"
+      }
+    ]
+  }
+}

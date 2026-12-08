@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17409",
+    "name": "Rhyncostar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rhyncostar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17409",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

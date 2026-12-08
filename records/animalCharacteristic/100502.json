@@ -1,0 +1,15 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "100502",
+    "name": "Batch number",
+    "added": "2023-05-01T00:00:00Z",
+    "modified": "2023-10-18T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "100502",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

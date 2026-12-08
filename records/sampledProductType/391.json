@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "391",
+    "name": "Maiskiemen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maiskiemen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "391",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

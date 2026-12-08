@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19690",
+    "name": "Zenith",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zenith"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19690",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

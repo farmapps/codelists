@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "371a-94_DE",
+    "name": "Nobilis Salenvac",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis Salenvac"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "371a/94",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

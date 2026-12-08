@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14988",
+    "name": "Lilyfire",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lilyfire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14988",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

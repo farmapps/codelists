@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80250",
+    "name": "Full field spraying with off-centre end nozzle",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Volvelds met kantdop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80250",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

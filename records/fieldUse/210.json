@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "210",
+    "name": "Pootgoed NAK",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pootgoed NAK"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "210",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

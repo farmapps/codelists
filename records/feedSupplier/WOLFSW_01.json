@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "WOLFSW_01",
+    "name": "J.J. Wolswinkel B.V., Leusden",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "J.J. Wolswinkel B.V., Leusden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WOLFSW_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

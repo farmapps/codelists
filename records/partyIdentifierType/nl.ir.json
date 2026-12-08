@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "nl.ir",
+    "name": "not applicable",
+    "added": "2019-10-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "identificatie & registratie rund nummer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "nl.ir",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

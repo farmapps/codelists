@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "343",
+    "name": "Sloot",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sloot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "343",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

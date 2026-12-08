@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "259900",
+    "name": "Other manure and compost handling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige mest en compostverwerken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "259900",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

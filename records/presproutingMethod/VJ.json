@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.presproutingMethod",
+  "listEntry": {
+    "entryId": "VJ",
+    "name": "Systeem Joppe",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Systeem Joppe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VJ",
+        "schemeId": "cl137"
+      }
+    ]
+  }
+}

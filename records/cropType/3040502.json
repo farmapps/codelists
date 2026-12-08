@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040502",
+    "name": "Bush calceolaria",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pantoffelplant"
+      },
+      {
+        "lang": "fr",
+        "name": "Pantoufle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040502",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Calceolaria integrifolia",
+  "eppoCode": "CAZIN"
+}

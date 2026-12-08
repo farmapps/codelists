@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "401583.00.00_DE",
+    "name": "Colistinsulfat 100 1000 mg/g",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Colistinsulfat 100 1000 mg/g"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "401583.00.00",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "DE"
+}

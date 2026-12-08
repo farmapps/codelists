@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9067",
+    "name": "Dahlia",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dahlia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9067",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

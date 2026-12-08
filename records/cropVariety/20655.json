@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20655",
+    "name": "Kelure",
+    "added": "2022-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kelure"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20655",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

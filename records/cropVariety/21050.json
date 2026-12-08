@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21050",
+    "name": "Okali (Sut)",
+    "added": "2026-10-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Okali (Sut)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21050",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

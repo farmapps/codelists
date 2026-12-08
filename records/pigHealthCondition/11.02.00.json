@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "11.02.00",
+    "name": "Sold as GPSow",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Subfok"
+      },
+      {
+        "lang": "de",
+        "name": "Verk-gps"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11.02.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

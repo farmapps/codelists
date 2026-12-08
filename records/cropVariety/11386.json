@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11386",
+    "name": "Broden",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Broden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11386",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

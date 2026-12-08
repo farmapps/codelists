@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19988",
+    "name": "Tessilia KWS",
+    "added": "2017-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tessilia KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19988",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

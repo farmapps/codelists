@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040766",
+    "name": "Camelia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Camelia"
+      },
+      {
+        "lang": "fr",
+        "name": "Camélia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040766",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Camellia sp",
+  "eppoCode": "CAHSS"
+}

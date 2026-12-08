@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20769",
+    "name": "Trival",
+    "added": "2024-04-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Trival"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20769",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

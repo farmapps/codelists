@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3020106",
+    "name": "Speedwell",
+    "added": "2013-10-02T00:00:00Z",
+    "modified": "2021-12-19T00:00:00Z",
+    "deleted": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veronica"
+      },
+      {
+        "lang": "fr",
+        "name": "Veronica"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3020106",
+        "schemeId": "cl263"
+      }
+    ]
+  }
+}

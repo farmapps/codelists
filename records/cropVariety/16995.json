@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16995",
+    "name": "Purple Rain",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Purple Rain"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16995",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

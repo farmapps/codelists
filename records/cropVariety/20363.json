@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20363",
+    "name": "Ardeche",
+    "added": "2020-08-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ardeche"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20363",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

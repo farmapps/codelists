@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7312",
+    "name": "Corn Map NP 20-20 + 0.3 B",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maïs Map NP 20-20+0.3 B"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7312",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

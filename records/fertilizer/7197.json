@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7197",
+    "name": "Fertichel copper",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fertichel Cuivre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7197",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

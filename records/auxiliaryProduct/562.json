@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "562",
+    "name": "Oil 850",
+    "added": "2026-01-01T00:00:00Z",
+    "deleted": "2018-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oil 850"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "562",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTRHAR"
+  }
+}

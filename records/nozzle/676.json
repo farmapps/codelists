@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "676",
+    "name": "TeeJet XR 8008",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet XR 8008"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "676",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15459",
+    "name": "Medaillon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Medaillon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15459",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041917",
+    "name": "Armenian stonecress",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Steenkers"
+      },
+      {
+        "lang": "fr",
+        "name": "Aéthionema d'Arménie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041917",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Aethionema armenum",
+  "eppoCode": "AEHAR"
+}

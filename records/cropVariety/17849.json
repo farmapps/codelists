@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17849",
+    "name": "Sarpo Mira",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sarpo Mira"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17849",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

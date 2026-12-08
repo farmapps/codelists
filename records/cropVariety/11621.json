@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11621",
+    "name": "Carbest",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Carbest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11621",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

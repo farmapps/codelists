@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20704",
+    "name": "NUN 2569",
+    "added": "2023-02-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NUN 2569"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20704",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

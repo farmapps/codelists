@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20659",
+    "name": "Reforma KWS",
+    "added": "2022-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reforma KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20659",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

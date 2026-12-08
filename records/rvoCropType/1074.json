@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1074",
+    "name": "Sierconiferen, open grond",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sierconiferen, open grond"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1074",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

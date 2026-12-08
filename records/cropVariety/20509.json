@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20509",
+    "name": "Donovan",
+    "added": "2021-08-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Donovan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20509",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

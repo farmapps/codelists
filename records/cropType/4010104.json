@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4010104",
+    "name": "Shadong",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Shadong"
+      },
+      {
+        "lang": "fr",
+        "name": "Shadong"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4010104",
+        "schemeId": "cl263"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BONDA_01",
+    "name": "Bonda's Veevoederbureau B.V.",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonda's Veevoederbureau B.V."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BONDA_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

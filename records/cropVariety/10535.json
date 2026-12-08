@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10535",
+    "name": "Ariston",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ariston"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10535",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "218",
+    "name": "Graszaadhooi",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Graszaadhooi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "218",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

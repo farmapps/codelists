@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16976",
+    "name": "Puntoverde",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Puntoverde"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16976",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040454",
+    "name": "Cascading geranium",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hanggeranium"
+      },
+      {
+        "lang": "fr",
+        "name": "Géranium suspendu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040454",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pelargonium peltatum",
+  "eppoCode": "PELPE"
+}

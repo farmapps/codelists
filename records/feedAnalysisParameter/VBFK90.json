@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFK90",
+    "name": "Farmix: TFC",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Farmix: TFC"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFK90",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

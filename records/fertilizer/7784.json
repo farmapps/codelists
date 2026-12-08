@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7784",
+    "name": "Multicote Premier 15-9-15 + 2MgO, 8M",
+    "added": "2025-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Multicote Premier 8M 15+9+15 + 2MgO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7784",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

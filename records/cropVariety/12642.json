@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12642",
+    "name": "Dotta",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dotta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12642",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fuelType",
+  "listEntry": {
+    "entryId": "2",
+    "name": "bio diesel",
+    "added": "2025-07-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "bio diesel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl902"
+      }
+    ]
+  }
+}

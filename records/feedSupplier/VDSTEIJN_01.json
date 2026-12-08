@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VDSTEIJN_01",
+    "name": "Veevoederhandel van der Steijn V.O.F., Deurne",
+    "added": "2016-01-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veevoederhandel van der Steijn V.O.F., Deurne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VDSTEIJN_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

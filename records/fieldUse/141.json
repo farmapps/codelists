@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "141",
+    "name": "Snijmaïs",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snijmaïs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "141",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

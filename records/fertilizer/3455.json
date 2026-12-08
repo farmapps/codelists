@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3455",
+    "name": "ACS Magnesium Phosphite Plus",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ACS Magnesiumfosfiet Plus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3455",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041985",
+    "name": "Sweet violet",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Welriekend viooltje"
+      },
+      {
+        "lang": "fr",
+        "name": "Pensée parfumée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041985",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Viola odorata",
+  "eppoCode": "VIOOD"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12447",
+    "name": "Deltafon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Deltafon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12447",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

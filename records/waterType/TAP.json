@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.waterType",
+  "listEntry": {
+    "entryId": "TAP",
+    "name": "Tap",
+    "added": "2021-08-03T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "TAP",
+        "schemeId": "cl060"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "4_68",
+    "name": "Actieve eierstokken / Niet tochtig /Suboestrus",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Actieve eierstokken / Niet tochtig /Suboestrus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "68",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "4"
+}

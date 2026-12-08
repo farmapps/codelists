@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030124",
+    "name": "Spruce",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spar"
+      },
+      {
+        "lang": "fr",
+        "name": "Epicéa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030124",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Picea sp",
+  "eppoCode": "PIESS"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "40900",
+    "name": "Digger",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spitten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "40900",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

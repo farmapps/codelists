@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "65",
+    "name": "Sierhoen",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sierhoen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "65",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

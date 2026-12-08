@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "146",
+    "name": "Vermeerdering-grofbollige cultivars",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vermeerdering-grofbollige cultivars"
+      },
+      {
+        "lang": "fr",
+        "name": "Multiplication des cultivars à bulbe grossier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "146",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

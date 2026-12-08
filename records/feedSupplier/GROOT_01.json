@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "GROOT_01",
+    "name": "Alb. Groot B.V., Schagerburg",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alb. Groot B.V., Schagerburg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GROOT_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

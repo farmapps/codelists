@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.substrateAnalysisParameter",
+  "listEntry": {
+    "entryId": "GOK",
+    "name": "K",
+    "added": "2022-04-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "K"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GOK",
+        "schemeId": "cl447"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "M33"
+  }
+}

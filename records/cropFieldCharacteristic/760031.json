@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "760031",
+    "name": "Jaar zelfde gewas",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jaar zelfde gewas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "760031",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

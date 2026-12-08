@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7218",
+    "name": "Ammonium polyphosphate",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Polyphosphate d ammoniaque"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7218",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

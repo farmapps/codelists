@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "147",
+    "name": "Vermeerdering-grote gele cultivars",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vermeerdering-grote gele cultivars"
+      },
+      {
+        "lang": "fr",
+        "name": "Propagation de grands cultivars jaunes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "147",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

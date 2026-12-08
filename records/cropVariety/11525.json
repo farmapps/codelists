@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11525",
+    "name": "Camel",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Camel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11525",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

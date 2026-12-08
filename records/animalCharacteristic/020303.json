@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "020303",
+    "name": "Back-fat P3",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "020303",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

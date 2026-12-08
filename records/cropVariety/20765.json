@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20765",
+    "name": "Esperanto",
+    "added": "2024-03-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Esperanto"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20765",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12310",
+    "name": "Darkibor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Darkibor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12310",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21080",
+    "name": "Farmaxus",
+    "added": "2026-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Farmaxus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21080",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

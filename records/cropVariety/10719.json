@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10719",
+    "name": "Azarro",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Azarro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10719",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

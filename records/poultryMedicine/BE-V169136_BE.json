@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V169136_BE",
+    "name": "Origin",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Origin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V169136",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

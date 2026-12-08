@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041996",
+    "name": "Mother-of-thyme",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wilde tijm"
+      },
+      {
+        "lang": "fr",
+        "name": "Thym sauvage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041996",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Thymus serpyllum",
+  "eppoCode": "THYSE"
+}

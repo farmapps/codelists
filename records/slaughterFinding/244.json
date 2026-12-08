@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "244",
+    "name": "ABCES HEAD / AK",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces kop / AK"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "244",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17521",
+    "name": "Roma",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roma"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17521",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

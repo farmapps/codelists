@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12800",
+    "name": "EF2914",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EF2914"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12800",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

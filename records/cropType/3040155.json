@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040155",
+    "name": "Geranium",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geranium of Pelargonium"
+      },
+      {
+        "lang": "fr",
+        "name": "Géranium ou pélargonium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040155",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pelargonium sp",
+  "eppoCode": "PELSS"
+}

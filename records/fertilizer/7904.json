@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7904",
+    "name": "Piagran Pro",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Piagran Pro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7904",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

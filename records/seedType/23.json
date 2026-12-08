@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.seedType",
+  "listEntry": {
+    "entryId": "23",
+    "name": "Gepileerd zaad, niet chemisch behandeld",
+    "added": "2019-03-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gepileerd zaad, niet chemisch behandeld",
+        "description": "Zonder fungiciden of insecticiden. Pil niet chemisch behandeld of Pil (NCB)."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "23",
+        "schemeId": "cl036"
+      }
+    ]
+  }
+}

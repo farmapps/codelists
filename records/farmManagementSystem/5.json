@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.farmManagementSystem",
+  "listEntry": {
+    "entryId": "5",
+    "name": "Prophy-Online",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Prophy-Online"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl011"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "227",
+    "name": "Natuurlijk. Hoofdfunctie natuur",
+    "added": "2016-03-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natuurlijk. Hoofdfunctie natuur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "227",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

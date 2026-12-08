@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18756",
+    "name": "Tenere",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tenere"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18756",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

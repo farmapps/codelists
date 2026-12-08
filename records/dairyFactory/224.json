@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "224",
+    "name": "Vrebalait",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vrebalait",
+        "description": "belgische veehouders"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "224",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19787",
+    "name": "Hendrika KWS",
+    "added": "2015-01-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hendrika KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19787",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

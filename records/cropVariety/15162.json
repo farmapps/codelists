@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15162",
+    "name": "Macon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Macon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15162",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

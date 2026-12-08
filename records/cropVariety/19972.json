@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19972",
+    "name": "Santa Cruz",
+    "added": "2017-06-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Santa Cruz"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19972",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

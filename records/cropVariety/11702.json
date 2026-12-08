@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11702",
+    "name": "Cassiopea",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cassiopea"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11702",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

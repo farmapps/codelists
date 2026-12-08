@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041835",
+    "name": "Azure bluet",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Porseleinsterretje"
+      },
+      {
+        "lang": "fr",
+        "name": "Starlette en porcelaine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041835",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Houstonia caerulea",
+  "eppoCode": "HOUCA"
+}

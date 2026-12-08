@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12401",
+    "name": "Delfini",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Delfini"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12401",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

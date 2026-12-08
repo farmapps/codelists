@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3397",
+    "name": "Alloy Manganese Special",
+    "added": "2012-10-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alloy-Mangaan Speciaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3397",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

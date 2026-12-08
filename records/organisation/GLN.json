@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "GLN",
+    "name": "Global Location Number",
+    "added": "2013-09-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Global Location Number"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GLN",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

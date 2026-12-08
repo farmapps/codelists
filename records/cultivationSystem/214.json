@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "214",
+    "name": "Bedekt plantbed",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bedekt plantbed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "214",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

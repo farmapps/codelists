@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6314",
+    "name": "Finishing pig/ Market hog manure",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vleesvarkens gier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6314",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

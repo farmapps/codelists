@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCategory",
+  "listEntry": {
+    "entryId": "95",
+    "name": "Helmparelhoen",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Helmparelhoen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "95",
+        "schemeId": "cl418"
+      }
+    ]
+  }
+}

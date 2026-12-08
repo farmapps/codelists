@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19890",
+    "name": "BTS 80RR52",
+    "added": "2017-04-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS 80RR52"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19890",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

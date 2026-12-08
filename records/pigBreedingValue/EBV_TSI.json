@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_TSI",
+    "name": "Topigs Norsvin Selection Index",
+    "added": "2020-01-30T00:00:00Z",
+    "modified": "2024-08-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fokwaarde Topigs Norsvin selectie index"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EBV_TSI",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

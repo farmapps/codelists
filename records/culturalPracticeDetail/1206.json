@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "1206",
+    "name": "Crop disease scouting",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waarnemen siekten en plagen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1206",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

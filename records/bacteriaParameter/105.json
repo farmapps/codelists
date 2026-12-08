@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.bacteriaParameter",
+  "listEntry": {
+    "entryId": "105",
+    "name": "Pseudomonas cichorii",
+    "added": "2022-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pseudomonas cichorii"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "105",
+        "schemeId": "cl551"
+      }
+    ]
+  }
+}

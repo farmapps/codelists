@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.packagingType",
+  "listEntry": {
+    "entryId": "7",
+    "name": "los gestort",
+    "added": "2013-01-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "los gestort"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7",
+        "schemeId": "cl365"
+      }
+    ]
+  }
+}

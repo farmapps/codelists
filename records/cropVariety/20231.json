@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20231",
+    "name": "BTS 6740",
+    "added": "2020-01-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS 6740"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20231",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

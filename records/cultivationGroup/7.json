@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationGroup",
+  "listEntry": {
+    "entryId": "7",
+    "name": "Mushroom cultivation",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paddenstoelenteelt"
+      },
+      {
+        "lang": "fr",
+        "name": "Culture de champignons"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7",
+        "schemeId": "cl259"
+      }
+    ]
+  }
+}

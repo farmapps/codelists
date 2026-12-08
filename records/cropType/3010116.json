@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010116",
+    "name": "Lily Gloriosa",
+    "added": "2015-01-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lelie Gloriosa"
+      },
+      {
+        "lang": "fr",
+        "name": "Lily Gloriosa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010116",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Gloriosa superba",
+  "eppoCode": "GLOSI"
+}

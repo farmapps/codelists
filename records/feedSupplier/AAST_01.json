@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "AAST_01",
+    "name": "Aast Agro B.V., Langeveen",
+    "added": "2015-11-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aast Agro B.V., Langeveen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AAST_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

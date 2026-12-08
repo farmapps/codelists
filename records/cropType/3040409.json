@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040409",
+    "name": "Common corn cockle",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bolderik"
+      },
+      {
+        "lang": "fr",
+        "name": "Nielle des blés"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040409",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Agrostemma githago",
+  "eppoCode": "AGOGI"
+}

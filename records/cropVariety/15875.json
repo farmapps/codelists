@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15875",
+    "name": "Nanco",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nanco"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15875",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

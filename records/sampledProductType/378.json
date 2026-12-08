@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "378",
+    "name": "Graanspoeling eiwitarm",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-10-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Graanspoeling eiwitarm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "378",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

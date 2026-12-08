@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.geoLocationType",
+  "listEntry": {
+    "entryId": "1",
+    "name": "punt",
+    "added": "2013-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "punt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl401"
+      }
+    ]
+  }
+}

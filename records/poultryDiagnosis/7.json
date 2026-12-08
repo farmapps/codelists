@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryDiagnosis",
+  "listEntry": {
+    "entryId": "7",
+    "name": "Yolk rest infection",
+    "added": "2022-01-23T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "7",
+        "schemeId": "cl661"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1242",
+    "name": "Full infected foreleg",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flessenpoot voorpoot (vp)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1242",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

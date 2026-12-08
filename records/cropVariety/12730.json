@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12730",
+    "name": "Dunkeld",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dunkeld"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12730",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12500",
+    "name": "Di Castelnuovo invernale",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Di Castelnuovo invernale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12500",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

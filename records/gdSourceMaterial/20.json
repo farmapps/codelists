@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "20",
+    "name": "NAF bloed",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NAF bloed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

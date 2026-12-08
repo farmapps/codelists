@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1100",
+    "name": "Overige pit- en steenvruchten (zoals perziken, tafeldruiven)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige pit- en steenvruchten (zoals perziken, tafeldruiven)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1100",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

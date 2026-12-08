@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VAKHOP",
+    "name": "Oplosbare koolhydraten NIRS",
+    "added": "2020-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oplosbare koolhydraten NIRS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAKHOP",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20778",
+    "name": "Q-Eline",
+    "added": "2024-07-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Q-Eline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20778",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

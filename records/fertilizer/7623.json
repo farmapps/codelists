@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7623",
+    "name": "NTS Humus, liquid",
+    "added": "2021-05-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NTS Liquid Humus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7623",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetGrowthStage",
+  "listEntry": {
+    "entryId": "S2",
+    "name": "Bij of direct na zaai",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bij of direct na zaai"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "S2",
+        "schemeId": "cl075"
+      }
+    ]
+  }
+}

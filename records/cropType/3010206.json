@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010206",
+    "name": "Lycoris",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lycoris"
+      },
+      {
+        "lang": "fr",
+        "name": "Lycoris"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010206",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lycoris radiata",
+  "eppoCode": "LYRRA"
+}

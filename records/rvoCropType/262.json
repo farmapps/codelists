@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "262",
+    "name": "Uien, zaai-",
+    "added": "2001-01-01T00:00:00Z",
+    "deleted": "2022-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uien, zaai-"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "262",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

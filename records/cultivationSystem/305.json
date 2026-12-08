@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "305",
+    "name": "Tijdelijk bedekt substraat",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt substraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "305",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

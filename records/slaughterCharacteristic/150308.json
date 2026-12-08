@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "150308",
+    "name": "Weight disapproved Carcass",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afkeurings-gewicht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150308",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

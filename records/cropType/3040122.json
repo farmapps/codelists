@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040122",
+    "name": "Chrysanthemum",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chrysant"
+      },
+      {
+        "lang": "fr",
+        "name": "Chrysanthème"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040122",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Chrysanthemum sp",
+  "eppoCode": "CHYSS"
+}

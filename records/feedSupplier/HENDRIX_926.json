@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_926",
+    "name": "Elsenga & Kieft Veevoeders BV",
+    "added": "2012-10-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Elsenga & Kieft Veevoeders BV"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_926",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

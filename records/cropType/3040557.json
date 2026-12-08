@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040557",
+    "name": "Florist's verbena",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verbena hybriden"
+      },
+      {
+        "lang": "fr",
+        "name": "Hybrides de verveine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040557",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Verbena hybrids",
+  "eppoCode": "VEBHY"
+}

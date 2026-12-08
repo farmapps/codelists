@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12010",
+    "name": "Como",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Como"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12010",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

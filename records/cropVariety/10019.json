@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10019",
+    "name": "Abana",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abana"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10019",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

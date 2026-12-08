@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1872",
+    "name": "Kersen, zuur (opbrengst bestemd voor verwerkende industrie)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kersen, zuur (opbrengst bestemd voor verwerkende industrie)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1872",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

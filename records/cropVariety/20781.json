@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20781",
+    "name": "Karelia",
+    "added": "2024-07-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Karelia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20781",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

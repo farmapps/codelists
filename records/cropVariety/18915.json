@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18915",
+    "name": "Torbay",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Torbay"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18915",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

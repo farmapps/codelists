@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "217",
+    "name": "TPP growth Triton (8217)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TPP growth Triton (8217)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "217",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

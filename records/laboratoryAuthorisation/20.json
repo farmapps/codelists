@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.laboratoryAuthorisation",
+  "listEntry": {
+    "entryId": "20",
+    "name": "XML-Leveringsbericht, DespatchAdvice",
+    "added": "2014-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "XML-Leveringsbericht, DespatchAdvice"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20",
+        "schemeId": "cl409"
+      }
+    ]
+  }
+}

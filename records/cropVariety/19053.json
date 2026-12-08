@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19053",
+    "name": "Tweedi CS",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tweedi CS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19053",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

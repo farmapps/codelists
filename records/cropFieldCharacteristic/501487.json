@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "501487",
+    "name": "Voorvrucht, teeltdoel",
+    "added": "2021-12-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voorvrucht, teeltdoel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "501487",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

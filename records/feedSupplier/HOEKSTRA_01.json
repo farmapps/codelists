@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HOEKSTRA_01",
+    "name": "Hoekstra Ruwvoer en Veehandel BV te Idskenhuizen",
+    "added": "2019-11-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hoekstra Ruwvoer en Veehandel BV te Idskenhuizen",
+        "description": "Hoekstra Ruwvoer en Veehandel BV ( KVK nummer 51040417 )."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HOEKSTRA_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

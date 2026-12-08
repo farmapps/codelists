@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2220",
+    "name": "Mantrilon FL",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mantrilon FL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2220",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

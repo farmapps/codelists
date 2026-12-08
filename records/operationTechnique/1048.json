@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1048",
+    "name": "Manual bagging",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Handmatig opzakken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1048",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14704",
+    "name": "Krautkaiser",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Krautkaiser"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14704",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

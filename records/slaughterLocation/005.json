@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "005",
+    "name": "Vion",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vion"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "005",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

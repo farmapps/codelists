@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "TELERMAAT",
+    "name": "Toeleverancier Telermaat",
+    "added": "2023-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Toeleverancier Telermaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TELERMAAT",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

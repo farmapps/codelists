@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBSDVM",
+    "name": "DeHeus: DV methionine",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DeHeus: DV methionine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBSDVM",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

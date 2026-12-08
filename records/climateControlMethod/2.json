@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.climateControlMethod",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Natuurlijke trek (buitenlucht)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natuurlijke trek (buitenlucht)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl007"
+      }
+    ]
+  }
+}

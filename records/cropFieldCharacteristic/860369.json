@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860369",
+    "name": "Aanduiding regio",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aanduiding regio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860369",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

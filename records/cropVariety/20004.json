@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20004",
+    "name": "Dairy mais vroeg",
+    "added": "2018-02-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dairy mais vroeg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20004",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

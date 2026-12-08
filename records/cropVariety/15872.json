@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15872",
+    "name": "Namdal",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Namdal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15872",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

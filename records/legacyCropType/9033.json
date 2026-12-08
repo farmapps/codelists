@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9033",
+    "name": "Zilverui",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zilverui"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9033",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

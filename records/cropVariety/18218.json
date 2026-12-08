@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18218",
+    "name": "Sparrow",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sparrow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18218",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

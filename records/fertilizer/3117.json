@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3117",
+    "name": "HydroPlus Boron",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "HydroPlus Borium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3117",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

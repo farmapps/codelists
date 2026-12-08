@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9051",
+    "name": "Aardperen",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardperen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9051",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

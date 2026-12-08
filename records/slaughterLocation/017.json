@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "017",
+    "name": "Udema Vlees",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Udema Vlees"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "017",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

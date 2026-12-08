@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V151331_BE",
+    "name": "Lincocin 40%",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lincocin 40%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V151331",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

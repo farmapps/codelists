@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1127",
+    "name": "Biologische aardappelrestant",
+    "added": "2023-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Biologische aardappelrestant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1127",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

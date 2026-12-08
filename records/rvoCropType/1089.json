@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1089",
+    "name": "Sierheesters en klimplanten, pot- en containerveld",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sierheesters en klimplanten, pot- en containerveld"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1089",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

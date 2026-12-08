@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1014",
+    "name": "Lupinehullen",
+    "added": "2021-09-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lupinehullen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1014",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

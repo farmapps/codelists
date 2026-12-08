@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14572",
+    "name": "King Strike",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "King Strike"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14572",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

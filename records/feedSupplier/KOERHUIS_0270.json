@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0270",
+    "name": "Chr. Grevers Molenaarsbedrijf B.V., Sinderen",
+    "added": "2015-08-17T00:00:00Z",
+    "modified": "2024-01-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chr. Grevers Molenaarsbedrijf B.V., Sinderen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0270",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

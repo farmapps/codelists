@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7544",
+    "name": "Osmocote Exact Tablet",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Osmocote Exact Tablet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7544",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

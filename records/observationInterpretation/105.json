@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observationInterpretation",
+  "listEntry": {
+    "entryId": "105",
+    "name": "Waardering bij rantsoen 100% graskuil",
+    "added": "2017-01-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waardering bij rantsoen 100% graskuil"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "105",
+        "schemeId": "cl424"
+      }
+    ]
+  }
+}

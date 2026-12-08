@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7487",
+    "name": "BetaFert Solid",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Betafert Vast"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7487",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

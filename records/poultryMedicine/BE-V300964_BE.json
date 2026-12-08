@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V300964_BE",
+    "name": "Tiamutin 10% premix",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tiamutin 10% premix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V300964",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

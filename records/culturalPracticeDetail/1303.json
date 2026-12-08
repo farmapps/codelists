@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "1303",
+    "name": "Ditch cleaning",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sloten schonmaken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1303",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000000045",
+    "name": "Correctie kwantumtoeslag",
+    "added": "2026-02-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Correctie kwantumtoeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000000045",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

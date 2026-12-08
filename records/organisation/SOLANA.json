@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "SOLANA",
+    "name": "Solana Holland B.V.",
+    "added": "2026-10-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Solana Holland B.V."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SOLANA",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

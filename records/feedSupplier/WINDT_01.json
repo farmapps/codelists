@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "WINDT_01",
+    "name": "Van der Windt te De Lier",
+    "added": "2016-04-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van der Windt te De Lier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WINDT_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

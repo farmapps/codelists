@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "238",
+    "name": "Open grond productie",
+    "added": "2015-07-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Open grond productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "238",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

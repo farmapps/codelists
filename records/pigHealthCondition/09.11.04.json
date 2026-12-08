@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.11.04",
+    "name": "Sow early in heat after weaning",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vroeg berig"
+      },
+      {
+        "lang": "de",
+        "name": "Fruh raush"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.11.04",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

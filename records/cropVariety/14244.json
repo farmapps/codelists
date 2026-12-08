@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14244",
+    "name": "Isabella KWS",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Isabella KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14244",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

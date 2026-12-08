@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdDetermination",
+  "listEntry": {
+    "entryId": "IBR_IND_ELI",
+    "name": "IBR Indirect ELISA",
+    "added": "2026-10-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "IBR Indirect ELISA"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "IBR_IND_ELI",
+        "schemeId": "cl703"
+      }
+    ]
+  }
+}

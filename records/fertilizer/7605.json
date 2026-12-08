@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7605",
+    "name": "Calcium chloride 21%",
+    "added": "2021-02-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CalciumChloride 21%",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7605",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

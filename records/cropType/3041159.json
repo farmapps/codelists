@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041159",
+    "name": "Slender deutzia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slanke bruidsbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de mariée élancée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041159",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Deutzia gracilis",
+  "eppoCode": "DEZGR"
+}

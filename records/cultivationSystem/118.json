@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "118",
+    "name": "Onbedekt stekbak",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbedekt stekbak",
+        "description": "Opmerking"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "118",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

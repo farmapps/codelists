@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041795",
+    "name": "Oriental feathergrass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oosters lampenpoetsersgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Abat-jour oriental"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041795",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pennisetum orientale",
+  "eppoCode": "PESOR"
+}

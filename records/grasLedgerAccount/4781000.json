@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4781000",
+    "name": "Kaas(grondst+kosten kaascontr)",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaas(grondst+kosten kaascontr)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4781000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBDVEZ",
+    "name": "Ned rund: DVE 1991 in zandvrije fractie",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: DVE 1991 in zandvrije fractie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBDVEZ",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

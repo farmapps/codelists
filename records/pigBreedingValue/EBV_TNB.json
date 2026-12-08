@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_TNB",
+    "name": "Total born piglets",
+    "added": "2020-01-30T00:00:00Z",
+    "modified": "2024-08-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fokwaarde totaal aantal geboren biggen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EBV_TNB",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

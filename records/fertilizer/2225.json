@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2225",
+    "name": "Seniphos",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "seniphos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2225",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

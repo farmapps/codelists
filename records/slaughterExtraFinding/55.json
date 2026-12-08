@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "55",
+    "name": "Abcessen (m.u.v. rug, long, poot)",
+    "added": "2007-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abcessen (m.u.v. rug, long, poot)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "55",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

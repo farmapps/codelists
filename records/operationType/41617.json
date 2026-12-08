@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "41617",
+    "name": "Front leveller",
+    "added": "2024-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koppensneller/koppenvlakker"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "41617",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

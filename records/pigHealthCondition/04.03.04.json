@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "04.03.04",
+    "name": "Transmissible gastro enteritis",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Virusdiarree (TGE)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "04.03.04",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

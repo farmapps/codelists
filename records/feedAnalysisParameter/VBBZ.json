@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBBZ",
+    "name": "Boterzuur (berekend)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boterzuur (berekend)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBBZ",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

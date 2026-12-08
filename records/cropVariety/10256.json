@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10256",
+    "name": "Alsior",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alsior"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10256",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

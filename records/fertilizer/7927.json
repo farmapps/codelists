@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7927",
+    "name": "INNOFert Vital",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "INNOFert Vital"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7927",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

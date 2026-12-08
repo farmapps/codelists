@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigCategoryEdi",
+  "listEntry": {
+    "entryId": "30",
+    "name": "sow",
+    "added": "2019-10-21T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "30",
+        "schemeId": "cl608"
+      }
+    ]
+  }
+}

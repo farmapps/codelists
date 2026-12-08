@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19998",
+    "name": "Concordia",
+    "added": "2018-02-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Concordia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19998",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

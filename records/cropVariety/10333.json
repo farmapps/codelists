@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10333",
+    "name": "Ammobium",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ammobium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10333",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

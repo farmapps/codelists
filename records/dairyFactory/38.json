@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "38",
+    "name": "Kaaslust",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaaslust",
+        "description": "stop per 2024"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "38",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

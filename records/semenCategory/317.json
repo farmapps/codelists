@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "317",
+    "name": "TEE growth VIT_Exel (8317)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TEE growth VIT_Exel (8317)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "317",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

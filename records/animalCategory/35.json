@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCategory",
+  "listEntry": {
+    "entryId": "35",
+    "name": "Fazant",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fazant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "35",
+        "schemeId": "cl418"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19769",
+    "name": "Diderot",
+    "added": "2014-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diderot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19769",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13103",
+    "name": "Famox",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Famox"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13103",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

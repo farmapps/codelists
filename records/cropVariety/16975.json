@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16975",
+    "name": "Puncher",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Puncher"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16975",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

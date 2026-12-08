@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1095",
+    "name": "Stubble moldboard ploughing",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stoppelploegen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1095",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

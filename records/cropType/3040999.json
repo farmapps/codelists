@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040999",
+    "name": "Creeping gloxinia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klimmende gloxinia"
+      },
+      {
+        "lang": "fr",
+        "name": "La gloxinie de l'escalade"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040999",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Maurandya erubescens",
+  "eppoCode": "MDYER"
+}

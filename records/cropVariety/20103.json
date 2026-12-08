@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20103",
+    "name": "Mercurioo",
+    "added": "2019-02-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mercurioo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20103",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

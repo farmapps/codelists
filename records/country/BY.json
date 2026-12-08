@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.country",
+  "listEntry": {
+    "entryId": "BY",
+    "name": "Belarus",
+    "added": "2015-01-01T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "BY",
+        "schemeId": "cl250"
+      }
+    ]
+  }
+}

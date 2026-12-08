@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3419",
+    "name": "HF Koper 435",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "HF Koper 435"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3419",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040709",
+    "name": "Hairy sumac",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Azijnboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Sumac vinaigrier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040709",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rhus typhina",
+  "eppoCode": "RHUTY"
+}

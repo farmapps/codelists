@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6076",
+    "name": "Corn Starter 20-15-3",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maïsstarter 20+15+3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6076",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

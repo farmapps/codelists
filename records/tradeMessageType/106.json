@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.tradeMessageType",
+  "listEntry": {
+    "entryId": "106",
+    "name": "Invoice",
+    "added": "2019-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "106",
+        "schemeId": "cl601"
+      }
+    ]
+  }
+}

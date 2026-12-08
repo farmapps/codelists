@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13250",
+    "name": "Flaming Club",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flaming Club"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13250",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

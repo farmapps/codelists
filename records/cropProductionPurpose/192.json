@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "192",
+    "name": "Vruchtgroente",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vruchtgroente"
+      },
+      {
+        "lang": "fr",
+        "name": "légume fruit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "192",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

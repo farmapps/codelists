@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.mplCharacteristicDomain",
+  "listEntry": {
+    "entryId": "110",
+    "name": "Fosfaatrecht",
+    "added": "2018-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fosfaatrecht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110",
+        "schemeId": "cl770"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "760036",
+    "name": "Waardering groenbemester",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waardering groenbemester"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "760036",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

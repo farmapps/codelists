@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3398",
+    "name": "OrgaPlus Ornamental",
+    "added": "2016-10-19T00:00:00Z",
+    "modified": "2019-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "OrgaPlus Sierteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3398",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

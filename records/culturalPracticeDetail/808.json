@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "808",
+    "name": "Mechanical foliage removal",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Loofverwijderen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "808",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

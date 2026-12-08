@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16299",
+    "name": "Orient Express",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Orient Express"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16299",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

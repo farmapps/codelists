@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1260",
+    "name": "Inflammation of the udder",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontsteking Uier/penis (up)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1260",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11558",
+    "name": "Candle Glow",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Candle Glow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11558",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7066",
+    "name": "Tropi-Cote lime nitrate",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nitrate de chaux Tropi-Cote"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7066",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

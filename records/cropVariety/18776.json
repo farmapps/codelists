@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18776",
+    "name": "Tesla",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tesla"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18776",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

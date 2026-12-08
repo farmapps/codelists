@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9016",
+    "name": "Knolselderij",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Knolselderij"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9016",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

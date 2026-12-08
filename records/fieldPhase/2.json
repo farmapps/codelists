@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldPhase",
+  "listEntry": {
+    "entryId": "2",
+    "name": "organic",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Biologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl015"
+      }
+    ]
+  }
+}

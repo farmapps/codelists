@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationOrder",
+  "listEntry": {
+    "entryId": "11",
+    "name": "fifth crop",
+    "added": "2015-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "5e teelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl255"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "321",
+    "name": "Ca-bezetting",
+    "added": "2015-04-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ca-bezetting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "321",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

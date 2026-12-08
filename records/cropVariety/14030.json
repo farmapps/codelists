@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14030",
+    "name": "Holsteiner platter",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Holsteiner platter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14030",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

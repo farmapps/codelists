@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19947",
+    "name": "ACH 830",
+    "added": "2017-05-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ACH 830"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19947",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "03001100",
+    "name": "Verrijkte mestkorrels",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verrijkte mestkorrels"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "03001100",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

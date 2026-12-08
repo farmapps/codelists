@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "060101",
+    "name": "Piglet Skin color",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "060101",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02010517",
+    "name": "Geitendrijfmest",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geitendrijfmest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02010517",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

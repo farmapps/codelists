@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.influenceReason",
+  "listEntry": {
+    "entryId": "9",
+    "name": "Verstuiving",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verstuiving"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9",
+        "schemeId": "cl037"
+      }
+    ]
+  }
+}

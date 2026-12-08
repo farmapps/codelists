@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041615",
+    "name": "Tassel fern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Glansschildvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Fougère à points blancs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041615",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Polystichum polyblepharum",
+  "eppoCode": "POIPB"
+}

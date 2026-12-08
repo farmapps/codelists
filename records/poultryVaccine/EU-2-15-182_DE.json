@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "EU-2-15-182_DE",
+    "name": "Innovax-ILT",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Innovax-ILT"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EU/2/15/182",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

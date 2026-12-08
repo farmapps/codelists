@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11557",
+    "name": "Candisa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Candisa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11557",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

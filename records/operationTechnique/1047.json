@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1047",
+    "name": "Linear centre pivot",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beregenen met lineaire pivot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1047",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

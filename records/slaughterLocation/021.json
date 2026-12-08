@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "021",
+    "name": "Westfort Gorkum / Inkoop Oudewater",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Westfort Gorkum / Inkoop Oudewater"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "021",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

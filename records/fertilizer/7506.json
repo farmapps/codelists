@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7506",
+    "name": "Delfan Plus V (Vega)",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Delfan Plus V (Vega)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7506",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

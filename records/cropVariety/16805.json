@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16805",
+    "name": "Precana",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Precana"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16805",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

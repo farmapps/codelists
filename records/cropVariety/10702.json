@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10702",
+    "name": "Aviles",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aviles"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10702",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

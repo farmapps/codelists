@@ -98,7 +98,7 @@
           "type": "string"
         },
         "thirdPartyIds": {
-          "description": "List of alternative identifiers (\"AKA, also-known-as\") with which the entry is identified by third parties, e.g. the original AgroConnect code list (schemeId nl.agroconnect.codelist.cl363) and code",
+          "description": "List of alternative identifiers (\"AKA, also-known-as\") with which the entry is identified by third parties, e.g. the original AgroConnect code list (schemeId cl363) and code",
           "items": {
             "ref": "#idType",
             "type": "ref"

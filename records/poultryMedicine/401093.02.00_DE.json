@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "401093.02.00_DE",
+    "name": "Unisol 10%",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Unisol 10%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "401093.02.00",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "DE"
+}

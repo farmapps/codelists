@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "192",
+    "name": "Vruchtgroenteproductie",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vruchtgroenteproductie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "192",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

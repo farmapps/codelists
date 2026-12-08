@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11795",
+    "name": "Chamaeleon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chamaeleon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11795",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

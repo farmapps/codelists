@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1054",
+    "name": "Moldboard ploughing",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Risterploegen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1054",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

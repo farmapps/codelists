@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "6528",
+    "name": "Curater granulaat",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Curater granulaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6528",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

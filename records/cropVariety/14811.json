@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14811",
+    "name": "Lampton",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lampton"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14811",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

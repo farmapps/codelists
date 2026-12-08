@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040878",
+    "name": "Cross-leaved heath",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewone dophei"
+      },
+      {
+        "lang": "fr",
+        "name": "Santé publique"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040878",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Erica tetralix",
+  "eppoCode": "EIATT"
+}

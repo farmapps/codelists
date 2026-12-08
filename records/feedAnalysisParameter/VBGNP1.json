@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBGNP1",
+    "name": "Schothorst: GNpz1",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schothorst: GNpz1"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBGNP1",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

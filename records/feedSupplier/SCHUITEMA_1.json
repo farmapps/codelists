@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "SCHUITEMA_1",
+    "name": "Johan Schuitema BV uit Mussel",
+    "added": "2020-05-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Johan Schuitema BV uit Mussel",
+        "description": "Johan Schuitema BV uit Mussel (KvK-nummer 02312574)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SCHUITEMA_1",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3115",
+    "name": "WUXAL Folibor",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wuxal Folibor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3115",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

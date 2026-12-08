@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14495",
+    "name": "Kastelli",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kastelli"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14495",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

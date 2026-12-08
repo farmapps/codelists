@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20604",
+    "name": "Dairy mais excellent",
+    "added": "2022-06-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dairy mais excellent"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20604",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

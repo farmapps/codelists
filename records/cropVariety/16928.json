@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16928",
+    "name": "Progressa",
+    "added": "2012-12-13T00:00:00Z",
+    "deleted": "2020-09-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Progressa",
+        "description": "Dubbel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16928",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

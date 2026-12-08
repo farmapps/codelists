@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "68",
+    "name": "Klaverkaas koe",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klaverkaas koe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "68",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

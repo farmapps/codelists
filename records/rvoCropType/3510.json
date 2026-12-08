@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "3510",
+    "name": "Boekweit",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boekweit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3510",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

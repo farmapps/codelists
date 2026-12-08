@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20824",
+    "name": "Carusum",
+    "added": "2024-09-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Carusum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20824",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

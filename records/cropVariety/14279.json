@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14279",
+    "name": "Jade",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jade"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14279",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

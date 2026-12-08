@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20950",
+    "name": "Mavando",
+    "added": "2025-06-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mavando"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20950",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

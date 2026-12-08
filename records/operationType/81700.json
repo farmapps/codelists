@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "81700",
+    "name": "Weed wiper",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onkruidstrijkrol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "81700",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

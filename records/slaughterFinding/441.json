@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "441",
+    "name": "abscess heart",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces hart"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "441",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

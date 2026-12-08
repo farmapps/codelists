@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16477",
+    "name": "Pariska",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pariska"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16477",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16957",
+    "name": "Pruktor Cemes",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pruktor Cemes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16957",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

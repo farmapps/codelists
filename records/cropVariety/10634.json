@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10634",
+    "name": "Atlantic Pearl",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Atlantic Pearl"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10634",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

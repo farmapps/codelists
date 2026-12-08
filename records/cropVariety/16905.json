@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16905",
+    "name": "Privileg",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Privileg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16905",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

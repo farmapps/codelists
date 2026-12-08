@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "314",
+    "name": "TEE growth Temvit (8314)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TEE growth Temvit (8314)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "314",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

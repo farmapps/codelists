@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7913",
+    "name": "InnoFert Opti UF 13/34",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "InnoFert Opti UF 13/34"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7913",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

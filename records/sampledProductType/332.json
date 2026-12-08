@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "332",
+    "name": "Grondnotenschroot ontdopt",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grondnotenschroot ontdopt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "332",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

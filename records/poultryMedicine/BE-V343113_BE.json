@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V343113_BE",
+    "name": "Enro-K",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Enro-K"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V343113",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

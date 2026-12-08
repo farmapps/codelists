@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20644",
+    "name": "LG Zoro",
+    "added": "2022-11-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "LG Zoro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20644",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

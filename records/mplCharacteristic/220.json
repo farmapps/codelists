@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.mplCharacteristic",
+  "listEntry": {
+    "entryId": "220",
+    "name": "Kalveropfok rollend jaargemiddelde (%)",
+    "added": "2020-12-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalveropfok rollend jaargemiddelde (%)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "220",
+        "schemeId": "cl771"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

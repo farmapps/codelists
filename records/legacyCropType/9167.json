@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9167",
+    "name": "Blauwe peen",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauwe peen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9167",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

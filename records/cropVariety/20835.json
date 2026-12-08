@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20835",
+    "name": "Rugiro",
+    "added": "2024-09-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rugiro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20835",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

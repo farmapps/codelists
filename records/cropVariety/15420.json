@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15420",
+    "name": "Matinal",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Matinal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15420",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7264",
+    "name": "Urea 46, liquid",
+    "added": "2018-12-17T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ureum 46"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7264",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

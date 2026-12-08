@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.textFunctionType",
+  "listEntry": {
+    "entryId": "104",
+    "name": "DespatchAdviceHeader/CMR",
+    "added": "2019-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "104",
+        "schemeId": "cl603"
+      }
+    ]
+  }
+}

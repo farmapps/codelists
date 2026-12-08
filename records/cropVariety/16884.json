@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16884",
+    "name": "Prince Regent",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Prince Regent"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16884",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

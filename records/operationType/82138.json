@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82138",
+    "name": "Mechanical weed control by robot",
+    "added": "2019-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onkruidrobot Mechanisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82138",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

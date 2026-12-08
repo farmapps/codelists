@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "020",
+    "name": "Vion Groenlo",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vion Groenlo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "020",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

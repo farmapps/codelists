@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041379",
+    "name": "Swamp cypress",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Moerascipres"
+      },
+      {
+        "lang": "fr",
+        "name": "Cyprès chauve"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041379",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Taxodium distichum",
+  "eppoCode": "TADDI"
+}

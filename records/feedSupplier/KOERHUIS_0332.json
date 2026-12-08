@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0332",
+    "name": "Hilkens Diervoeders, Swalmen",
+    "added": "2015-08-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hilkens Diervoeders, Swalmen",
+        "description": "uitmigreren naar HILKENS_01"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0332",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

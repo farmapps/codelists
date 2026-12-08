@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20511",
+    "name": "Hymalaya",
+    "added": "2021-08-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hymalaya"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20511",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

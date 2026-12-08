@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20829",
+    "name": "Lavendel",
+    "added": "2024-09-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lavendel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20829",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

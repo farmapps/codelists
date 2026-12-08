@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "11.07.01",
+    "name": "Sacrificed for tissue collection",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geëuthanaseerd voor weefselverzameling"
+      },
+      {
+        "lang": "de",
+        "name": "Für die Gewebesammlung geopfert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11.07.01",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

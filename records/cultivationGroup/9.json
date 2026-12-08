@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationGroup",
+  "listEntry": {
+    "entryId": "9",
+    "name": "Uncultivated",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbeteeld"
+      },
+      {
+        "lang": "fr",
+        "name": "Jachère"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9",
+        "schemeId": "cl259"
+      }
+    ]
+  }
+}

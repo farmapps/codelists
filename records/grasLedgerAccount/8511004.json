@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8511004",
+    "name": "Voorschot afrek. vorig jaar hb",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voorschot afrek. vorig jaar hb"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8511004",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

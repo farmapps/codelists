@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041629",
+    "name": "Hoary alyssum",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grijskruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Menthe grise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041629",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Berteroa incana",
+  "eppoCode": "BEFIN"
+}

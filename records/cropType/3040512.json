@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040512",
+    "name": "Kaffir daisy",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rode spinachtige zinnia"
+      },
+      {
+        "lang": "fr",
+        "name": "Mauve araignée rouge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040512",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Zinnia peruviana",
+  "eppoCode": "ZIIPA"
+}

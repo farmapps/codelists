@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2298",
+    "name": "Groenbemesters, vlinderbloemige-",
+    "added": "2008-01-01T00:00:00Z",
+    "deleted": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groenbemesters, vlinderbloemige-"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2298",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

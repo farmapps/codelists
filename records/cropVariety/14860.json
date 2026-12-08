@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14860",
+    "name": "Lasergame",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lasergame"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14860",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

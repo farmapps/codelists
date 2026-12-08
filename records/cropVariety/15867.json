@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15867",
+    "name": "Nagadir",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nagadir"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15867",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

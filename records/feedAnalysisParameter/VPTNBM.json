@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VPTNBM",
+    "name": "Partijber: Bijmenging (ton pr)",
+    "added": "2015-12-05T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Partijber: Bijmenging (ton pr)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VPTNBM",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "TNE"
+  }
+}

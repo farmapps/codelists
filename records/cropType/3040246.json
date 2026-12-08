@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040246",
+    "name": "Straw Flower",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Goudstrobloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Verge d'or"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040246",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Xerochrysum bracteatum",
+  "eppoCode": "HECBR"
+}

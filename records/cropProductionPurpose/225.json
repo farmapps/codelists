@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "225",
+    "name": "Opzetters",
+    "added": "2015-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Opzetters"
+      },
+      {
+        "lang": "fr",
+        "name": "Monteurs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "225",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

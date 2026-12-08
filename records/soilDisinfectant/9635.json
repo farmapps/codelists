@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "9635",
+    "name": "Ucb metam",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ucb metam"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9635",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

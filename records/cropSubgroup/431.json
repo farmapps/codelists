@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "431",
+    "name": "Noten",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Noten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "431",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1233",
+    "name": "hemorrhage neck/neck",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloeding nek/hals"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1233",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

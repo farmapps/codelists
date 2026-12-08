@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7722",
+    "name": "Compost",
+    "added": "2023-12-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Compost"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7722",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

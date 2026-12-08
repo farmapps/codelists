@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11177",
+    "name": "Blixxem",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blixxem"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11177",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

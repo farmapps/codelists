@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11418",
+    "name": "Buenavista",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Buenavista"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11418",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

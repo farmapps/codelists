@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "2_126",
+    "name": "Lebmaagverplaatsing links",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lebmaagverplaatsing links"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "126",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "2",
+  "healingPeriodDays": 7
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20651",
+    "name": "Ice Jazz",
+    "added": "2022-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ice Jazz"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20651",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

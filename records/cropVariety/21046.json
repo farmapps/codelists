@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21046",
+    "name": "Novatessa KWS",
+    "added": "2026-05-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Novatessa KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21046",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

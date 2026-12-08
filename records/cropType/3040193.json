@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040193",
+    "name": "Speedwell / Veronica",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Langbladige ereprijs"
+      },
+      {
+        "lang": "fr",
+        "name": "Topiaire d'arbre à petites feuilles"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040193",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Veronica longifolia",
+  "eppoCode": "VERLO"
+}

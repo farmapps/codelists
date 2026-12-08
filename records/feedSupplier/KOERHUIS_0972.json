@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0972",
+    "name": "MulderAgro te Kollummerzwaag",
+    "added": "2024-01-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "MulderAgro te Kollummerzwaag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0972",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

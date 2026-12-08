@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010118",
+    "name": "Crown Imperial",
+    "added": "2015-01-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Keizerskroon"
+      },
+      {
+        "lang": "fr",
+        "name": "La couronne de l'empereur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010118",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Fritillaria imperialis",
+  "eppoCode": "FRIIM"
+}

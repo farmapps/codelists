@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7638",
+    "name": "M Vita trace elements",
+    "added": "2021-09-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "M Vita Sporen",
+        "description": "Mertens"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7638",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

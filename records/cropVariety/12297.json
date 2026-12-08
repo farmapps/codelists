@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12297",
+    "name": "Darien",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Darien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12297",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

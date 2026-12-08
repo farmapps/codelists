@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18447",
+    "name": "Sunrise",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sunrise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18447",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

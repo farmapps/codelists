@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0515",
+    "name": "Prins Petfoods B.V.",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Prins Petfoods B.V."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0515",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

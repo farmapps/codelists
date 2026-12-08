@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20828",
+    "name": "Fascination",
+    "added": "2024-09-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fascination"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20828",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16266",
+    "name": "Orange Legion",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Orange Legion"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16266",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

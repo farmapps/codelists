@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6067",
+    "name": "Magnesamon (MAS)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Magnesamon (MAS)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6067",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

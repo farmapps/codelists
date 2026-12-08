@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7362",
+    "name": "Rieselkorn (white CAN)",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rieselkorn (witte KAS)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7362",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

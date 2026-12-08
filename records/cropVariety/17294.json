@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17294",
+    "name": "Regala",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Regala"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17294",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

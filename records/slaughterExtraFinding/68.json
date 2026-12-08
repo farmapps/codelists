@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "68",
+    "name": "Fractuur schouder",
+    "added": "2007-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fractuur schouder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "68",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

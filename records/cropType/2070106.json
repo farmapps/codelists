@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2070106",
+    "name": "Rhubarb",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rabarber"
+      },
+      {
+        "lang": "fr",
+        "name": "Rhubarbe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2070106",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rheum rhabarbarum",
+  "eppoCode": "RHERH"
+}

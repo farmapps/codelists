@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "655",
+    "name": "TeeJet DG 8004",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet DG 8004"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "655",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

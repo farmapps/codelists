@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "95",
+    "name": "Aurora, duits",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aurora, duits"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "95",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

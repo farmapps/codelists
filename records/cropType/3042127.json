@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042127",
+    "name": "Creeping marshwort",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruipend moerasscherm"
+      },
+      {
+        "lang": "fr",
+        "name": "Ache rampante"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042127",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Apium repens",
+  "eppoCode": "APURE"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V441664_BE",
+    "name": "Ceva Ibird",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ceva Ibird"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V441664",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

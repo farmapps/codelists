@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFOSP",
+    "name": "Ned rund: Fermenteerbare Org.Stof Blgg2007",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: Fermenteerbare Org.Stof Blgg2007"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFOSP",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

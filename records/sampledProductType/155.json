@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "155",
+    "name": "Gerst (GPS) ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gerst (GPS) ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "155",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

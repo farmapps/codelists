@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "13_33",
+    "name": "Schimmel / Ringschurft / Trichofytie",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schimmel / Ringschurft / Trichofytie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "33",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "13",
+  "healingPeriodDays": 42
+}

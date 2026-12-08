@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20325",
+    "name": "Terralim",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Terralim"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20325",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

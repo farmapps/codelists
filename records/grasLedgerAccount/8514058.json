@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514058",
+    "name": "Cor. negatieve grondprijs vast",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cor. negatieve grondprijs vast"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514058",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

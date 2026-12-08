@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041549",
+    "name": "Jumpseed",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Duizendknoop"
+      },
+      {
+        "lang": "fr",
+        "name": "Renouée commune"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041549",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Persicaria virginiana",
+  "eppoCode": "POLVG"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7320",
+    "name": "Unika calcium NK 14-24 + 12CaO",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Unika calcium NK 14+24+12CaO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7320",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

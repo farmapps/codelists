@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9120",
+    "name": "Rozijn/grauwe erwten",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rozijn/grauwe erwten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9120",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

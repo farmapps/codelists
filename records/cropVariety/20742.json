@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20742",
+    "name": "Meikers",
+    "added": "2023-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Meikers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20742",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

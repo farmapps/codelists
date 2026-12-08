@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1012",
+    "name": "Box filling",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kistenvullen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1012",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

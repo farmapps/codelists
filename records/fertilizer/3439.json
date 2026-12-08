@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3439",
+    "name": "Asparagus Mix",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aspergemix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3439",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

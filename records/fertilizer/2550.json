@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2550",
+    "name": "Novurea (46% N)",
+    "added": "2011-04-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Novurea (46%N)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2550",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

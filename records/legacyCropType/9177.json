@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9177",
+    "name": "Flageolets",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flageolets"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9177",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

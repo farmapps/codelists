@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2140",
+    "name": "Nakamag",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nakamag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2140",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

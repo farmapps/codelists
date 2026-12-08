@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBVOS",
+    "name": "Ned rund: Verteerbare Org. Stof",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: Verteerbare Org. Stof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBVOS",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

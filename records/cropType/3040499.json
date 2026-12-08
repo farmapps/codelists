@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040499",
+    "name": "Eastern knotgrass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oosterse duizendknoop"
+      },
+      {
+        "lang": "fr",
+        "name": "Renouée orientale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040499",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Persicaria orientalis",
+  "eppoCode": "POLOR"
+}

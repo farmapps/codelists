@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10937",
+    "name": "Batavus",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Batavus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10937",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

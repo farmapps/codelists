@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010181",
+    "name": "Garlic onion",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele sierui of Goudlook"
+      },
+      {
+        "lang": "fr",
+        "name": "Ail doré"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010181",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Allium moly",
+  "eppoCode": "ALLMO"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0612",
+    "name": "Tromp B.V.",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tromp B.V."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0612",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

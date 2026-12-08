@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "016",
+    "name": "Gosschalk Exportslachterij te Epe",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gosschalk Exportslachterij te Epe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "016",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14904",
+    "name": "Leidse Hangers",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leidse Hangers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14904",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

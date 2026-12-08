@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "PEI.V.03472.01.2_DE",
+    "name": "Hatchpak IB H120 NEO",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hatchpak IB H120 NEO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PEI.V.03472.01.2",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.physicalProperty",
+  "listEntry": {
+    "entryId": "18",
+    "name": "CrystalizationTemperature",
+    "added": "2013-01-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kristalisatiepunt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18",
+        "schemeId": "cl370"
+      }
+    ]
+  }
+}

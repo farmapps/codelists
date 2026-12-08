@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20753",
+    "name": "Rentabla KWS",
+    "added": "2023-12-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rentabla KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20753",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "GIETEMA_01",
+    "name": "Fouragehandel Fa. Gietema, Tjerkwerd",
+    "added": "2015-07-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fouragehandel Fa. Gietema, Tjerkwerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GIETEMA_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

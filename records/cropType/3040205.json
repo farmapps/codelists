@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040205",
+    "name": "Loosetrife",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wederik"
+      },
+      {
+        "lang": "fr",
+        "name": "Damas commun"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040205",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lysimachia clethroides",
+  "eppoCode": "LYSCL"
+}

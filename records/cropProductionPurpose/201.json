@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "201",
+    "name": "Klimplantproductie",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klimplantproductie"
+      },
+      {
+        "lang": "fr",
+        "name": "production de plantes grimpantes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "201",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

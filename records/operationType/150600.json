@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "150600",
+    "name": "Digging",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Graven"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150600",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

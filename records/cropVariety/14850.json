@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14850",
+    "name": "Laredia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Laredia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14850",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

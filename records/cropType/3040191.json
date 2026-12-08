@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040191",
+    "name": "Cornus / Dogwood",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kornoelje"
+      },
+      {
+        "lang": "fr",
+        "name": "Dogwood"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040191",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cornus sp",
+  "eppoCode": "CRWSS"
+}

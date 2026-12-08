@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13796",
+    "name": "Gros long d'été 2",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gros long d'été 2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13796",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

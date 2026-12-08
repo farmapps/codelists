@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16600",
+    "name": "Peron",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Peron"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16600",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

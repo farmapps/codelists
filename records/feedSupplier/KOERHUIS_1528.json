@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_1528",
+    "name": "Bovi-M B.V. Scarlattistraat 8, Sliedrecht, kvk: 57341125",
+    "added": "2026-07-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bovi-M B.V. Scarlattistraat 8, Sliedrecht, kvk: 57341125"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_1528",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

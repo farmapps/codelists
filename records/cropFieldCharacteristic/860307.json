@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860307",
+    "name": "Code-stuifbestrijding",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Code-stuifbestrijding"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860307",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

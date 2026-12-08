@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20411",
+    "name": "DairyMais® Massa",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DairyMais® Massa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20411",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

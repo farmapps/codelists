@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17747",
+    "name": "Salamanca",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Salamanca"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17747",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

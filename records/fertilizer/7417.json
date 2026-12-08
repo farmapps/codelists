@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7417",
+    "name": "Maismaster 20-20",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maismaster 20-20"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7417",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

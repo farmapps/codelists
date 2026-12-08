@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3393",
+    "name": "Spirit",
+    "added": "2012-10-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spirit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3393",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

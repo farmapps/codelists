@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "215",
+    "name": "Bonenstro (Phaseolus)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonenstro (Phaseolus)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "215",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

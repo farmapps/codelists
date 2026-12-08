@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "4080",
+    "name": "Magnesium nitrate",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stickstoffmagnesia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4080",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

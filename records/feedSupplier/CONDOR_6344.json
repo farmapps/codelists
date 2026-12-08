@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_6344",
+    "name": "Postma Gauw, Gauw",
+    "added": "2015-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Postma Gauw, Gauw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_6344",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

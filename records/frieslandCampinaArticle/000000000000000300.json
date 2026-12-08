@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000000300",
+    "name": "Grundpreis",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grundpreis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000000300",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

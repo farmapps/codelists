@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationMainCategory",
+  "listEntry": {
+    "entryId": "12",
+    "name": "Opslaan product",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Opslaan product"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl018"
+      }
+    ]
+  }
+}

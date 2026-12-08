@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8524000",
+    "name": "Kg melk (cumulatief)",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kg melk (cumulatief)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8524000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

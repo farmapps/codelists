@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18209",
+    "name": "Spalding",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spalding"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18209",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

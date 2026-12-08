@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "40",
+    "name": "Tracheaswab",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tracheaswab"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "40",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

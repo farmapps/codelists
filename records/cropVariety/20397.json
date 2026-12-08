@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20397",
+    "name": "Expectation",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Expectation"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20397",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

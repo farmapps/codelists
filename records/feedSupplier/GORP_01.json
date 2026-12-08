@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "GORP_01",
+    "name": "Van Gorp Diervoeders B.V., Waalwijk",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Gorp Diervoeders B.V., Waalwijk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GORP_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

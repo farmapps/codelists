@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041594",
+    "name": "golden-scaled male fern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geschubde mannetjesvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Fougère mâle écailleuse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041594",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Dryopteris affinis",
+  "eppoCode": "DYOAF"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13230",
+    "name": "First Magic",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "First Magic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13230",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

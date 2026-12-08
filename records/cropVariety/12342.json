@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12342",
+    "name": "Daydream",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Daydream"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12342",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

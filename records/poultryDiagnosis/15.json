@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryDiagnosis",
+  "listEntry": {
+    "entryId": "15",
+    "name": "Respiratory infection",
+    "added": "2022-01-23T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "15",
+        "schemeId": "cl661"
+      }
+    ]
+  }
+}

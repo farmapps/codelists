@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14745",
+    "name": "Kysia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kysia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14745",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

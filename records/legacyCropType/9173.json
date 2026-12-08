@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9173",
+    "name": "Imperator",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Imperator"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9173",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19723",
+    "name": "Zuleima",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuleima"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19723",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

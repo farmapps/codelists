@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8518000",
+    "name": "Overige zuivelprodukten",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige zuivelprodukten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8518000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

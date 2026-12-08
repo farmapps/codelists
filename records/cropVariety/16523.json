@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16523",
+    "name": "Patagonia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Patagonia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16523",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

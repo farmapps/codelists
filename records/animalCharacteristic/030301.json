@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "030301",
+    "name": "Loin-depth P1",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "030301",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

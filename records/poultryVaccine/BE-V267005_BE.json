@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V267005_BE",
+    "name": "Hipragumboro-GM97",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hipragumboro-GM97"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V267005",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

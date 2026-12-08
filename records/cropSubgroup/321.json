@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "321",
+    "name": "Kruidachtige gewassen",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruidachtige gewassen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "321",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

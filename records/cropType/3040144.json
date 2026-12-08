@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040144",
+    "name": "Prairie gentian",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eustoma"
+      },
+      {
+        "lang": "fr",
+        "name": "Eustoma"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040144",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Eustoma grandiflorum",
+  "eppoCode": "EVMGR"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860617",
+    "name": "wind direction",
+    "added": "2022-04-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Windrichting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860617",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

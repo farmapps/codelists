@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterEventCharacteristic",
+  "listEntry": {
+    "entryId": "104",
+    "name": "MeatPercentage",
+    "added": "2019-11-06T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "104",
+        "schemeId": "cl610"
+      }
+    ]
+  }
+}

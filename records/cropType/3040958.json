@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040958",
+    "name": "Japanese spiraea",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japanse spierstruik"
+      },
+      {
+        "lang": "fr",
+        "name": "Broche japonaise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040958",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Spiraea japonica",
+  "eppoCode": "SPVJA"
+}

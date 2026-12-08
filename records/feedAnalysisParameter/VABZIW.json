@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VABZIW",
+    "name": "i-Boterzuur (Wageningen)",
+    "added": "2016-03-01T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "i-Boterzuur (Wageningen)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VABZIW",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V498657_BE",
+    "name": "Colixyme 22,5 mui/g",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Colixyme 22,5 mui/g"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V498657",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

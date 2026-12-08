@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20145",
+    "name": "Schneiders Späte Knorpelkirsch",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schneiders Späte Knorpelkirsch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20145",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

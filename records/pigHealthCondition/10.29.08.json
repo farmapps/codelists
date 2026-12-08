@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.29.08",
+    "name": "Shoulder (loose shoulders)",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schouder"
+      },
+      {
+        "lang": "de",
+        "name": "Schulter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.29.08",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

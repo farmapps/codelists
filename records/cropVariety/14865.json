@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14865",
+    "name": "Lateman",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lateman"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14865",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

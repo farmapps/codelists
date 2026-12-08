@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14940",
+    "name": "LG 11",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "LG 11"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14940",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "3805",
+    "name": "Rietzwenkgras, industriegras",
+    "added": "2017-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rietzwenkgras, industriegras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3805",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

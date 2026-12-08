@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "909",
+    "name": "Grading",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sorteren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "909",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

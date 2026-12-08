@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0293",
+    "name": "Van der Heide",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van der Heide"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0293",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

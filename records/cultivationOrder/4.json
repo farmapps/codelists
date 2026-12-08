@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationOrder",
+  "listEntry": {
+    "entryId": "4",
+    "name": "extended growth",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "uitgroeiteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl255"
+      }
+    ]
+  }
+}

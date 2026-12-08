@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18001",
+    "name": "Sherman",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sherman"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18001",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

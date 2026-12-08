@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7334",
+    "name": "NPK 7-14-28 (low chlorine)",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NPK 7-14-28 chloorarm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7334",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

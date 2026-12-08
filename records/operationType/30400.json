@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "30400",
+    "name": "Packaging",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Opzakken of in fust doen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "30400",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

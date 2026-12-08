@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "8_199",
+    "name": "Droogzetten",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Droogzetten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "199",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "8"
+}

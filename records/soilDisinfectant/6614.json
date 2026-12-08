@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "6614",
+    "name": "Asepta monam extra",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Asepta monam extra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6614",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

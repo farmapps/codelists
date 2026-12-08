@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "307",
+    "name": "Tijdelijk bedekt niet kerende grondbewerking",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt niet kerende grondbewerking"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "307",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

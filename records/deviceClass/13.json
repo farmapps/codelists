@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.deviceClass",
+  "listEntry": {
+    "entryId": "13",
+    "name": "Powered auxiliary devices",
+    "added": "2014-08-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Powered auxiliary devices"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13",
+        "schemeId": "cl294"
+      }
+    ]
+  }
+}

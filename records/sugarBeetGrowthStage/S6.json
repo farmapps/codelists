@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetGrowthStage",
+  "listEntry": {
+    "entryId": "S6",
+    "name": "Blad 4 stadium",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blad 4 stadium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "S6",
+        "schemeId": "cl075"
+      }
+    ]
+  }
+}

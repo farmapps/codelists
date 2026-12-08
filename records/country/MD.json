@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.country",
+  "listEntry": {
+    "entryId": "MD",
+    "name": "Moldova, Rep. of",
+    "added": "2015-01-01T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "MD",
+        "schemeId": "cl250"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BOTS_01",
+    "name": "Bots' Mengvoeders te Wilnis",
+    "added": "2018-02-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bots' Mengvoeders te Wilnis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BOTS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

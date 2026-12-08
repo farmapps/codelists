@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "de.hrg",
+    "name": "not specified",
+    "added": "2023-02-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Handelsregisternummer Duitsland."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "de.hrg",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

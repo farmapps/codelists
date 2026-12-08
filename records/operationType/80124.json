@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80124",
+    "name": "Hand hoeing and flower removal",
+    "added": "2018-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onkruid wieden en bloemen verwijderen (wiedbed)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80124",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

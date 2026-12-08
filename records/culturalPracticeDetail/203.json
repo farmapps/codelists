@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "203",
+    "name": "Subsoiling",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Woelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "203",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

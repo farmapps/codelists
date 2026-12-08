@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14492",
+    "name": "Kaskada",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaskada"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14492",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

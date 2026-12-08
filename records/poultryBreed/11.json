@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryBreed",
+  "listEntry": {
+    "entryId": "11",
+    "name": "Cobb 500",
+    "added": "2021-11-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cobb 500"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl659"
+      }
+    ]
+  }
+}

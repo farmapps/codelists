@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7469",
+    "name": "Komeco biokorrel",
+    "added": "2020-10-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Komeco Biokorrel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7469",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

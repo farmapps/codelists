@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFOS",
+    "name": "Ned rund: Fermenteerbare Organische Stof 1991",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: Fermenteerbare Organische Stof 1991"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFOS",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

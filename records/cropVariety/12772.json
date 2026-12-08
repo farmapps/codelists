@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12772",
+    "name": "Early Sunray",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Early Sunray"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12772",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

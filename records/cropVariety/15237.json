@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15237",
+    "name": "Manama",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Manama"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15237",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

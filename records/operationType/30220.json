@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "30220",
+    "name": "Grading by weight",
+    "added": "2014-08-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sorteren op gewicht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "30220",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15840",
+    "name": "Murcia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Murcia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15840",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

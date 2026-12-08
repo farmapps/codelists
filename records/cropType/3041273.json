@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041273",
+    "name": "Duke cherry",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witbloeiende sierkers"
+      },
+      {
+        "lang": "fr",
+        "name": "Cerisier à fleurs blanches"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041273",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Prunus x gondouinii",
+  "eppoCode": "PRNGO"
+}

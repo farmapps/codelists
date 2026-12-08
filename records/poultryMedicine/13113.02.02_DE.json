@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "13113.02.02_DE",
+    "name": "Baytril 10%",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baytril 10%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13113.02.02",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "DE"
+}

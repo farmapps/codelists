@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "464",
+    "name": "Agrifac HTA D3-21 TK-SS –7,5",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrifac HTA D3-21 TK-SS –7,5"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "464",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

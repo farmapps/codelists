@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040452",
+    "name": "Flax-leaved pimpernel",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Guichelheil"
+      },
+      {
+        "lang": "fr",
+        "name": "Mouron de Monel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040452",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Anagallis monelli",
+  "eppoCode": "ANGMO"
+}

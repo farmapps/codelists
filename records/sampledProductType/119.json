@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "119",
+    "name": "Kool (spruit) ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kool (spruit) ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "119",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

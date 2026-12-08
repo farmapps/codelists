@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "76",
+    "name": "Nertsen: Drijfmest",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nertsen: Drijfmest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "76",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "7.9",
+  "phosphatePerTon": "3.1"
+}

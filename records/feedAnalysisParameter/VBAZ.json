@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBAZ",
+    "name": "Azijnzuur (berekend)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Azijnzuur (berekend)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBAZ",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

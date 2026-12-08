@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "05.01.00",
+    "name": "Restless animal",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onrust"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "05.01.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18021",
+    "name": "Sibu",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sibu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18021",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

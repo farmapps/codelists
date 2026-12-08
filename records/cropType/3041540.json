@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041540",
+    "name": "Cow's-lip",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dotterbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Guimauve"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041540",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Caltha palustris",
+  "eppoCode": "CTAPA"
+}

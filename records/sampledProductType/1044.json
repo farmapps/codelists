@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1044",
+    "name": "Aardappelen gedroogd",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelen gedroogd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1044",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

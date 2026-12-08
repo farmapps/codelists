@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "43",
+    "name": "Varkens: Koek na mestscheiding",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Varkens: Koek na mestscheiding"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "43",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "11",
+  "phosphatePerTon": "17.8"
+}

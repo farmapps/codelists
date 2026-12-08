@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4544000",
+    "name": "Melkpr. meststieren/mestvee",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melkpr. meststieren/mestvee"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4544000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

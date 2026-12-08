@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14352",
+    "name": "Jo Spithoven",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jo Spithoven"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14352",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

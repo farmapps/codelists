@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17200",
+    "name": "Red Dragon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Dragon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17200",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

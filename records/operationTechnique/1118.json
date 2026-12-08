@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1118",
+    "name": "Pressure cleaning",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hogedruk reinigen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1118",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

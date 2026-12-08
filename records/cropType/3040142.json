@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040142",
+    "name": "Spurge",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wolfsmelk"
+      },
+      {
+        "lang": "fr",
+        "name": "Euphorbe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040142",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Euphorbia sp",
+  "eppoCode": "EPHSS"
+}

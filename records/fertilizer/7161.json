@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7161",
+    "name": "Sow slurry",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lisier - Truie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7161",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

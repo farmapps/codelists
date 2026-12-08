@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3043",
+    "name": "Luxan manganese chelate",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luxan Mangaanchelaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3043",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

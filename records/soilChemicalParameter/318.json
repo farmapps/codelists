@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "318",
+    "name": "Mg-bezetting",
+    "added": "2015-04-08T00:00:00Z",
+    "modified": "2015-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mg-bezetting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "318",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

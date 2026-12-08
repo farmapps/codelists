@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.certificateType",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Industriele groenten",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Industriele groenten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl049"
+      }
+    ]
+  }
+}

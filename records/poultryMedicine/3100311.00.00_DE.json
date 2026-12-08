@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "3100311.00.00_DE",
+    "name": "Ursocyclin Pulver 20%",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ursocyclin Pulver 20%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3100311.00.00",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "DE"
+}

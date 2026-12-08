@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4020406",
+    "name": "Loganberry",
+    "added": "2015-01-22T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Loganbes"
+      },
+      {
+        "lang": "fr",
+        "name": "Loganberry"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4020406",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rubus x loganobaccus",
+  "eppoCode": "RUBLO"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20570",
+    "name": "SX 1898",
+    "added": "2022-06-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SX 1898"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20570",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

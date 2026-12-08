@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "123",
+    "name": "Gras raai+kikuyu ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2026-03-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gras raai+kikuyu ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "123",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

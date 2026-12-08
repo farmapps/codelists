@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "807",
+    "name": "(807)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "(807)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "807",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030106",
+    "name": "Rose",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roos"
+      },
+      {
+        "lang": "fr",
+        "name": "Rose"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030106",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rosa sp",
+  "eppoCode": "ROSSS"
+}

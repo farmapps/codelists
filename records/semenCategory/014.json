@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "014",
+    "name": "TZZ (8014)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TZZ (8014)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "014",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

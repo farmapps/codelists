@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPractice",
+  "listEntry": {
+    "entryId": "1300",
+    "name": "Field&Waterway maintenance",
+    "added": "2014-07-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onderhoud percelen en sloten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1300",
+        "schemeId": "cl291"
+      }
+    ]
+  }
+}

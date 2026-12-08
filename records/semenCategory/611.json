@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "611",
+    "name": "Deense Duroc 499714 (611)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Deense Duroc 499714 (611)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "611",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

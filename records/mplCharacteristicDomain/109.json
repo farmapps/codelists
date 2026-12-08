@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.mplCharacteristicDomain",
+  "listEntry": {
+    "entryId": "109",
+    "name": "Weidegang indicator (Zuivel)",
+    "added": "2018-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weidegang indicator (Zuivel)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "109",
+        "schemeId": "cl770"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2185",
+    "name": "Grass salt, blue",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Graszout Blauw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2185",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

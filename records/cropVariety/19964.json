@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19964",
+    "name": "Beloroza RS2",
+    "added": "2017-06-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beloroza RS2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19964",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

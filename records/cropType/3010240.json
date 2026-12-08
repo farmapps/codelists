@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010240",
+    "name": "Voodoo lily",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voodoolelie"
+      },
+      {
+        "lang": "fr",
+        "name": "Lys vaudou"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010240",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Sauromatum venosum",
+  "eppoCode": "ZMAVE"
+}

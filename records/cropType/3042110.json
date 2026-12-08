@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042110",
+    "name": "Fool's watercress",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groot moerasscherm"
+      },
+      {
+        "lang": "fr",
+        "name": "Ache noueuse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042110",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Apium nodiflorum",
+  "eppoCode": "APUNO"
+}

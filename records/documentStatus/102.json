@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.documentStatus",
+  "listEntry": {
+    "entryId": "102",
+    "name": "revised version",
+    "added": "2019-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "102",
+        "schemeId": "cl602"
+      }
+    ]
+  }
+}

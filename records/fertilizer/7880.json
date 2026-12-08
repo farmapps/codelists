@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7880",
+    "name": "YaraVera Amidas",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "YaraVera Amidas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7880",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

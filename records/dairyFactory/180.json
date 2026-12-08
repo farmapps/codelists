@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "180",
+    "name": "FrieslandCampina CV",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FrieslandCampina CV",
+        "description": "Belgische leden tot 31-12-2020"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "180",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

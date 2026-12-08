@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "59",
+    "name": "Parkiet",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Parkiet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "59",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

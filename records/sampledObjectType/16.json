@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectType",
+  "listEntry": {
+    "entryId": "16",
+    "name": "Compost",
+    "added": "2023-12-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Compost"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16",
+        "schemeId": "cl403"
+      }
+    ]
+  }
+}

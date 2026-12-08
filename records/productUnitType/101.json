@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.productUnitType",
+  "listEntry": {
+    "entryId": "101",
+    "name": "LogisticUnit",
+    "added": "2019-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "101",
+        "schemeId": "cl605"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21047",
+    "name": "Riva",
+    "added": "2026-06-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Riva"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21047",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

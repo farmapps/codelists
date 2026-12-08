@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sowingDepth",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Normaal (0,5 - 1,0 cm)",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Normaal (0,5 - 1,0 cm)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl050"
+      }
+    ]
+  }
+}

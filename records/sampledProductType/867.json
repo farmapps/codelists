@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "867",
+    "name": "Vloeibaar Maiseiwit",
+    "added": "2017-12-04T00:00:00Z",
+    "modified": "2020-07-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vloeibaar Maiseiwit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "867",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

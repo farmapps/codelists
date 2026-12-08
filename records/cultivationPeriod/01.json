@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationPeriod",
+  "listEntry": {
+    "entryId": "01",
+    "name": "summer",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "zomer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "01",
+        "schemeId": "cl253"
+      }
+    ]
+  }
+}

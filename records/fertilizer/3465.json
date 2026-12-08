@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3465",
+    "name": "Top Mix Root",
+    "added": "2016-10-19T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Mix Wortel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3465",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "7_44",
+    "name": "Streptococcus dysgalactiae (SDY)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Streptococcus dysgalactiae (SDY)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "44",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "7"
+}

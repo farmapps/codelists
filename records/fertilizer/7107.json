@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7107",
+    "name": "Potash 60 (chlorinated)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Potasse 60 (chloré)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7107",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "702808",
+    "name": "Nutrient-K",
+    "added": "2015-03-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutrient-K"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702808",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

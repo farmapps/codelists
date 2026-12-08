@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.14.00",
+    "name": "Weak piglet at birth",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwak/niet levensvatbaar"
+      },
+      {
+        "lang": "de",
+        "name": "Schwach g."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.14.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

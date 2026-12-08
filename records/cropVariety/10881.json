@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10881",
+    "name": "Barna",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barna"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10881",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

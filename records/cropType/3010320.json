@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010320",
+    "name": "Devil's ivy",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Scindapsus"
+      },
+      {
+        "lang": "fr",
+        "name": "Scindapsus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010320",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Epipremnum pinnatum",
+  "eppoCode": "SNDAU"
+}

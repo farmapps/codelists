@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18520",
+    "name": "SW 99-0957",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SW 99-0957"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18520",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "1_163",
+    "name": "Acute longontsteking",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Acute longontsteking"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "163",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "1",
+  "healingPeriodDays": 21
+}

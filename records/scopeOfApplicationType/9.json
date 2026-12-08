@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.scopeOfApplicationType",
+  "listEntry": {
+    "entryId": "9",
+    "name": "Flower bulb production",
+    "added": "2013-02-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloembollenteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9",
+        "schemeId": "cl364"
+      }
+    ]
+  }
+}

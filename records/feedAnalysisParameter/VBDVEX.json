@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBDVEX",
+    "name": "Farmix: DVEmax",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Farmix: DVEmax"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBDVEX",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

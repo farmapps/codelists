@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20747",
+    "name": "Poisdel",
+    "added": "2023-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Poisdel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20747",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

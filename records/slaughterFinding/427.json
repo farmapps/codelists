@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "427",
+    "name": "Shoulder abscess",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces schouder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "427",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

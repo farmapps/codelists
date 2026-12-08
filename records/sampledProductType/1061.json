@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1061",
+    "name": "Grondnoot ontdopt",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grondnoot ontdopt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1061",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

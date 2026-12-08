@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.allocationType",
+  "listEntry": {
+    "entryId": "PROTECT_NA",
+    "name": "Gewasbeschermingsmiddelen zonder toelating",
+    "added": "2017-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewasbeschermingsmiddelen zonder toelating"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PROTECT_NA",
+        "schemeId": "cl271"
+      }
+    ]
+  }
+}

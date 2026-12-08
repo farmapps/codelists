@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "TROUWNUT_01",
+    "name": "Trouw Nutrition Nederland B.V., Putten",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Trouw Nutrition Nederland B.V., Putten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TROUWNUT_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

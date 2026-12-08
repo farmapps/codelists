@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1069",
+    "name": "Ericaceae (Zoals erica, calluna, rododendron, azalea), open grond",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ericaceae (Zoals erica, calluna, rododendron, azalea), open grond"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1069",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

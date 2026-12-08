@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V400434_BE",
+    "name": "Quinoflox 100 mg/ml",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Quinoflox 100 mg/ml"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V400434",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

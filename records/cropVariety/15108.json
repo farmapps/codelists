@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15108",
+    "name": "Lucata",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lucata"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15108",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

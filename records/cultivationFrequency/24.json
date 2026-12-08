@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationFrequency",
+  "listEntry": {
+    "entryId": "24",
+    "name": "twice every four year",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "2 op 4 jaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "24",
+        "schemeId": "cl043"
+      }
+    ]
+  }
+}

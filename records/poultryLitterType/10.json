@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryLitterType",
+  "listEntry": {
+    "entryId": "10",
+    "name": "Straw pellets / granules",
+    "added": "2023-07-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Strokorrels / granulaat"
+      },
+      {
+        "lang": "de",
+        "name": "Strohpellets / -granulat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10",
+        "schemeId": "cl674"
+      }
+    ]
+  }
+}

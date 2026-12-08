@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V499431_BE",
+    "name": "Nobilis Rismavac + CA 126 (MLP)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis Rismavac + CA 126 (MLP)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V499431",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

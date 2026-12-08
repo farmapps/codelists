@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1115",
+    "name": "Fertigation",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fertigatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1115",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

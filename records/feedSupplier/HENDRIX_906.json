@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_906",
+    "name": "Prevoo V.O.F.",
+    "added": "2010-04-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Prevoo V.O.F."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_906",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

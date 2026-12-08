@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12242",
+    "name": "Cyclone",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cyclone"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12242",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

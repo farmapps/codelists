@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20470",
+    "name": "Chenoa",
+    "added": "2021-05-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chenoa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20470",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

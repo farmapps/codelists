@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7508",
+    "name": "Easy Start Microfast",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Easy Start Microfast"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7508",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

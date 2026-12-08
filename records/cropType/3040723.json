@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040723",
+    "name": "Northern Japanese magnolia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beverboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Magnolia de Kobé"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040723",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Magnolia kobus",
+  "eppoCode": "MAGKO"
+}

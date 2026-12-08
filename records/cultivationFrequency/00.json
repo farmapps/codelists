@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationFrequency",
+  "listEntry": {
+    "entryId": "00",
+    "name": "unknown",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "onbekend"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "00",
+        "schemeId": "cl043"
+      }
+    ]
+  }
+}

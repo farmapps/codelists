@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigChargeOrPremium",
+  "listEntry": {
+    "entryId": "104",
+    "name": "sekse (premium)",
+    "added": "2020-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "sekse (premium)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "104",
+        "schemeId": "cl649"
+      }
+    ]
+  }
+}

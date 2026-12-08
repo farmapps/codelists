@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3414",
+    "name": "NP 20-8 + 6MgO + 12SO3",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NP 20+8 + 6MgO + 12SO3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3414",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

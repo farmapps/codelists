@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "287",
+    "name": "NH4-N vrd vv",
+    "added": "2026-01-01T00:00:00Z",
+    "modified": "2015-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NH4-N vrd vv"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "287",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

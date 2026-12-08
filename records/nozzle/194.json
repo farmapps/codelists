@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "194",
+    "name": "Delavan Color Jet LFR 10",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Delavan Color Jet LFR 10"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "194",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

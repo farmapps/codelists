@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sproutType",
+  "listEntry": {
+    "entryId": "4",
+    "name": "Lichtkiemen > 2 cm",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lichtkiemen > 2 cm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl009"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V109720_BE",
+    "name": "Methoxasol 20/100 mg/ml",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Methoxasol 20/100 mg/ml"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V109720",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

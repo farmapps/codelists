@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "REURD_01",
+    "name": "Reudink B.V., Heijden",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reudink B.V., Heijden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REURD_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

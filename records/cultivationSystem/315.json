@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "315",
+    "name": "Tijdelijk bedekt plantenkwekerskist",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt plantenkwekerskist"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "315",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

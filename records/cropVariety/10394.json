@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10394",
+    "name": "Angers",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Angers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10394",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

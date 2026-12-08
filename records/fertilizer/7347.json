@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7347",
+    "name": "Epso Top/ Horticulture epsom salt",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Epso Top / Bitterzout Tuinbouw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7347",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

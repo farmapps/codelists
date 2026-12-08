@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17787",
+    "name": "Samson",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Samson"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17787",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

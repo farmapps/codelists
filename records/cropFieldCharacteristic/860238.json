@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860238",
+    "name": "Aantal planten per meter",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantal planten per meter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860238",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

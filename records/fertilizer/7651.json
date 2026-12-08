@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7651",
+    "name": "Potassium nitrate",
+    "added": "2021-10-30T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaliumnitraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7651",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

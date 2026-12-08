@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12109",
+    "name": "Correnta",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Correnta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12109",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.bacteriaParameter",
+  "listEntry": {
+    "entryId": "101",
+    "name": "Agrobacterium tumefaciens",
+    "added": "2022-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrobacterium tumefaciens"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "101",
+        "schemeId": "cl551"
+      }
+    ]
+  }
+}

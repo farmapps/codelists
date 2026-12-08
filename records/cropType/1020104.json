@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1020104",
+    "name": "Triticale",
+    "added": "2013-10-02T00:00:00Z",
+    "modified": "2025-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Triticale"
+      },
+      {
+        "lang": "fr",
+        "name": "Triticale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1020104",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Triticosecale",
+  "eppoCode": "TTLWI"
+}

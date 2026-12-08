@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFE02",
+    "name": "Farmix: RFP (was: FREt0-2)",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Farmix: RFP (was: FREt0-2)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFE02",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

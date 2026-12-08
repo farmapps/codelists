@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040539",
+    "name": "Orlaya",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Straalscherm"
+      },
+      {
+        "lang": "fr",
+        "name": "Radiocarpe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040539",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Orlaya grandiflora",
+  "eppoCode": "ORLGR"
+}

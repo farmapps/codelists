@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "999",
+    "name": "Aardappelpuree",
+    "added": "2020-06-29T00:00:00Z",
+    "modified": "2021-10-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelpuree",
+        "description": "Aardappelpuree: bestaat onder andere uit schillen, vermalen aardappelen, puree etc.."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "999",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17182",
+    "name": "Red Bull",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Bull"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17182",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

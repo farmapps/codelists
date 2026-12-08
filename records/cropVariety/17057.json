@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17057",
+    "name": "Radovan",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Radovan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17057",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

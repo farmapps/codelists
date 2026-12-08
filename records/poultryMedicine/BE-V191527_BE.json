@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V191527_BE",
+    "name": "Soludox 15% (sachet)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Soludox 15% (sachet)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V191527",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

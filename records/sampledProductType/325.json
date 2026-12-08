@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "325",
+    "name": "Sesamzaadschilfers",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sesamzaadschilfers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "325",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

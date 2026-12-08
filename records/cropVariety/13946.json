@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13946",
+    "name": "Hereward",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hereward"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13946",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

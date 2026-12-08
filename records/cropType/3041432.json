@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041432",
+    "name": "Creeping bellflower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Akkerklokje"
+      },
+      {
+        "lang": "fr",
+        "name": "Campanule"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041432",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Campanula rapunculoides",
+  "eppoCode": "CMPRA"
+}

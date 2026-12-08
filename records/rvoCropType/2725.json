@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2725",
+    "name": "Knolselderij, productie",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Knolselderij, productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2725",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

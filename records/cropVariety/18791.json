@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18791",
+    "name": "Tézieremeraude",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tézieremeraude"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18791",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

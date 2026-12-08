@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20619",
+    "name": "Digital",
+    "added": "2022-07-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Digital"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20619",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13268",
+    "name": "Flatteur",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flatteur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13268",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

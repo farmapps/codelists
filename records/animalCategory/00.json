@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCategory",
+  "listEntry": {
+    "entryId": "00",
+    "name": "Niet mineraalplichtig",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Niet mineraalplichtig",
+        "description": "Geen diergroep, niet mineraalplichtig naar RVO. Bijvoorbeeld strooisels die met voercode 800 worden vastgelegd."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "00",
+        "schemeId": "cl418"
+      }
+    ]
+  }
+}

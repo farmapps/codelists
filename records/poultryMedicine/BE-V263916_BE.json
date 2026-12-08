@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V263916_BE",
+    "name": "Doxylin 50%",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Doxylin 50%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V263916",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

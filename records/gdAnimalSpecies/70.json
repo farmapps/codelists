@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "70",
+    "name": "Struisvogel",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Struisvogel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "70",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

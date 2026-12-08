@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "702844",
+    "name": "GMP-nummer",
+    "added": "2015-03-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GMP-nummer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702844",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

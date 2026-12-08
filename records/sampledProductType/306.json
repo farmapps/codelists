@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "306",
+    "name": "Boekweit (korrel, DS=870 g/kg)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boekweit (korrel, DS=870 g/kg)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "306",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

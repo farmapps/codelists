@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBPMEU",
+    "name": "PME UFA AG",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PME UFA AG"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBPMEU",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

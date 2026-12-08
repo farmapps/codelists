@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "622",
+    "name": "Albuz EXA Zwart",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Albuz EXA Zwart"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "622",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

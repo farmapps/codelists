@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "25",
+    "name": "Abces Kop",
+    "added": "2021-09-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces Kop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "25",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

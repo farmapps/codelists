@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7617",
+    "name": "Biovin",
+    "added": "2021-05-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Biovin",
+        "description": "bodemverbeteraar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7617",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

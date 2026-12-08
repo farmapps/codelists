@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18694",
+    "name": "Tarot",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tarot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18694",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

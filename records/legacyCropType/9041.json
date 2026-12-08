@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9041",
+    "name": "Kapucijners (groen)",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kapucijners (groen)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9041",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

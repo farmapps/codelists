@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1057",
+    "name": "Mowing-conditioning",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maaien en kneuzen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1057",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "997",
+    "name": "Zonnebloemen ingekuild",
+    "added": "2016-11-16T00:00:00Z",
+    "modified": "2025-11-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zonnebloemen ingekuild",
+        "description": "Geen zonnebloem silage in BEX2020."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "997",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

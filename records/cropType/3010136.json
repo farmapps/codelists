@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010136",
+    "name": "Falling Stars",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Montbretia"
+      },
+      {
+        "lang": "fr",
+        "name": "Montbretia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010136",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Crocosmia aurea",
+  "eppoCode": "CCMAU"
+}

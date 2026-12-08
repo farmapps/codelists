@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7485",
+    "name": "Aminoboost",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aminoboost"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7485",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

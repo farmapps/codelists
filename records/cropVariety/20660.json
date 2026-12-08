@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20660",
+    "name": "Fadela KWS",
+    "added": "2022-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fadela KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20660",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

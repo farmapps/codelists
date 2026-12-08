@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "CFT_HUB",
+    "name": "CFT-hub, BO akkerbouw",
+    "added": "2020-08-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CFT-hub, BO akkerbouw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CFT_HUB",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

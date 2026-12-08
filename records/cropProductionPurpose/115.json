@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "115",
+    "name": "Energiemais",
+    "added": "2020-07-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Energiemais"
+      },
+      {
+        "lang": "fr",
+        "name": "Maïs énergétique"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "115",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11799",
+    "name": "Chambord",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chambord"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11799",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

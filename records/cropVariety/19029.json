@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19029",
+    "name": "Tuareg",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tuareg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19029",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

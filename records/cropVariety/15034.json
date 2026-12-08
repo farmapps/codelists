@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15034",
+    "name": "Lisabona",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lisabona"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15034",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

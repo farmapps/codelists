@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80277",
+    "name": "Full field spraying with drift reduction and air suspension",
+    "added": "2023-03-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Volvelds spuiten met driftarme dop en luchtondersteuning"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80277",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

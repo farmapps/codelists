@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18195",
+    "name": "Soroksári",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Soroksári"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18195",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

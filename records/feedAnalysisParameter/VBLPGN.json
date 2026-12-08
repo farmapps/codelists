@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBLPGN",
+    "name": "Schothorst: Lipogene nutrienten",
+    "added": "2021-03-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schothorst: Lipogene nutrienten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBLPGN",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

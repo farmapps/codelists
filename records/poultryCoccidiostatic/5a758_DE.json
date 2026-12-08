@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "5a758_DE",
+    "name": "Robenidin-Hydochlorid 66 g/kg (Robenz 66 G)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Robenidin-Hydochlorid 66 g/kg (Robenz 66 G)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5a758",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "DE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "60000",
+    "name": "Planting",
+    "added": "2014-06-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zaaien, poten, planten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

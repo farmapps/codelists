@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860217",
+    "name": "Droging pootgoed",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Droging pootgoed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860217",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

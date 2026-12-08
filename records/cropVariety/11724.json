@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11724",
+    "name": "Cavalier",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cavalier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11724",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

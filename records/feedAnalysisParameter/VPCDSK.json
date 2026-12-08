@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VPCDSK",
+    "name": "Partijber: Soort kuil (1-2)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Partijber: Soort kuil (1-2)",
+        "description": "1 = rijkuil, 2 = sleufsilo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VPCDSK",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

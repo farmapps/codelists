@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "HLB",
+    "name": "Hilbrands Laboratorium",
+    "added": "2016-05-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hilbrands Laboratorium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HLB",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

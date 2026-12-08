@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "GUNNEW_01",
+    "name": "Gunnewick Mengvoeders B.V., Vragender",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gunnewick Mengvoeders B.V., Vragender"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GUNNEW_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

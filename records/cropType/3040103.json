@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040103",
+    "name": "Peony",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pioenroos"
+      },
+      {
+        "lang": "fr",
+        "name": "Pivoine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040103",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Paeonia sp",
+  "eppoCode": "PAOSS"
+}

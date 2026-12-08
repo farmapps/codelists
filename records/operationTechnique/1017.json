@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1017",
+    "name": "Chopping",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hakselen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1017",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

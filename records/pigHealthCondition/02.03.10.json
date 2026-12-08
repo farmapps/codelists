@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "02.03.10",
+    "name": "Debris caused by lying down",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Doorligplekken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02.03.10",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

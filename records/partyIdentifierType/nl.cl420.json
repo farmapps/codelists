@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "nl.cl420",
+    "name": "not specified",
+    "added": "2021-02-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "identifiers agribusiness",
+        "description": "wordt ook in het XML-Leveringsbericht (EAB-bericht) gebruikt voor de o.a. de KLW"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "nl.cl420",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

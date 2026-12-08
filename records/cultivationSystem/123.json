@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "123",
+    "name": "Onbedekt zomerteelt",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbedekt zomerteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "123",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

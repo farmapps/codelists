@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "44",
+    "name": "Weight loss due malnutrition or disease",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vermagerd ondervoeding/ziekte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "44",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

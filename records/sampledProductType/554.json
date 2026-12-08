@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "554",
+    "name": "Melasse suikerbiet",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melasse suikerbiet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "554",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

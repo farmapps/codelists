@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "665",
+    "name": "Roundworms liver",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spoelwormen lever"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "665",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

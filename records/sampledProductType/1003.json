@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1003",
+    "name": "Appelmelasse",
+    "added": "2020-10-11T00:00:00Z",
+    "modified": "2021-09-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Appelmelasse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1003",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "320",
+    "name": "Tijdelijk bedekt winterteelt met oogst in april en mei",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt winterteelt met oogst in april en mei"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "320",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

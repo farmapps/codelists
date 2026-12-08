@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19831",
+    "name": "Evamaria KWS",
+    "added": "2017-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Evamaria KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19831",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

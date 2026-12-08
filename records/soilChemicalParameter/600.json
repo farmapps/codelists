@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "600",
+    "name": "Cd-totaal",
+    "added": "2024-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cd-totaal",
+        "description": "idem aan nummering bij compost"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "600",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MGMKG"
+  }
+}

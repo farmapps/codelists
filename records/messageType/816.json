@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "816",
+    "name": "getPedegreeAnimalGroup",
+    "added": "2021-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "getPedegreeAnimalGroup"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "816",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

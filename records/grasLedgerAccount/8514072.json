@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514072",
+    "name": "Aflossing tankfinanciering",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aflossing tankfinanciering"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514072",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

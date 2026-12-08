@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "AVEVE_01",
+    "name": "AVEVE NV, Leuven",
+    "added": "2021-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AVEVE NV, Leuven",
+        "description": "AVEVE, Philipssite 5, 3001 Leuven, KBO 0403.552.464, RPR Leuven"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AVEVE_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

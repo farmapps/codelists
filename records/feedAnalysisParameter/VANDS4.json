@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VANDS4",
+    "name": "Onverteerbaar NDF (vSoest) 24 uur",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onverteerbaar NDF (vSoest) 24 uur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VANDS4",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

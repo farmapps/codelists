@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17116",
+    "name": "Ras fijne peen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ras fijne peen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17116",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

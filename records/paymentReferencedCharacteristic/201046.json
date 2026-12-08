@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.paymentReferencedCharacteristic",
+  "listEntry": {
+    "entryId": "201046",
+    "name": "AverageLactoseDairyCompany",
+    "added": "2022-05-06T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "201046",
+        "schemeId": "cl769"
+      }
+    ]
+  }
+}

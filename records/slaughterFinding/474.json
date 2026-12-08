@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "474",
+    "name": "Inflammation ham",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontsteking ham"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "474",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

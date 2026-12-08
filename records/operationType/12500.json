@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "12500",
+    "name": "Produce transport",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afvoer produkt uit opslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12500",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

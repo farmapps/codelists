@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "520",
+    "name": "HARDI MINIDRIFT DUO MD D-110-04",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "HARDI MINIDRIFT DUO MD D-110-04"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "520",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

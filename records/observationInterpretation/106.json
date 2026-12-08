@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observationInterpretation",
+  "listEntry": {
+    "entryId": "106",
+    "name": "Waardering bij rantsoen 75% graskuil/25% snijmais",
+    "added": "2017-01-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waardering bij rantsoen 75% graskuil/25% snijmais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "106",
+        "schemeId": "cl424"
+      }
+    ]
+  }
+}

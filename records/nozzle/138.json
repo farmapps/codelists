@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "138",
+    "name": "TeeJet TP 80-015",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet TP 80-015"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "138",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

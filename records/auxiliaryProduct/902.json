@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "902",
+    "name": "Calcium hydroxide",
+    "added": "2018-11-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Calcium hydroxide"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "902",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

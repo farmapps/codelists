@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1046",
+    "name": "Intra row weeding",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schoffelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1046",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

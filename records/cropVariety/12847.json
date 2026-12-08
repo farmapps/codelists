@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12847",
+    "name": "Eleganza",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eleganza"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12847",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

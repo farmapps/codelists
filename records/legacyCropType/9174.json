@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9174",
+    "name": "Spinazie voorjaar",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spinazie voorjaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9174",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

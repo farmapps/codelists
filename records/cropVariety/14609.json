@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14609",
+    "name": "Kojak",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kojak"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14609",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

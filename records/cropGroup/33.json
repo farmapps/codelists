@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropGroup",
+  "listEntry": {
+    "entryId": "33",
+    "name": "Boomkwekerijgewassen",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boomkwekerijgewassen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "33",
+        "schemeId": "cl260"
+      }
+    ]
+  }
+}

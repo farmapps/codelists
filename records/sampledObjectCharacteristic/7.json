@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectCharacteristic",
+  "listEntry": {
+    "entryId": "7",
+    "name": "Gewicht",
+    "added": "2014-10-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewicht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7",
+        "schemeId": "cl408"
+      }
+    ]
+  }
+}

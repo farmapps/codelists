@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3104",
+    "name": "Eco 16+9+7 MgO",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eco 16+9+7 MgO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3104",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

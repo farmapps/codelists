@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20181",
+    "name": "Reine Claude",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reine Claude"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20181",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

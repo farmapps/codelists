@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalGroupChargeOrPremium",
+  "listEntry": {
+    "entryId": "12",
+    "name": "PVV-heffing",
+    "added": "2020-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PVV-heffing"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl650"
+      }
+    ]
+  }
+}

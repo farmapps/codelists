@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBLYSW",
+    "name": "Lysine (bruto)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lysine (bruto)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBLYSW",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

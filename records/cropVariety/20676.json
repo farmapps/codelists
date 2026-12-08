@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20676",
+    "name": "Sixtine",
+    "added": "2022-12-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sixtine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20676",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

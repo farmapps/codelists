@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "VOGELAAR",
+    "name": "Vogelaar Vredehof",
+    "added": "2017-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vogelaar Vredehof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VOGELAAR",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

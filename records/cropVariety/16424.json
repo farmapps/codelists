@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16424",
+    "name": "Pagode",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pagode"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16424",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

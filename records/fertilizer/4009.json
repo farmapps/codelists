@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "4009",
+    "name": "Ammonium sulfate, solution 8/9",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ammoniumsulfatlösung (ASL)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4009",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

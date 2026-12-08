@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "203",
+    "name": "Sierheesterproductie",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sierheesterproductie"
+      },
+      {
+        "lang": "fr",
+        "name": "production d'arbustres d'ornement"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "203",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

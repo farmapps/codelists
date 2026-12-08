@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20261",
+    "name": "Yurok",
+    "added": "2020-04-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Yurok"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20261",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

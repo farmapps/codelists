@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10758",
+    "name": "Bahalores",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bahalores"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10758",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

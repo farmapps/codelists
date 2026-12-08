@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "4050",
+    "name": "NP 18-46 (DAP)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NP 18+46 (DAP)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4050",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

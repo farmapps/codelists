@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "alpha",
+    "name": "alpha number",
+    "added": "2023-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "alpha number",
+        "description": "https://www.nvwa.nl/onderwerpen/erkenningen-registraties-en-vergunningen/lijsten-bedrijven-met-een-erkenning-registratie-of-vergunning/diervoeder-overzicht-bedrijven"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "alpha",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

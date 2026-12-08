@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13444",
+    "name": "Futura",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Futura"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13444",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "41",
+    "name": "Urine",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Urine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "41",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

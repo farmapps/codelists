@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19349",
+    "name": "Viviane",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Viviane"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19349",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20706",
+    "name": "Première",
+    "added": "2023-02-23T00:00:00Z",
+    "modified": "2023-06-07T00:00:00Z",
+    "deleted": "2023-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Première",
+        "description": "7jun23, hersteld"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20706",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

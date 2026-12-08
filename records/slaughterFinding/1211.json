@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1211",
+    "name": "deformity for leg",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vergroeiing voorpoot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1211",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

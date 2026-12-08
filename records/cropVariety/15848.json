@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15848",
+    "name": "Musketeer",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Musketeer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15848",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041473",
+    "name": "Brittle bladderfern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blaasvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Utriculaire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041473",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cystopteris fragilis",
+  "eppoCode": "CTPFR"
+}

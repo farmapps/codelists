@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.mplCharacteristic",
+  "listEntry": {
+    "entryId": "232",
+    "name": "Eiwit van eigen land (%)",
+    "added": "2020-12-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eiwit van eigen land (%)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "232",
+        "schemeId": "cl771"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041018",
+    "name": "Willow-leaf cotoneaster",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruipende wilgenblad-dwergmispel"
+      },
+      {
+        "lang": "fr",
+        "name": "Nèfle à feuilles de saule rampant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041018",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cotoneaster salicifolius",
+  "eppoCode": "CTTSA"
+}

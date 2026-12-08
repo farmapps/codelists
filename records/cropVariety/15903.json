@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15903",
+    "name": "Napoli",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Napoli"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15903",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

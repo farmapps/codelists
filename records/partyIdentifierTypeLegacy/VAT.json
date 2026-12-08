@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierTypeLegacy",
+  "listEntry": {
+    "entryId": "VAT",
+    "name": "Value added tax ID",
+    "added": "2019-10-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Btw-nummer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAT",
+        "schemeId": "cl707"
+      }
+    ]
+  }
+}

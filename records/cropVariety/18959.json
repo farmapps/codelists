@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18959",
+    "name": "Traviata",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Traviata"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18959",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

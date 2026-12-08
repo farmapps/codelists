@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042022",
+    "name": "Scottish lovage",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zeelavas"
+      },
+      {
+        "lang": "fr",
+        "name": "Zeelavas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042022",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ligusticum scoticum",
+  "eppoCode": "LGTSC"
+}

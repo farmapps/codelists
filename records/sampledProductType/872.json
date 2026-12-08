@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "872",
+    "name": "Kalksteentjes",
+    "added": "2019-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalksteentjes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "872",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

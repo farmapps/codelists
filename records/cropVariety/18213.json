@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18213",
+    "name": "Spantos",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spantos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18213",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

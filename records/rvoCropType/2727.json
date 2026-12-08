@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2727",
+    "name": "Knolvenkel/venkel, productie",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Knolvenkel/venkel, productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2727",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

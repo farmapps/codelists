@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1005",
+    "name": "Zantedeschia, bloembollen en -knollen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zantedeschia, bloembollen en -knollen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1005",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

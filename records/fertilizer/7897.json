@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7897",
+    "name": "Piasan - S25/6",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Piasan - S25/6"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7897",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

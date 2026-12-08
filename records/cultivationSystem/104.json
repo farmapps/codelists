@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "104",
+    "name": "Onbedekt pot- en containerteelt",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbedekt pot- en containerteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "104",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

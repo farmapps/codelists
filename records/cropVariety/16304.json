@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16304",
+    "name": "Origus",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Origus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16304",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VANECK_01",
+    "name": "Gebr. van Eck, Wijk bij Duurstede",
+    "added": "2015-11-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gebr. van Eck, Wijk bij Duurstede"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VANECK_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

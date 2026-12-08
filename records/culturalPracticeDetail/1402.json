@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "1402",
+    "name": "Equipment repair and maintenace",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onderhoud machines"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1402",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

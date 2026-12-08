@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8515000",
+    "name": "Ingehouden superheffing",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ingehouden superheffing"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8515000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

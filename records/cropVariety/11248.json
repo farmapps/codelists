@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11248",
+    "name": "Bomont",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bomont"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11248",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

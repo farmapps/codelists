@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17061",
+    "name": "Rai",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rai"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17061",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

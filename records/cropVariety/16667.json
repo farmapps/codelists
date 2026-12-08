@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16667",
+    "name": "Pinnacle",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pinnacle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16667",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

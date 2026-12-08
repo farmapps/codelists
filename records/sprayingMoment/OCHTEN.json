@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sprayingMoment",
+  "listEntry": {
+    "entryId": "OCHTEN",
+    "name": "ochtend",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ochtend"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "OCHTEN",
+        "schemeId": "cl134"
+      }
+    ]
+  }
+}

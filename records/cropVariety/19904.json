@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19904",
+    "name": "Crystal 355RR",
+    "added": "2017-04-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crystal 355RR"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19904",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

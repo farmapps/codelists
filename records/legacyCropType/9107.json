@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9107",
+    "name": "Narcis",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Narcis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9107",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

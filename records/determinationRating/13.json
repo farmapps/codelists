@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.determinationRating",
+  "listEntry": {
+    "entryId": "13",
+    "name": "hoog",
+    "added": "2017-05-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "hoog"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13",
+        "schemeId": "cl432"
+      }
+    ]
+  }
+}

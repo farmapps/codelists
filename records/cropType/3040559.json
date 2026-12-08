@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040559",
+    "name": "Scarlet sage",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vuursalie"
+      },
+      {
+        "lang": "fr",
+        "name": "La sauge de feu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040559",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Salvia splendens",
+  "eppoCode": "SALSP"
+}

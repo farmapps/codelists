@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20492",
+    "name": "Vitaltop",
+    "added": "2021-07-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vitaltop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20492",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

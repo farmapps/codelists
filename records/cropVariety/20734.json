@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20734",
+    "name": "Heraclea",
+    "added": "2023-08-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Heraclea"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20734",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

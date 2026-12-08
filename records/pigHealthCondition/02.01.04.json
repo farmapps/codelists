@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "02.01.04",
+    "name": "Horn changes in the skin",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Huidverhoorning"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02.01.04",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

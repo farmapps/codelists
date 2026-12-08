@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003606",
+    "name": "Declaratie producten FrieslandCampina",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Declaratie producten FrieslandCampina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003606",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

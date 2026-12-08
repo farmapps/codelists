@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropCheckParameter",
+  "listEntry": {
+    "entryId": "GEWS",
+    "name": "Zwavel",
+    "added": "2022-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwavel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GEWS",
+        "schemeId": "cl448"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "D87"
+  }
+}

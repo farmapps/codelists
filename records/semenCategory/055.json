@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "055",
+    "name": "TLL ECO-L (8055)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TLL ECO-L (8055)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "055",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

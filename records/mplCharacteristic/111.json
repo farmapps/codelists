@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.mplCharacteristic",
+  "listEntry": {
+    "entryId": "111",
+    "name": "Gemiddelde levensduur in maanden van jaar",
+    "added": "2020-12-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gemiddelde levensduur in maanden van jaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "111",
+        "schemeId": "cl771"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MONTH"
+  }
+}

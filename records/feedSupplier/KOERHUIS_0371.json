@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0371",
+    "name": "Kippers voeders te Ommen",
+    "added": "2025-08-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kippers voeders te Ommen",
+        "description": "Kippers Voeders BV, Balkerweg 28, 7731 RZ, Ommen, NL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0371",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

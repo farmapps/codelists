@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1238",
+    "name": "edema udder",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oedeem uier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1238",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

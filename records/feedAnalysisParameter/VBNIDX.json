@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBNIDX",
+    "name": "Kuilkenner: stikstofindex",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kuilkenner: stikstofindex"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBNIDX",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "NONE"
+  }
+}

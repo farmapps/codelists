@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1139",
+    "name": "Vochtrijke bijproducten",
+    "added": "2023-12-21T00:00:00Z",
+    "modified": "2026-03-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vochtrijke bijproducten",
+        "description": "OF: Naam wijzigen in \"Mengsel van natte bijproducten\""
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1139",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

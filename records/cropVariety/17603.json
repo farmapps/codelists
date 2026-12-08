@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17603",
+    "name": "Rosy Dimple",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rosy Dimple"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17603",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

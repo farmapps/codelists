@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.13.12",
+    "name": "No tail present at birth",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geen staart"
+      },
+      {
+        "lang": "de",
+        "name": "Keine schwanz"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.13.12",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

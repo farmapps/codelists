@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18125",
+    "name": "Snow Wind",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snow Wind"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18125",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18157",
+    "name": "Soleil",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Soleil"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18157",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

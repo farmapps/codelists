@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "379",
+    "name": "restvocht",
+    "added": "2020-07-13T00:00:00Z",
+    "modified": "2020-10-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "restvocht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "379",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "GRM100GRM"
+  }
+}

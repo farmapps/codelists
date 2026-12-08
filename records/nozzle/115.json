@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "115",
+    "name": "Syngenta aardappelspuitdop 110-04",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2019-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Syngenta aardappelspuitdop 110-04"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "115",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

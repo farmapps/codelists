@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11165",
+    "name": "Blaugrüner Herbst",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blaugrüner Herbst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11165",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.paymentReferencedCharacteristic",
+  "listEntry": {
+    "entryId": "200482",
+    "name": "AverageProteinDairyCompany",
+    "added": "2018-08-31T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "200482",
+        "schemeId": "cl769"
+      }
+    ]
+  }
+}

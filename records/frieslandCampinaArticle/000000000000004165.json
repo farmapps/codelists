@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000004165",
+    "name": "Foqus planet toeslag 65 ontwikkelpunten",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foqus planet toeslag 65 ontwikkelpunten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000004165",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

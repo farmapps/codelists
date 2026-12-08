@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19462",
+    "name": "White Europe",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "White Europe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19462",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

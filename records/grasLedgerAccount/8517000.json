@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8517000",
+    "name": "Kaas(opbrengst verkochte kaas)",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaas(opbrengst verkochte kaas)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8517000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

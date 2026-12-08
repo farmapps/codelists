@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20862",
+    "name": "BTS Smart 6655 N",
+    "added": "2024-12-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS Smart 6655 N"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20862",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

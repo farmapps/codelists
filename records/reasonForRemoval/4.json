@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.reasonForRemoval",
+  "listEntry": {
+    "entryId": "4",
+    "name": "stillborn",
+    "added": "2022-01-28T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl664"
+      }
+    ]
+  }
+}

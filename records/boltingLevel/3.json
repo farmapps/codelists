@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.boltingLevel",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Meer dan 1000",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Meer dan 1000"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl042"
+      }
+    ]
+  }
+}

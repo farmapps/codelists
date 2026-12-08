@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "871",
+    "name": "Krijt",
+    "added": "2019-05-01T00:00:00Z",
+    "modified": "2021-09-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Krijt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "871",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

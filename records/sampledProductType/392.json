@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "392",
+    "name": "Biscuitmeel / koekjesmeel",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Biscuitmeel / koekjesmeel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "392",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

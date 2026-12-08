@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11462",
+    "name": "Cabeza negra 2",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cabeza negra 2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11462",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

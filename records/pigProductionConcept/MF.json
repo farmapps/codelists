@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "MF",
+    "name": "Meat Friends",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Meat Friends"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MF",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

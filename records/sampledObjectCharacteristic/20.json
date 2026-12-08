@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectCharacteristic",
+  "listEntry": {
+    "entryId": "20",
+    "name": "Grondbedekking kuil (0=nee, 5=ja)",
+    "added": "2021-04-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grondbedekking kuil (0=nee, 5=ja)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20",
+        "schemeId": "cl408"
+      }
+    ]
+  }
+}

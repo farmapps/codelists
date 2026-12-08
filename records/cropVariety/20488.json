@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20488",
+    "name": "Euroviva",
+    "added": "2021-07-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Euroviva"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20488",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

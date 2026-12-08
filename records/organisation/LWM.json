@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "LWM",
+    "name": "LambWeston/Meijer",
+    "added": "2012-10-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "LambWeston/Meijer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LWM",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

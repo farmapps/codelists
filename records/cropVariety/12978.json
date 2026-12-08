@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12978",
+    "name": "Espresso",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Espresso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12978",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20579",
+    "name": "Quintera",
+    "added": "2022-06-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Quintera"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20579",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

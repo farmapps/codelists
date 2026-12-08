@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16233",
+    "name": "Onward",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onward"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16233",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

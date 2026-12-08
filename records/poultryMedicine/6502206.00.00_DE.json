@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "6502206.00.00_DE",
+    "name": "Colistinsulfat 100% aniMedica",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Colistinsulfat 100% aniMedica"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6502206.00.00",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "DE"
+}

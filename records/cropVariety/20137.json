@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20137",
+    "name": "Korvik",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Korvik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20137",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

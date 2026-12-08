@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20422",
+    "name": "Annemartha KWS",
+    "added": "2020-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Annemartha KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20422",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02030025",
+    "name": "Vast (zuiverings)slib",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vast (zuiverings)slib"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02030025",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

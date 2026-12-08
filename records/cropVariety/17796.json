@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17796",
+    "name": "San Marco",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "San Marco"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17796",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

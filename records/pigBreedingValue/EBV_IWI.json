@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_IWI",
+    "name": "Interval weaning - 1st insemination",
+    "added": "2024-08-23T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "EBV_IWI",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

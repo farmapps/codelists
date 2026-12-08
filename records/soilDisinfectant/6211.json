@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "6211",
+    "name": "AA monam gc",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AA monam gc"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6211",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

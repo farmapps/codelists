@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14437",
+    "name": "Kaliber",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaliber"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14437",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

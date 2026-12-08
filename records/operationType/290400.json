@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "290400",
+    "name": "Material transport",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Transport materialen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "290400",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

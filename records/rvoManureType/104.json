@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "104",
+    "name": "Cavia: Vaste mest",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cavia: Vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "104",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "11.9",
+  "phosphatePerTon": "11.7"
+}

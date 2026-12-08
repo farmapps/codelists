@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9210",
+    "name": "Courgette geel",
+    "added": "2015-09-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Courgette geel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9210",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

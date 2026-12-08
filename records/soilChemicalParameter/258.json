@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "258",
+    "name": "K-getal",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "K-getal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "258",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

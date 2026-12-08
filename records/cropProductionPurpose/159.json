@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "159",
+    "name": "Zetmeel-campagne",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zetmeel-campagne"
+      },
+      {
+        "lang": "fr",
+        "name": "Amidon / campagne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "159",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFK3S",
+    "name": "DeHeus: FKH3",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DeHeus: FKH3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFK3S",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

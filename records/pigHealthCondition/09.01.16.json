@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.01.16",
+    "name": "Erectile dysfunction",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Erectie stoornis"
+      },
+      {
+        "lang": "de",
+        "name": "Erektile Dysfunktion"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.01.16",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

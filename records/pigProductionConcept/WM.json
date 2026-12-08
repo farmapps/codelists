@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "WM",
+    "name": "GF Welfare Mondiaal",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GF Welfare Mondiaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WM",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

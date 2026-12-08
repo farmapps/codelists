@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16702",
+    "name": "Planita",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Planita"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16702",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

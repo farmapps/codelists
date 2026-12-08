@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "140",
+    "name": "STKVH - individuele identificatie (STKVHI)",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "STKVH - individuele identificatie (STKVHI)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "140",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

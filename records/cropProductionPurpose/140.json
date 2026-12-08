@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "140",
+    "name": "for cutting",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snijderij"
+      },
+      {
+        "lang": "fr",
+        "name": "couteau pour couper"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "140",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

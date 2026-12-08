@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilTextureClass",
+  "listEntry": {
+    "entryId": "9",
+    "name": "Peaty clay",
+    "added": "2014-01-21T00:00:00Z",
+    "modified": "2022-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Venige klei"
+      },
+      {
+        "lang": "fr",
+        "name": "Tourbe argileuse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9",
+        "schemeId": "cl405"
+      }
+    ]
+  }
+}

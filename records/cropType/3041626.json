@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041626",
+    "name": "Oregon sidalcea",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Griekse malva"
+      },
+      {
+        "lang": "fr",
+        "name": "Malva grecque"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041626",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Sidalcea oregana",
+  "eppoCode": "SDLOR"
+}

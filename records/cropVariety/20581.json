@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20581",
+    "name": "Ventana",
+    "added": "2022-06-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ventana"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20581",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryProductionConcept",
+  "listEntry": {
+    "entryId": "GNK",
+    "name": "Goed Nest Kip",
+    "added": "2023-03-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Goed Nest Kip"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GNK",
+        "schemeId": "cl670"
+      }
+    ]
+  }
+}

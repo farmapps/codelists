@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.greenManure",
+  "listEntry": {
+    "entryId": "MN",
+    "name": "Mengsel niet vlinderbloemig",
+    "added": "2025-03-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mengsel niet vlinderbloemig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MN",
+        "schemeId": "cl104"
+      }
+    ]
+  }
+}

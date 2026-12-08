@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.country",
+  "listEntry": {
+    "entryId": "UZ",
+    "name": "Uzbekistan",
+    "added": "2015-01-01T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "UZ",
+        "schemeId": "cl250"
+      }
+    ]
+  }
+}

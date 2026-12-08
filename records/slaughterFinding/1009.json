@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1009",
+    "name": "groin rupture",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Liesbreuk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1009",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

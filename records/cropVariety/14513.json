@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14513",
+    "name": "Kelvedon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kelvedon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14513",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

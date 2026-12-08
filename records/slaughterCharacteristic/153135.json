@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153135",
+    "name": "FOM Loin-dept",
+    "added": "2021-07-09T00:00:00Z",
+    "modified": "2021-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FOM spierdikte"
+      },
+      {
+        "lang": "de",
+        "name": "FOM_FLEISCHMASS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153135",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

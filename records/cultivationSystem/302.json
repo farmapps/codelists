@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "302",
+    "name": "Tijdelijk bedekt grondgebonden",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt grondgebonden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "302",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

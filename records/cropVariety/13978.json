@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13978",
+    "name": "Hidena",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hidena"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13978",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

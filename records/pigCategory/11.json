@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigCategory",
+  "listEntry": {
+    "entryId": "11",
+    "name": "boar in production",
+    "added": "2022-01-28T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl663"
+      }
+    ]
+  }
+}

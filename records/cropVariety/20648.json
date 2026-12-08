@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20648",
+    "name": "KWS Thalis",
+    "added": "2022-11-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "KWS Thalis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20648",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

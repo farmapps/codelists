@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1093",
+    "name": "Steam cleaning",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schoonmaken met stoomrijniger"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1093",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

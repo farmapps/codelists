@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6788",
+    "name": "Veldbeemdgras, graszaad",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veldbeemdgras, graszaad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6788",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

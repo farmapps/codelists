@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17641",
+    "name": "Royal Orchid",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Royal Orchid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17641",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VARC_N",
+    "name": "Ruwe celstof (NIRS)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruwe celstof (NIRS)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VARC_N",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

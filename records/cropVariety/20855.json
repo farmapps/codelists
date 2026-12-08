@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20855",
+    "name": "Leocen",
+    "added": "2024-10-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leocen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20855",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

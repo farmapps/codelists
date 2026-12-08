@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedType",
+  "listEntry": {
+    "entryId": "500",
+    "name": "Overig ruwvoer",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overig ruwvoer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "500",
+        "schemeId": "cl419"
+      }
+    ]
+  }
+}

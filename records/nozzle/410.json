@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "410",
+    "name": "John Deere PSGAT1003A",
+    "added": "2019-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "John Deere PSGAT1003A"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "410",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17652",
+    "name": "Royal Sunset",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Royal Sunset"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17652",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

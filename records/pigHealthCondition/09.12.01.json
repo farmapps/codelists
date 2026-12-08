@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.12.01",
+    "name": "Use of deep frozen semen",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diepvries KI"
+      },
+      {
+        "lang": "de",
+        "name": "T.gefr.sam"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.12.01",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

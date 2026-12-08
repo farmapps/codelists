@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "656",
+    "name": "Edema back",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oedeem rug"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "656",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

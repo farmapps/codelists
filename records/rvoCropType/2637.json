@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2637",
+    "name": "Schurvelingen en zandwallen",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schurvelingen en zandwallen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2637",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

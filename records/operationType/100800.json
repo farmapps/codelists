@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "100800",
+    "name": "Sequential topping lifting and loading",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rooien drie fase"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "100800",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

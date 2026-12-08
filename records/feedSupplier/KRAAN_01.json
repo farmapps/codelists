@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KRAAN_01",
+    "name": "Fouragehandel Kraan BV te Uden",
+    "added": "2016-07-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fouragehandel Kraan BV te Uden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KRAAN_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

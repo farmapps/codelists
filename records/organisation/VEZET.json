@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "VEZET",
+    "name": "Vezet",
+    "added": "2019-03-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vezet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VEZET",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

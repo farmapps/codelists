@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20917",
+    "name": "Brabanter",
+    "added": "2025-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brabanter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20917",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KRUIDHOF_01",
+    "name": "Kruidhof Veevoeders en Kunstmest uit Rouveen",
+    "added": "2017-09-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruidhof Veevoeders en Kunstmest uit Rouveen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KRUIDHOF_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

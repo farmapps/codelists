@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "325",
+    "name": "Tijdelijk bedekt winterteelt",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt winterteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "325",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

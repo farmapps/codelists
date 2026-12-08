@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigCategory",
+  "listEntry": {
+    "entryId": "10",
+    "name": "boar on hold",
+    "added": "2022-01-28T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "10",
+        "schemeId": "cl663"
+      }
+    ]
+  }
+}

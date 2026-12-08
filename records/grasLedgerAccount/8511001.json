@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8511001",
+    "name": "Vetopbrengst",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vetopbrengst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8511001",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

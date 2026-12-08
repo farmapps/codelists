@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "322",
+    "name": "Kamerplanten",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kamerplanten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "322",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

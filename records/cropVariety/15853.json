@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15853",
+    "name": "Mv Zamatos",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mv Zamatos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15853",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

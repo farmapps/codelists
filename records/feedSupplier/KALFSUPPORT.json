@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KALFSUPPORT",
+    "name": "Kalfsupport te Uden",
+    "added": "2016-06-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalfsupport te Uden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KALFSUPPORT",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

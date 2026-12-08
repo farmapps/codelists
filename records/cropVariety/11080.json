@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11080",
+    "name": "Biaggi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Biaggi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11080",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

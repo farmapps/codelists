@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1020304",
+    "name": "Rice",
+    "added": "2013-10-02T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rijst"
+      },
+      {
+        "lang": "fr",
+        "name": "Riz"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1020304",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Oryza sativa",
+  "eppoCode": "ORYSA"
+}

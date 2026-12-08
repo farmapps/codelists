@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3248",
+    "name": "Algospeed 5-23-36 (chlorine-free)",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Algospeed 5+23+36 (chloorvrij)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3248",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

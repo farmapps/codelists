@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9147",
+    "name": "Bladrammenas",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bladrammenas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9147",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

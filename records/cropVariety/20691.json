@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20691",
+    "name": "Curacao",
+    "added": "2023-01-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Curacao"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20691",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

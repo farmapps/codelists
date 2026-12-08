@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15239",
+    "name": "Manatan",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Manatan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15239",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

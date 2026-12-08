@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "229",
+    "name": "LIGHTED HAM / 67",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontstoken ham / 67"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "229",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

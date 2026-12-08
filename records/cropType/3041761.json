@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041761",
+    "name": "Mexican feathergrass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mexicaans vedergras"
+      },
+      {
+        "lang": "fr",
+        "name": "Herbe à plumes mexicaine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041761",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Stipa tenuissima",
+  "eppoCode": "STDTN"
+}

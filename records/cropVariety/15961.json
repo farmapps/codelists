@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15961",
+    "name": "Neptuno",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Neptuno"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15961",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

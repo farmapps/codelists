@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "201",
+    "name": "Bedekt",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bedekt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "201",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12221",
+    "name": "Cuartana",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cuartana"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12221",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

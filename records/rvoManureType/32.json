@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "32",
+    "name": "Kippen: Mestband",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kippen: Mestband"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "32",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "26",
+  "phosphatePerTon": "20.9"
+}

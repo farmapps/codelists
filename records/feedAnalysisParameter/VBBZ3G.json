@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBBZ3G",
+    "name": "Bestendigheid zetmeel (g) 3 mnd",
+    "added": "2016-03-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bestendigheid zetmeel (g) 3 mnd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBBZ3G",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

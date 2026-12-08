@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "281",
+    "name": "Suikerbieten vers",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Suikerbieten vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "281",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

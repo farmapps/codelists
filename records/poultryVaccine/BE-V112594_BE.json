@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V112594_BE",
+    "name": "Nobilis ND Clone 30",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis ND Clone 30"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V112594",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

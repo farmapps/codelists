@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20087",
+    "name": "BTS 8505 RHC",
+    "added": "2018-12-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS 8505 RHC"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20087",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

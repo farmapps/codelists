@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19805",
+    "name": "Fugato",
+    "added": "2016-02-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fugato"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19805",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

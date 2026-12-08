@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20360",
+    "name": "Beyonce",
+    "added": "2020-08-11T00:00:00Z",
+    "modified": "2025-03-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beyonce"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20360",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_2153",
+    "name": "Geurts Mengvoeders BV, Nistelrode",
+    "added": "2015-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geurts Mengvoeders BV, Nistelrode"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_2153",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

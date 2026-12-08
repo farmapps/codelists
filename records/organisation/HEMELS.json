@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "HEMELS",
+    "name": "Hemels",
+    "added": "2019-03-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hemels"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HEMELS",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

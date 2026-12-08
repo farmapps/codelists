@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "HOLLANDMALT",
+    "name": "Holland Malt B.V.",
+    "added": "2026-10-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Holland Malt B.V."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HOLLANDMALT",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

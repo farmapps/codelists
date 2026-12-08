@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6761",
+    "name": "Klaver, Perzische, klaverzaad",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klaver, Perzische, klaverzaad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6761",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

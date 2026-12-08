@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153132",
+    "name": "Meat % HGP",
+    "added": "2021-07-09T00:00:00Z",
+    "modified": "2021-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vlees % HGP"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153132",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "be.bslgnr",
+    "name": "not applicable",
+    "added": "2020-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "beslagnummer België, Sanitel)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "be.bslgnr",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

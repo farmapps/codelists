@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7769",
+    "name": "Granustar 18-0-18",
+    "added": "2025-01-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Granustar 18+0+18",
+        "description": "korrelmeststof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7769",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

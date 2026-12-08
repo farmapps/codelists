@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17726",
+    "name": "Sabrosa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sabrosa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17726",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

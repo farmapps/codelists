@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "285",
+    "name": "Wortelen (peen) vers",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wortelen (peen) vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "285",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15385",
+    "name": "MAS 13L",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "MAS 13L"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15385",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

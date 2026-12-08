@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3247",
+    "name": "Root mix (low potassium)",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wortelmix (laag kali)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3247",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

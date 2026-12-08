@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "311",
+    "name": "Tijdelijk bedekt pot- encontainerteelt biologisch",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt pot- encontainerteelt biologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "311",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

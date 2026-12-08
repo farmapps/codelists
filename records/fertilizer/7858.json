@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7858",
+    "name": "Physalg 25 (25%P2O5 + 38%CaO)",
+    "added": "2026-01-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Physalg 25 25%P2O5 + 38%CaO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7858",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

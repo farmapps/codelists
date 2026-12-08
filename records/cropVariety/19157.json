@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19157",
+    "name": "Valita",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Valita"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19157",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

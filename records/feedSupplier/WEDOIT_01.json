@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "WEDOIT_01",
+    "name": "We-do-it",
+    "added": "2010-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "We-do-it"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WEDOIT_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

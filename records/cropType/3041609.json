@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041609",
+    "name": "Solomon's seal",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewone salomonszegel"
+      },
+      {
+        "lang": "fr",
+        "name": "Une rose plus verte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041609",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Polygonatum multiflorum",
+  "eppoCode": "PGTMU"
+}

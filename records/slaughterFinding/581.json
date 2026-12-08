@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "581",
+    "name": "petechiae spleen",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Petechiën milt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "581",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

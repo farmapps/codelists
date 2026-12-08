@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10170",
+    "name": "Alcmaria",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alcmaria"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10170",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

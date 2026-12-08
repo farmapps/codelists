@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153113",
+    "name": "Slaughter remarks tail",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slachtbevindingen staart / gewrichten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153113",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

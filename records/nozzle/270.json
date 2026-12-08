@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "270",
+    "name": "TeeJet AL3070-03",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet AL3070-03"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "270",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

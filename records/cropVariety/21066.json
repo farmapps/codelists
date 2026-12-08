@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21066",
+    "name": "Smart Jutta KWS",
+    "added": "2026-10-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smart Jutta KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21066",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14223",
+    "name": "Invicta",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Invicta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14223",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

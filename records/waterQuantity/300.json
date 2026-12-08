@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.waterQuantity",
+  "listEntry": {
+    "entryId": "300",
+    "name": "300 ltr/ha",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "300 ltr/ha"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "300",
+        "schemeId": "cl132"
+      }
+    ]
+  }
+}

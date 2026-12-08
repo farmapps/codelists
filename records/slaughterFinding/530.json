@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "530",
+    "name": "Contamination peritoneum slaughter proc.",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bezoedeling slachtproces buikvlies"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "530",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

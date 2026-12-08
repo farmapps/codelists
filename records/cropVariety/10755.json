@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10755",
+    "name": "Bago",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bago"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10755",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

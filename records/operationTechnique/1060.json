@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1060",
+    "name": "Painting",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verven"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1060",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

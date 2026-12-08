@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18521",
+    "name": "SW Nautic",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SW Nautic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18521",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

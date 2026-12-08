@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17221",
+    "name": "Red Keep",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Keep"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17221",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041912",
+    "name": "Solidaster",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Solidaster"
+      },
+      {
+        "lang": "fr",
+        "name": "Solidaster"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041912",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Solidaster luteus",
+  "eppoCode": "SODLU"
+}

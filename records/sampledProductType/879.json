@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "879",
+    "name": "Zeezand gedroogd",
+    "added": "2019-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zeezand gedroogd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "879",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

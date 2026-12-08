@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20865",
+    "name": "Bertida KWS",
+    "added": "2024-12-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bertida KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20865",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

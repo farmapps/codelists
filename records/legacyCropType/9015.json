@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9015",
+    "name": "Ijssla",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ijssla"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9015",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

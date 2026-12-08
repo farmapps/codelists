@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041209",
+    "name": "Transcaucasian birch",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Transkaukasiche berk"
+      },
+      {
+        "lang": "fr",
+        "name": "Le bouleau transcaucasien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041209",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Betula medwediewii",
+  "eppoCode": "BETME"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "308",
+    "name": "Tijdelijk bedekt niet kerende grondbewerking rijpadensysteem",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt niet kerende grondbewerking rijpadensysteem"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "308",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

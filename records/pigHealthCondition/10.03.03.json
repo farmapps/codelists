@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.03.03",
+    "name": "Glässer's disease (Haemophilus parasuis)",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Glasser*"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.03.03",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

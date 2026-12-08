@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18798",
+    "name": "The Bold",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "The Bold"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18798",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

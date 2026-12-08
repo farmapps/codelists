@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041158",
+    "name": "Red snake-bark maple",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slangenhuidesdoorn"
+      },
+      {
+        "lang": "fr",
+        "name": "Erable jasper de rouge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041158",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Acer capillipes",
+  "eppoCode": "ACRCL"
+}

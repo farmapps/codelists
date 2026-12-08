@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10111",
+    "name": "Agatha",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agatha"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10111",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

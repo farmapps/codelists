@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.recommendedApplicationMoment",
+  "listEntry": {
+    "entryId": "11",
+    "name": "na tweede snede",
+    "added": "2021-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "na tweede snede"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl082"
+      }
+    ]
+  }
+}

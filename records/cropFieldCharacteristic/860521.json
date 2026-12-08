@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860521",
+    "name": "Stengelaaltjes",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stengelaaltjes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860521",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

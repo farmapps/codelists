@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15799",
+    "name": "Morillo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Morillo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15799",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

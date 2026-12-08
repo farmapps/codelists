@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.12.02",
+    "name": "Use of imported semen",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Import KI"
+      },
+      {
+        "lang": "de",
+        "name": "Import.sam"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.12.02",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

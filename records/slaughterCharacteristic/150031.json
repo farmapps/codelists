@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "150031",
+    "name": "Live weight",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Levend-gewicht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150031",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "432",
+    "name": "hind leg abscess",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces achterpoot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "432",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

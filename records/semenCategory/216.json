@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "216",
+    "name": "TPP growth Spier 1 (8216)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TPP growth Spier 1 (8216)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "216",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "050103",
+    "name": "Number of teats left",
+    "added": "2021-11-05T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "050103",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

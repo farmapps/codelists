@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3020102",
+    "name": "Carthamus",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Carthamus"
+      },
+      {
+        "lang": "fr",
+        "name": "Carthamus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3020102",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Carthamus sp",
+  "eppoCode": "CAUSS"
+}

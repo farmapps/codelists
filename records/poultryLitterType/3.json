@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryLitterType",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Corn silage",
+    "added": "2023-07-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kuilmaïs"
+      },
+      {
+        "lang": "de",
+        "name": "Maissilage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl674"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030110",
+    "name": "Yew",
+    "added": "2014-02-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Venijnboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Foxglove"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030110",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Taxus baccata",
+  "eppoCode": "TAXBA"
+}

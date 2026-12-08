@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "258",
+    "name": "Luzerne",
+    "added": "1970-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luzerne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "258",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_126",
+    "name": "Van Breden",
+    "added": "2010-04-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Breden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_126",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041223",
+    "name": "White rhododendron",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tweekleurige regenboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbre de pluie bicolore"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041223",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Laburnocytisus adamii",
+  "eppoCode": "RHOAF"
+}

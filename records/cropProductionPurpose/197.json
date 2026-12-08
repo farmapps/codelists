@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "197",
+    "name": "ornamental",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloemen"
+      },
+      {
+        "lang": "fr",
+        "name": "plantes ornementales"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "197",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

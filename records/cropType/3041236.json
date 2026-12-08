@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041236",
+    "name": "Four-stamen tamarisk",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voorjaarstamarisk"
+      },
+      {
+        "lang": "fr",
+        "name": "Springstemarisk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041236",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Tamarix tetrandra",
+  "eppoCode": "TAATE"
+}

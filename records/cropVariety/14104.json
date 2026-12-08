@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14104",
+    "name": "Ice Cap",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ice Cap"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14104",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

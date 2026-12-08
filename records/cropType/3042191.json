@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042191",
+    "name": "Umbrella flatsedge",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Parapluplant of Kattengras"
+      },
+      {
+        "lang": "fr",
+        "name": "Plante parapluie ou herbe à chat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042191",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cyperus alternifolius",
+  "eppoCode": "CYPAL"
+}

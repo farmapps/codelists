@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VFVTTS",
+    "name": "Nor rund: VTYD in ds (Optiko, RML)",
+    "added": "2015-12-05T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nor rund: VTYD in ds (Optiko, RML)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VFVTTS",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

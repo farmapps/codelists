@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040107",
+    "name": "African Mallow",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afrikaanse malva"
+      },
+      {
+        "lang": "fr",
+        "name": "Mauve du Cap"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040107",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Anisodontea x hypomandarum",
+  "eppoCode": "AODHY"
+}

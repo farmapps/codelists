@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7335",
+    "name": "NPK Growth 5-7-28 (low chlorine)",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NPK Groei 5-7-28 chloorarm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7335",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

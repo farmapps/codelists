@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14392",
+    "name": "Jubilat",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jubilat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14392",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

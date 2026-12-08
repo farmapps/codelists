@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9028",
+    "name": "Winterrogge",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Winterrogge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9028",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

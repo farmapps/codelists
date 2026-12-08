@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "904",
+    "name": "ePOULTRY, financial results",
+    "added": "2022-06-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ePOULTRY, financial results"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "904",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

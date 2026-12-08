@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBREOG",
+    "name": "Ned rund: Oplosbaar ruw eiwit in gram",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: Oplosbaar ruw eiwit in gram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBREOG",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

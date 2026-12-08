@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040583",
+    "name": "South African marigold",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuid-Afrikaanse bergmargriet"
+      },
+      {
+        "lang": "fr",
+        "name": "Marguerite de montagne sud-africaine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040583",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ursinia anthemoides",
+  "eppoCode": "URSAT"
+}

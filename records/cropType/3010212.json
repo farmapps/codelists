@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010212",
+    "name": "Blue corydalis",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Purperen helmbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Sonnettes violettes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010212",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Corydalis flexuosa",
+  "eppoCode": "COYFL"
+}

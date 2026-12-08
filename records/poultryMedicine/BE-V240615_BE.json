@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V240615_BE",
+    "name": "Soludox 500 mg/ml (10 mg/kg)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Soludox 500 mg/ml (10 mg/kg)",
+        "description": "Twee toedieningen van hetzelfde medicijn, andere wachttijd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V240615",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

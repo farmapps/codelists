@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.harvesterType",
+  "listEntry": {
+    "entryId": "13",
+    "name": "Bunkerrooier met aangedreven rooischaren",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bunkerrooier met aangedreven rooischaren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13",
+        "schemeId": "cl040"
+      }
+    ]
+  }
+}

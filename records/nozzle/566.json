@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "566",
+    "name": "TeeJet AITTJ60-11003VP",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet AITTJ60-11003VP"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "566",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

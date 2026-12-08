@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterhouse",
+  "listEntry": {
+    "entryId": "106",
+    "name": "Emsland Frischgeflügel GmbH & Co. KG HAREN-HÜNTEL (DE)",
+    "added": "2020-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Emsland Frischgeflügel GmbH & Co. KG HAREN-HÜNTEL (DE)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "106",
+        "schemeId": "cl646"
+      }
+    ]
+  }
+}

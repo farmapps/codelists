@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "626",
+    "name": "Albuz TVI 80-02",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Albuz TVI 80-02"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "626",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "218",
+    "name": "Maïs-kolvensilage",
+    "added": "2015-05-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maïs-kolvensilage"
+      },
+      {
+        "lang": "fr",
+        "name": "ensilage d'épis de maïs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "218",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

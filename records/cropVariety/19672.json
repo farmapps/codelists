@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19672",
+    "name": "Zantured",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zantured"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19672",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

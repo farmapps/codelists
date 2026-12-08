@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040517",
+    "name": "Black-eyed susan",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruige rudbeckia"
+      },
+      {
+        "lang": "fr",
+        "name": "La rudbeckie brute"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040517",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rudbeckia hirta",
+  "eppoCode": "RUDHI"
+}

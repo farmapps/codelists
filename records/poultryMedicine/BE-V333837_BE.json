@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V333837_BE",
+    "name": "Byemite",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Byemite"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V333837",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1099",
+    "name": "Sweeping",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Insecten vangen met net"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1099",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

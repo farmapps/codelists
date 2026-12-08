@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "NEDATO",
+    "name": "Nedato",
+    "added": "2012-10-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nedato"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NEDATO",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

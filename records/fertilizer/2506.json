@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2506",
+    "name": "Dolokal",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dolokal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2506",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

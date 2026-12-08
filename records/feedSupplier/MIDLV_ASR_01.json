@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "MIDLV_ASR_01",
+    "name": "Midland Voeders ASR BV, Broekakkerweg 13, 5126 BD Gilze, KvK 97783765",
+    "added": "2026-06-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Midland Voeders ASR BV, Broekakkerweg 13, 5126 BD Gilze, KvK 97783765"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MIDLV_ASR_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

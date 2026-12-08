@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "87a-78_DE",
+    "name": "Avipro Gumboro Vac",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avipro Gumboro Vac"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "87a/78",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

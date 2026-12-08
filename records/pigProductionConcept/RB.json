@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "RB",
+    "name": "Retail Belgie",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Retail Belgie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "RB",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

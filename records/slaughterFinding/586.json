@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "586",
+    "name": "Shoulder injection site",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spuitplek schouder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "586",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

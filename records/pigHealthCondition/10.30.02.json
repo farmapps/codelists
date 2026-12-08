@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.30.02",
+    "name": "Sow is too thin",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Te mager"
+      },
+      {
+        "lang": "de",
+        "name": "Magere sau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.30.02",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

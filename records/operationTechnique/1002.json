@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1002",
+    "name": "Callibrating",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afdraaien (instelling controleren)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1002",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

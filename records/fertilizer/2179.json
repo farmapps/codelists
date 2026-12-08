@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2179",
+    "name": "Calcium chloride",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Calsiumchloride"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2179",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_TGR",
+    "name": "Test daily gain T-start - T-end",
+    "added": "2024-08-23T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "EBV_TGR",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

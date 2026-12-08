@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14429",
+    "name": "Kabro",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kabro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14429",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

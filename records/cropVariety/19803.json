@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19803",
+    "name": "Vulcania KWS",
+    "added": "2016-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vulcania KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19803",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

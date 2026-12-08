@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21024",
+    "name": "Godiva",
+    "added": "2026-02-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Godiva"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21024",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.geoLocationType",
+  "listEntry": {
+    "entryId": "4",
+    "name": "polygoon",
+    "added": "2013-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "polygoon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl401"
+      }
+    ]
+  }
+}

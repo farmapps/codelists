@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17203",
+    "name": "Red Elstar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Elstar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17203",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

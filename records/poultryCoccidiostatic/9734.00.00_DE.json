@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "9734.00.00_DE",
+    "name": "Baycox 2,5% 9734.00.00",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baycox 2,5% 9734.00.00"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9734.00.00",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "DE"
+}

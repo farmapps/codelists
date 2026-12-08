@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19553",
+    "name": "Witalis",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witalis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19553",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

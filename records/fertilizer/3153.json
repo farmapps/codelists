@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3153",
+    "name": "Tenso Fe 6%",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tenso Fe 6%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3153",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "269",
+    "name": "Topigs E-lijn (269)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Topigs E-lijn (269)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "269",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "OUDENALLEN_01",
+    "name": "Van Oudenallen Fourage te Wilnis",
+    "added": "2016-04-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Oudenallen Fourage te Wilnis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "OUDENALLEN_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

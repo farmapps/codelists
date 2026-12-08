@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.harvesterType",
+  "listEntry": {
+    "entryId": "24",
+    "name": "4-rijig getrokken bunkerrooier",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "4-rijig getrokken bunkerrooier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "24",
+        "schemeId": "cl040"
+      }
+    ]
+  }
+}

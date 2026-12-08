@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "254",
+    "name": "Hooien",
+    "added": "2021-01-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hooien"
+      },
+      {
+        "lang": "fr",
+        "name": "Foin / fenaison"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "254",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

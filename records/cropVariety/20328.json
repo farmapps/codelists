@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20328",
+    "name": "Kengo",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kengo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20328",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

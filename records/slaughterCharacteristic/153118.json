@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153118",
+    "name": "Gut filling",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DarmPakketVulling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153118",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

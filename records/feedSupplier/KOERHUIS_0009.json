@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0009",
+    "name": "Fa. H. van Beekhuizen en Zn.",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fa. H. van Beekhuizen en Zn."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0009",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

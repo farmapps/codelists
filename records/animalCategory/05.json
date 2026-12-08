@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCategory",
+  "listEntry": {
+    "entryId": "05",
+    "name": "Enkelvoudige voeders",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Enkelvoudige voeders",
+        "description": "Geen diergroep, wel mineraalplichtig naar RV. Voer met code 05 kan in het VJO gerapporteerd worden onder code G."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "05",
+        "schemeId": "cl418"
+      }
+    ]
+  }
+}

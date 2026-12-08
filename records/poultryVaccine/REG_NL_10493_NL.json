@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_10493_NL",
+    "name": "Avipro ND C131",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avipro ND C131"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 10493",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

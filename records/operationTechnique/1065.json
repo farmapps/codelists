@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1065",
+    "name": "Plastic cover",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afdekken met plastic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1065",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

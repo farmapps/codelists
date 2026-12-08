@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "003",
+    "name": "consumption",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Consumptie"
+      },
+      {
+        "lang": "fr",
+        "name": "Consommation"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "003",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

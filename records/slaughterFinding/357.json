@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "357",
+    "name": "Diaphragm",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Middenrif"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "357",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

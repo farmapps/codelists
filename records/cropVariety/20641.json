@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20641",
+    "name": "Red Cleo",
+    "added": "2022-09-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Cleo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20641",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

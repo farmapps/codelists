@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1301",
+    "name": "43.1 Lack of identification",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "43.1 Gebrek identificatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1301",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

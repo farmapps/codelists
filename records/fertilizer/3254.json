@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3254",
+    "name": "FLEX Seed potatoes NP 12-16 + S B Zn",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flex Pootgoed NP 12+16 S B Zn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3254",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

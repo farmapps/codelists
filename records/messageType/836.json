@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "836",
+    "name": "deleteObservation",
+    "added": "2021-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "deleteObservation"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "836",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

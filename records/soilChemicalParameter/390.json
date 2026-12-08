@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "390",
+    "name": "250-355 µm",
+    "added": "2020-10-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "250-355 µm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "390",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

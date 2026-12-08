@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860598",
+    "name": "air temperature",
+    "added": "2021-04-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Temperatuur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860598",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20638",
+    "name": "KWS Dag",
+    "added": "2022-09-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "KWS Dag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20638",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

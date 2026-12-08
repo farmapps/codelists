@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7878",
+    "name": "Lebosol-Zwavel 800 SC",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lebosol-Zwavel 800 SC"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7878",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

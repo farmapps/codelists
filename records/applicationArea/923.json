@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.applicationArea",
+  "listEntry": {
+    "entryId": "923",
+    "name": "Watervoerende watergangen",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Watervoerende watergangen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "923",
+        "schemeId": "cl278"
+      }
+    ]
+  }
+}

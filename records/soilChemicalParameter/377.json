@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "377",
+    "name": "Verslemping",
+    "added": "2020-07-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verslemping"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "377",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

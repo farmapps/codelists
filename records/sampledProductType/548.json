@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "548",
+    "name": "Maisglutenmeel",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maisglutenmeel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "548",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

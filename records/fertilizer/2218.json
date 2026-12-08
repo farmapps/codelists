@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2218",
+    "name": "Manganese liquid extra",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mangaan Vloeibaar extra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2218",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

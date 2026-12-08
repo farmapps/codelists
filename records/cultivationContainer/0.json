@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationContainer",
+  "listEntry": {
+    "entryId": "0",
+    "name": "undefined",
+    "added": "2015-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "niet in de lijst",
+        "description": "Verder opsplitsen via ContainerCategory."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "0",
+        "schemeId": "cl891"
+      }
+    ]
+  }
+}

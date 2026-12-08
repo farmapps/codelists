@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010243",
+    "name": "Golden Eyed Grass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Californische bieslelie"
+      },
+      {
+        "lang": "fr",
+        "name": "Les Bluebells de Californie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010243",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Sisyrinchium californicum",
+  "eppoCode": "SISCL"
+}

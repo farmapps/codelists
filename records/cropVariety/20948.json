@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20948",
+    "name": "Jurata",
+    "added": "2025-06-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jurata"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20948",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

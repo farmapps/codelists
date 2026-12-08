@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041361",
+    "name": "Japanese yew",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japanse venijnboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbre à venin japonais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041361",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Taxus cuspidata",
+  "eppoCode": "TAXCU"
+}

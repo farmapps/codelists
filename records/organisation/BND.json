@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "BND",
+    "name": "B.N.D.",
+    "added": "2019-03-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "B.N.D."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BND",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

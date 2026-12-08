@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "77",
+    "name": "Vos",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "77",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

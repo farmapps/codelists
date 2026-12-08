@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1050414",
+    "name": "Crested Hair-grass",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smal fakkelgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Canapé étroit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1050414",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Koeleria macrantha",
+  "eppoCode": "KOLMA"
+}

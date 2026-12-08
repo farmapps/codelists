@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "944",
+    "name": "Hennep, vezel-",
+    "added": "1970-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hennep, vezel-"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "944",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

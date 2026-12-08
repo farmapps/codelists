@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040472",
+    "name": "Fiddleneck",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kleinbloemige amsinckia"
+      },
+      {
+        "lang": "fr",
+        "name": "Grémil"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040472",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Amsinckia menziesii",
+  "eppoCode": "AMSME"
+}

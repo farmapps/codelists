@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "407",
+    "name": "Tarwe+Veldbonen ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tarwe+Veldbonen ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "407",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

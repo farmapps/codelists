@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20981",
+    "name": "Fonia",
+    "added": "2025-09-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fonia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20981",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "103500",
+    "name": "Load/chop/transport/distribute",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oprapen en snijden en transporteren en verdelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "103500",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

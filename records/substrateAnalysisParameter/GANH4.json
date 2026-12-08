@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.substrateAnalysisParameter",
+  "listEntry": {
+    "entryId": "GANH4",
+    "name": "NH4",
+    "added": "2022-04-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NH4"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GANH4",
+        "schemeId": "cl447"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "M33"
+  }
+}

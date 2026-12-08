@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.10.07",
+    "name": "Snatching (piglet taken away before touchng ground)",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snatching"
+      },
+      {
+        "lang": "de",
+        "name": "Versetzt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.10.07",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

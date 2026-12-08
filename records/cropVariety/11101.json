@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11101",
+    "name": "Biktop",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Biktop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11101",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

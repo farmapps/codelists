@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "486",
+    "name": "Shannon Wiener Index",
+    "added": "2026-05-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Shannon Wiener Index"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "486",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

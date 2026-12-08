@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20728",
+    "name": "Galaxie",
+    "added": "2023-07-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Galaxie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20728",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042048",
+    "name": "Giant blue hosta",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hartlelie"
+      },
+      {
+        "lang": "fr",
+        "name": "Hartlily"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042048",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hosta sieboldiana",
+  "eppoCode": "HSTSI"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.scopeOfApplicationType",
+  "listEntry": {
+    "entryId": "25",
+    "name": "Professional green",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Professioneel groen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "25",
+        "schemeId": "cl364"
+      }
+    ]
+  }
+}

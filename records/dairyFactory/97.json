@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "97",
+    "name": "Willig, geit",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Willig, geit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "97",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

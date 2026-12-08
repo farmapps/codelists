@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010360",
+    "name": "Aroid Palm",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kamerpalm"
+      },
+      {
+        "lang": "fr",
+        "name": "Palmier de chambre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010360",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Zamioculcas zamiifolia",
+  "eppoCode": "ZMCZA"
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.country",
+  "listEntry": {
+    "entryId": "DE",
+    "name": "Germany, Federal Republic of",
+    "added": "2015-01-01T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "DE",
+        "schemeId": "cl250"
+      }
+    ]
+  }
+}

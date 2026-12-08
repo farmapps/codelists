@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13823",
+    "name": "Gunnison",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gunnison"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13823",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

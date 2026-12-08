@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14626",
+    "name": "Konan",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Konan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14626",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

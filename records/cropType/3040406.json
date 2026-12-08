@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040406",
+    "name": "Wild statice",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bochtig lamsoor"
+      },
+      {
+        "lang": "fr",
+        "name": "Oreille d'agneau des tourbières"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040406",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Limonium sinuatum",
+  "eppoCode": "LIISI"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20741",
+    "name": "Fruhe Rote Meckenheimer",
+    "added": "2023-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fruhe Rote Meckenheimer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20741",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

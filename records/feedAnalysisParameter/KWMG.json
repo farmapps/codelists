@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "KWMG",
+    "name": "Magnesium in water (BLGG)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Magnesium in water (BLGG)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KWMG",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

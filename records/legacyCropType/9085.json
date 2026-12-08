@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9085",
+    "name": "Hypericum",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hypericum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9085",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

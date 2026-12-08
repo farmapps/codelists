@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17539",
+    "name": "Romolo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Romolo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17539",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

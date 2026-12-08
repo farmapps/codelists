@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectType",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Soil",
+    "added": "2013-12-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bodem, grond"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl403"
+      }
+    ]
+  }
+}

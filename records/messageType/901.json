@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "901",
+    "name": "ePOULTRY, technical + financial results",
+    "added": "2019-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ePOULTRY, technical + financial results"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "901",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

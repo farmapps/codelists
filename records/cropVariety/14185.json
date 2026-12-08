@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14185",
+    "name": "Intercarres",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Intercarres"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14185",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

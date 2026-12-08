@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBWZT7",
+    "name": "Oplosbr zetm.2007",
+    "added": "2016-03-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oplosbr zetm.2007"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBWZT7",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

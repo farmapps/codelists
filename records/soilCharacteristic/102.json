@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilCharacteristic",
+  "listEntry": {
+    "entryId": "102",
+    "name": "Pw-getal",
+    "added": "2013-06-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pw-getal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "102",
+        "schemeId": "cl268"
+      }
+    ]
+  }
+}

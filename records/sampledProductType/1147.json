@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1147",
+    "name": "Grasvezelkuil ontsloten",
+    "added": "2025-03-03T00:00:00Z",
+    "modified": "2025-03-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasvezelkuil ontsloten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1147",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

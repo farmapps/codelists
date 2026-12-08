@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "E764_BE",
+    "name": "Halofuginone",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Halofuginone"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "E764",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "BE"
+}

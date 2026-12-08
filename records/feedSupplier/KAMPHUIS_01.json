@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KAMPHUIS_01",
+    "name": "Kamphuis Mengvoeders, Hengelo",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kamphuis Mengvoeders, Hengelo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KAMPHUIS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

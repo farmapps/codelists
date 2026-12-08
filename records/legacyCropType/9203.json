@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9203",
+    "name": "Weegbreeblad",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weegbreeblad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9203",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

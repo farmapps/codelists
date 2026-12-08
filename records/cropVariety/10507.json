@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10507",
+    "name": "Arcona",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Arcona"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10507",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "501503",
+    "name": "Vanggewas",
+    "added": "2017-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vanggewas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "501503",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

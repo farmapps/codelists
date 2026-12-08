@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0415",
+    "name": "Fa. H.W. Koning Fourage",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fa. H.W. Koning Fourage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0415",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

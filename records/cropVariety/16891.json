@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16891",
+    "name": "Princess Vivi Design",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Princess Vivi Design"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16891",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "123",
+    "name": "Lijnzaad",
+    "added": "2020-07-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lijnzaad"
+      },
+      {
+        "lang": "fr",
+        "name": "graine de lin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "123",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

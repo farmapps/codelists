@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16267",
+    "name": "Orange Matrix",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Orange Matrix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16267",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

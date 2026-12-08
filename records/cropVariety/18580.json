@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18580",
+    "name": "Synaeda Amor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Synaeda Amor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18580",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

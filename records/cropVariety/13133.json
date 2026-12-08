@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13133",
+    "name": "Fata Morgana",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fata Morgana"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13133",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

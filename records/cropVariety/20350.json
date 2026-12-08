@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20350",
+    "name": "Beauregard",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beauregard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20350",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

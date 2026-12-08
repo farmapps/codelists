@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "12",
+    "name": "Rundvee: Gier",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rundvee: Gier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "4",
+  "phosphatePerTon": "0.2"
+}

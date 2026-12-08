@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "587",
+    "name": "breast injection site",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spuitplek borst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "587",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "4045",
+    "name": "Sodium nitrate",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natron-Chile-Salpeter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4045",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

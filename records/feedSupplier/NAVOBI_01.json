@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "NAVOBI_01",
+    "name": "Navobi B.V., Eermelo",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Navobi B.V., Eermelo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NAVOBI_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

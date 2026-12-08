@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10013",
+    "name": "Aalsmeer",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aalsmeer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10013",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

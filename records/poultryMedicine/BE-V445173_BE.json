@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V445173_BE",
+    "name": "Enroxal 100 mg/ml (Glas flacon)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Enroxal 100 mg/ml (Glas flacon)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V445173",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

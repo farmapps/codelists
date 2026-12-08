@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15520",
+    "name": "Merci d'or",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Merci d'or"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15520",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

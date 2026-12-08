@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalGroupChargeOrPremium",
+  "listEntry": {
+    "entryId": "11",
+    "name": "heffingen en premies (totaal)",
+    "added": "2020-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "heffingen en premies (totaal)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl650"
+      }
+    ]
+  }
+}

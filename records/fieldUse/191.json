@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "191",
+    "name": "Zonder schil",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zonder schil"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "191",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

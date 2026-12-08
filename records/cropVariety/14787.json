@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14787",
+    "name": "Lady Olympia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lady Olympia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14787",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

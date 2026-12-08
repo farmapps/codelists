@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4353003",
+    "name": "Huur warmte-boiler",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Huur warmte-boiler"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4353003",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

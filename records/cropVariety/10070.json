@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10070",
+    "name": "Adelaide",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Adelaide"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10070",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

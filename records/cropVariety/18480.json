@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18480",
+    "name": "Supri Jessi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Supri Jessi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18480",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

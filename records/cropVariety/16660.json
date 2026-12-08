@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16660",
+    "name": "Pink Superior",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pink Superior"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16660",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7787",
+    "name": "PotashpluS",
+    "added": "2025-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PotashpluS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7787",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

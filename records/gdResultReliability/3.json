@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdResultReliability",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Positief",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Positief"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl701"
+      }
+    ]
+  }
+}

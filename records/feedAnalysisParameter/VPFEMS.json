@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VPFEMS",
+    "name": "FEM product (Stavanger)",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FEM product (Stavanger)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VPFEMS",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16946",
+    "name": "Protovoy",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Protovoy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16946",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

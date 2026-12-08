@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
+  "listEntry": {
+    "entryId": "NAPLSP",
+    "name": "Palo.spp_min?",
+    "added": "2018-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Palo.spp_min?",
+        "description": "nieuw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NAPLSP",
+        "schemeId": "cl074"
+      }
+    ]
+  }
+}

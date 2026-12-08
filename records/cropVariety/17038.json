@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17038",
+    "name": "Quintal d'Alsace",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Quintal d'Alsace"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17038",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

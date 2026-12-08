@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "WISKERKE",
+    "name": "Wiskerke Onions",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wiskerke Onions"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WISKERKE",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

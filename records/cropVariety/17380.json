@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17380",
+    "name": "Retina",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Retina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17380",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

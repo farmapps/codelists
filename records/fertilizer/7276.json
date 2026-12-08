@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7276",
+    "name": "Top Mix Carrot zero-K",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Mix wortel nul-K"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7276",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

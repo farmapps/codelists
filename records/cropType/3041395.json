@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041395",
+    "name": "Japanese stone pine",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Siberische dwergden"
+      },
+      {
+        "lang": "fr",
+        "name": "Pin nain de Sibérie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041395",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pinus pumila",
+  "eppoCode": "PIUPU"
+}

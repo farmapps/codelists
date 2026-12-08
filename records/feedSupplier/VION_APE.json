@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VION_APE",
+    "name": "Vion Apeldoorn BV, Laan van Malkenschoten 77, Apeldoorn",
+    "added": "2020-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vion Apeldoorn BV, Laan van Malkenschoten 77, Apeldoorn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VION_APE",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

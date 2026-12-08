@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "30",
+    "name": "Kippen: Drijfmest",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kippen: Drijfmest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "30",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "9.9",
+  "phosphatePerTon": "6.2"
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010328",
+    "name": "Wax agave",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Echeveria"
+      },
+      {
+        "lang": "fr",
+        "name": "Echeveria"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010328",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Echeveria agavoides",
+  "eppoCode": "ECVAG"
+}

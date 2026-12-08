@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0998",
+    "name": "P.G. Wolters te Broeksterwoude",
+    "added": "2025-08-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "P.G. Wolters te Broeksterwoude",
+        "description": "P.G. Wolters, Pieter Durksstrjitte 1, 9108 MK, BROEKSTERWOUDE, NL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0998",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

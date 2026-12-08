@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1119",
+    "name": "With bumblebees or bees",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Met hommels of bijen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1119",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

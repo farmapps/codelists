@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "05.04.01",
+    "name": "Trembling piglet",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Trilbiggen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "05.04.01",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

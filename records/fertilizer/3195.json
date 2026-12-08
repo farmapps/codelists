@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3195",
+    "name": "Fervent green leaf",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fervent Greenleaf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3195",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

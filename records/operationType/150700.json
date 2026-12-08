@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "150700",
+    "name": "Land leveling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Egaliseren (profiel verbetering)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150700",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

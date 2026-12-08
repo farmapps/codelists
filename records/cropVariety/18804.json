@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18804",
+    "name": "The Sutton",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "The Sutton"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18804",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

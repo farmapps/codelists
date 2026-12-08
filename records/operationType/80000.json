@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80000",
+    "name": "Crop protection",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewasbeschermen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

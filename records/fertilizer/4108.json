@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "4108",
+    "name": "Alzon liquid S",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alzon flüssig S"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4108",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

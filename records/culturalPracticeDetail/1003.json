@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "1003",
+    "name": "Drying",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Drogen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1003",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

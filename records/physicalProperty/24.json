@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.physicalProperty",
+  "listEntry": {
+    "entryId": "24",
+    "name": "nitrificatieremmer",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "nitrificatieremmer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "24",
+        "schemeId": "cl370"
+      }
+    ]
+  }
+}

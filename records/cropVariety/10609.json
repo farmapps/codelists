@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10609",
+    "name": "Asterian",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Asterian"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10609",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

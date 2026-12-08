@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14021",
+    "name": "Holland Chic",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Holland Chic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14021",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

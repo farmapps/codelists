@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0637",
+    "name": "E. Verweij & Zn. B.V., Oudewater",
+    "added": "2015-08-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "E. Verweij & Zn. B.V., Oudewater",
+        "description": "uitmigreren naar VERWEIJ_01"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0637",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

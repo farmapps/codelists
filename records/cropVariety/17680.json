@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17680",
+    "name": "Rubicon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rubicon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17680",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

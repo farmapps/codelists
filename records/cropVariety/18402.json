@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18402",
+    "name": "Sugar Lord",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sugar Lord"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18402",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

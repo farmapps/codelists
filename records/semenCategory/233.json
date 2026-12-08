@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "233",
+    "name": "Hylean pietrain 50 (233)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hylean pietrain 50 (233)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "233",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

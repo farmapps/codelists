@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7845",
+    "name": "Cattle digestate pellet",
+    "added": "2025-11-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Runderdigestaatkorrel",
+        "description": "alleen N is bepaald"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7845",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "940",
+    "name": "Topigs U-lijn (940)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Topigs U-lijn (940)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "940",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

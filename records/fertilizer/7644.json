@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7644",
+    "name": "N-xt Ferti-S + B",
+    "added": "2021-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "N-Xt Ferti-S + B"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7644",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

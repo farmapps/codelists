@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041423",
+    "name": "Spike speedwell",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aar-ereprijs"
+      },
+      {
+        "lang": "fr",
+        "name": "Véronique"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041423",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Veronica spicata subsp. incana",
+  "eppoCode": "VERSI"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "78",
+    "name": "Bio Mieren Vrij",
+    "added": "2018-11-16T00:00:00Z",
+    "deleted": "2018-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bio Mieren Vrij"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "78",
+        "schemeId": "cl034"
+      }
+    ]
+  }
+}

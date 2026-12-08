@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V379145_BE",
+    "name": "Spectron 100",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spectron 100"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V379145",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.packagingType",
+  "listEntry": {
+    "entryId": "9",
+    "name": "box",
+    "added": "2013-01-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "doos/pak"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9",
+        "schemeId": "cl365"
+      }
+    ]
+  }
+}

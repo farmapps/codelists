@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02011200",
+    "name": "Bewerkte dierlijke mest",
+    "added": "2016-01-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bewerkte dierlijke mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02011200",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

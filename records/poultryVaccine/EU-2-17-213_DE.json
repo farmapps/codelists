@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "EU-2-17-213_DE",
+    "name": "Innovax-ND-IBD",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Innovax-ND-IBD"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EU/2/17/213",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

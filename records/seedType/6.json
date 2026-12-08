@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedType",
+  "listEntry": {
+    "entryId": "6",
+    "name": "Pil met insecticide",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pil met insecticide"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6",
+        "schemeId": "cl036"
+      }
+    ]
+  }
+}

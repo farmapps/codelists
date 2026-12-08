@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15156",
+    "name": "LZM159/67",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "LZM159/67"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15156",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

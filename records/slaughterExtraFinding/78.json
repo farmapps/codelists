@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "78",
+    "name": "Cystitis",
+    "added": "2007-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cystitis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "78",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

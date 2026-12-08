@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "BLGG",
+    "name": "Blgg",
+    "added": "2013-09-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blgg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BLGG",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

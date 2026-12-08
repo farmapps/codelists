@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20719",
+    "name": "Crystal 134",
+    "added": "2023-06-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crystal 134"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20719",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

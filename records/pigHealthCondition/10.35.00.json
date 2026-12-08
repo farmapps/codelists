@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.35.00",
+    "name": "Age - old sow",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leeftijd/ouderdom"
+      },
+      {
+        "lang": "de",
+        "name": "Alter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.35.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

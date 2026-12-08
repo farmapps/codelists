@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0019",
+    "name": "Fa. J.A.H. Berntsen",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fa. J.A.H. Berntsen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0019",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

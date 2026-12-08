@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "194",
+    "name": "Kruiden-vers",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruiden-vers",
+        "description": "Is Verse consumtie?"
+      },
+      {
+        "lang": "fr",
+        "name": "herbes fraîches"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "194",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

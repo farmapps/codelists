@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.01.01",
+    "name": "Hermaphrodism (dual sexuality)",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tweeslachtig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.01.01",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

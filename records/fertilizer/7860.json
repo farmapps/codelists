@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7860",
+    "name": "Turan",
+    "added": "2026-01-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Turan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7860",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

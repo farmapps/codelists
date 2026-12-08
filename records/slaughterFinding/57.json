@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "57",
+    "name": "belly",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Buik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "57",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

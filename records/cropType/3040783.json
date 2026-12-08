@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040783",
+    "name": "Chinese date",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chinese dadelboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbre à dattes chinois"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040783",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ziziphus jujuba",
+  "eppoCode": "ZIPJU"
+}

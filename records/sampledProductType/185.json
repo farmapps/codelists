@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "185",
+    "name": "Cichoreiperspulp ingek.",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2020-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cichoreiperspulp ingek."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "185",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

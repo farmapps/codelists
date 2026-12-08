@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryQualityCharacteristic",
+  "listEntry": {
+    "entryId": "104",
+    "name": "bloeduitstorting vleugel (%)",
+    "added": "2019-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "bloeduitstorting vleugel (%)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "104",
+        "schemeId": "cl640"
+      }
+    ]
+  }
+}

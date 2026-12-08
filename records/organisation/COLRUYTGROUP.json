@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "COLRUYTGROUP",
+    "name": "Colruytgroep, Begië",
+    "added": "2024-03-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Colruytgroep, Begië",
+        "description": "Belgische organisatie https://www.colruytgroup.com/nl"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "COLRUYTGROUP",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

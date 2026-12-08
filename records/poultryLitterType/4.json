@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryLitterType",
+  "listEntry": {
+    "entryId": "4",
+    "name": "Corn spindles",
+    "added": "2023-07-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maïs spillen"
+      },
+      {
+        "lang": "de",
+        "name": "Maisspindeln"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl674"
+      }
+    ]
+  }
+}

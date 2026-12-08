@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "251",
+    "name": "Kool vers",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2026-04-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kool vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "251",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4020213",
+    "name": "Small Cranberry",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kleine Veenbes"
+      },
+      {
+        "lang": "fr",
+        "name": "Petite canneberge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4020213",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Vaccinium oxycoccos",
+  "eppoCode": "VACOX"
+}

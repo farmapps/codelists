@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "193",
+    "name": "Stengelproductie",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stengelproductie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "193",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

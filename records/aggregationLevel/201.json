@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.aggregationLevel",
+  "listEntry": {
+    "entryId": "201",
+    "name": "monthAverageProtein_BIO",
+    "added": "2023-07-13T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "201",
+        "schemeId": "cl780"
+      }
+    ]
+  }
+}

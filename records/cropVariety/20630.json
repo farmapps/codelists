@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20630",
+    "name": "Bonobo",
+    "added": "2022-09-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonobo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20630",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

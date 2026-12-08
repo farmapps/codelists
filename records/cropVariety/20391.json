@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20391",
+    "name": "Cassiopee",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cassiopee"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20391",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterEventCharacteristic",
+  "listEntry": {
+    "entryId": "101",
+    "name": "CarcassCode",
+    "added": "2019-11-06T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "101",
+        "schemeId": "cl610"
+      }
+    ]
+  }
+}

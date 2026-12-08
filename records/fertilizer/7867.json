@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7867",
+    "name": "Kinsidro Grow",
+    "added": "2026-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kinsidro Grow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7867",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

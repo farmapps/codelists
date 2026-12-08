@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19903",
+    "name": "Crystal 247RR",
+    "added": "2017-04-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crystal 247RR"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19903",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

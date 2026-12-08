@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4030116",
+    "name": "Ambarella",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ambarella"
+      },
+      {
+        "lang": "fr",
+        "name": "Ambarella"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4030116",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Spondias dulcis",
+  "eppoCode": "SPXDU"
+}

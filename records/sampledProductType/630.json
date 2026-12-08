@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "630",
+    "name": "Halffabrikaat",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-11-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Halffabrikaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "630",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

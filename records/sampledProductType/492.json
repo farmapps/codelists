@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "492",
+    "name": "Brijvoer",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brijvoer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "492",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

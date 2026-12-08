@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80281",
+    "name": "Shielded spray boom with air suspension",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Volvelds met driftreductiedop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80281",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

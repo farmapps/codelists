@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13340",
+    "name": "Forum F1",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Forum F1"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13340",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

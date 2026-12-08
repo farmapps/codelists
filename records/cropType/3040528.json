@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040528",
+    "name": "Woodland tobacco",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Siertabak"
+      },
+      {
+        "lang": "fr",
+        "name": "Tabacs d'ornement"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040528",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Nicotiana sylvestris",
+  "eppoCode": "NIOSI"
+}

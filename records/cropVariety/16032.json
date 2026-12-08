@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16032",
+    "name": "Nirim",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nirim"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16032",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

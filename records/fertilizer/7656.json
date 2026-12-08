@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7656",
+    "name": "Ferticell",
+    "added": "2021-11-17T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ferticell"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7656",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

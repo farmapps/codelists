@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80050",
+    "name": "Plant hole treatment",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Plantgatbehandeling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80050",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

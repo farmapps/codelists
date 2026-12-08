@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17885",
+    "name": "Scanvi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Scanvi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17885",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

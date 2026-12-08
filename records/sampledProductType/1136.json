@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1136",
+    "name": "Moutkiemmeel",
+    "added": "2023-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Moutkiemmeel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1136",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

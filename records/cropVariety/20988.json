@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20988",
+    "name": "Nubila",
+    "added": "2025-09-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nubila"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20988",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

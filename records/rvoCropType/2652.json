@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2652",
+    "name": "Granen, overig",
+    "added": "2010-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Granen, overig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2652",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

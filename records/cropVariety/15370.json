@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15370",
+    "name": "Marusino Yellow 325",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Marusino Yellow 325"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15370",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

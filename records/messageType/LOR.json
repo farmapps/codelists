@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "LOR",
+    "name": "Laboratory Observation Report; grond, gewas, kuilonderzoek",
+    "added": "2013-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Laboratory Observation Report; grond, gewas, kuilonderzoek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LOR",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15755",
+    "name": "Monte Verde",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monte Verde"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15755",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

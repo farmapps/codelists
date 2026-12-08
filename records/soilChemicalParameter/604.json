@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "604",
+    "name": "Ni-totaal",
+    "added": "2024-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ni-totaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "604",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MGMKG"
+  }
+}

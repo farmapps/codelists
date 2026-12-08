@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20993",
+    "name": "Salvera",
+    "added": "2025-09-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Salvera"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20993",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

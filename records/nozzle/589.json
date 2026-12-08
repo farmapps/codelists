@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "589",
+    "name": "Agroplast 05P2",
+    "added": "2024-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agroplast 05P2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "589",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1125",
+    "name": "Cooking",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1125",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_10055_NL",
+    "name": "Apralan oplosbaar 100%",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Apralan oplosbaar 100%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 10055",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

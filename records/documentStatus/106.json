@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.documentStatus",
+  "listEntry": {
+    "entryId": "106",
+    "name": "to be deleted",
+    "added": "2019-11-25T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "106",
+        "schemeId": "cl602"
+      }
+    ]
+  }
+}

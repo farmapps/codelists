@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "702815",
+    "name": "Nutrient-CU",
+    "added": "2015-03-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutrient-CU"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702815",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

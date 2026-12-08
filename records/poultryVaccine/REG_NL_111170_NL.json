@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_111170_NL",
+    "name": "Cevac IBD 2512",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cevac IBD 2512"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 111170",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

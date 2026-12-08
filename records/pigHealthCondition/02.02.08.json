@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "02.02.08",
+    "name": "Autoimmune disease of skin, characterized by patchy depigmentation",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vitiligo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02.02.08",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "176",
+    "name": "Topigs P-lijn NN vlees (176)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Topigs P-lijn NN vlees (176)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "176",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

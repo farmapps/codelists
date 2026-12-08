@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11514",
+    "name": "Calliope",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Calliope"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11514",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

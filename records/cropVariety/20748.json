@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20748",
+    "name": "ST Rotterdam",
+    "added": "2023-12-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ST Rotterdam"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20748",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16716",
+    "name": "Plavigar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Plavigar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16716",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

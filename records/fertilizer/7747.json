@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7747",
+    "name": "Bacteriosol",
+    "added": "2024-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bacteriosol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7747",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

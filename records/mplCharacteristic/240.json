@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.mplCharacteristic",
+  "listEntry": {
+    "entryId": "240",
+    "name": "Weidegang indicator (Y/N)",
+    "added": "2020-12-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weidegang indicator (Y/N)",
+        "description": "Booleaon: Y/N."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "240",
+        "schemeId": "cl771"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "NONE"
+  }
+}

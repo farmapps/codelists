@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19331",
+    "name": "Vitara",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vitara"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19331",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

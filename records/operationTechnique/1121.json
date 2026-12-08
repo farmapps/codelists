@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1121",
+    "name": "Catch plate, catch ribbon",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vangplaten en linten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1121",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0592",
+    "name": "Firma Staring, Groessen i.c.m.",
+    "added": "2016-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Firma Staring, Groessen i.c.m."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0592",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

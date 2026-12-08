@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14863",
+    "name": "Lasso",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lasso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14863",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

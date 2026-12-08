@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030117",
+    "name": "Cypress Hinoki",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hinokicipres"
+      },
+      {
+        "lang": "fr",
+        "name": "Hinokicipres"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030117",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Chamaecyparis obtusa",
+  "eppoCode": "CHCOB"
+}

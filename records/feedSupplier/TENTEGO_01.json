@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "TENTEGO_01",
+    "name": "Tentego B.V., Mijdrecht",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tentego B.V., Mijdrecht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TENTEGO_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

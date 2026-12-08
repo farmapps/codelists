@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042020",
+    "name": "Arenaria",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zandkruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Sabline des montagnes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042020",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Arenaria montana",
+  "eppoCode": "ARIMO"
+}

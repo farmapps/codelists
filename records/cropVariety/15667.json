@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15667",
+    "name": "MK 2430",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "MK 2430"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15667",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

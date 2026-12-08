@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "69900",
+    "name": "Other palnting activities",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige zaaien, poten, planten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "69900",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1015",
+    "name": "Cascade drying",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Drogen in cascade-droger"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1015",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

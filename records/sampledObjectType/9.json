@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectType",
+  "listEntry": {
+    "entryId": "9",
+    "name": "Group of animals",
+    "added": "2018-02-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koppel dieren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9",
+        "schemeId": "cl403"
+      }
+    ]
+  }
+}

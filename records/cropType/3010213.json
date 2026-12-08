@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010213",
+    "name": "Armenian grape hyacinth",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Druifhyacint"
+      },
+      {
+        "lang": "fr",
+        "name": "La jacinthe de raisin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010213",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Muscari armeniacum",
+  "eppoCode": "MUSAR"
+}

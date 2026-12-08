@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14153",
+    "name": "Improved Moker",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Improved Moker"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14153",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

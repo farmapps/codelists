@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2619",
+    "name": "Bossingel",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bossingel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2619",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

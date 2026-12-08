@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "920",
+    "name": "Grashooi, vers materiaal (verse NIRS meting)",
+    "added": "2021-11-10T00:00:00Z",
+    "modified": "2026-04-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grashooi, vers materiaal (verse NIRS meting)",
+        "description": "Als 200; metingen uitgevoerd in vers materiaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "920",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

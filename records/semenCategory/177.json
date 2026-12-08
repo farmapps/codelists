@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "177",
+    "name": "Topigs P-lijn NN midden (177)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Topigs P-lijn NN midden (177)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "177",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14019",
+    "name": "Holland Beauty",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Holland Beauty"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14019",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

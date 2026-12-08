@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1134",
+    "name": "Uienpulp",
+    "added": "2023-12-20T00:00:00Z",
+    "modified": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uienpulp"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1134",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

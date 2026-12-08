@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "233",
+    "name": "Vruchtgroenten van Solanaceae",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vruchtgroenten van Solanaceae"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "233",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040480",
+    "name": "Florist's cineraria",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruiskruid"
+      },
+      {
+        "lang": "fr",
+        "name": "La gloire du matin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040480",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Senecio hybridus",
+  "eppoCode": "SENCR"
+}

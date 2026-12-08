@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "997",
+    "name": "Dahlia, bloembollen en - knollen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dahlia, bloembollen en - knollen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "997",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

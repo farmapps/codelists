@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBSDVE",
+    "name": "DeHeus: SDVE",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DeHeus: SDVE"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBSDVE",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

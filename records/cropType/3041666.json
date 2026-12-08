@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041666",
+    "name": "Yellow merrybells",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Huigkruid of Treurklokje"
+      },
+      {
+        "lang": "fr",
+        "name": "Le persil de vache ou la cloche pleureuse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041666",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Uvularia grandiflora",
+  "eppoCode": "UVLGR"
+}

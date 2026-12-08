@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040266",
+    "name": "Snapdragon",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leeuwebek"
+      },
+      {
+        "lang": "fr",
+        "name": "Muflier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040266",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Antirrhinum sp",
+  "eppoCode": "ATHSS"
+}

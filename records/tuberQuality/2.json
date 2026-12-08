@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.tuberQuality",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Weinig (minder dan 1%)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weinig (minder dan 1%)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl012"
+      }
+    ]
+  }
+}

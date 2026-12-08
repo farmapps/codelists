@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041398",
+    "name": "Bosnian pine",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slangenhuidden"
+      },
+      {
+        "lang": "fr",
+        "name": "Érable à peau de serpent"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041398",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pinus leucodermis",
+  "eppoCode": "PIULD"
+}

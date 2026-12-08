@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "760514",
+    "name": "Uitgangsmateriaal Klasse",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uitgangsmateriaal Klasse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "760514",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

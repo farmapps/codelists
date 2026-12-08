@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "nl.kvk",
+    "name": "Chamber of commerce ID",
+    "added": "2019-10-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kamer van koophandel nummer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "nl.kvk",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

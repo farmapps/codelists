@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "106",
+    "name": "Lechler IDK 120-025",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2019-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lechler IDK 120-025"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "106",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

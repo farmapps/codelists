@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041657",
+    "name": "Common staghorn fern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hertshoornvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Fougère du Cerf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041657",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Platycerium bifurcatum",
+  "eppoCode": "PCIBI"
+}

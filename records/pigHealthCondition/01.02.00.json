@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "01.02.00",
+    "name": "Remarks on the claws",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klauwkreupelheden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "01.02.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

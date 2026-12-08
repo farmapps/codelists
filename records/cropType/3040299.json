@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040299",
+    "name": "Tulip",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dwergtulp"
+      },
+      {
+        "lang": "fr",
+        "name": "Tulipe naine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040299",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Tulipa humilis",
+  "eppoCode": "TULHU"
+}

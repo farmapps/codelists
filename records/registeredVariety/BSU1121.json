@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.registeredVariety",
+  "listEntry": {
+    "entryId": "BSU1121",
+    "name": "Alexina KWS",
+    "added": "2012-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alexina KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BSU1121",
+        "schemeId": "cl375"
+      }
+    ]
+  },
+  "crop": "Suikerbiet"
+}

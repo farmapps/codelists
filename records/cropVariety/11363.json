@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11363",
+    "name": "Bright Lights",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bright Lights"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11363",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

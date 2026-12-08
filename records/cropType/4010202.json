@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4010202",
+    "name": "Sweet cherry",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zoete kers"
+      },
+      {
+        "lang": "fr",
+        "name": "Cerise douce"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4010202",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Prunus avium",
+  "eppoCode": "PRNAV"
+}

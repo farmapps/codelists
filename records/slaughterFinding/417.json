@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "417",
+    "name": "Odd smell",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afwijkende geur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "417",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

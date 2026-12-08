@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1146",
+    "name": "Geitenbrij",
+    "added": "2024-10-22T00:00:00Z",
+    "modified": "2024-11-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geitenbrij",
+        "description": "Geitenbrij: DS 335 mengsel van natte bijproducten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1146",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_115510_NL",
+    "name": "Vectormune ND",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vectormune ND"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 115510",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

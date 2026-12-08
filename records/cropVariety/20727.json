@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20727",
+    "name": "Lady Marie",
+    "added": "2023-07-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lady Marie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20727",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

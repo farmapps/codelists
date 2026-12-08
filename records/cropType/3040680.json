@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040680",
+    "name": "Vine maple",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amerikaanse esdoorn"
+      },
+      {
+        "lang": "fr",
+        "name": "Erable circiné"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040680",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Acer circinatum",
+  "eppoCode": "ACRCJ"
+}

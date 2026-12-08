@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17711",
+    "name": "RZ 42-66",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "RZ 42-66"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17711",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

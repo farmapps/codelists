@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "259",
+    "name": "Snijmais vers",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2026-04-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snijmais vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "259",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

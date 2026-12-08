@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3377",
+    "name": "FLEX 1345 Flower bulb NPK 19-8-1",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flex 1345 Bloembol NPK 19+8+1"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3377",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

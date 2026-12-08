@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16108",
+    "name": "Novello",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Novello"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16108",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

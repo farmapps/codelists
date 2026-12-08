@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19818",
+    "name": "Blue Belle",
+    "added": "2016-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blue Belle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19818",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

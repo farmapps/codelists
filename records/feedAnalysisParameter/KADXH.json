@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "KADXH",
+    "name": "Dioxine screening",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dioxine screening"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KADXH",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

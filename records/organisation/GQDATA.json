@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "GQDATA",
+    "name": "GreenlinQdata - GQData",
+    "added": "2019-04-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GreenlinQdata - GQData"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GQDATA",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

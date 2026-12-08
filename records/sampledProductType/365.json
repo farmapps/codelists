@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "365",
+    "name": "Gras+GPS ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2026-03-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gras+GPS ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "365",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "381",
+    "name": "Hardi ISO Colortips F 110-05",
+    "added": "2019-03-28T00:00:00Z",
+    "modified": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hardi ISO Colortips F 110-05"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "381",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

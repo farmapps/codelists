@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20335",
+    "name": "Tektoo",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tektoo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20335",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

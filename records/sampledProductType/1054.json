@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1054",
+    "name": "Cichorei wortel getrokken vuil",
+    "added": "2021-09-06T00:00:00Z",
+    "modified": "2025-11-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cichorei wortel getrokken vuil"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1054",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

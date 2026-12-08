@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "290",
+    "name": "LAHH Freie Milch",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "LAHH Freie Milch",
+        "description": "duitse veehouders"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "290",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

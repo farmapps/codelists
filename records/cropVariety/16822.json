@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16822",
+    "name": "Premiere AVI",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Premiere AVI"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16822",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

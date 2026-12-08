@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "50100",
+    "name": "Rotary cultivating",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Frezen volvelds"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "50100",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "144",
+    "name": "Aardappelstoomschillen ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelstoomschillen ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "144",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

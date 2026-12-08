@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2743",
+    "name": "Kruiden, productie",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruiden, productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2743",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

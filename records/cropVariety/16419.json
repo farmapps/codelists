@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16419",
+    "name": "Pacifiko",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pacifiko"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16419",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

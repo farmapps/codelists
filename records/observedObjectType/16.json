@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observedObjectType",
+  "listEntry": {
+    "entryId": "16",
+    "name": "animal section",
+    "added": "2023-07-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "animal section"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16",
+        "schemeId": "cl676"
+      }
+    ]
+  }
+}

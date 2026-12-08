@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VANDIJK_01",
+    "name": "W. van Dijk B.V., Hijken",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "W. van Dijk B.V., Hijken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VANDIJK_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "131",
+    "name": "Onderteelt",
+    "added": "2016-03-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onderteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "131",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

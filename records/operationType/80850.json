@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80850",
+    "name": "Portable spay boom with air suspension",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spuiten met handgedragen spuitboom luchtondersteund"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80850",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

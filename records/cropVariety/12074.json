@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12074",
+    "name": "Copra",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Copra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12074",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

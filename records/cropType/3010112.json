@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010112",
+    "name": "Garden Grape Hyacinth",
+    "added": "2015-01-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauw druifje"
+      },
+      {
+        "lang": "fr",
+        "name": "Jacinthe de raisin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010112",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Muscari botryoides",
+  "eppoCode": "MUSBO"
+}

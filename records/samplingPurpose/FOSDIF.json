@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.samplingPurpose",
+  "listEntry": {
+    "entryId": "FOSDIF",
+    "name": "Fosfaatdifferentiatie",
+    "added": "2020-02-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fosfaatdifferentiatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FOSDIF",
+        "schemeId": "cl282"
+      }
+    ]
+  }
+}

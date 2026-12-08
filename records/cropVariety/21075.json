@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21075",
+    "name": "KWS Giso",
+    "added": "2026-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "KWS Giso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21075",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16873",
+    "name": "Primicia Blanco",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Primicia Blanco"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16873",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

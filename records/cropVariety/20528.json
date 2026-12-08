@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20528",
+    "name": "Banda",
+    "added": "2022-01-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Banda"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20528",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

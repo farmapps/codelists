@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "90.01.01",
+    "name": "Hormonal injection to stimulate oestrus (PG600)",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hormonen (PG600)"
+      },
+      {
+        "lang": "de",
+        "name": "Hormone"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "90.01.01",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

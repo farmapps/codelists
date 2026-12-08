@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20685",
+    "name": "Cabira",
+    "added": "2023-01-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cabira"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20685",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15855",
+    "name": "Mysterious Parrot",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mysterious Parrot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15855",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

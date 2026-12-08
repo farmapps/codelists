@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2184",
+    "name": "CAN sulphur, 15% S",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "KAS Zwavel (15% S)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2184",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

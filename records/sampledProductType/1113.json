@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1113",
+    "name": "Aardappelzetmeel gedroogd",
+    "added": "2021-12-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelzetmeel gedroogd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1113",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

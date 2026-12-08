@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "010602",
+    "name": "Total weaning weight litter",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "010602",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

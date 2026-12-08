@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7478",
+    "name": "Agrolution Special 313",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrolution 313"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7478",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

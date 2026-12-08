@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "3802",
+    "name": "Tijdelijk onbeteelde grond, anders dan voor publieke werken",
+    "added": "2017-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk onbeteelde grond, anders dan voor publieke werken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3802",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

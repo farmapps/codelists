@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20278",
+    "name": "Aureo",
+    "added": "2020-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aureo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20278",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

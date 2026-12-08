@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalIdType",
+  "listEntry": {
+    "entryId": "8",
+    "name": "carcass code",
+    "added": "2019-10-21T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "8",
+        "schemeId": "cl607"
+      }
+    ]
+  }
+}

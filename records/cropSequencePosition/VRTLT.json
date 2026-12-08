@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSequencePosition",
+  "listEntry": {
+    "entryId": "VRTLT",
+    "name": "preceding crop",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "voorteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VRTLT",
+        "schemeId": "cl252"
+      }
+    ]
+  }
+}

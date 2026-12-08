@@ -1,0 +1,2917 @@
+{
+ "overview": "Overzicht Coderingslijsten AgroConnect.v2026p01.xlsx",
+ "lists": {
+  "CL001": {
+   "lexicon": "seedPotatoSize",
+   "title": "Seed potato size grade",
+   "file": "CL001.Potermaten.v2019p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL002": {
+   "lexicon": "previousCropStraw",
+   "title": "Straw of the previous crop",
+   "file": "CL002.StroOndervrucht.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL003": {
+   "lexicon": "researchInstitute",
+   "title": "Research institute",
+   "file": "CL003.Onderzoeksinstituut.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL004": {
+   "lexicon": "seedPotatoOrigin",
+   "title": "Seed potato origin",
+   "file": "CL004.HerkomstPootgoed.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL005": {
+   "lexicon": "seedPotatoStorage",
+   "title": "Seed potato storage",
+   "file": "CL005.BewaringPootgoed.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL006": {
+   "lexicon": "seedPotatoDrying",
+   "title": "Seed potato drying",
+   "file": "CL006.DrogingPootgoed.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL007": {
+   "lexicon": "climateControlMethod",
+   "title": "Climate control method",
+   "file": "CL007.Klimaatbeheersingsmethode.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL008": {
+   "lexicon": "insulation",
+   "title": "Insulation",
+   "file": "CL008.Isolatie.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL009": {
+   "lexicon": "sproutType",
+   "title": "Sprout type",
+   "file": "CL009.TypeKieming.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL010": {
+   "lexicon": "rating",
+   "title": "Rating",
+   "file": "CL010.Waardering.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL011": {
+   "lexicon": "farmManagementSystem",
+   "title": "Farm management system",
+   "file": "CL011.BMS.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL012": {
+   "lexicon": "tuberQuality",
+   "title": "Tuber quality",
+   "file": "CL012.Knolkwaliteit.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL014": {
+   "lexicon": "ripening",
+   "title": "Ripening",
+   "file": "CL014.Afrijping.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL015": {
+   "lexicon": "fieldPhase",
+   "title": "Field phase",
+   "file": "CL015.FasePerceel.v2015p02.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving NL",
+    "en": "Description ENG",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL016": {
+   "lexicon": "infestationLevel",
+   "title": "Infestation level",
+   "file": "CL016.Aantasting.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL017": {
+   "lexicon": "irrigationWaterSource",
+   "title": "Irrigation water source",
+   "file": "CL017.HerkomstWater.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL018": {
+   "lexicon": "operationMainCategory",
+   "title": "Operation main category",
+   "file": "CL018.BewerkingHoofdcategorie.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL019": {
+   "lexicon": "calamity",
+   "title": "Calamity",
+   "file": "CL019.Calamiteit.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL020": {
+   "lexicon": "unit",
+   "title": "Unit of measurement",
+   "file": "CL020.UnitsOfMeasurement.v2025p03.xlsx",
+   "fixup": "cl020",
+   "manual_lexicon": true,
+   "listid_also": [
+    "CL021"
+   ],
+   "extra": {
+    "symbol": {
+     "col": "Unit"
+    },
+    "unitType": {
+     "col": "Basic / composed",
+     "map": {
+      "Unit, basic": "basic",
+      "Unit, composed": "composed",
+      "Unit": null
+     }
+    },
+    "uneceCommonCode": {
+     "col": "Source UNECE",
+     "map": {
+      "1": true,
+      "0": false
+     }
+    }
+   },
+   "columns": {
+    "code": "Code unit",
+    "nl": "Description (NL)",
+    "en": "Description (ENG)",
+    "added": "Added",
+    "modified": "Changed",
+    "deleted": "Depricated",
+    "notes": "Notes"
+   }
+  },
+  "CL021": {
+   "lexicon": "soilType",
+   "title": "Soil type (soil analysis)",
+   "file": "CL021.Grondsoort.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL022": {
+   "lexicon": "fertilizer",
+   "title": "Fertilizer",
+   "file": "CL022.Meststoffen.v2026p12.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Vervallen",
+    "notes": "Opmerking",
+    "en": "Description"
+   }
+  },
+  "CL023": {
+   "lexicon": "harvestYieldType",
+   "title": "Harvest yield type",
+   "file": "CL023.OpbrengsttypeOogst.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL024": {
+   "lexicon": "nitrogenTestType",
+   "title": "Nitrogen test type",
+   "file": "CL024.SoortN-Onderzoek.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL025": {
+   "lexicon": "moistureCondition",
+   "title": "Moisture condition",
+   "file": "CL025.Vochttoestand.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL026": {
+   "lexicon": "pathotype",
+   "title": "Pathotype",
+   "file": "CL026.Pathotype.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL027": {
+   "lexicon": "windErosionControl",
+   "title": "Wind erosion control",
+   "file": "CL027.Stuifbestrijding.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL028": {
+   "lexicon": "tuberDisease",
+   "title": "Tuber disease",
+   "file": "CL028.Knolziekte.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL029": {
+   "lexicon": "fertilizationType",
+   "title": "Fertilization type",
+   "file": "CL029.TypeBemesting.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL030": {
+   "lexicon": "inspectionBody",
+   "title": "Inspection body",
+   "file": "CL030.Controleorgaan.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL031": {
+   "lexicon": "organisation",
+   "title": "Organisation",
+   "file": "CL031.Organisaties.v2026p05.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Vervallen",
+    "notes": "Opmerking"
+   }
+  },
+  "CL033": {
+   "lexicon": "carrotFlyControl",
+   "title": "Carrot fly control",
+   "file": "CL033.Wortelvliegbestrijding.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL034": {
+   "lexicon": "auxiliaryProduct",
+   "title": "Auxiliary product",
+   "file": "CL034.Overige middelen.v2026p01.xlsx",
+   "extra": {
+    "unit": {
+     "ref": "nl.agroconnect.codelist.unit",
+     "description": "Unit, a code from the units of measurement code list (CL020)",
+     "col": "Dosering CL020"
+    }
+   },
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL035": {
+   "lexicon": "soilChemicalParameter",
+   "title": "Soil chemical analysis parameter",
+   "file": "CL035.SoilChemicalParameters.v2026p02.xlsx",
+   "listid_also": [
+    "CL036"
+   ],
+   "extra": {
+    "unit": {
+     "ref": "nl.agroconnect.codelist.unit",
+     "description": "Unit, a code from the units of measurement code list (CL020)",
+     "col": "Unit Id (CL020)"
+    }
+   },
+   "columns": {
+    "code": "Identifier",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Deleted",
+    "notes": "Notes",
+    "nl": "Name"
+   }
+  },
+  "CL036": {
+   "lexicon": "seedType",
+   "title": "Seed type",
+   "file": "CL036.Zaadsoort.v2019p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen",
+    "notes": "Toelichting"
+   }
+  },
+  "CL037": {
+   "lexicon": "influenceReason",
+   "title": "Reason of influence",
+   "file": "CL037.RedenBeinvloeding.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL038": {
+   "lexicon": "weedLevel",
+   "title": "Weed level",
+   "file": "CL038.MateVanOnkruid.v2015p01.xlsx",
+   "listid_also": [
+    "CL039"
+   ],
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL039": {
+   "lexicon": "onionGrowthStage",
+   "title": "Onion growth stage",
+   "file": "CL039.GewasstadiumUi.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL040": {
+   "lexicon": "harvesterType",
+   "title": "Harvester type",
+   "file": "CL040.TypeRooimachine.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL041": {
+   "lexicon": "cropCover",
+   "title": "Crop cover",
+   "file": "CL041.Afdekking.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL042": {
+   "lexicon": "boltingLevel",
+   "title": "Bolting level",
+   "file": "CL042.Schieters.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL043": {
+   "lexicon": "cultivationFrequency",
+   "title": "Cultivation frequency",
+   "file": "CL043.Frequentie.v2015p02.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving NL",
+    "en": "Decription ENK",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL044": {
+   "lexicon": "sugarBeetRegion",
+   "title": "Sugar beet region (Suiker Unie)",
+   "file": "CL044.Regio.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL045": {
+   "lexicon": "nematodeTest",
+   "title": "Nematode test",
+   "file": "CL045.Aaltjesonderzoek.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL046": {
+   "lexicon": "operationTiming",
+   "title": "Operation timing",
+   "file": "CL046.TijdstipBewerking.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL047": {
+   "lexicon": "status",
+   "title": "Status",
+   "file": "CL047.StatusCode.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL048": {
+   "lexicon": "certificationBody",
+   "title": "Certification body",
+   "file": "CL048.CertificerendeInstantie.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL049": {
+   "lexicon": "certificateType",
+   "title": "Certificate type",
+   "file": "CL049.TypeCertificaat.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL050": {
+   "lexicon": "sowingDepth",
+   "title": "Sowing depth",
+   "file": "CL050.Zaaidiepte.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL051": {
+   "lexicon": "loadingMethod",
+   "title": "Loading method",
+   "file": "CL051.Verlading.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL060": {
+   "lexicon": "waterType",
+   "title": "Type of water",
+   "file": "CL060.WaterTypes.v2021p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Name NL",
+    "en": "Name ENG",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Deleted"
+   }
+  },
+  "CL074": {
+   "lexicon": "soilBiologicalParameter",
+   "title": "Soil biological analysis parameter",
+   "file": "CL074.SoilBiologicalParameters_Eurofins_Agro.v2020p01.xlsx",
+   "sheet": "vertaal dx akkerweb",
+   "extra": {
+    "unit": {
+     "ref": "nl.agroconnect.codelist.unit",
+     "description": "Unit, a code from the units of measurement code list (CL020)",
+     "col": "Unit code (CL020)"
+    }
+   },
+   "columns": {
+    "code": "Identifier",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Deleted",
+    "notes": "Notes",
+    "nl": "Name"
+   }
+  },
+  "CL075": {
+   "lexicon": "sugarBeetGrowthStage",
+   "title": "Sugar beet growth stage",
+   "file": "CL075.GewasstadiumSuikerbiet.v2017p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL079": {
+   "lexicon": "nakClass",
+   "title": "NAK class",
+   "file": "CL079.NAK-Klasse.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL080": {
+   "lexicon": "advisedFertilizerElement",
+   "title": "Advised fertilizer element",
+   "file": "CL080.AdvicedFertilizerElements.v2022p01.xlsx",
+   "extra": {
+    "unit": {
+     "ref": "nl.agroconnect.codelist.unit",
+     "description": "Unit, a code from the units of measurement code list (CL020)",
+     "col": "Unit Id (CL020)"
+    }
+   },
+   "columns": {
+    "code": "Identifier",
+    "nl": "Name - NL",
+    "en": "Name - GB",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Deleted"
+   }
+  },
+  "CL081": {
+   "lexicon": "fertilizerRecommendationScope",
+   "title": "Fertilizer recommendation scope",
+   "file": "CL081.FertizerRecommendationScope.v2022p01.xlsx",
+   "columns": {
+    "code": "Identifier",
+    "nl": "Name (Dutch)",
+    "en": "Name (English)",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Deleted"
+   }
+  },
+  "CL082": {
+   "lexicon": "recommendedApplicationMoment",
+   "title": "Recommended application moment",
+   "file": "CL082.RecommendedApplicationMoment.v2021p01.xlsx",
+   "columns": {
+    "code": "Identifier",
+    "nl": "Name (Dutch)",
+    "en": "Name (English)",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Deleted"
+   }
+  },
+  "CL101": {
+   "lexicon": "yesNo",
+   "title": "Yes / no",
+   "file": "CL101.Ja_Nee.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL104": {
+   "lexicon": "greenManure",
+   "title": "Green manure",
+   "file": "CL104.Groenbemester.v2025p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Vervallen",
+    "notes": "Opmerking"
+   }
+  },
+  "CL127": {
+   "lexicon": "operationType",
+   "title": "Operation type",
+   "file": "CL127.SoortBewerking.v2026p04.xlsx",
+   "header_row": 5,
+   "columns": {
+    "code": "SoortenBewerking",
+    "nl": "Omschrijving (NL)",
+    "en": "Description (ENG)",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL130": {
+   "lexicon": "nozzleType",
+   "title": "Nozzle type",
+   "file": "CL130.Spuitdoptype.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL131": {
+   "lexicon": "nozzle",
+   "title": "Spray nozzle",
+   "file": "CL131.MerkSpuitdop.v2026p02.xlsx",
+   "sheet": "Blad1",
+   "listid_also": [
+    "CL132"
+   ],
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL132": {
+   "lexicon": "waterQuantity",
+   "title": "Water quantity",
+   "file": "CL132.HoeveelheidWater.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL134": {
+   "lexicon": "sprayingMoment",
+   "title": "Spraying moment",
+   "file": "CL134.Spuitmoment.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL136": {
+   "lexicon": "airHumidity",
+   "title": "Air humidity",
+   "file": "CL136.Luchtvochtigheid.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL137": {
+   "lexicon": "presproutingMethod",
+   "title": "Pre-sprouting method",
+   "file": "CL137.MethodeVoorkiemen.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL138": {
+   "lexicon": "presproutingHzpc",
+   "title": "Pre-sprouting (HZPC)",
+   "file": "CL138.VoorkiemenHZPC.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL163": {
+   "lexicon": "legacyCropType",
+   "title": "Crop type (legacy)",
+   "file": "CL163.Gewassoort.v2016p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL209": {
+   "lexicon": "soilStructure",
+   "title": "Soil structure",
+   "file": "CL209.Bodemstructuur.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL232": {
+   "lexicon": "cropVariety",
+   "title": "Crop variety",
+   "file": "CL232.Rassenlijst EDI-Crop.v2026p14.xlsx",
+   "columns": {
+    "code": "Code ras",
+    "nl": "Naam ras",
+    "added": "Datum opvoer",
+    "modified": "Datum aanpassing",
+    "deleted": "Datum afvoer",
+    "notes": "Opmerking"
+   }
+  },
+  "CL235": {
+   "lexicon": "yesNoNotApplicable",
+   "title": "Yes / no / not applicable",
+   "file": "CL235.JaNeeNvt.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL241": {
+   "lexicon": "soilDisinfectant",
+   "title": "Soil disinfectant",
+   "file": "CL241.Grondontsmettingsmiddel.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL250": {
+   "lexicon": "country",
+   "title": "Country",
+   "file": "CL250.Landencode.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen",
+    "en": "Omschrijving"
+   }
+  },
+  "CL251": {
+   "lexicon": "cropProductionPurpose",
+   "title": "Crop production purpose",
+   "file": "CL251.Teeltdoelen.v2024p03.xlsx",
+   "sheet": "Teeltdoelen",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving NL",
+    "en": "Description ENG",
+    "fr": "Omschrijving FR",
+    "added": "Toegevoegd",
+    "modified": "Gewijzigd",
+    "deleted": "Vervallen",
+    "notes": "Opmerking"
+   }
+  },
+  "CL252": {
+   "lexicon": "cropSequencePosition",
+   "title": "Preceding, main or succeeding crop",
+   "file": "CL252.VoorHoofdVolgteelt.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving NL",
+    "en": "Description ENG",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL253": {
+   "lexicon": "cultivationPeriod",
+   "title": "Cultivation period",
+   "file": "CL253.Teeltperiode.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving NL",
+    "en": "Description ENG",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL254": {
+   "lexicon": "farmClassification",
+   "title": "Farm classification",
+   "file": "CL254.FarmClassification.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL255": {
+   "lexicon": "cultivationOrder",
+   "title": "Cultivation order",
+   "file": "CL255.Teeltsoort.v2021p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving NL",
+    "en": "Description ENG",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL256": {
+   "lexicon": "operationStatus",
+   "title": "Operation status",
+   "file": "CL256.StatusBewerking.v2018p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving NL",
+    "en": "Description ENG",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL257": {
+   "lexicon": "adviceType",
+   "title": "Advice type",
+   "file": "CL257.TypeAdvies.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL258": {
+   "lexicon": "datasetSpecification",
+   "title": "Dataset specification",
+   "file": "CL258.SpecificatieDataset.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL259": {
+   "lexicon": "cultivationGroup",
+   "title": "Cultivation group",
+   "file": "CL259.Teeltgroep.v2023p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving (NL)",
+    "en": "Omschrijving (ENG)",
+    "fr": "Omschrijving (FR)",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Vervallen",
+    "notes": "Opmerking"
+   }
+  },
+  "CL260": {
+   "lexicon": "cropGroup",
+   "title": "Crop group",
+   "file": "CL260.Gewasgroep.v2021p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Naam gewasgroep (NL)",
+    "en": "Name crop group (ENG)",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL261": {
+   "lexicon": "cropSubgroup",
+   "title": "Crop subgroup",
+   "file": "CL261.Subgewasgroep.v2021p01.xlsx",
+   "columns": {
+    "code": "Code sub-gewasgroep",
+    "nl": "Naam sub-gewasgroep (NL)",
+    "en": "Name sub crop group (ENG)",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL263": {
+   "lexicon": "cropType",
+   "title": "Crop type",
+   "file": "CL263.Crop types.v2026p02.xlsx",
+   "extra": {
+    "botanicalName": {
+     "col": "Botanische naam",
+     "description": "Botanical (Latin) name"
+    },
+    "eppoCode": {
+     "col": "Eppo-code",
+     "description": "EPPO code of the crop"
+    }
+   },
+   "columns": {
+    "code": "Code gewassoort (CL263)",
+    "nl": "Naam gewas (NL)",
+    "en": "Name crop (ENG)",
+    "fr": "Name crop (FR)",
+    "added": "Datum opvoer",
+    "modified": "Datum aangepast",
+    "deleted": "Datum afvoer",
+    "notes": "Opmerking"
+   }
+  },
+  "CL265": {
+   "lexicon": "cropFieldCharacteristic",
+   "title": "Crop field, operation and allocation characteristic",
+   "file": "CL265.CropFieldCharacteristics_TreatmentCharacteristics.v2026p02.xlsx",
+   "columns": {
+    "code": "Code",
+    "added": "Datum aanmaak",
+    "modified": "Datum aangepast",
+    "deleted": "Datum afvoer",
+    "nl": "Naam (NL)",
+    "en": "Naam (ENG)"
+   }
+  },
+  "CL267": {
+   "lexicon": "deliveryCharacteristic",
+   "title": "Delivery characteristic",
+   "file": "CL267.EigenschappenLeveringen.v2016p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Naam",
+    "added": "Datum aanmaak",
+    "deleted": "Datum afvoer"
+   }
+  },
+  "CL268": {
+   "lexicon": "soilCharacteristic",
+   "title": "Soil characteristic",
+   "file": "CL268.Bodemeigenschappen.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL269": {
+   "lexicon": "samplingProtocol",
+   "title": "Sampling protocol",
+   "file": "CL269.Bemonsteringsprotocol.v2026p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL270": {
+   "lexicon": "weather",
+   "title": "Weather",
+   "file": "CL270.Weersomstandigheden.v2017p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL271": {
+   "lexicon": "allocationType",
+   "title": "Allocation type",
+   "file": "CL271.AllocationTypeCode.v2024p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving NL",
+    "added": "Toegevoegd",
+    "modified": "Aangapast",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL272": {
+   "lexicon": "cropCondition",
+   "title": "Crop condition",
+   "file": "CL272.GewasToestand.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL274": {
+   "lexicon": "seedMixture",
+   "title": "Seed mixture",
+   "file": "CL274.Mengsels.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL277": {
+   "lexicon": "applicationSector",
+   "title": "Application sector",
+   "file": "CL277.Toepassingssectoren.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL278": {
+   "lexicon": "applicationArea",
+   "title": "Application area",
+   "file": "CL278.Toepassingsgebieden.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL282": {
+   "lexicon": "samplingPurpose",
+   "title": "Sampling purpose",
+   "file": "CL282.SamplingPurpose.v2023p01.xlsx",
+   "sheet": "Blad1",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL285": {
+   "lexicon": "weatherCondition",
+   "title": "Weather condition",
+   "file": "CL285.WeatherCondition.v2022p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "added": "Creation date",
+    "modified": "Mofification date",
+    "deleted": "Delete date",
+    "nl": "{Type}: {Level}"
+   }
+  },
+  "CL291": {
+   "lexicon": "culturalPractice",
+   "title": "Cultural practice (level 1)",
+   "file": "CL291.CulturalPractice.v2015p01.xlsx",
+   "header_row": 5,
+   "listid": false,
+   "columns": {
+    "code": 0,
+    "en": 1,
+    "nl": 2
+   }
+  },
+  "CL292": {
+   "lexicon": "operationTechnique",
+   "title": "Operation technique",
+   "file": "CL292.OperationTechnique.v2020p01.xlsx",
+   "header_row": 4,
+   "listid": false,
+   "columns": {
+    "code": 0,
+    "en": 1,
+    "nl": 2
+   }
+  },
+  "CL293": {
+   "lexicon": "culturalPracticeDetail",
+   "title": "Cultural practice (level 2)",
+   "file": "CL293.CulturalPractisce, CL292.OperationTechnique.v2016p01.xlsx",
+   "header_row": 5,
+   "listid": false,
+   "columns": {
+    "code": 3,
+    "en": 4,
+    "nl": 5
+   }
+  },
+  "CL294": {
+   "lexicon": "deviceClass",
+   "title": "ISO 11783 device class",
+   "file": "CL294.DeviceClasses.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Designator",
+    "en": "Designator"
+   }
+  },
+  "CL295": {
+   "lexicon": "harvestedProductType",
+   "title": "Harvested product type",
+   "file": "CL295.SoortGeoogstProdukt.v2022p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL297": {
+   "lexicon": "cultivationSystem",
+   "title": "Cultivation system",
+   "file": "CL297.TeeltSysteem.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen",
+    "notes": "Opmerking"
+   }
+  },
+  "CL298": {
+   "lexicon": "cultivationType",
+   "title": "Cultivation type",
+   "file": "CL298.CultivationType.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving NL",
+    "en": "Description ENG",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL299": {
+   "lexicon": "growthEnvironment",
+   "title": "Growth environment",
+   "file": "CL299.GrowthEnvironment.v2017p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Groeiomgeving NL",
+    "en": "GrowthEnvironment ENG",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen",
+    "notes": "Opmerking"
+   }
+  },
+  "CL300": {
+   "lexicon": "growthMedium",
+   "title": "Growth medium",
+   "file": "CL300.GrowthMedium.v2015p03.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "TeeltMedium NL",
+    "en": "GrowthMedium ENG",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen",
+    "notes": "Opmerking"
+   }
+  },
+  "CL301": {
+   "lexicon": "soilTurned",
+   "title": "Soil turned",
+   "file": "CL301.SoilTurned.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen",
+    "notes": "Opmerking",
+    "nl": "KerendNietkerend",
+    "en": "SoilTurned"
+   }
+  },
+  "CL302": {
+   "lexicon": "trackTillage",
+   "title": "Track tillage",
+   "file": "CL302.TrackTillage.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen",
+    "notes": "Opmerking",
+    "nl": "Rijpaden",
+    "en": "TrackTillage"
+   }
+  },
+  "CL361": {
+   "lexicon": "physicalForm",
+   "title": "Physical form of fertilizer",
+   "file": "CL361.CodeVorm.v2015p02.xlsx",
+   "columns": {
+    "code": "code",
+    "nl": "naam",
+    "en": "naam Engels",
+    "added": "Datum toegevoegd",
+    "deleted": "Datum vervallen"
+   }
+  },
+  "CL363": {
+   "lexicon": "nutrient",
+   "title": "Nutrient",
+   "file": "CL363.Nutrienten.v2022p01.xlsx",
+   "manual_lexicon": true,
+   "extra": {
+    "unit": {
+     "col": "eenheid",
+     "map": {
+      "procent": [
+       "nl.agroconnect.codelist.unit",
+       "P1"
+      ],
+      "float": [
+       "nl.agroconnect.codelist.unit",
+       "PH"
+      ]
+     }
+    },
+    "parentChild": {
+     "col": "parent [P] - child [C]",
+     "map": {
+      "P": "parent",
+      "C": "child"
+     }
+    }
+   },
+   "columns": {
+    "code": "code",
+    "nl": "naam NL",
+    "en": "naam Engels",
+    "added": "Datum toegevoegd",
+    "deleted": "Datum vervallen"
+   }
+  },
+  "CL364": {
+   "lexicon": "scopeOfApplicationType",
+   "title": "Scope of application type",
+   "file": "CL364.SoortTeelt.v2015p03.xlsx",
+   "columns": {
+    "code": "code",
+    "nl": "naam",
+    "en": "naam Engels",
+    "added": "Datum toegevoegd",
+    "deleted": "Datum vervallen",
+    "notes": "Opmerkingen"
+   }
+  },
+  "CL365": {
+   "lexicon": "packagingType",
+   "title": "Packaging type",
+   "file": "CL365.SoortVerpakking.v2017p01.xlsx",
+   "columns": {
+    "code": "code",
+    "nl": "naam NL",
+    "en": "name ENG",
+    "added": "Datum toegevoegd",
+    "deleted": "Datum vervallen"
+   }
+  },
+  "CL368": {
+   "lexicon": "medium",
+   "title": "Medium",
+   "file": "CL368.WijzeVanToediening.v2015p02.xlsx",
+   "columns": {
+    "code": "code",
+    "nl": "naam",
+    "added": "Datum toegevoegd",
+    "deleted": "Datum vervallen"
+   }
+  },
+  "CL369": {
+   "lexicon": "partyType",
+   "title": "Party type",
+   "file": "CL369.TypeRechtspersoon.v2015p01.xlsx",
+   "columns": {
+    "code": "code",
+    "nl": "naam",
+    "added": "Datum toegevoegd",
+    "deleted": "Datum vervallen"
+   }
+  },
+  "CL370": {
+   "lexicon": "physicalProperty",
+   "title": "Physical property",
+   "file": "CL370.FysischeEigenschap.v2026p01.xlsx",
+   "extra": {},
+   "columns": {
+    "code": "code",
+    "nl": "naam",
+    "en": "naam Engels",
+    "added": "Datum toegevoegd",
+    "deleted": "Datum vervallen"
+   }
+  },
+  "CL372": {
+   "lexicon": "fertilizerType",
+   "title": "Fertilizer type",
+   "file": "CL372.SoortenMeststoffen.v2016p01.xlsx",
+   "header_row": 6,
+   "fixup": "cl372",
+   "columns": {
+    "code": {
+     "join": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "added": "toegevoegd",
+    "modified": "aangepast",
+    "deleted": "afgevoerd",
+    "nl": [
+     13,
+     11,
+     9,
+     7
+    ]
+   }
+  },
+  "CL373": {
+   "lexicon": "pointLocationType",
+   "title": "Point location type",
+   "file": "CL373.PoinLocationTypeCode.v2015p01.xlsx",
+   "columns": {
+    "code": "code",
+    "nl": "naam",
+    "added": "Datum toegevoegd",
+    "deleted": "Datum vervallen"
+   }
+  },
+  "CL375": {
+   "lexicon": "registeredVariety",
+   "title": "Dutch variety register",
+   "file": "CL375.NederlandsRassengregister.v2017p01.xlsx",
+   "header_row": 6,
+   "listid": false,
+   "extra": {
+    "crop": {
+     "col": "Gewas",
+     "description": "Crop (Dutch name)"
+    }
+   },
+   "columns": {
+    "code": "Rvp-nr.",
+    "nl": "Rasbenaming",
+    "added": 7,
+    "deleted": 5
+   }
+  },
+  "CL380": {
+   "lexicon": "containerType",
+   "title": "Container type",
+   "file": "CL380.ContainerType.v2026p01.xlsx",
+   "listid_also": [
+    "CL365"
+   ],
+   "columns": {
+    "code": "code",
+    "nl": "naam NL",
+    "en": "name ENG",
+    "added": "Datum toegevoegd",
+    "deleted": "Datum vervallen"
+   }
+  },
+  "CL400": {
+   "lexicon": "messageType",
+   "title": "Message type",
+   "file": "CL400.MessageTypeCode.v2023p04.xlsx",
+   "sheet": "Blad1",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL401": {
+   "lexicon": "geoLocationType",
+   "title": "Geographic location type",
+   "file": "CL401.TypeGeoLocatie.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL403": {
+   "lexicon": "sampledObjectType",
+   "title": "Sampled object type",
+   "file": "CL403.SoortBemonsterdObject.v2026p01.xlsx",
+   "columns": {
+    "code": "code",
+    "nl": "definition NL",
+    "en": "definition ENG",
+    "added": "creation date",
+    "modified": "modification data",
+    "deleted": "deletion date"
+   }
+  },
+  "CL404": {
+   "lexicon": "feedAnalysisParameter",
+   "title": "Feed, silage and crop analysis parameter",
+   "file": "CL404.ParametersVoerKuilGewasOnderzoek.v2026p02.xlsx",
+   "extra": {
+    "unit": {
+     "ref": "nl.agroconnect.codelist.unit",
+     "description": "Unit, a code from the units of measurement code list (CL020)",
+     "col": "Unit id (CL020)"
+    }
+   },
+   "columns": {
+    "code": "Id",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Deleted",
+    "notes": "Notes",
+    "nl": "Name"
+   }
+  },
+  "CL405": {
+   "lexicon": "soilTextureClass",
+   "title": "Soil texture class",
+   "file": "CL405.Grondsoorten.v2023p02.xlsx",
+   "columns": {
+    "code": "code",
+    "nl": "name NL",
+    "en": "name ENG",
+    "fr": "name FR",
+    "added": "create date",
+    "modified": "modify date",
+    "deleted": "depricate date"
+   }
+  },
+  "CL406": {
+   "lexicon": "sampledProductType",
+   "title": "Sampled product type",
+   "file": "CL406.SoortBemonsterdProduct.v2026p04.xlsx",
+   "sheet": "CL406",
+   "columns": {
+    "code": "Code \nCL406",
+    "nl": "Omschrijving\nCl406",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Vervallen",
+    "notes": "Opmerking"
+   }
+  },
+  "CL407": {
+   "lexicon": "comparisonOperator",
+   "title": "Comparison operator",
+   "file": "CL407.GroterDan.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "added": "Toegevoegd/gewijzigd",
+    "deleted": "Vervallen",
+    "en": "Omschrijving"
+   }
+  },
+  "CL408": {
+   "lexicon": "sampledObjectCharacteristic",
+   "title": "Sampled object characteristic",
+   "file": "CL408.CharacteristicsSampledObject.v2026p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "modified": "Gewijzigd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL409": {
+   "lexicon": "laboratoryAuthorisation",
+   "title": "Laboratory authorisation code",
+   "file": "CL409.AutorisatiecodesLabs.v2015p02.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving"
+   }
+  },
+  "CL410": {
+   "lexicon": "responseStatus",
+   "title": "Response status",
+   "file": "CL410.Foutcodes.v2015p02.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving algemeen",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL411": {
+   "lexicon": "rvoCropType",
+   "title": "Crop type (RVO)",
+   "file": "CL411.CropTypeCode RVO.v2025.p01.xlsx",
+   "columns": {
+    "code": "RVO code",
+    "nl": "RVO omschrijving",
+    "added": "Begindatum geldigheid (vanaf)",
+    "deleted": "Einddatum geldigheid (tot)"
+   }
+  },
+  "CL412": {
+   "lexicon": "rvoUseTitle",
+   "title": "Use title (RVO)",
+   "file": "CL412.Gebruikstitel_RVO.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving"
+   }
+  },
+  "CL416": {
+   "lexicon": "tradeProductType",
+   "title": "Trade product type",
+   "file": "CL416.TradeProduct.v2022p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL417": {
+   "lexicon": "productCharacteristic",
+   "title": "Product characteristic",
+   "file": "CL417.ProductCharacteristics.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "deleted": "Verwijderd"
+   }
+  },
+  "CL418": {
+   "lexicon": "animalCategory",
+   "title": "Animal category",
+   "file": "CL418.Diercategorien.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Diersoort",
+    "notes": "Opmerking"
+   }
+  },
+  "CL419": {
+   "lexicon": "feedType",
+   "title": "Feed type",
+   "file": "CL419.Voersoorten.v2025p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "toegevoegd",
+    "modified": "aangepast",
+    "deleted": "verwijderd"
+   }
+  },
+  "CL420": {
+   "lexicon": "feedSupplier",
+   "title": "Feed supplier",
+   "file": "CL420.Leveranciersnummers.v2026p08.xlsx",
+   "columns": {
+    "code": "LeveranciersNummer",
+    "nl": "Naam diervoederleverancier",
+    "added": "invoerdatum",
+    "modified": "aangepast",
+    "deleted": "afvoerdatum",
+    "notes": "opmerking"
+   }
+  },
+  "CL424": {
+   "lexicon": "observationInterpretation",
+   "title": "Observation interpretation",
+   "file": "CL424.InterpretationObservation.v2021p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "toegevoegd",
+    "modified": "aangepast",
+    "deleted": "verwijderd"
+   }
+  },
+  "CL431": {
+   "lexicon": "cropFieldStatus",
+   "title": "Crop field status",
+   "file": "CL431.CropFieldStatusCode.v2022p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving Nederlands",
+    "en": "Omschrijving Engels",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL432": {
+   "lexicon": "determinationRating",
+   "title": "Determination rating",
+   "file": "CL432.WaarderingBepaling.v2017p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving Nederlands",
+    "en": "Omschrijving Engels",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL434": {
+   "lexicon": "greenlinqOperationType",
+   "title": "Operation type (GreenlinQdata)",
+   "file": "CL434.SoortenBewerkingen_GreenlinQdata.v2017p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Naam"
+   }
+  },
+  "CL440": {
+   "lexicon": "rvoManureType",
+   "title": "Manure type (RVO, fertilizer act)",
+   "file": "CL440.RVO_SoortenMeststoffen_Meststoffenwet.v2026p01.xlsx",
+   "extra": {
+    "nitrogenPerTon": {
+     "col": "Kg stikstof per ton",
+     "description": "Kg nitrogen per ton (as text, decimal point)"
+    },
+    "phosphatePerTon": {
+     "col": "Kg fosfaat per ton",
+     "description": "Kg phosphate per ton (as text, decimal point)"
+    }
+   },
+   "columns": {
+    "code": "Mestcode",
+    "nl": "{Diersoort}: {Omschrijving}",
+    "added": "aangemaakt datum",
+    "deleted": "vervallen datum",
+    "modified": "aangepast datum"
+   }
+  },
+  "CL445": {
+   "lexicon": "manureAnalysisParameter",
+   "title": "Manure analysis parameter",
+   "file": "CL445.ParametersMestonderzoek.v2021p02.xlsx",
+   "extra": {
+    "unit": {
+     "ref": "nl.agroconnect.codelist.unit",
+     "description": "Unit, a code from the units of measurement code list (CL020)",
+     "col": "Unit code"
+    }
+   },
+   "columns": {
+    "code": "Id",
+    "nl": "Name Dutch",
+    "en": "Name English",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Deleted",
+    "notes": "Notes"
+   }
+  },
+  "CL447": {
+   "lexicon": "substrateAnalysisParameter",
+   "title": "Horticulture substrate analysis parameter",
+   "file": "CL447.ParametersSubstrateAnalysisHorticulture.v2024p01.xlsx",
+   "extra": {
+    "unit": {
+     "ref": "nl.agroconnect.codelist.unit",
+     "description": "Unit, a code from the units of measurement code list (CL020)",
+     "col": "Unit Id (CL020)"
+    }
+   },
+   "columns": {
+    "code": "Id",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Deleted",
+    "notes": "Notes",
+    "nl": "Name"
+   }
+  },
+  "CL448": {
+   "lexicon": "cropCheckParameter",
+   "title": "Crop check analysis parameter",
+   "file": "CL448.ParametersCropCheck.v2022p01.xlsx",
+   "extra": {
+    "unit": {
+     "ref": "nl.agroconnect.codelist.unit",
+     "description": "Unit, a code from the units of measurement code list (CL020)",
+     "col": "Unit Id (CL020)"
+    }
+   },
+   "columns": {
+    "code": "Id",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Deleted",
+    "notes": "Notes",
+    "nl": "Name"
+   }
+  },
+  "CL450": {
+   "lexicon": "feedAdditiveType",
+   "title": "Feed additive type",
+   "file": "CL450.TypenAdditievenDiervoer.v2022p02.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "modified": "Gewijzigd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL451": {
+   "lexicon": "manureAdditiveType",
+   "title": "Manure additive type",
+   "file": "CL451.TypenMestAdditieven.v2024p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "modified": "Gewijzigd",
+    "deleted": "Vervallen"
+   }
+  },
+  "CL460": {
+   "lexicon": "animalSubcategory",
+   "title": "Animal subcategory",
+   "file": "CL460.SubDiercategorieCode.v2023p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Diersoort",
+    "notes": "Opmerking"
+   }
+  },
+  "CL461": {
+   "lexicon": "observedObjectPart",
+   "title": "Part of observed object",
+   "file": "CL461.PartObservedObjectCode.v2024p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "notes": "Remark",
+    "nl": "Name"
+   }
+  },
+  "CL499": {
+   "lexicon": "compostSludgeParameter",
+   "title": "Compost and sludge analysis parameter",
+   "file": "CL499.ParametersCompost_Sludge.v2023p03.xlsx",
+   "extra": {
+    "unit": {
+     "ref": "nl.agroconnect.codelist.unit",
+     "description": "Unit, a code from the units of measurement code list (CL020)",
+     "col": "Unit code"
+    }
+   },
+   "columns": {
+    "code": "Id",
+    "nl": "Name Dutch",
+    "en": "Name English",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Deleted",
+    "notes": "Notes"
+   }
+  },
+  "CL500": {
+   "lexicon": "articleGroup",
+   "title": "Article group",
+   "file": "CL500.Artikelgroepcode.v2019p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Naam bepaling",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Verwijderd"
+   }
+  },
+  "CL550": {
+   "lexicon": "pigHealthCondition",
+   "title": "Pig health condition (DGR)",
+   "file": "CL550.DGR_AnimalHealthCondition, v2026p01.xlsx",
+   "header_row": 6,
+   "listid": false,
+   "columns": {
+    "code": "Code Aandoening",
+    "nl": [
+     "Detaillering",
+     "Subgroep",
+     "Hoofdgroep"
+    ],
+    "en": "ENGLISH",
+    "de": "DEUTSCH"
+   }
+  },
+  "CL551": {
+   "lexicon": "bacteriaParameter",
+   "title": "Bacteria analysis parameter",
+   "file": "CL551.ParametersBacteria.v2022p01.xlsx",
+   "extra": {
+    "unit": {
+     "ref": "nl.agroconnect.codelist.unit",
+     "description": "Unit, a code from the units of measurement code list (CL020)",
+     "col": "Unit code"
+    }
+   },
+   "columns": {
+    "code": "Id",
+    "nl": "Name Dutch",
+    "en": "Name English",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Deleted",
+    "notes": "Notes"
+   }
+  },
+  "CL601": {
+   "lexicon": "tradeMessageType",
+   "title": "Trade message type",
+   "file": "CL601.MessageTypeCode.v2019p02.xlsx",
+   "columns": {
+    "code": "Code",
+    "en": "Name ENG",
+    "added": "Creation data",
+    "deleted": "Deletion data",
+    "notes": "Remark"
+   }
+  },
+  "CL602": {
+   "lexicon": "documentStatus",
+   "title": "Document status",
+   "file": "CL602.DocumentStatusCode.v2019p02.xlsx",
+   "columns": {
+    "code": "Code",
+    "en": "Name ENG",
+    "added": "Creation data",
+    "deleted": "Deletion data",
+    "notes": "Remark"
+   }
+  },
+  "CL603": {
+   "lexicon": "textFunctionType",
+   "title": "Text function type",
+   "file": "CL603.TextFunctionTypeCode.v2019p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "en": "Name ENG",
+    "added": "Creation data",
+    "deleted": "Deletion data",
+    "notes": "Remark"
+   }
+  },
+  "CL604": {
+   "lexicon": "schemeIdType",
+   "title": "Scheme id type",
+   "file": "CL604.SchemeIDType.v2019p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "en": "Name ENG",
+    "added": "Creation data",
+    "deleted": "Deletion data",
+    "notes": "Remark"
+   }
+  },
+  "CL605": {
+   "lexicon": "productUnitType",
+   "title": "Product unit type",
+   "file": "CL605.ProductUnitTypeCode.v2019p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "en": "Name ENG",
+    "added": "Creation data",
+    "deleted": "Deletion data",
+    "notes": "Remark"
+   }
+  },
+  "CL606": {
+   "lexicon": "eventType",
+   "title": "Event type",
+   "file": "CL606.EventTypeCode.v2019p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "en": "Name ENG",
+    "added": "Creation data",
+    "deleted": "Deletion data",
+    "notes": "Remark"
+   }
+  },
+  "CL607": {
+   "lexicon": "animalIdType",
+   "title": "Animal id type",
+   "file": "CL607.AnimalIDTypeType.v2025p01.xlsx",
+   "sheet": "Blad1",
+   "columns": {
+    "code": "Code",
+    "en": "Name ENG",
+    "added": "Creation date",
+    "modified": "Modification date",
+    "deleted": "Deprication date",
+    "notes": "Remark"
+   }
+  },
+  "CL608": {
+   "lexicon": "pigCategoryEdi",
+   "title": "Pig category (EDI-Pigs, deprecated)",
+   "file": "CL608.PigCategoryCode.v2019p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "en": "Name ENG",
+    "added": "Creation data",
+    "deleted": "Deletion data",
+    "notes": "Remark"
+   }
+  },
+  "CL609": {
+   "lexicon": "animalCharacteristic",
+   "title": "Animal characteristic",
+   "file": "CL609.AnimalCharacteristicCodeType.v2025p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "en": "Name ENG",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Depricated",
+    "notes": "Remark"
+   }
+  },
+  "CL610": {
+   "lexicon": "slaughterEventCharacteristic",
+   "title": "Slaughter event characteristic",
+   "file": "CL610.SlaughterEventCharacteristicCodeType.xlsx",
+   "columns": {
+    "code": "Code",
+    "en": "Name ENG",
+    "added": "Creation data",
+    "deleted": "Deletion data",
+    "notes": "Remark"
+   }
+  },
+  "CL611": {
+   "lexicon": "treatmentType",
+   "title": "Treatment type",
+   "file": "CL611.TreatmentCodeType.xlsx",
+   "columns": {
+    "code": "Code",
+    "en": "Name ENG",
+    "added": "Creation data",
+    "deleted": "Deletion data",
+    "notes": "Remark"
+   }
+  },
+  "CL612": {
+   "lexicon": "reasonForRemovalLegacy",
+   "title": "Reason for removal (legacy)",
+   "file": "CL612.ReasonForRemovalCodeType.xlsx",
+   "columns": {
+    "code": "Code",
+    "en": "Name ENG",
+    "added": "Creation data",
+    "deleted": "Deletion data",
+    "notes": "Remark"
+   }
+  },
+  "CL614": {
+   "lexicon": "slaughterFinding",
+   "title": "Slaughterhouse finding",
+   "file": "CL614.FindingCodes_Slaughtherhouse.v2026p01.xlsx",
+   "columns": {
+    "code": "Finding Code",
+    "nl": "Description Dutch",
+    "en": "Description English",
+    "added": "Valid From",
+    "deleted": "Valid To"
+   }
+  },
+  "CL640": {
+   "lexicon": "poultryQualityCharacteristic",
+   "title": "Poultry quality characteristic",
+   "file": "CL640.QualityCharacteristicsPoultry_Plukon.v2019p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Name NL",
+    "en": "Name ENG",
+    "de": "Name Germany",
+    "added": "Creation data",
+    "deleted": "Deletion data",
+    "notes": "Remark"
+   }
+  },
+  "CL641": {
+   "lexicon": "poultryChargeOrPremium",
+   "title": "Poultry charge or premium",
+   "file": "CL641.ChargeOrPremiumCodeTypePoultry.v2022p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Name NL",
+    "en": "Name ENG",
+    "de": "Name DE",
+    "added": "Creation date",
+    "modified": "Modification date",
+    "deleted": "Deletion date",
+    "notes": "Remark"
+   }
+  },
+  "CL643": {
+   "lexicon": "pigBreedingValue",
+   "title": "Pig breeding value (Topigs Norsvin)",
+   "file": "CL643.BreedingCharacteristicsTopigsNorsvin.v2024p01.xlsx",
+   "columns": {
+    "code": "Code EBV",
+    "nl": "Dutch",
+    "en": "English",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Deprecated",
+    "notes": "Comment"
+   }
+  },
+  "CL645": {
+   "lexicon": "pigSkinColour",
+   "title": "Pig skin colour",
+   "file": "CL645.SkinColorPig.v2020p01.xlsx",
+   "columns": {
+    "code": "Value",
+    "en": "Description (ENG)",
+    "added": "Date created",
+    "modified": "Date modified",
+    "deleted": "Date deleted"
+   }
+  },
+  "CL646": {
+   "lexicon": "slaughterhouse",
+   "title": "Slaughterhouse",
+   "file": "CL646.SlaughterhouseIdentifierType.v2020p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Name (NL)",
+    "en": "Name (ENG)",
+    "added": "Added",
+    "modified": "Modified",
+    "deleted": "Deleted"
+   }
+  },
+  "CL649": {
+   "lexicon": "pigChargeOrPremium",
+   "title": "Pig charge or premium",
+   "file": "CL649.AnimalChargeOrPremiumCodeType.v2023p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Name (NL)",
+    "en": "Name (ENG)",
+    "added": "Added",
+    "modified": "Modified",
+    "deleted": "Deprecated"
+   }
+  },
+  "CL650": {
+   "lexicon": "animalGroupChargeOrPremium",
+   "title": "Animal group charge or premium",
+   "file": "CL650.AnimalGroupChargeOrPremiumCodeType.v2020p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Name (NL)",
+    "en": "Name (ENG)",
+    "added": "Added",
+    "modified": "Modified",
+    "deleted": "Deleted"
+   }
+  },
+  "CL651": {
+   "lexicon": "slaughterAnimalCategory",
+   "title": "Slaughterhouse animal category",
+   "file": "CL651.AnimalCategorySlaughterhouseCodeType.v2023p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Name (NL)",
+    "en": "Name (ENG)",
+    "added": "Added",
+    "modified": "Modified",
+    "deleted": "Deprecated"
+   }
+  },
+  "CL652": {
+   "lexicon": "slaughterCharacteristic",
+   "title": "Slaughter characteristic",
+   "file": "CL652.SlaughterCharacteristicCodeType.v2025p01.xlsx",
+   "sheet": "PDC_BRONMATERIALEN",
+   "extra": {
+    "unit": {
+     "ref": "nl.agroconnect.codelist.unit",
+     "description": "Unit, a code from the units of measurement code list (CL020)",
+     "col": "Unit, dimension code cl020"
+    }
+   },
+   "columns": {
+    "code": "Code\nADED nr",
+    "nl": "Name (NL)",
+    "en": "Name (ENG)",
+    "de": "Name (DE)",
+    "added": "Added",
+    "modified": "Modified",
+    "deleted": "Deleted",
+    "notes": "Remark"
+   }
+  },
+  "CL654": {
+   "lexicon": "inseminationType",
+   "title": "Insemination type",
+   "file": "CL654.inseminationTypeCodeType.v2021p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Name (NL)",
+    "en": "Name (ENG)",
+    "added": "Added",
+    "modified": "Modified",
+    "deleted": "Deleted"
+   }
+  },
+  "CL655": {
+   "lexicon": "semenCategory",
+   "title": "Semen category (Topigs Norsvin)",
+   "file": "CL655.SemenCategory_TopigsNorsvin.v2021p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "added": "Added",
+    "modified": "Modified",
+    "deleted": "Deleted",
+    "nl": "Description"
+   }
+  },
+  "CL656": {
+   "lexicon": "slaughterLocation",
+   "title": "Slaughter location",
+   "file": "CL656.IdentifiersSlaughterlocations.v2021p02.xlsx",
+   "columns": {
+    "code": "Code",
+    "added": "Added",
+    "modified": "Modified",
+    "deleted": "Deleted",
+    "nl": "language code"
+   }
+  },
+  "CL657": {
+   "lexicon": "pigProductionConcept",
+   "title": "Pig production concept",
+   "file": "CL657.ProductionConceptPigsCodeType.v2021p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Description (NL)",
+    "en": "Name (ENG)",
+    "added": "Added",
+    "modified": "Modified",
+    "deleted": "Deleted"
+   }
+  },
+  "CL658": {
+   "lexicon": "slaughterExtraFinding",
+   "title": "Extra slaughter finding",
+   "file": "CL658.ExtraWaarnemingenSlachterij.v2021p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "added": "Added",
+    "modified": "Modified",
+    "deleted": "Deleted",
+    "nl": "Short description"
+   }
+  },
+  "CL659": {
+   "lexicon": "poultryBreed",
+   "title": "Poultry breed",
+   "file": "CL659.PoultryAnimalBreedCode.v2021p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "added": "Creation date",
+    "modified": "Modification date",
+    "deleted": "Deletion date",
+    "notes": "Remark",
+    "nl": "Name",
+    "en": "Name"
+   }
+  },
+  "CL661": {
+   "lexicon": "poultryDiagnosis",
+   "title": "Poultry diagnosis",
+   "file": "CL661.PoultryDiagnoseCode.v2023p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Translation NL",
+    "de": "Translation DE",
+    "added": "Creation date",
+    "modified": "Modification date",
+    "deleted": "Deletion date",
+    "notes": "Remark",
+    "en": "Name"
+   }
+  },
+  "CL663": {
+   "lexicon": "pigCategory",
+   "title": "Pig category",
+   "file": "CL663.PigCategoryCodeType.v2024p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "en": "Name ENG",
+    "added": "Creation data",
+    "modified": "Mdification date",
+    "deleted": "Deletion data",
+    "notes": "Remark"
+   }
+  },
+  "CL664": {
+   "lexicon": "reasonForRemoval",
+   "title": "Reason for removal",
+   "file": "CL664.ReasonForRemovalCodeType.v2026p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "en": "Name ENG",
+    "added": "Creation data",
+    "deleted": "Deletion data",
+    "notes": "Remark"
+   }
+  },
+  "CL670": {
+   "lexicon": "poultryProductionConcept",
+   "title": "Poultry production concept",
+   "file": "CL670.productionConceptPoultryCodeType.v2023p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Name NL",
+    "en": "Name ENG",
+    "de": "Name DE",
+    "added": "Creation date",
+    "modified": "Modification date",
+    "deleted": "Deletion date",
+    "notes": "Remark"
+   }
+  },
+  "CL671": {
+   "lexicon": "poultryCoccidiostatic",
+   "title": "Poultry coccidiostatic",
+   "file": "CL671.PoultryCoccidiostatics.v2023p01.xlsx",
+   "key": "{Registration number}_{Permitted in country}",
+   "extra": {
+    "country": {
+     "col": "Permitted in country",
+     "description": "Country in which the product is permitted (ISO 3166 alpha-2)"
+    }
+   },
+   "columns": {
+    "code": "Registration number",
+    "added": "Creation date",
+    "modified": "Modification date",
+    "deleted": "Deletion date",
+    "notes": "Remark",
+    "nl": "Name",
+    "en": "Name"
+   }
+  },
+  "CL672": {
+   "lexicon": "poultryMedicine",
+   "title": "Poultry medicine",
+   "file": "CL672.PoultryMedicine.v2023p01.xlsx",
+   "key": "{Registration number}_{Permitted in country}",
+   "extra": {
+    "country": {
+     "col": "Permitted in country",
+     "description": "Country in which the product is permitted (ISO 3166 alpha-2)"
+    }
+   },
+   "columns": {
+    "code": "Registration number",
+    "added": "Creation date",
+    "modified": "Modification date",
+    "deleted": "Deletion date",
+    "notes": "Remark",
+    "nl": "Name",
+    "en": "Name"
+   }
+  },
+  "CL673": {
+   "lexicon": "poultryVaccine",
+   "title": "Poultry vaccine",
+   "file": "CL673.PoultryVaccinations.v2023p01.xlsx",
+   "key": "{Registration number}_{Permitted in country}",
+   "extra": {
+    "country": {
+     "col": "Permitted in country",
+     "description": "Country in which the product is permitted (ISO 3166 alpha-2)"
+    }
+   },
+   "columns": {
+    "code": "Registration number",
+    "added": "Creation date",
+    "modified": "Modification date",
+    "deleted": "Deletion date",
+    "notes": "Remark",
+    "nl": "Name",
+    "en": "Name"
+   }
+  },
+  "CL674": {
+   "lexicon": "poultryLitterType",
+   "title": "Poultry litter type",
+   "file": "CL674.PoultryLitterType.v2023p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Translation NL",
+    "de": "Translation DE",
+    "added": "Creation date",
+    "modified": "Modification data",
+    "deleted": "Deletion date",
+    "notes": "Remark",
+    "en": "Name"
+   }
+  },
+  "CL675": {
+   "lexicon": "observerType",
+   "title": "Observer type",
+   "file": "CL675.ObserverTypeCodeType.v2023p01.xlsx",
+   "columns": {
+    "code": "code",
+    "added": "added",
+    "modified": "modified",
+    "deleted": "deleted",
+    "nl": "description",
+    "en": "description"
+   }
+  },
+  "CL676": {
+   "lexicon": "observedObjectType",
+   "title": "Observed object type",
+   "file": "CL676.ObservedObjectTypeCodeType.v2023p01.xlsx",
+   "columns": {
+    "code": "code",
+    "added": "added",
+    "modified": "modified",
+    "deleted": "deleted",
+    "nl": "description",
+    "en": "description"
+   }
+  },
+  "CL677": {
+   "lexicon": "observerIdType",
+   "title": "Observer id type",
+   "file": "CL677.ObserverIdTypeCodeType.v2023p01.xlsx",
+   "columns": {
+    "code": "code",
+    "added": "added",
+    "modified": "modified",
+    "deleted": "deleted",
+    "nl": "description",
+    "en": "description"
+   }
+  },
+  "CL701": {
+   "lexicon": "gdResultReliability",
+   "title": "Analysis result reliability (GD)",
+   "file": "CL701.Resultaten_GD.v2017p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Verwijderd"
+   }
+  },
+  "CL702": {
+   "lexicon": "gdAnimalSpecies",
+   "title": "Animal species (GD)",
+   "file": "CL702.Diersoorten_GD.v2017p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Verwijderd"
+   }
+  },
+  "CL703": {
+   "lexicon": "gdDetermination",
+   "title": "Determination and method (GD)",
+   "file": "CL703.Bepalingen_en_methodes_GD.v2026p03.xlsx",
+   "columns": {
+    "code": "Code bepaling",
+    "nl": "Naam bepaling",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Verwijderd"
+   }
+  },
+  "CL704": {
+   "lexicon": "gdSourceMaterial",
+   "title": "Source material (GD)",
+   "file": "CL704.Bronmaterialen_GD.v2017p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Naam bepaling",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Verwijderd"
+   }
+  },
+  "CL707": {
+   "lexicon": "partyIdentifierTypeLegacy",
+   "title": "Party identifier type (legacy)",
+   "file": "CL707.PartyIdentifierType.v2020p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Naam bepaling (NL)",
+    "en": "Name (ENG)",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Verwijderd"
+   }
+  },
+  "CL709": {
+   "lexicon": "partyIdentifierType",
+   "title": "Party identifier type",
+   "file": "CL709.PartyIdentifierType.v2026p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Name (NL)",
+    "en": "Name (ENG)",
+    "added": "Added",
+    "modified": "Modified",
+    "deleted": "Deleted",
+    "notes": "Remark"
+   }
+  },
+  "CL761": {
+   "lexicon": "frieslandCampinaArticle",
+   "title": "Article (FrieslandCampina)",
+   "file": "CL761.Artikelcodering_FrieslandCampina.v2026p01.xlsx",
+   "header_row": 5,
+   "listid": false,
+   "columns": {
+    "code": "artikelcode",
+    "nl": "artikel naam",
+    "added": "toegevoegd",
+    "modified": "aangepast",
+    "deleted": "vervallen"
+   }
+  },
+  "CL763": {
+   "lexicon": "dairyFactory",
+   "title": "Dairy factory",
+   "file": "CL763.Fabrieksnummers_eDairy.v2026p01.xlsx",
+   "columns": {
+    "code": "Fabrieksnummer",
+    "notes": "opmerking",
+    "nl": "Fabrieksnaam"
+   }
+  },
+  "CL764": {
+   "lexicon": "grasLedgerAccount",
+   "title": "GRAS ledger account",
+   "file": "CL764.GRAS Zuivel.v2018p01.xlsx",
+   "columns": {
+    "code": "GRAS-code",
+    "nl": "omschrijving grootboerkrekening"
+   }
+  },
+  "CL769": {
+   "lexicon": "paymentReferencedCharacteristic",
+   "title": "Payment referenced characteristic",
+   "file": "CL769.PaymentRefererencedCharacteristicCode.v2022p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Verwijderd",
+    "en": "Naam bepaling"
+   }
+  },
+  "CL770": {
+   "lexicon": "mplCharacteristicDomain",
+   "title": "Milk production characteristic domain",
+   "file": "CL770.MPU_CharacteristicDomainCodeType.v2020p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Naam bepaling",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Verwijderd"
+   }
+  },
+  "CL771": {
+   "lexicon": "mplCharacteristic",
+   "title": "Milk production characteristic",
+   "file": "CL771.MPL_CharacteristicCodeType.v2020p01.xlsx",
+   "extra": {
+    "unit": {
+     "ref": "nl.agroconnect.codelist.unit",
+     "description": "Unit, a code from the units of measurement code list (CL020)",
+     "col": "Eenheid (CL020)"
+    }
+   },
+   "columns": {
+    "code": "Code",
+    "nl": "Naam bepaling",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Verwijderd",
+    "notes": "Opmerking"
+   }
+  },
+  "CL772": {
+   "lexicon": "bovineDiagnosis",
+   "title": "Bovine diagnosis",
+   "file": "CL772.AandoeningenRund.v2025p01.xlsx",
+   "sheet": "Gehele lijst",
+   "header_row": 27,
+   "listid": false,
+   "key": "{type diagnose}_{code diagnose}",
+   "extra": {
+    "diagnosisType": {
+     "col": "type diagnose",
+     "description": "Diagnosis type: 1 respiratory, 2 stomach/intestines, 3 legs/claws, ... (see CL772)"
+    },
+    "healingPeriodDays": {
+     "col": "genezingstermijn",
+     "type": "integer",
+     "description": "Healing period in days"
+    }
+   },
+   "columns": {
+    "code": "code diagnose",
+    "nl": "naam diagnose"
+   }
+  },
+  "CL780": {
+   "lexicon": "aggregationLevel",
+   "title": "Aggregation level",
+   "file": "CL780.companyCharacteristicCodeType.v2023p02.xlsx",
+   "columns": {
+    "code": "Code",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Verwijderd",
+    "en": "Naam bepaling"
+   }
+  },
+  "CL782": {
+   "lexicon": "carcassOrgan",
+   "title": "Carcass and organ code (Vion)",
+   "file": "CL782.Carcass_OrganCodesVion.v2023p01.xlsx",
+   "key": "{@codeType}_{Code}",
+   "extra": {
+    "codeType": {
+     "col": "Type",
+     "map": {
+      "Carcass code (Slaughter details)": "carcass",
+      "Organ code (Slaughter details)": "organ"
+     },
+     "description": "Whether the code is a carcass code or an organ code"
+    }
+   },
+   "columns": {
+    "code": "Code",
+    "nl": "Name NL",
+    "added": "Creation date",
+    "modified": "Modification date",
+    "deleted": "Deletion date",
+    "notes": "Remark"
+   }
+  },
+  "CL800": {
+   "lexicon": "ublItemProperty",
+   "title": "UBL 2.1 invoice item property",
+   "file": "CL800.ItemPropertiesUBLinvoice.v2021p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "added": "Created",
+    "modified": "Modifief",
+    "deleted": "Deleted",
+    "nl": "Name"
+   }
+  },
+  "CL888": {
+   "lexicon": "fieldUse",
+   "title": "Field use",
+   "file": "CL888.FieldUseCode.v2024p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving",
+    "en": "Description ENG",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen",
+    "notes": "Opmerking"
+   }
+  },
+  "CL891": {
+   "lexicon": "cultivationContainer",
+   "title": "Cultivation container",
+   "file": "CL891.CultivationContainer.v2015p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Bame NL",
+    "en": "Name ENG",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen",
+    "notes": "Opmerking"
+   }
+  },
+  "CL892": {
+   "lexicon": "qualityResult",
+   "title": "Quality result",
+   "file": "CL892.QualityResultCode.v2015p02.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Bame NL",
+    "en": "Name ENG",
+    "added": "Toegevoegd",
+    "deleted": "Vervallen",
+    "notes": "Opmerking"
+   }
+  },
+  "CL902": {
+   "lexicon": "fuelType",
+   "title": "Fuel type",
+   "file": "CL902.FuelTypes.v2025p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Naam bepaling",
+    "added": "Toegevoegd",
+    "modified": "Aangepast",
+    "deleted": "Verwijderd"
+   }
+  },
+  "CL903": {
+   "lexicon": "klwFertilizerType",
+   "title": "Fertilizer type (KLW)",
+   "file": "CL903.FertilizerTypeCodeKLW.v2026p01.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving (NL)",
+    "en": "Description (EN)",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Depricated",
+    "notes": "Notes"
+   }
+  },
+  "CL961": {
+   "lexicon": "rvoCropCategory",
+   "title": "Crop category (RVO)",
+   "file": "CL961.GewasCategorie_RVO_PDOK_BRP.v202601.xlsx",
+   "columns": {
+    "code": "Code",
+    "nl": "Omschrijving (NL)",
+    "en": "Description (ENG)",
+    "added": "Created",
+    "modified": "Modified",
+    "deleted": "Deleted"
+   }
+  }
+ },
+ "skip": {
+  "CL032": {
+   "files": [
+    "CL032.Plantenrassen.v2015p01.xlsx"
+   ],
+   "reason": "crop/variety combination (two codes per row), superseded by CL264"
+  },
+  "CL264": {
+   "files": [
+    "CL264.GewassenRassen.v2026p14.xlsx"
+   ],
+   "reason": "mapping table crop (CL263) x variety (CL232)"
+  },
+  "CL273": {
+   "files": [
+    "CL273.Bodembeslag.v2017p01.draft.xlsx",
+    "CL273.Bodembeslag.v2999p01.draft.xlsx"
+   ],
+   "reason": "only draft versions available"
+  },
+  "CL275": {
+   "files": [
+    "CL275.GewassoortMengsel.v2015p01.xlsx"
+   ],
+   "reason": "mapping table crop x mixture"
+  },
+  "CL276": {
+   "files": [
+    "CL276.TeeltobjectRasmengsel.v2015p01.xlsx"
+   ],
+   "reason": "mapping table crop x variety mixture"
+  },
+  "CL290": {
+   "files": [
+    "CL290.Koppeltabel CL291 CL292 CL293.v2015p01_depricated.xlsx"
+   ],
+   "reason": "mapping table CL291/CL292/CL293 (deprecated)"
+  },
+  "CL296": {
+   "files": [
+    "CL296.Koppeltabel gewassoort - teeltdoel.v2024p01.xlsx"
+   ],
+   "reason": "mapping table crop type (CL263) x production purpose (CL251)"
+  },
+  "CL421": {
+   "files": [
+    "CL421.Koppeltabel EDI-Crop gewascodes CL263 en RVO-gewascodes CL411.v2024p01.xlsx"
+   ],
+   "reason": "mapping table CL263/CL251 -> CL411"
+  },
+  "CL430": {
+   "files": [
+    "CL430.Koppeltabel Organisaties-GewasSoorten.v2021p03.xlsx"
+   ],
+   "reason": "mapping table organisation (CL031) x crop type (CL263)"
+  },
+  "CL433": {
+   "files": [
+    "CL433.Draft ZiektenEnPlagen_GreenlinQdata.v2017p01.xlsx"
+   ],
+   "reason": "draft list"
+  },
+  "CL462": {
+   "files": [
+    "CL462.AllocationTypeCode.v2024p01.xlsx"
+   ],
+   "reason": "file contains the data of CL461 (copy error in the source)"
+  },
+  "CL510": {
+   "files": [
+    "CL510.Mapping_CL263_CL251_CL888_naar_CL411.v2025p02.xlsx"
+   ],
+   "reason": "mapping table CL263/CL251/CL888 -> CL411"
+  },
+  "CL668": {
+   "files": [
+    "CL668.Vaccine_Medicine_IDs_Poultry_Plukon_v4.v2023p02.xlsx"
+   ],
+   "reason": "mapping of Plukon ids to CL671-CL674 codes"
+  },
+  "CL760": {
+   "files": [
+    "CL760.Artikelcodering_Qlip.v2026p01.xlsx"
+   ],
+   "reason": "database query dumps (9 sheets) without a single code list; needs domain input"
+  },
+  "CL889": {
+   "files": [
+    "CL889.Koppeltabel CL263, CL888 en CL411.v2015p01.xls"
+   ],
+   "reason": "mapping table CL263/CL888/CL411"
+  },
+  "CL762": {
+   "files": [
+    "CL762.Melkonderzoek codering Qlip.v2021p01.xls"
+   ],
+   "reason": "old Excel .xls format: needs libreoffice-calc (not installed) to read"
+  },
+  "CL767": {
+   "files": [
+    "CL767.Kwaliteitsonderzoek tankmelk.v2018p01.xls"
+   ],
+   "reason": "old Excel .xls format: needs libreoffice-calc (not installed) to read"
+  },
+  "CL282 (old)": {
+   "files": [
+    "CL282.Doel bemonstering.v2020p01.xlsx"
+   ],
+   "reason": "superseded by CL282.SamplingPurpose.v2023p01.xlsx"
+  },
+  "CL400 (old)": {
+   "files": [
+    "CL400.TypeBericht.v2024p01_old.xlsx"
+   ],
+   "reason": "superseded by CL400.MessageTypeCode.v2023p04.xlsx"
+  },
+  "CL607 (old)": {
+   "files": [
+    "CL607.AnimalIDTypeType.v2023p03.xlsx"
+   ],
+   "reason": "superseded by CL607.AnimalIDTypeType.v2025p01.xlsx"
+  },
+  "CL652 (old)": {
+   "files": [
+    "CL652.SlaughterCharacteristicCodeType.v2023p02.xlsx"
+   ],
+   "reason": "superseded by CL652.SlaughterCharacteristicCodeType.v2025p01.xlsx"
+  }
+ }
+}

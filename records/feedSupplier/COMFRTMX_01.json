@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "COMFRTMX_01",
+    "name": "Comfortmix B.V. te Toldijk",
+    "added": "2018-11-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Comfortmix B.V. te Toldijk",
+        "description": "Comfortmix B.V., Lamstraat 12a, 7227 NB Toldijk, Tel: 0575-450862, E-mail: info@comfortmix.nl, KVK: 60767332."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "COMFRTMX_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19937",
+    "name": "SX Terrain RR(848)",
+    "added": "2017-04-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SX Terrain RR(848)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19937",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

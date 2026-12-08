@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V519662_BE",
+    "name": "Tylogran 1000 mg/g",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tylogran 1000 mg/g"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V519662",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

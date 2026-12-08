@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1062",
+    "name": "Grondnootschilfers ged ontdopt",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grondnootschilfers ged ontdopt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1062",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

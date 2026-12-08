@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040673",
+    "name": "Rose of sharon",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Altheastruik of Tuinhibiscus"
+      },
+      {
+        "lang": "fr",
+        "name": "Hibiscus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040673",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hibiscus syriacus",
+  "eppoCode": "HIBSY"
+}

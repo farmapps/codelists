@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "E757_DE",
+    "name": "Monension-Natrium (Elancoban G100 Elancoban 100 Elancogran 100)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monension-Natrium (Elancoban G100 Elancoban 100 Elancogran 100)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "E757",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "DE"
+}

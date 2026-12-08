@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7692",
+    "name": "Monterra Bio Calcium",
+    "added": "2022-03-29T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monterra Bio Calcium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7692",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

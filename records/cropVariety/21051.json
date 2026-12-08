@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21051",
+    "name": "Agrimix",
+    "added": "2026-10-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrimix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21051",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

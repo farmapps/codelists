@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.growthMedium",
+  "listEntry": {
+    "entryId": "2",
+    "name": "container",
+    "added": "2015-05-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "pot / container",
+        "description": "Verder opsplitsen via ContainerCategory."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl300"
+      }
+    ]
+  }
+}

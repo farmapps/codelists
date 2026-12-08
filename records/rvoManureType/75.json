@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "75",
+    "name": "Nertsen: Vaste mest",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nertsen: Vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "75",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "27.7",
+  "phosphatePerTon": "45.7"
+}

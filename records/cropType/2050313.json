@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2050313",
+    "name": "Oysterplant / Salsify",
+    "added": "2014-01-19T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paarse morgenster"
+      },
+      {
+        "lang": "fr",
+        "name": "L'étoile violette du matin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2050313",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Tragopogon porrifolius",
+  "eppoCode": "TROPS"
+}

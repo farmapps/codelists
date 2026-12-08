@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "449",
+    "name": "TeeJet AIC 110-05 VS",
+    "added": "2019-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet AIC 110-05 VS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "449",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

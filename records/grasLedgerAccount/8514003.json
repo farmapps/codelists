@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514003",
+    "name": "Kosten onderzoek",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kosten onderzoek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514003",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

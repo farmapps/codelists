@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13656",
+    "name": "Goldfever",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Goldfever"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13656",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

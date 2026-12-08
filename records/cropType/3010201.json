@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010201",
+    "name": "Acidanthera",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Acidanthera"
+      },
+      {
+        "lang": "fr",
+        "name": "Acidanthera"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010201",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Acidanthera sp",
+  "eppoCode": "ACFSS"
+}

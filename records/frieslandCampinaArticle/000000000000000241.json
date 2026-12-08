@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000000241",
+    "name": "Extra ophaalkosten",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Extra ophaalkosten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000000241",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

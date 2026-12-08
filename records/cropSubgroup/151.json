@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "151",
+    "name": "Raaigras",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Raaigras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "151",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

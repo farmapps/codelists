@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514078",
+    "name": "Celgetalonderzoek",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Celgetalonderzoek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514078",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

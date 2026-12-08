@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "217",
+    "name": "Gerstestro",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gerstestro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "217",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

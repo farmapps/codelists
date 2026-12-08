@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18826",
+    "name": "Tiana",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tiana"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18826",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

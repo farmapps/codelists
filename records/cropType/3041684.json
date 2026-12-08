@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041684",
+    "name": "Yellow wax-bells",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japanse wasbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de cire japonaise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041684",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Kirengeshoma palmata",
+  "eppoCode": "KIRPA"
+}

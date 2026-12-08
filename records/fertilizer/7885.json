@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7885",
+    "name": "Profi Bor 150",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Profi Bor 150"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7885",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

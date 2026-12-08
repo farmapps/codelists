@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19492",
+    "name": "White Reagan",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "White Reagan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19492",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

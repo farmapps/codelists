@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042070",
+    "name": "Mescal agave",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Parry's agave"
+      },
+      {
+        "lang": "fr",
+        "name": "Agave de Parry"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042070",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Agave parryi",
+  "eppoCode": "AGVPA"
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "164",
+    "name": "Raap-/koolzaad ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2020-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Raap-/koolzaad ingekuild",
+        "description": "Raapzaad onbehandeld is alleen het zaadje/vrucht, raap/koolzaad ingekuild is de gehele plant."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "164",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11504",
+    "name": "California",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "California"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11504",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

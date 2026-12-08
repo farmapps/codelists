@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9104",
+    "name": "Luzerne 3de jaar",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luzerne 3de jaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9104",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

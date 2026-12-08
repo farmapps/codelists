@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15029",
+    "name": "Lipresa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lipresa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15029",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

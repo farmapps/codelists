@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.10.03",
+    "name": "Prolapsus uterus",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lijf uit (prolapsus uteri)"
+      },
+      {
+        "lang": "de",
+        "name": "Prolaps uteri"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.10.03",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

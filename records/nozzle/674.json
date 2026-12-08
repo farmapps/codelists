@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "674",
+    "name": "TeeJet StreamJet SJ7 10 VP",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet StreamJet SJ7 10 VP"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "674",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

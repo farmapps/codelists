@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4030125",
+    "name": "Dragon's eye",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Longan"
+      },
+      {
+        "lang": "fr",
+        "name": "Longan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4030125",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Dimocarpus longan",
+  "eppoCode": "DMCLO"
+}

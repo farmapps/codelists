@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "232",
+    "name": "Verharding zonder voegen (bijv. asfalt, beton)",
+    "added": "2015-06-25T00:00:00Z",
+    "deleted": "2024-03-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verharding zonder voegen (bijv. asfalt, beton)"
+      },
+      {
+        "lang": "fr",
+        "name": "Pavage sans joints (ex. asphalte, béton)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "232",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

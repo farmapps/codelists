@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041420",
+    "name": "Barberry",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuurbes"
+      },
+      {
+        "lang": "fr",
+        "name": "Groseille à maquereau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041420",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Berberis x frikartii",
+  "eppoCode": "BEBFK"
+}

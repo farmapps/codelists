@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041440",
+    "name": "Missouri evening primrose",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amerikaanse teunisbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Oenothère agrofruit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041440",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Oenothera macrocarpa",
+  "eppoCode": "OEOMA"
+}

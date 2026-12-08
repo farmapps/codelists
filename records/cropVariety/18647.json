@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18647",
+    "name": "Tanavl",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tanavl"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18647",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

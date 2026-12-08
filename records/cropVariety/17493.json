@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17493",
+    "name": "Rode Star",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rode Star"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17493",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VLAMINGS_01",
+    "name": "Handelsonderneming Vlamings BV te Steenbergen",
+    "added": "2016-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Handelsonderneming Vlamings BV te Steenbergen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VLAMINGS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

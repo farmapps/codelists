@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "117",
+    "name": "Target midden (117)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Target midden (117)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "117",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

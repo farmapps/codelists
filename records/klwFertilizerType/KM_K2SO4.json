@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "KM_K2SO4",
+    "name": "Potassium sulfate",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaliumsulfaat",
+        "description": "Potassium sulfate (NPK 0-0-50) (Mannheim), at plant/RER Economic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KM_K2SO4",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

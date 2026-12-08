@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.weather",
+  "listEntry": {
+    "entryId": "WKW",
+    "name": "Bewolkt - Krachtige wind (>4 m/s)",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bewolkt - Krachtige wind (>4 m/s)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WKW",
+        "schemeId": "cl270"
+      }
+    ]
+  }
+}

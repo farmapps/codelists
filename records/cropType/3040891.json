@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040891",
+    "name": "Golden clematis",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gouden clematis"
+      },
+      {
+        "lang": "fr",
+        "name": "Clematite dorée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040891",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Clematis tangutica",
+  "eppoCode": "CLVTA"
+}

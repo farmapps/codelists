@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1150",
+    "name": "Vochtrijk mengvoer",
+    "added": "2025-03-03T00:00:00Z",
+    "modified": "2025-03-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vochtrijk mengvoer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1150",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

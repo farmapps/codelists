@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "040303",
+    "name": "Meat % CMG",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "040303",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

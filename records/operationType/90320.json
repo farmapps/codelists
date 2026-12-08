@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "90320",
+    "name": "Irrigation with T-Tape",
+    "added": "2018-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beregenen T-Tape"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "90320",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

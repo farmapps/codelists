@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8510002",
+    "name": "Voorschot",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voorschot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8510002",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

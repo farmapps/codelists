@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "PK",
+    "name": "Wim van der Linden Fourages",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wim van der Linden Fourages"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PK",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

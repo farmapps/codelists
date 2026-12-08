@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10764",
+    "name": "Bajonet",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bajonet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10764",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

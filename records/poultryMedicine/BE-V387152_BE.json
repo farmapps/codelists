@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V387152_BE",
+    "name": "Pharmasin 100% wateroplosbaar (Pot)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pharmasin 100% wateroplosbaar (Pot)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V387152",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

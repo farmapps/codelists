@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "04.04.99",
+    "name": "Other intestinal problems",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "04.04.99",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

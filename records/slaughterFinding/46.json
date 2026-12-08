@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "46",
+    "name": "OMC based on defilement",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "OMC obv bezoedeling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "46",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

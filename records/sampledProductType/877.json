@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "877",
+    "name": "Magnesiumoxide",
+    "added": "2019-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Magnesiumoxide"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "877",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

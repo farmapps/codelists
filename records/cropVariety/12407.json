@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12407",
+    "name": "Delianne",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Delianne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12407",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

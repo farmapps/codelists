@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20173",
+    "name": "Signeur d'Esperer",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Signeur d'Esperer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20173",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "POTATONEXT",
+    "name": "PotatoNext, Oud-Beijerland",
+    "added": "2024-03-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PotatoNext, Oud-Beijerland",
+        "description": "PotatoNext, Oud-Beijerland https://potatonext.com/"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "POTATONEXT",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18079",
+    "name": "Siroco",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Siroco"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18079",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

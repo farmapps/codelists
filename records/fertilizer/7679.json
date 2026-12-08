@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7679",
+    "name": "GroMaize potassium Broad",
+    "added": "2021-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GroMaize Kali breed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7679",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

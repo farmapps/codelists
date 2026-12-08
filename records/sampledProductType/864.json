@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "864",
+    "name": "Mengsel van natte bijproducten (Liquick+)",
+    "added": "2017-12-04T00:00:00Z",
+    "modified": "2021-09-06T00:00:00Z",
+    "deleted": "2026-03-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mengsel van natte bijproducten (Liquick+)",
+        "description": "Er moet 1 product komen voor \"Mengsel van natte bijproducten\""
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "864",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

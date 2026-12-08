@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "41614",
+    "name": "Bed removal",
+    "added": "2019-03-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afbouw bedden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "41614",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

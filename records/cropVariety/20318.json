@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20318",
+    "name": "Smart Jitka KWS",
+    "added": "2020-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smart Jitka KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20318",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

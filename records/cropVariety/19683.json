@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19683",
+    "name": "Zefa fino",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zefa fino"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19683",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

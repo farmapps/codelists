@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedMixture",
+  "listEntry": {
+    "entryId": "16230",
+    "name": "Onbekend",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbekend"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16230",
+        "schemeId": "cl274"
+      }
+    ]
+  }
+}

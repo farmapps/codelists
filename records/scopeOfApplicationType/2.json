@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.scopeOfApplicationType",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Arboriculture",
+    "added": "2013-02-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boomteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl364"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.calamity",
+  "listEntry": {
+    "entryId": "AANREG",
+    "name": "Aanhoudend regen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aanhoudend regen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AANREG",
+        "schemeId": "cl019"
+      }
+    ]
+  }
+}

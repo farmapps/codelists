@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "523",
+    "name": "HARDI MINIDRIFT MD 110-025",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "HARDI MINIDRIFT MD 110-025"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "523",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

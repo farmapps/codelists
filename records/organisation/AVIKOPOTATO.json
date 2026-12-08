@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "AVIKOPOTATO",
+    "name": "Aviko Potato",
+    "added": "2012-07-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aviko Potato"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AVIKOPOTATO",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "166",
+    "name": "industry",
+    "added": "2012-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Industrie"
+      },
+      {
+        "lang": "fr",
+        "name": "industrie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "166",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1087",
+    "name": "Rozenstruiken (incl, zaailingen en onderstammen), pot- en containerveld",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rozenstruiken (incl, zaailingen en onderstammen), pot- en containerveld"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1087",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

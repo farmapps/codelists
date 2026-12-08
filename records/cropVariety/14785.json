@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14785",
+    "name": "Lady Lenora",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lady Lenora"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14785",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

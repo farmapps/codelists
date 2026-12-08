@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17136",
+    "name": "Ratio",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ratio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17136",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

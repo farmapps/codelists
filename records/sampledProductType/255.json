@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "255",
+    "name": "Klaver+Gras vers",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2026-04-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klaver+Gras vers",
+        "description": "Bestaat overwegend uit klaver; 357 bestaat overwegend uit gras."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "255",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

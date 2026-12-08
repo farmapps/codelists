@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierTypeLegacy",
+  "listEntry": {
+    "entryId": "VVVO",
+    "name": "Uniek bedrijfsnummer (DE)",
+    "added": "2020-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uniek bedrijfsnummer (DE)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VVVO",
+        "schemeId": "cl707"
+      }
+    ]
+  }
+}

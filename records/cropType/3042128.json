@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042128",
+    "name": "Lizard's tail",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leids plantje"
+      },
+      {
+        "lang": "fr",
+        "name": "La citronnelle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042128",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Saururus cernuus",
+  "eppoCode": "SUACE"
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "11",
+    "name": "Rundvee: Filtraat na mestscheiding",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rundvee: Filtraat na mestscheiding"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "4",
+  "phosphatePerTon": "1.3"
+}

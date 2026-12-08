@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4353001",
+    "name": "Huur tank",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Huur tank"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4353001",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

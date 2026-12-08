@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14097",
+    "name": "Ibis",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ibis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14097",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

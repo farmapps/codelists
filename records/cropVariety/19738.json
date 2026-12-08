@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19738",
+    "name": "Red Bell",
+    "added": "2013-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Bell"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19738",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

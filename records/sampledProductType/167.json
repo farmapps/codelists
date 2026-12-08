@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "167",
+    "name": "Bonenloof (Vicia faba) ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonenloof (Vicia faba) ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "167",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

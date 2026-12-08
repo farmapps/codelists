@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040382",
+    "name": "Man orchid",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2021-12-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Poppenorchis"
+      },
+      {
+        "lang": "fr",
+        "name": "L'orchidée de la poupée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040382",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Orchis anthropophora",
+  "eppoCode": "AACAN"
+}

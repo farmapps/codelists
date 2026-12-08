@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "150000",
+    "name": "Soil profile improvement and earthmoving",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Profielverbeteren en grondverzet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

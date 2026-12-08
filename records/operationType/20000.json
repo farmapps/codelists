@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "20000",
+    "name": "Seed and propagation material storage",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bewaren uitgangsmateriaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

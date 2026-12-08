@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1006",
+    "name": "stress",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stress"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1006",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

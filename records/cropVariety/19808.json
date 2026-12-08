@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19808",
+    "name": "Maestoso",
+    "added": "2016-02-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maestoso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19808",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

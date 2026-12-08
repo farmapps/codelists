@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "AGRUNIEK_04",
+    "name": "AR Coproducten B.V. | Parallelweg 9-11, 6942 EJ, Didam",
+    "added": "2026-10-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AR Coproducten B.V. | Parallelweg 9-11, 6942 EJ, Didam"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AGRUNIEK_04",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041229",
+    "name": "Vilmorin's mountain ash",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veervormige elsbes"
+      },
+      {
+        "lang": "fr",
+        "name": "Sureau de Sétaire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041229",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Sorbus vilmorinii",
+  "eppoCode": "SOUVI"
+}

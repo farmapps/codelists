@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20766",
+    "name": "Belmira",
+    "added": "2024-03-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Belmira"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20766",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

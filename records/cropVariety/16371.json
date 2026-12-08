@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16371",
+    "name": "Ov. Syngenta",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ov. Syngenta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16371",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

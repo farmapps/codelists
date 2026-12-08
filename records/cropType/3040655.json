@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040655",
+    "name": "Umbrella tree",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vingersboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbre à doigts"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040655",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Schefflera arboricola",
+  "eppoCode": "SCHAR"
+}

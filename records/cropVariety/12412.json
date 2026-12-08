@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12412",
+    "name": "Delicial",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Delicial"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12412",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

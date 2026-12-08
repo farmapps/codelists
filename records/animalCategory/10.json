@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCategory",
+  "listEntry": {
+    "entryId": "10",
+    "name": "Rundvee",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rundvee",
+        "description": "Code 10 is specifiek bestemd voor Rundvee (melkvee en jongvee). Voer met code 10 kan in het VJO gerapporteerd worden onder code 55."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10",
+        "schemeId": "cl418"
+      }
+    ]
+  }
+}

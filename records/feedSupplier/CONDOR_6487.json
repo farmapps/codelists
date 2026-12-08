@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_6487",
+    "name": "W. van der Linde Fourages",
+    "added": "2014-01-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "W. van der Linde Fourages"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_6487",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

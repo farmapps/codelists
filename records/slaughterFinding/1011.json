@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1011",
+    "name": "not infectious",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Niet infectieus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1011",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

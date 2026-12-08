@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "833",
+    "name": "deleteInsemination",
+    "added": "2021-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "deleteInsemination"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "833",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

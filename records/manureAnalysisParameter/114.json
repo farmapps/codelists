@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
+  "listEntry": {
+    "entryId": "114",
+    "name": "Magnesium",
+    "added": "2021-02-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Magnesium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "114",
+        "schemeId": "cl445"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "GRMKGM"
+  }
+}

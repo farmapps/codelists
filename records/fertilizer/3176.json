@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3176",
+    "name": "Kristalon White",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kristalon Witmerk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3176",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

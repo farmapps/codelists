@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "702811",
+    "name": "Nutrient-KALIK2O",
+    "added": "2015-03-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutrient-KALIK2O"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702811",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

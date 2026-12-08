@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "99999_BE",
+    "name": "Geen medicijnen gebruikt",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geen medicijnen gebruikt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "99999",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

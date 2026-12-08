@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041496",
+    "name": "Bead fern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bolletjesvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Fougère globe terrestre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041496",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Onoclea sensibilis",
+  "eppoCode": "ONCSE"
+}

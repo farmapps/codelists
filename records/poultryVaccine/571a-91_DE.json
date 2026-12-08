@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "571a-91_DE",
+    "name": "Avipro precise",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avipro precise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "571a/91",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

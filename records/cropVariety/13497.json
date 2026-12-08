@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13497",
+    "name": "Géant doré amélioré",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Géant doré amélioré"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13497",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

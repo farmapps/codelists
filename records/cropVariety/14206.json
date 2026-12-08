@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14206",
+    "name": "Intertrico",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Intertrico"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14206",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

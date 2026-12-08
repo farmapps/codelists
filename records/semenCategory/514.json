@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "514",
+    "name": "TDD growth van der Pas (8514)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TDD growth van der Pas (8514)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "514",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

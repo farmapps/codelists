@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "270",
+    "name": "Tybor-G OUD (270)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tybor-G OUD (270)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "270",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

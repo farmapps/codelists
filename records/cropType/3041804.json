@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041804",
+    "name": "Purple crane's bill",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paarse ooievaarsbek"
+      },
+      {
+        "lang": "fr",
+        "name": "Bec de cigogne violet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041804",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Geranium x magnificum",
+  "eppoCode": "GERMG"
+}

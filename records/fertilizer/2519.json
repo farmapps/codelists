@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2519",
+    "name": "Carbonate agricultural lime",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "koolzure landbouwkalk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2519",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

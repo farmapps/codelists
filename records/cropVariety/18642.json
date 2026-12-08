@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18642",
+    "name": "TAN97150",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TAN97150"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18642",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

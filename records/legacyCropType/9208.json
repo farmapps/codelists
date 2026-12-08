@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9208",
+    "name": "Sjalotten (zaai)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sjalotten (zaai)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9208",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

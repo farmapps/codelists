@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7587",
+    "name": "Top Trace Arborfolia",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Trace Arborfolia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7587",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

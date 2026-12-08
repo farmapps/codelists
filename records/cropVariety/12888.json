@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12888",
+    "name": "Embassy",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Embassy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12888",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

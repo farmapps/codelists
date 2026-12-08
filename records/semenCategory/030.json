@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "030",
+    "name": "TTT St (0030)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TTT St (0030)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "030",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

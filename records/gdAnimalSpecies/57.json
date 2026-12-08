@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "57",
+    "name": "Papegaai",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Papegaai"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "57",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

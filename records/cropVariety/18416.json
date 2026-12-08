@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18416",
+    "name": "Summer Valley",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Summer Valley"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18416",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

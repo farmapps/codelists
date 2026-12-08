@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040546",
+    "name": "Black-eyed-susan",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Suzanne met de mooie ogen"
+      },
+      {
+        "lang": "fr",
+        "name": "Suzanne avec les beaux yeux"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040546",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Thunbergia alata",
+  "eppoCode": "THNAL"
+}

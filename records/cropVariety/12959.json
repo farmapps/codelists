@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12959",
+    "name": "Es Parade",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Es Parade"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12959",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

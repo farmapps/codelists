@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860401",
+    "name": "Aantasting vergelingsziekte",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantasting vergelingsziekte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860401",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

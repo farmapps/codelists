@@ -1,0 +1,29 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4020404",
+    "name": "Japanese wine berry",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "deleted": "2015-04-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japanse wijnbes",
+        "description": "dubbel"
+      },
+      {
+        "lang": "fr",
+        "name": "Vigneron japonais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4020404",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rubus phoenicolasius",
+  "eppoCode": "RUBPH"
+}

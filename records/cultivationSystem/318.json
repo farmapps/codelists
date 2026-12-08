@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "318",
+    "name": "Tijdelijk bedekt stekbak",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt stekbak"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "318",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

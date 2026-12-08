@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "827",
+    "name": "postHeatDetection",
+    "added": "2021-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "postHeatDetection"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "827",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

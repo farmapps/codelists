@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7429",
+    "name": "Grasmaster Maxima",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasmaster Maxima"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7429",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

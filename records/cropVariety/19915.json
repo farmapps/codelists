@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19915",
+    "name": "Hilleshög HIL9708",
+    "added": "2017-04-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hilleshög HIL9708"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19915",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

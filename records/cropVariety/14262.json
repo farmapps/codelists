@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14262",
+    "name": "Ivora",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ivora"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14262",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

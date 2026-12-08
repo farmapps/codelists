@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "222",
+    "name": "Verse groente",
+    "added": "2015-05-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verse groente"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "222",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

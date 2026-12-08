@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14028",
+    "name": "Holland Queen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Holland Queen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14028",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

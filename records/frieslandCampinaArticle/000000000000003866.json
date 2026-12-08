@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003866",
+    "name": "Correctie Foqus planet toeslag",
+    "added": "2024-10-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Correctie Foqus planet toeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003866",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

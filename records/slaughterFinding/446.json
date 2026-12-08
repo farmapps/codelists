@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "446",
+    "name": "udder abscess",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces uier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "446",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

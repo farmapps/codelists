@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VELTHOF_01",
+    "name": "Velthof Veevoeders B.V., Borne",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Velthof Veevoeders B.V., Borne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VELTHOF_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

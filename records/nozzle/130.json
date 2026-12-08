@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "130",
+    "name": "TeeJet TT 110-02",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet TT 110-02"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "130",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

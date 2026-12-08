@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20449",
+    "name": "Cubitus",
+    "added": "2021-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cubitus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20449",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

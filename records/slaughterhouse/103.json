@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterhouse",
+  "listEntry": {
+    "entryId": "103",
+    "name": "Clazing Exportslachterij BV ZEVENHUIZEN ZH",
+    "added": "2020-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Clazing Exportslachterij BV ZEVENHUIZEN ZH"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "103",
+        "schemeId": "cl646"
+      }
+    ]
+  }
+}

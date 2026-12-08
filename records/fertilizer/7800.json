@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7800",
+    "name": "Kalisul",
+    "added": "2025-07-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalisul",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7800",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

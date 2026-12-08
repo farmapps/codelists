@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042204",
+    "name": "Mamamelis",
+    "added": "2017-12-01T00:00:00Z",
+    "modified": "2021-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mamamelis"
+      },
+      {
+        "lang": "fr",
+        "name": "Mamamélis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042204",
+        "schemeId": "cl263"
+      }
+    ]
+  }
+}

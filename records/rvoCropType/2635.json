@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2635",
+    "name": "Wandelpad over boerenland",
+    "added": "2009-05-15T00:00:00Z",
+    "deleted": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wandelpad over boerenland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2635",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

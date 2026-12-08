@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "600200",
+    "name": "Equipment repair and maintenance",
+    "added": "2014-08-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Machine reparatie en onderhoud"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "600200",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

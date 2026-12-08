@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19806",
+    "name": "Saponite",
+    "added": "2016-02-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Saponite"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19806",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

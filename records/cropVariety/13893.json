@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13893",
+    "name": "Hativa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hativa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13893",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041093",
+    "name": "Portugal laurel",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Portugese laurierkers"
+      },
+      {
+        "lang": "fr",
+        "name": "Laurier-cerise portugais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041093",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Prunus lusitanica",
+  "eppoCode": "PRNLU"
+}

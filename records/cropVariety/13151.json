@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13151",
+    "name": "Fendert",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fendert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13151",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

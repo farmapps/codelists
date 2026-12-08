@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19779",
+    "name": "Rock",
+    "added": "2014-05-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rock"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19779",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040898",
+    "name": "Monarch birch",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grootbladige Japanse berk"
+      },
+      {
+        "lang": "fr",
+        "name": "Bouleau japonais à grandes feuilles"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040898",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Betula maximowicziana",
+  "eppoCode": "BETMA"
+}

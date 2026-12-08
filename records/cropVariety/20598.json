@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20598",
+    "name": "First lady",
+    "added": "2022-06-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "First lady"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20598",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

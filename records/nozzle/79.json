@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "79",
+    "name": "Billericay BubbleJet 05",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Billericay BubbleJet 05"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "79",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

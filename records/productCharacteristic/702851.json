@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "702851",
+    "name": "GewichtAutovak",
+    "added": "2015-06-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GewichtAutovak"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702851",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

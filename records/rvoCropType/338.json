@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "338",
+    "name": "Rand, liggend op bouwland en direct grenzend aan bos. Geen landbouwproductie.",
+    "added": "2018-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rand, liggend op bouwland en direct grenzend aan bos. Geen landbouwproductie."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "338",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

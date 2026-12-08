@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "440",
+    "name": "Ca-plantbeschikbaar",
+    "added": "2021-02-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ca-plantbeschikbaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "440",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "M33"
+  }
+}

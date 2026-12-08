@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "703288",
+    "name": "Nutrient-MGOMagnesiumoxide",
+    "added": "2015-03-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutrient-MGOMagnesiumoxide"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "703288",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

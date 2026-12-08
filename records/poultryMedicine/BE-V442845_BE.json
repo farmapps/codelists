@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V442845_BE",
+    "name": "Suramox 100 mg/g",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Suramox 100 mg/g"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V442845",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

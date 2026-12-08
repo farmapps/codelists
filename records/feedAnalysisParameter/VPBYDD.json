@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VPBYDD",
+    "name": "Partijber: Bijpr.dichtheid drogestof",
+    "added": "2015-12-05T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Partijber: Bijpr.dichtheid drogestof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VPBYDD",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

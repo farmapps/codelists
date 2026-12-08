@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19800",
+    "name": "Leonella KWS",
+    "added": "2016-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leonella KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19800",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

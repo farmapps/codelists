@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18293",
+    "name": "Stansa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stansa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18293",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "178",
+    "name": "Snijmaïs ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2025-03-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snijmaïs ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "178",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

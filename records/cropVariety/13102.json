@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13102",
+    "name": "Famosa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Famosa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13102",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

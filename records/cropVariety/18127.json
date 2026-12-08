@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18127",
+    "name": "Snowboard",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snowboard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18127",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

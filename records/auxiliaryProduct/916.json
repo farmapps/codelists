@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "916",
+    "name": "Citroenzuur",
+    "added": "2026-09-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Citroenzuur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "916",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTRHAR"
+  }
+}

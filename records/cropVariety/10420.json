@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10420",
+    "name": "Antartica",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Antartica"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10420",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

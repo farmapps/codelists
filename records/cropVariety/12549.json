@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12549",
+    "name": "Discoteca",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Discoteca"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12549",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

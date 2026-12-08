@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20100",
+    "name": "Saskia KWS",
+    "added": "2019-01-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Saskia KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20100",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

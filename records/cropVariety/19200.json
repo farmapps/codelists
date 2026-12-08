@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19200",
+    "name": "Veendam",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veendam"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19200",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

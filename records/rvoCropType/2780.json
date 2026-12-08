@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2780",
+    "name": "Stamsperziebonen (=stamslabonen), zaden en opkweekmateriaal",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stamsperziebonen (=stamslabonen), zaden en opkweekmateriaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2780",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

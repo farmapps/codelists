@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.deliveryCharacteristic",
+  "listEntry": {
+    "entryId": "860384",
+    "name": "860384 Win",
+    "added": "2016-10-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "860384 Win"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860384",
+        "schemeId": "cl267"
+      }
+    ]
+  }
+}

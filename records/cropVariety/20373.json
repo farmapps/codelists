@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20373",
+    "name": "RGT Saki",
+    "added": "2020-09-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "RGT Saki"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20373",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

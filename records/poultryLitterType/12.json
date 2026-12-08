@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryLitterType",
+  "listEntry": {
+    "entryId": "12",
+    "name": "Softwood chips",
+    "added": "2023-07-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Naaldhoutsnippers"
+      },
+      {
+        "lang": "de",
+        "name": "Weichholzspäne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl674"
+      }
+    ]
+  }
+}

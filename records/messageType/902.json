@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "902",
+    "name": "ePOULTRY, day old chickens and/or incubated eggs delivery",
+    "added": "2022-06-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ePOULTRY, day old chickens and/or incubated eggs delivery"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "902",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

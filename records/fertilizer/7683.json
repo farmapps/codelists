@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7683",
+    "name": "Pasture Blend Taste Plus (Se)",
+    "added": "2021-12-01T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weide Blend Smaak Plus (Se)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7683",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

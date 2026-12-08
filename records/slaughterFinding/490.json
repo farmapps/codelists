@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "490",
+    "name": "Inflammation uterus",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontsteking uterus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "490",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

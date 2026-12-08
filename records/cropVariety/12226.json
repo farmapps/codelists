@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12226",
+    "name": "Cum Laude",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cum Laude"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12226",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

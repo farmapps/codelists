@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3456",
+    "name": "Kali TS 340",
+    "added": "2016-10-19T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kali TS 340"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3456",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

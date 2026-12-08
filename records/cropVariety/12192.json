@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12192",
+    "name": "Crispy Rosy",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crispy Rosy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12192",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

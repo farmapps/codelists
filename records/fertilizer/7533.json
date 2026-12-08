@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7533",
+    "name": "Nutri-Key Calcium Shuttle",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutri-Key Calcium Shuttle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7533",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

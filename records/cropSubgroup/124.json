@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "124",
+    "name": "Mais",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "124",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

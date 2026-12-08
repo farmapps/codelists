@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "FARMFRITES",
+    "name": "FarmFrites",
+    "added": "2012-02-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FarmFrites"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FARMFRITES",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20331",
+    "name": "Flemming KWS",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flemming KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20331",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

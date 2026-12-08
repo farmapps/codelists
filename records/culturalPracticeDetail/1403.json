@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "1403",
+    "name": "Financial administration",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boekhouden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1403",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

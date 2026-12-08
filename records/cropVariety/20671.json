@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20671",
+    "name": "Manoline",
+    "added": "2022-12-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Manoline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20671",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

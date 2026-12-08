@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "4_62",
+    "name": "Nageboorte erop (> 24 uur)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nageboorte erop (> 24 uur)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "62",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "4",
+  "healingPeriodDays": 25
+}

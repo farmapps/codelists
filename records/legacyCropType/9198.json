@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9198",
+    "name": "Maggiwortel",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maggiwortel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9198",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

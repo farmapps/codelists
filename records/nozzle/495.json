@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "495",
+    "name": "Albuz AVI ISO 80-01",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Albuz AVI ISO 80-01"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "495",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

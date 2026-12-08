@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16368",
+    "name": "Ov. schorseneren",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ov. schorseneren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16368",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

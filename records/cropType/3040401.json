@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040401",
+    "name": "Blue pimpernel",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauw guichelheil"
+      },
+      {
+        "lang": "fr",
+        "name": "Mouron bleu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040401",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Anagallis foemina",
+  "eppoCode": "ANGCO"
+}

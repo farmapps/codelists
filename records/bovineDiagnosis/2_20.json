@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "2_20",
+    "name": "Opgelopen / Tympanie",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Opgelopen / Tympanie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "2",
+  "healingPeriodDays": 2
+}

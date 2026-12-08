@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VAMOLP",
+    "name": "Minerale olieën",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Minerale olieën"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAMOLP",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

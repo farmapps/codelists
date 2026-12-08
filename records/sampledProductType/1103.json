@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1103",
+    "name": "Tarweglutenmeel",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tarweglutenmeel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1103",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

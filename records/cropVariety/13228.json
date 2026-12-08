@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13228",
+    "name": "First Leila",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "First Leila"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13228",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

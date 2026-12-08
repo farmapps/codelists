@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "211",
+    "name": "Bedekt pot- en containerteelt biologisch",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bedekt pot- en containerteelt biologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "211",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

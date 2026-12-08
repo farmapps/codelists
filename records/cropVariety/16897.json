@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16897",
+    "name": "Printaline",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Printaline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16897",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

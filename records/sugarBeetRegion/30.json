@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetRegion",
+  "listEntry": {
+    "entryId": "30",
+    "name": "West Brabant",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "West Brabant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "30",
+        "schemeId": "cl044"
+      }
+    ]
+  }
+}

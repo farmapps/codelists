@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "14_BE",
+    "name": "Nemova Ivs",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nemova Ivs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

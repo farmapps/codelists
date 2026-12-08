@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2149",
+    "name": "Thomas meal/ Basic slag",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Thomasmeel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2149",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

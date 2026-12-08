@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041144",
+    "name": "Berlin poplar",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Siberische balsempopulier"
+      },
+      {
+        "lang": "fr",
+        "name": "Peuplier baumier de Sibérie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041144",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Populus x berolinensis",
+  "eppoCode": "POPBE"
+}

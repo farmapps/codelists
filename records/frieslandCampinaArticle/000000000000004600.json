@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000004600",
+    "name": "Beslaglegging derden",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beslaglegging derden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000004600",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

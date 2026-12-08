@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20368",
+    "name": "Avamond",
+    "added": "2020-09-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avamond"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20368",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

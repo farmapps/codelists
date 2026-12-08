@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20675",
+    "name": "Princesse",
+    "added": "2022-12-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Princesse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20675",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "AGRUNIEK_02",
+    "name": "AgruniekRijnvallei Biologisch B.V. | Rijnhaven 14, 6702 DT, Wageningen",
+    "added": "2026-10-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AgruniekRijnvallei Biologisch B.V. | Rijnhaven 14, 6702 DT, Wageningen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AGRUNIEK_02",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.irrigationWaterSource",
+  "listEntry": {
+    "entryId": "BR",
+    "name": "Bronwater",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bronwater"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BR",
+        "schemeId": "cl017"
+      }
+    ]
+  }
+}

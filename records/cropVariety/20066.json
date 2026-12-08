@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20066",
+    "name": "Patzi",
+    "added": "2018-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Patzi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20066",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_10361_NL",
+    "name": "Avipro Salmonella vac T",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avipro Salmonella vac T"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 10361",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

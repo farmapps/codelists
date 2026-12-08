@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "EERENBEEMT_01",
+    "name": "Van den Eerenbeemt Fourage te Liessel",
+    "added": "2016-04-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van den Eerenbeemt Fourage te Liessel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EERENBEEMT_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

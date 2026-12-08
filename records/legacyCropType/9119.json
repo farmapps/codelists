@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9119",
+    "name": "Roodzwenkgras",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roodzwenkgras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9119",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.samplingPurpose",
+  "listEntry": {
+    "entryId": "STRAT",
+    "name": "Gestratificeerd",
+    "added": "2016-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gestratificeerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "STRAT",
+        "schemeId": "cl282"
+      }
+    ]
+  }
+}

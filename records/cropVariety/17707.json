@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17707",
+    "name": "Rustico",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rustico"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17707",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

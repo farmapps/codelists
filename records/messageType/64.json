@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "64",
+    "name": "EDI-Zuivel, melklevering & quotum",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDI-Zuivel, melklevering & quotum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "64",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

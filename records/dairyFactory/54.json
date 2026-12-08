@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "54",
+    "name": "Rouveen, geit",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rouveen, geit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "54",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

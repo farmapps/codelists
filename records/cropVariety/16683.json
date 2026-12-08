@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16683",
+    "name": "Pirouette",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pirouette"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16683",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

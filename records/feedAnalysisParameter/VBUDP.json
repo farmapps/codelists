@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBUDP",
+    "name": "Dld rund: UDP",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dld rund: UDP"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBUDP",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

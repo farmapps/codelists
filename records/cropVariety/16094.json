@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16094",
+    "name": "Nova",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nova"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16094",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

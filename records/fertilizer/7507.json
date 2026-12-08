@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7507",
+    "name": "Duwa Cal",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Duwa Cal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7507",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

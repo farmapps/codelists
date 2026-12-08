@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "ZEEMAN_01",
+    "name": "N.J. Zeeman Diervoeders B.V., 't Zand",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "N.J. Zeeman Diervoeders B.V., 't Zand"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ZEEMAN_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

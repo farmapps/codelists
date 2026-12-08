@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "249",
+    "name": "Ui-stengelui",
+    "added": "2019-05-13T00:00:00Z",
+    "modified": "2019-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ui-stengelui"
+      },
+      {
+        "lang": "fr",
+        "name": "Tiges d'oignon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "249",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

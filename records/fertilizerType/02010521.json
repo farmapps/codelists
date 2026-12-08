@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02010521",
+    "name": "Nertsendrijfmest",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nertsendrijfmest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02010521",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

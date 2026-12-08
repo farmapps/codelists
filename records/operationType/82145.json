@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82145",
+    "name": "Laser weeding",
+    "added": "2024-01-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Laser onkruid wieden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82145",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

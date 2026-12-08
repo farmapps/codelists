@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11968",
+    "name": "Coco jaune de la Chine",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Coco jaune de la Chine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11968",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

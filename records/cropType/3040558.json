@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040558",
+    "name": "Verbena",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verbena of Ijzerhard"
+      },
+      {
+        "lang": "fr",
+        "name": "Verveine ou Cœur de fer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040558",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Verbena sp",
+  "eppoCode": "VEBSS"
+}

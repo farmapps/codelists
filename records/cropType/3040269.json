@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040269",
+    "name": "Common houseleek",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Donderblad of Huislook"
+      },
+      {
+        "lang": "fr",
+        "name": "Thunderleaf ou House Chive"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040269",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Sempervivum tectorum",
+  "eppoCode": "SEPTE"
+}

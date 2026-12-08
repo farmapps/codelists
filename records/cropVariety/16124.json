@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16124",
+    "name": "Nugget Time",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nugget Time"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16124",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

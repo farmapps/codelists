@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "181",
+    "name": "Zaailingen",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zaailingen"
+      },
+      {
+        "lang": "fr",
+        "name": "Les semis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "181",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

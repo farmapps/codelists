@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040201",
+    "name": "Lisianthus",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lisianthus"
+      },
+      {
+        "lang": "fr",
+        "name": "Lisianthus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040201",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lisianthus sp",
+  "eppoCode": "LJSSS"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9099",
+    "name": "Kunstweide 2de jaar",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kunstweide 2de jaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9099",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

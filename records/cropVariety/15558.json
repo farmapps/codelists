@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15558",
+    "name": "Mexico",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mexico"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15558",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

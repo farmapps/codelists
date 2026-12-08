@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.responseStatus",
+  "listEntry": {
+    "entryId": "105",
+    "name": "Fout op de server",
+    "added": "2014-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fout op de server"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "105",
+        "schemeId": "cl410"
+      }
+    ]
+  }
+}

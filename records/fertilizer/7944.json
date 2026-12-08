@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7944",
+    "name": "NutriFul",
+    "added": "2026-06-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NutriFul"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7944",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

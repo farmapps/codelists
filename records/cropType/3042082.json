@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042082",
+    "name": "Japanese rush",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonte dwergkalmoes"
+      },
+      {
+        "lang": "fr",
+        "name": "Acore gramineuse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042082",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Acorus gramineus",
+  "eppoCode": "ACSGR"
+}

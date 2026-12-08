@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryQualityCharacteristic",
+  "listEntry": {
+    "entryId": "113",
+    "name": "bezetting (kg/m)",
+    "added": "2019-12-01T00:00:00Z",
+    "deleted": "2021-02-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "bezetting (kg/m)"
+      },
+      {
+        "lang": "de",
+        "name": "algemeen kenmerk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "113",
+        "schemeId": "cl640"
+      }
+    ]
+  }
+}

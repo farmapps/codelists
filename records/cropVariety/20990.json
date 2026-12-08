@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20990",
+    "name": "Ranomi",
+    "added": "2025-09-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ranomi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20990",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

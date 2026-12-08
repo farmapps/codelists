@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryLitterType",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Spelt husks",
+    "added": "2023-07-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Speltkaf"
+      },
+      {
+        "lang": "de",
+        "name": "Dinkelspelzen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl674"
+      }
+    ]
+  }
+}

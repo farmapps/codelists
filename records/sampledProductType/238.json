@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "238",
+    "name": "Distel",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Distel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "238",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

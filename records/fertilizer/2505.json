@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2505",
+    "name": "Boron-Kencica",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Borium-Kencica"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2505",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

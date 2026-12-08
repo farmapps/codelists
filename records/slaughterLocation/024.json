@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "024",
+    "name": "Pali Geldrop",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pali Geldrop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "024",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

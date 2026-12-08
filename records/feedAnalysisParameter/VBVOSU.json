@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBVOSU",
+    "name": "vOS Zwi UFA AG",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "vOS Zwi UFA AG"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBVOSU",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

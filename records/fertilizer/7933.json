@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7933",
+    "name": "Provita Molybdän",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Provita Molybdän"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7933",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

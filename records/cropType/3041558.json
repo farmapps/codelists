@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041558",
+    "name": "Cuckoo flower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Echte koekoeksbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de coucou"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041558",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lychnis flos-cuculi",
+  "eppoCode": "LYHFC"
+}

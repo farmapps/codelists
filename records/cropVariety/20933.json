@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20933",
+    "name": "Specta",
+    "added": "2025-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Specta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20933",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7353",
+    "name": "Ammonium sulfate, crystalline",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwavelzure Ammoniak kristalijn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7353",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

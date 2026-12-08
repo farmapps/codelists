@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20902",
+    "name": "BTS Smart 4825",
+    "added": "2025-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS Smart 4825"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20902",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

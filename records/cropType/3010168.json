@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010168",
+    "name": "Turmeric",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geelwortel"
+      },
+      {
+        "lang": "fr",
+        "name": "Yellowroot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010168",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Curcuma longa",
+  "eppoCode": "CURLO"
+}

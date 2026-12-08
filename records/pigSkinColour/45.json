@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigSkinColour",
+  "listEntry": {
+    "entryId": "45",
+    "name": "Yellow Berkshire with black patches in yellow",
+    "added": "2020-01-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "45",
+        "schemeId": "cl645"
+      }
+    ]
+  }
+}

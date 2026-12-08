@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15647",
+    "name": "Miss Andes",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Miss Andes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15647",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

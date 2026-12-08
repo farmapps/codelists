@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9191",
+    "name": "Basilicum",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Basilicum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9191",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040390",
+    "name": "Sweet sultan",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amberboa"
+      },
+      {
+        "lang": "fr",
+        "name": "Centaurée odorante"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040390",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Amberboa moschata",
+  "eppoCode": "ABBMO"
+}

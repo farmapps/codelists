@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041004",
+    "name": "Burbank's thornless blackberry",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koebraam"
+      },
+      {
+        "lang": "fr",
+        "name": "Cowberry"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041004",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rubus ulmifolius",
+  "eppoCode": "RUBUL"
+}

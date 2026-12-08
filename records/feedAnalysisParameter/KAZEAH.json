@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "KAZEAH",
+    "name": "Zearalenon",
+    "added": "2015-12-05T00:00:00Z",
+    "deleted": "2020-05-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zearalenon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KAZEAH",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MCKG"
+  }
+}

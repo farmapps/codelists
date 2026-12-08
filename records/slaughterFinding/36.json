@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "36",
+    "name": "Head pathological",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kop pathologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "36",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

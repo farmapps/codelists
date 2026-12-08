@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BEIJER_01",
+    "name": "Beijer Mengvoeders B.V., Driel",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beijer Mengvoeders B.V., Driel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BEIJER_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

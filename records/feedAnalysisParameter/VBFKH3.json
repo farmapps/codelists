@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFKH3",
+    "name": "Provimi: FKH3",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Provimi: FKH3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFKH3",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

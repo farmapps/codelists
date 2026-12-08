@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "172",
+    "name": "Sierteelt",
+    "added": "2012-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sierteelt"
+      },
+      {
+        "lang": "fr",
+        "name": "floriculture"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "172",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

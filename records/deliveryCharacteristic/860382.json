@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.deliveryCharacteristic",
+  "listEntry": {
+    "entryId": "860382",
+    "name": "860382 LVR_Natriumgehalte",
+    "added": "2013-04-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "860382 LVR_Natriumgehalte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860382",
+        "schemeId": "cl267"
+      }
+    ]
+  }
+}

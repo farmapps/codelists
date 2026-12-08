@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17121",
+    "name": "Ras lact",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ras lact"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17121",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

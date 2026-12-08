@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16641",
+    "name": "Pikant",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pikant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16641",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

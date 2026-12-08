@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20755",
+    "name": "Brumby",
+    "added": "2023-12-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brumby"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20755",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

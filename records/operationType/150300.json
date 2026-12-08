@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "150300",
+    "name": "Ripping",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Woelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150300",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

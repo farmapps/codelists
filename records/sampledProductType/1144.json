@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1144",
+    "name": "Maisbostel",
+    "added": "2024-10-22T00:00:00Z",
+    "modified": "2024-11-11T00:00:00Z",
+    "deleted": "2025-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maisbostel",
+        "description": "Is komen te vervallen ; bestond al als 397."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1144",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20515",
+    "name": "Zebra",
+    "added": "2021-09-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zebra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20515",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

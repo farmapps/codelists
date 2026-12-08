@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7746",
+    "name": "Bacteriolit",
+    "added": "2024-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bacteriolit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7746",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

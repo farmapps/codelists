@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "4_70",
+    "name": "Lucht / urine in geboorteweg",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lucht / urine in geboorteweg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "70",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "4"
+}

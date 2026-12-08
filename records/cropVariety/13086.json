@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13086",
+    "name": "Fabundo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fabundo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13086",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

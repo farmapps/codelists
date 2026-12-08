@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2141",
+    "name": "Calcium nitrate 22%",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalksalpeter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2141",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

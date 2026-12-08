@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "615",
+    "name": "Squall",
+    "added": "2026-01-01T00:00:00Z",
+    "deleted": "2018-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Squall"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "615",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTRHAR"
+  }
+}

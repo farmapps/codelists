@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19777",
+    "name": "Bio-Vitabelle",
+    "added": "2014-05-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bio-Vitabelle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19777",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterAnimalCategory",
+  "listEntry": {
+    "entryId": "02",
+    "name": "(volle) beer",
+    "added": "2020-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "(volle) beer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02",
+        "schemeId": "cl651"
+      }
+    ]
+  }
+}

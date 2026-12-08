@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20777",
+    "name": "Amidala",
+    "added": "2024-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amidala"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20777",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

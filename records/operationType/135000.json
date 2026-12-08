@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "135000",
+    "name": "Transport",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aanvoer en transport (grondontsmetten)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "135000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1050406",
+    "name": "Hairgrass",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruwe smele"
+      },
+      {
+        "lang": "fr",
+        "name": "Verts bruts"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1050406",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Deschampsia cespitosa",
+  "eppoCode": "DECCA"
+}

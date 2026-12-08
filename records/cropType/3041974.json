@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041974",
+    "name": "Spring sedge",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voorjaarszegge"
+      },
+      {
+        "lang": "fr",
+        "name": "La laîche de printemps"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041974",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Carex caryophyllea",
+  "eppoCode": "CRXCA"
+}

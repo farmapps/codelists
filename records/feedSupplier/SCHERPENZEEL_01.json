@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "SCHERPENZEEL_01",
+    "name": "Scherpenzeel Fourage te Vianen",
+    "added": "2016-04-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Scherpenzeel Fourage te Vianen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SCHERPENZEEL_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

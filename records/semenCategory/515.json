@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "515",
+    "name": "TDD growth RBWB-G (8515)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TDD growth RBWB-G (8515)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "515",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

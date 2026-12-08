@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7899",
+    "name": "Alzon vloeibaar - G 20/8",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alzon vloeibaar - G 20/8"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7899",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

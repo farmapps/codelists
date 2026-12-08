@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_122349_NL",
+    "name": "Evant + Hipramune T 5000",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Evant + Hipramune T 5000"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 122349",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7428",
+    "name": "Grasmaster sodium",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasmaster Natrium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7428",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

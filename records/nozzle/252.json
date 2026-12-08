@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "252",
+    "name": "TeeJet AI 10",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet AI 10"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "252",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20073",
+    "name": "Biodivers",
+    "added": "2018-07-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Biodivers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20073",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "236",
+    "name": "Gerst, zomer-",
+    "added": "1970-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gerst, zomer-"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "236",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

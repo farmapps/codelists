@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20627",
+    "name": "Crusado",
+    "added": "2022-07-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crusado"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20627",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

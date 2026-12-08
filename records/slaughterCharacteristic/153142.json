@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153142",
+    "name": "Tail-length",
+    "added": "2023-09-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Staartlengte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153142",
+        "schemeId": "cl652"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "CME"
+  }
+}

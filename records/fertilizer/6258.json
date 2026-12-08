@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6258",
+    "name": "Goat manure, grid",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geiten vaste mest - rooster"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6258",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

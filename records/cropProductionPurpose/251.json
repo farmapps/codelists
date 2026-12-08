@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "251",
+    "name": "Beperkt weiden",
+    "added": "2021-01-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beperkt weiden"
+      },
+      {
+        "lang": "fr",
+        "name": "Prairie temporaire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "251",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

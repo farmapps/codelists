@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20347",
+    "name": "Celeste WPB",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Celeste WPB"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20347",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

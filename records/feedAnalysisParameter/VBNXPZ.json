@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBNXPZ",
+    "name": "Dld rund: NXP excl zand",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dld rund: NXP excl zand"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBNXPZ",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

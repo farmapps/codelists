@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "11.09.00",
+    "name": "Piglet has same tattoo number as other piglet",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onduidelijk/dubbel tattoo"
+      },
+      {
+        "lang": "de",
+        "name": "Dopp.tato."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11.09.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

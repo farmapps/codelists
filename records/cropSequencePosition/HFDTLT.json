@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSequencePosition",
+  "listEntry": {
+    "entryId": "HFDTLT",
+    "name": "main crop",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "hoofdteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HFDTLT",
+        "schemeId": "cl252"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1072",
+    "name": "Rolabar-raking",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wiersen met nnn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1072",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

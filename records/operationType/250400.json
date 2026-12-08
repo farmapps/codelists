@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "250400",
+    "name": "Loading manure or compost",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Laden mest of compost"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "250400",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

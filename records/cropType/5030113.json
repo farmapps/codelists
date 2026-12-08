@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5030113",
+    "name": "Black-eyed Susan",
+    "added": "2019-03-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zonnehoed"
+      },
+      {
+        "lang": "fr",
+        "name": "Tournesol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5030113",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rudbeckia fulgida",
+  "eppoCode": "RUDFU"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "016",
+    "name": "Topigs Z-lijn (016)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Topigs Z-lijn (016)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "016",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

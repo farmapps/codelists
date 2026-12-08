@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "46",
+    "name": "Varkens: Drijfmest fokzeugen, incl. biggen, opfokzeugen/-beren, dekberen",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Varkens: Drijfmest fokzeugen, incl. biggen, opfokzeugen/-beren, dekberen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "46",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "3.8",
+  "phosphatePerTon": "2.4"
+}

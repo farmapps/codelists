@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14220",
+    "name": "Invermono",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Invermono"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14220",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

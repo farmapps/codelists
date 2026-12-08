@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "03.00.00",
+    "name": "Respiratory problems / diseases",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luchtwegproblemen"
+      },
+      {
+        "lang": "de",
+        "name": "Atem probl"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "03.00.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

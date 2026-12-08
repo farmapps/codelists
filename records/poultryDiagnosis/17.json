@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryDiagnosis",
+  "listEntry": {
+    "entryId": "17",
+    "name": "Intestinal inflammation",
+    "added": "2022-01-23T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "17",
+        "schemeId": "cl661"
+      }
+    ]
+  }
+}

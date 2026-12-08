@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860620",
+    "name": "Gewasstadium Ui",
+    "added": "2025-06-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewasstadium Ui"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860620",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

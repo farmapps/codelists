@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18503",
+    "name": "Suzy Q",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Suzy Q"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18503",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.registeredVariety",
+  "listEntry": {
+    "entryId": "TRW639",
+    "name": "Amalia",
+    "added": "2013-02-28T00:00:00Z",
+    "deleted": "2013-02-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amalia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TRW639",
+        "schemeId": "cl375"
+      }
+    ]
+  },
+  "crop": "Tarwe"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7515",
+    "name": "FF Powder",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FF Powder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7515",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

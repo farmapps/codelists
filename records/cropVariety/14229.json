@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14229",
+    "name": "Ippon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ippon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14229",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

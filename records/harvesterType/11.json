@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.harvesterType",
+  "listEntry": {
+    "entryId": "11",
+    "name": "Bunker 9 rijen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bunker 9 rijen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl040"
+      }
+    ]
+  }
+}

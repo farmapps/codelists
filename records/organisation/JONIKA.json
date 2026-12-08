@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "JONIKA",
+    "name": "Jonika",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jonika"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "JONIKA",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "30100",
+    "name": "Disinfect",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontsmetten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "30100",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

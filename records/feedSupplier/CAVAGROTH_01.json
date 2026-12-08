@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CAVAGROTH_01",
+    "name": "CAV Agrotheek",
+    "added": "2019-11-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CAV Agrotheek",
+        "description": "CAV Agrotheek (kvknummer 37008936 )"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CAVAGROTH_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

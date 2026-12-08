@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000004101",
+    "name": "Aanvullende Foqus planet inhouding",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aanvullende Foqus planet inhouding"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000004101",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

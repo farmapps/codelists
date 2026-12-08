@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040746",
+    "name": "London plane",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bolplataan"
+      },
+      {
+        "lang": "fr",
+        "name": "Plan du globe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040746",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Platanus x hispanica",
+  "eppoCode": "PLTHY"
+}

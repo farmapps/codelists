@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3457",
+    "name": "Brassitrel Pro",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brassitrel Pro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3457",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

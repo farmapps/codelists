@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15935",
+    "name": "Naxos",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Naxos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15935",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

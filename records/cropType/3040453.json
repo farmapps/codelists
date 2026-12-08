@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040453",
+    "name": "Blue throatwort",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Halskruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Gloires du matin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040453",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Trachelium caeruleum",
+  "eppoCode": "TCJCA"
+}

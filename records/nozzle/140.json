@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "140",
+    "name": "Cleanacres Airtec 50",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cleanacres Airtec 50"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "140",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

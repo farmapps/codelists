@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11147",
+    "name": "Black Charm",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Black Charm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11147",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

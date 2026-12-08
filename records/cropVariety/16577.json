@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16577",
+    "name": "Pentland Ivory",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pentland Ivory"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16577",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

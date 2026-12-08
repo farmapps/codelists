@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "7_99",
+    "name": "Overig",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "99",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "7"
+}

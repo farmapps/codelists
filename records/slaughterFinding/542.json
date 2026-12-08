@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "542",
+    "name": "Contamination pathological pelvis",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bezoedeling pathologisch bekken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "542",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

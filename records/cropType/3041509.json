@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041509",
+    "name": "Helleborine",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Breedbladige wespenorchis"
+      },
+      {
+        "lang": "fr",
+        "name": "Orchidée à feuilles larges"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041509",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Epipactis helleborine",
+  "eppoCode": "EPPHE"
+}

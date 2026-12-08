@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "628",
+    "name": "Krab-, kreeftenmeel",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Krab-, kreeftenmeel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "628",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

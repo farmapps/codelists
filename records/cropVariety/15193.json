@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15193",
+    "name": "Magno",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Magno"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15193",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

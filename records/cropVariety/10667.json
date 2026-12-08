@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10667",
+    "name": "Aurum",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aurum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10667",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

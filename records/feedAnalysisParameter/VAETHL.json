@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VAETHL",
+    "name": "Ethanol",
+    "added": "2015-12-05T00:00:00Z",
+    "deleted": "2020-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ethanol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAETHL",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

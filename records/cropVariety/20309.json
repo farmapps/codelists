@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20309",
+    "name": "BGS 302",
+    "added": "2020-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BGS 302"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20309",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

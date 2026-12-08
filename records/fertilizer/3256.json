@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3256",
+    "name": "Sprout mix 15-0-20 + 3MgO + 7",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spruitenmix 15+0+20 + 3MgO + 7"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3256",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

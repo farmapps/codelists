@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedPotatoDrying",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Langsstroom ventilatie",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Langsstroom ventilatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl006"
+      }
+    ]
+  }
+}

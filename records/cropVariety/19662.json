@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19662",
+    "name": "Zamira",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zamira"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19662",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

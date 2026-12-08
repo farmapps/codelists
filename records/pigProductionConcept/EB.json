@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "EB",
+    "name": "Ecologisch Berkshire",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ecologisch Berkshire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EB",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

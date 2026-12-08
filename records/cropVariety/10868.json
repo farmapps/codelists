@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10868",
+    "name": "Barkha",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barkha"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10868",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

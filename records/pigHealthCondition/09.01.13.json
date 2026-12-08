@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.01.13",
+    "name": "Discharge (metritis / vaginitis / urethritis)",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uitvloeiing/witvuilen"
+      },
+      {
+        "lang": "de",
+        "name": "Eitr.ausfl"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.01.13",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

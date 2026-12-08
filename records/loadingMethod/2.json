@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.loadingMethod",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Fabrieksaardappelschoner",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fabrieksaardappelschoner"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl051"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3412",
+    "name": "Top Trace Efficiency N",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Trace Efficiency N"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3412",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

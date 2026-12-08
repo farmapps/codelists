@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11958",
+    "name": "Co Torbijn",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Co Torbijn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11958",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

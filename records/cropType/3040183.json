@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040183",
+    "name": "Christmas Tree",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kerstspar"
+      },
+      {
+        "lang": "fr",
+        "name": "L'épicéa de Noël"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040183",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Picea abies",
+  "eppoCode": "PIEAB"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "THEEUWES_01",
+    "name": "Theeuwes Mengvoeders, Ulicoten",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Theeuwes Mengvoeders, Ulicoten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "THEEUWES_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

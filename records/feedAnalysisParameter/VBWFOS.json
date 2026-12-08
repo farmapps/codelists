@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBWFOS",
+    "name": "Schothorst: WFOS",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schothorst: WFOS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBWFOS",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

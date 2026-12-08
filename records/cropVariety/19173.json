@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19173",
+    "name": "Vanilla cream",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vanilla cream"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19173",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

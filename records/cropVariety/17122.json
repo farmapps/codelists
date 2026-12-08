@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17122",
+    "name": "Ras mag",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ras mag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17122",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

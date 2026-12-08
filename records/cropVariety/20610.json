@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20610",
+    "name": "Nimbus",
+    "added": "2022-07-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nimbus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20610",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalIdType",
+  "listEntry": {
+    "entryId": "40",
+    "name": "TopigsNorsvin animal id",
+    "added": "2023-07-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "40",
+        "schemeId": "cl607"
+      }
+    ]
+  }
+}

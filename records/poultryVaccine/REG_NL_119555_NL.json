@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_119555_NL",
+    "name": "Hatchpak IB H120 NEO",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hatchpak IB H120 NEO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 119555",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

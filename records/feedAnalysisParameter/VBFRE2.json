@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFRE2",
+    "name": "Provimi: FRE2",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Provimi: FRE2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFRE2",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

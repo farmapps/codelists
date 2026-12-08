@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11688",
+    "name": "Casare",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Casare"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11688",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

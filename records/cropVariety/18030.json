@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18030",
+    "name": "Siete semanas pequena",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Siete semanas pequena"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18030",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

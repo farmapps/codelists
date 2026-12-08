@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterhouse",
+  "listEntry": {
+    "entryId": "105",
+    "name": "Ee BV Pluimveeverwerking Jan van STROE",
+    "added": "2020-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ee BV Pluimveeverwerking Jan van STROE"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "105",
+        "schemeId": "cl646"
+      }
+    ]
+  }
+}

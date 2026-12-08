@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12336",
+    "name": "Davlin",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Davlin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12336",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

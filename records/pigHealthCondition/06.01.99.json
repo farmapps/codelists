@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "06.01.99",
+    "name": "Other remark on eyes",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "06.01.99",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

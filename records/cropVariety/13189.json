@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13189",
+    "name": "Fin de Bagnols",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fin de Bagnols"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13189",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

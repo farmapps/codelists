@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7873",
+    "name": "Lebosol-nutriplant 36",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lebosol-nutriplant 36"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7873",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

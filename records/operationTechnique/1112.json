@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1112",
+    "name": "Chemical sweeping",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onkruid strijden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1112",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

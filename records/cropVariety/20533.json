@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20533",
+    "name": "Redukto",
+    "added": "2022-01-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Redukto"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20533",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "244",
+    "name": "Zuring",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuring"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "244",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13294",
+    "name": "Florett",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Florett"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13294",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

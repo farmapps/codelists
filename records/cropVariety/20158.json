@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20158",
+    "name": "Paarse Ridderzwam",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paarse Ridderzwam"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20158",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

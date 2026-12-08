@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "401875.00.00_DE",
+    "name": "Tylo-Suscit 100% Kompaktat",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tylo-Suscit 100% Kompaktat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "401875.00.00",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "DE"
+}

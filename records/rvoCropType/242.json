@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "242",
+    "name": "Bonen, bruine-",
+    "added": "2001-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonen, bruine-"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "242",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

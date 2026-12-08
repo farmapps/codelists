@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15637",
+    "name": "Mirella",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mirella"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15637",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

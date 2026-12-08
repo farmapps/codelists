@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "POSTAF_01",
+    "name": "Prostafeed b.v., Bodegraven",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Prostafeed b.v., Bodegraven"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "POSTAF_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

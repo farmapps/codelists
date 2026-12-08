@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.tradeMessageType",
+  "listEntry": {
+    "entryId": "103",
+    "name": "Transport Order",
+    "added": "2019-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "103",
+        "schemeId": "cl601"
+      }
+    ]
+  }
+}

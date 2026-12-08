@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "023",
+    "name": "Westfort Vleesproducten, Ijsselstein",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Westfort Vleesproducten, Ijsselstein"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "023",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02010519",
+    "name": "Varkensdrijfmest",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Varkensdrijfmest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02010519",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

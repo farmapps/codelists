@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10131",
+    "name": "Ail d'Arras",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ail d'Arras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10131",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

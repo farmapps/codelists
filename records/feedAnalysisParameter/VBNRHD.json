@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBNRHD",
+    "name": "NorFor:Herd-Id",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NorFor:Herd-Id"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBNRHD",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

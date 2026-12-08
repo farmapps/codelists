@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18984",
+    "name": "Triginta",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Triginta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18984",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

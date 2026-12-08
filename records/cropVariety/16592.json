@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16592",
+    "name": "Perla de Mai",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Perla de Mai"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16592",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "012",
+    "name": "Deens Grossierderij Bussum",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Deens Grossierderij Bussum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "012",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11740",
+    "name": "Celcius",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Celcius"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11740",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

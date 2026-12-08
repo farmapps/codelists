@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15836",
+    "name": "Mundial Apricot",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mundial Apricot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15836",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

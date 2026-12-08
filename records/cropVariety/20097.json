@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20097",
+    "name": "Harenda",
+    "added": "2019-01-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Harenda"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20097",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

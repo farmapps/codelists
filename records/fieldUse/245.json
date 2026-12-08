@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "245",
+    "name": "Open grond, wachtbed",
+    "added": "2015-07-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Open grond, wachtbed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "245",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

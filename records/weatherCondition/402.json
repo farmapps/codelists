@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.weatherCondition",
+  "listEntry": {
+    "entryId": "402",
+    "name": "Temperatuur: Koud (0-12 °C)",
+    "added": "2022-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Temperatuur: Koud (0-12 °C)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "402",
+        "schemeId": "cl285"
+      }
+    ]
+  }
+}

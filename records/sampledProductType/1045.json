@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1045",
+    "name": "Aardappelvezel",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelvezel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1045",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

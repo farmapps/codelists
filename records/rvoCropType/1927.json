@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1927",
+    "name": "Overige akkerbouwgewassen",
+    "added": "2018-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige akkerbouwgewassen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1927",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$type": "nl.agroconnect.codelist.aggregationLevel",
+  "listEntry": {
+    "entryId": "204",
+    "name": "progressiveYearAverageFat_BIO",
+    "added": "2023-07-13T00:00:00Z",
+    "deleted": "2023-07-17T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "204",
+        "schemeId": "cl780"
+      }
+    ]
+  }
+}

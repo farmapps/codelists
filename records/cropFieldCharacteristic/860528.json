@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860528",
+    "name": "Fosfaatarme grond (J/N)?",
+    "added": "2016-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fosfaatarme grond (J/N)?"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860528",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

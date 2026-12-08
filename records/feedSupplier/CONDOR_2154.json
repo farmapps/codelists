@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_2154",
+    "name": "Bongers Agro, Mill",
+    "added": "2015-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bongers Agro, Mill"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_2154",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

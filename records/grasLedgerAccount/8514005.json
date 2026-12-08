@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514005",
+    "name": "Extra kosten afwijkende melk",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Extra kosten afwijkende melk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514005",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

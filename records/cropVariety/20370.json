@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20370",
+    "name": "Lunaris",
+    "added": "2020-09-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lunaris"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20370",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

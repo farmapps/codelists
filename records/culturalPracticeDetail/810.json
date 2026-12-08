@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "810",
+    "name": "Collecting in Field",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geoogst product laden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "810",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

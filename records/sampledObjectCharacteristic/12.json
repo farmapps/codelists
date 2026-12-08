@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectCharacteristic",
+  "listEntry": {
+    "entryId": "12",
+    "name": "Hoeveelheid (ton) (product)",
+    "added": "2014-11-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hoeveelheid (ton) (product)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl408"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7280",
+    "name": "Top Mix Seed potatoes Entec",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Mix pootgoed entec"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7280",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

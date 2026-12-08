@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "108",
+    "name": "Maat-CD",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maat-CD"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "108",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

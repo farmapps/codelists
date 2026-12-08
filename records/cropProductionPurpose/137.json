@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "137",
+    "name": "Vermeerdering-NAK",
+    "added": "2024-03-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vermeerdering-NAK"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "137",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

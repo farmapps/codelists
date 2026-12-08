@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectType",
+  "listEntry": {
+    "entryId": "8",
+    "name": "Milktank",
+    "added": "2018-02-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melktank"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8",
+        "schemeId": "cl403"
+      }
+    ]
+  }
+}

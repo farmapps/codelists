@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.29.10",
+    "name": "Kyphosis (severe dip combined with small breast)",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Knikrug"
+      },
+      {
+        "lang": "de",
+        "name": "Senkrucken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.29.10",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

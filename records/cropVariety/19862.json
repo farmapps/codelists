@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19862",
+    "name": "Aromata",
+    "added": "2017-02-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aromata"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19862",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1105",
+    "name": "Wheel sampler",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bemonsteren met loopwiel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1105",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

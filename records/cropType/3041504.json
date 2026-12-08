@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041504",
+    "name": "Balkan clary",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bossalie"
+      },
+      {
+        "lang": "fr",
+        "name": "Sauge bleue"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041504",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Salvia nemorosa",
+  "eppoCode": "SALNE"
+}

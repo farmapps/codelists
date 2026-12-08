@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041757",
+    "name": "common male fern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mannetjesvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Fougère mâle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041757",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Dryopteris filix-mas",
+  "eppoCode": "DYOFM"
+}

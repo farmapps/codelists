@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyType",
+  "listEntry": {
+    "entryId": "3",
+    "name": "handelaar",
+    "added": "2013-01-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "handelaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl369"
+      }
+    ]
+  }
+}

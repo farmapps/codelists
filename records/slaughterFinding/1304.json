@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1304",
+    "name": "43.4 Notifiable disease",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "43.4 Aangifteplichtige ziekte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1304",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17388",
+    "name": "Revere",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Revere"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17388",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

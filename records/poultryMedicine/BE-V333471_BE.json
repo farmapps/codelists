@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V333471_BE",
+    "name": "Vetmulin 45% drinkwater",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vetmulin 45% drinkwater"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V333471",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

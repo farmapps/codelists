@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "60141",
+    "name": "Drilling and row treatment",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zaaien en rijenbehandeling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60141",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

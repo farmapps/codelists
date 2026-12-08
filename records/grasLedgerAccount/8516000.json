@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8516000",
+    "name": "Melkopbrengst priv‚-verbruik",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melkopbrengst priv‚-verbruik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8516000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

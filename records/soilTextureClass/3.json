@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilTextureClass",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Sandy loam",
+    "added": "2014-01-21T00:00:00Z",
+    "modified": "2023-07-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zandige leem"
+      },
+      {
+        "lang": "fr",
+        "name": "Limon sableux"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl405"
+      }
+    ]
+  }
+}

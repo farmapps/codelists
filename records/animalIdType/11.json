@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalIdType",
+  "listEntry": {
+    "entryId": "11",
+    "name": "RFID",
+    "added": "2025-10-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl607"
+      }
+    ]
+  }
+}

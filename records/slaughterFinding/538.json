@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "538",
+    "name": "Defilement pathological abdomen",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bezoedeling pathologisch buik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "538",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBPRAS",
+    "name": "Ruw as in %",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruw as in %"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBPRAS",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

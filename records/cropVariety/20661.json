@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20661",
+    "name": "Koema",
+    "added": "2022-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koema"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20661",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

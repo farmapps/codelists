@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11896",
+    "name": "Cilena",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cilena"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11896",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

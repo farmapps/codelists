@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1010202",
+    "name": "Fodder beet",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voederbiet"
+      },
+      {
+        "lang": "fr",
+        "name": "Betteraves fourragères"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1010202",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Beta vulgaris subsp. vulgaris var. crassa",
+  "eppoCode": "BEAVC"
+}

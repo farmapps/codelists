@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20346",
+    "name": "Batsman",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Batsman"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20346",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

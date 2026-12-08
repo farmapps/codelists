@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13253",
+    "name": "Flaming Parrot Gold",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flaming Parrot Gold"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13253",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

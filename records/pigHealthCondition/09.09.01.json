@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.09.01",
+    "name": "Mastitis/metritis/agalactia complex",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "mma (melkziekte)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.09.01",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

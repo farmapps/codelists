@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042007",
+    "name": "White woodrush",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte veldbies"
+      },
+      {
+        "lang": "fr",
+        "name": "Les joncs blancs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042007",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Luzula luzuloides",
+  "eppoCode": "LUULZ"
+}

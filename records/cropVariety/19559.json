@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19559",
+    "name": "Witte van der Laan",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte van der Laan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19559",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

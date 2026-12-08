@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7717",
+    "name": "Vigro wood Compost",
+    "added": "2022-10-25T00:00:00Z",
+    "modified": "2026-03-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vigro Houtcompost"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7717",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

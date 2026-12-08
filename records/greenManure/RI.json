@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.greenManure",
+  "listEntry": {
+    "entryId": "RI",
+    "name": "Rietzenkgras",
+    "added": "2024-01-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rietzenkgras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "RI",
+        "schemeId": "cl104"
+      }
+    ]
+  }
+}

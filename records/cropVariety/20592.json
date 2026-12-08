@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20592",
+    "name": "Honorata",
+    "added": "2022-06-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Honorata"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20592",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

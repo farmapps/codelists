@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13312",
+    "name": "Folva",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Folva"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13312",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

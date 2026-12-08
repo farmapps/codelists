@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514047",
+    "name": "Cor. ledenkapitaal + lening",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cor. ledenkapitaal + lening"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514047",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

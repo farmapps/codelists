@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21076",
+    "name": "Resolute",
+    "added": "2026-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Resolute"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21076",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

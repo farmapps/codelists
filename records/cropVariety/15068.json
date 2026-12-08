@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15068",
+    "name": "Lomitas",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lomitas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15068",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

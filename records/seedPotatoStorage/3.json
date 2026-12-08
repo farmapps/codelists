@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedPotatoStorage",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Kisten (gaas)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kisten (gaas)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl005"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20632",
+    "name": "Baboon",
+    "added": "2022-09-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baboon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20632",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

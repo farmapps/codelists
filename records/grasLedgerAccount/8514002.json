@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514002",
+    "name": "Kwaliteitstoeslag",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kwaliteitstoeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514002",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

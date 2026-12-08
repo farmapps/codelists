@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedPotatoDrying",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Geforceerde ventilatie",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geforceerde ventilatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl006"
+      }
+    ]
+  }
+}

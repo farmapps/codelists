@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "575",
+    "name": "Uterine bleeding",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloeding uterus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "575",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

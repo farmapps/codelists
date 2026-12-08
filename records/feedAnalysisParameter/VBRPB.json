@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBRPB",
+    "name": "Fra rund: RPB",
+    "added": "2020-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fra rund: RPB"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBRPB",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

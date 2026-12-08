@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "6_54",
+    "name": "Gisten (GIS)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gisten (GIS)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "54",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "6",
+  "healingPeriodDays": 14
+}

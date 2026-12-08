@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFK29",
+    "name": "Farmix: SFC (was: FKHt2-9)",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Farmix: SFC (was: FKHt2-9)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFK29",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

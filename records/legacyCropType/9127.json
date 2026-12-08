@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9127",
+    "name": "Stoppelknollen",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stoppelknollen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9127",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

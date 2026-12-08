@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2514",
+    "name": "Magnesium lime",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Magnesiakalk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2514",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

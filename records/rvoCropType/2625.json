@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2625",
+    "name": "Struweelhaag",
+    "added": "2009-05-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Struweelhaag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2625",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

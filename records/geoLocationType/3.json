@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.geoLocationType",
+  "listEntry": {
+    "entryId": "3",
+    "name": "vlak",
+    "added": "2013-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "vlak"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl401"
+      }
+    ]
+  }
+}

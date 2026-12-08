@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "219",
+    "name": "oil",
+    "added": "2015-05-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Olie"
+      },
+      {
+        "lang": "fr",
+        "name": "huile"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "219",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

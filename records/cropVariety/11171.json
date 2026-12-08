@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11171",
+    "name": "Blavet",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blavet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11171",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20947",
+    "name": "Islara",
+    "added": "2025-06-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Islara"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20947",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

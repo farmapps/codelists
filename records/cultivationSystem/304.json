@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "304",
+    "name": "Tijdelijk bedekt pot- en containerteelt",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt pot- en containerteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "304",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

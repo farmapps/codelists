@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "457",
+    "name": "Lurmark 28 OC 80-04",
+    "added": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lurmark 28 OC 80-04"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "457",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

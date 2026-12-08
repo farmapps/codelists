@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "801",
+    "name": "Esparcette",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Esparcette"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "801",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

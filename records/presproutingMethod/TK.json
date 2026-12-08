@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.presproutingMethod",
+  "listEntry": {
+    "entryId": "TK",
+    "name": "Tonskisten",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tonskisten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TK",
+        "schemeId": "cl137"
+      }
+    ]
+  }
+}

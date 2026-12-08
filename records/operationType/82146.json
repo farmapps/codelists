@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82146",
+    "name": "Electric foliage removal",
+    "added": "2024-01-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Electrisch loofdoden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82146",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

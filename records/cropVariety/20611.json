@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20611",
+    "name": "Thamus",
+    "added": "2022-07-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Thamus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20611",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

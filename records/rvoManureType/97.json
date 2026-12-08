@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "97",
+    "name": "Knobbelgans: Vaste mest",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Knobbelgans: Vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "97",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "8.9",
+  "phosphatePerTon": "8.1"
+}

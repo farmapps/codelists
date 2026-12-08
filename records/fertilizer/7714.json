@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7714",
+    "name": "Agro-Mos",
+    "added": "2022-09-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agro-Mos",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7714",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

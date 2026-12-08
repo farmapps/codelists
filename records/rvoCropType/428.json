@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "428",
+    "name": "Gele mosterd",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele mosterd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "428",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

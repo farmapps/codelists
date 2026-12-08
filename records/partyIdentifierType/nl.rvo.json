@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "nl.rvo",
+    "name": "not specified",
+    "added": "2026-10-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "door RVO uitgegeven klantnummer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "nl.rvo",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

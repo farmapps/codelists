@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "010205",
+    "name": "Front legs weight",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "010205",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VAP",
+    "name": "Fosfor",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fosfor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAP",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

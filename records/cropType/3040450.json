@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040450",
+    "name": "Break-stone",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grote leeuwenklauw"
+      },
+      {
+        "lang": "fr",
+        "name": "Alchémille des champs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040450",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Aphanes arvensis",
+  "eppoCode": "APHAR"
+}

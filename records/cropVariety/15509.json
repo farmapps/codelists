@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15509",
+    "name": "Menzania",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Menzania"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15509",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

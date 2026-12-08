@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040708",
+    "name": "Staff vine",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aziatische boomwurger"
+      },
+      {
+        "lang": "fr",
+        "name": "Boureau des arbres"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040708",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Celastrus orbiculatus",
+  "eppoCode": "CELOR"
+}

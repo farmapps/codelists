@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "873",
+    "name": "Monocalciumfosfaat",
+    "added": "2019-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monocalciumfosfaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "873",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

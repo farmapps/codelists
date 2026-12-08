@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1254",
+    "name": "Edema neck",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oedeem nek/hals"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1254",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

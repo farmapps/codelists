@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17185",
+    "name": "Red Caroline",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Caroline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17185",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

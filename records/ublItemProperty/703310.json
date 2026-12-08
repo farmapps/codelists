@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.ublItemProperty",
+  "listEntry": {
+    "entryId": "703310",
+    "name": "CO2EmOffFarm",
+    "added": "2021-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CO2EmOffFarm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "703310",
+        "schemeId": "cl800"
+      }
+    ]
+  }
+}

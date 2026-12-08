@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042086",
+    "name": "Woolgrass bulrush",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bosbies"
+      },
+      {
+        "lang": "fr",
+        "name": "Woodruff"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042086",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Scirpus cyperinus",
+  "eppoCode": "SCPCY"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1933",
+    "name": "Uien, poot en plant, 2e jaars",
+    "added": "2019-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uien, poot en plant, 2e jaars"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1933",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

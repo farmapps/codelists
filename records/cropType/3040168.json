@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040168",
+    "name": "Michaelmas-daisy",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Herfstaster"
+      },
+      {
+        "lang": "fr",
+        "name": "Aster d'automne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040168",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Aster novae-angliae",
+  "eppoCode": "ASTNA"
+}

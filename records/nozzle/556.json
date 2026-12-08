@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "556",
+    "name": "TeeJet AI UB 85 - 025",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TeeJet AI UB 85 - 025"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "556",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

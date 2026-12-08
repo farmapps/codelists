@@ -1,0 +1,19 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153130",
+    "name": "Weight at tatooing date",
+    "added": "2021-03-13T00:00:00Z",
+    "modified": "2021-07-19T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "153130",
+        "schemeId": "cl652"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGM"
+  }
+}

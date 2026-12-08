@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "422",
+    "name": "emaciated",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vermagerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "422",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

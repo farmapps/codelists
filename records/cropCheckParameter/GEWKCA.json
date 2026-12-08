@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropCheckParameter",
+  "listEntry": {
+    "entryId": "GEWKCA",
+    "name": "K/Ca- ratio",
+    "added": "2022-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "K/Ca- ratio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GEWKCA",
+        "schemeId": "cl448"
+      }
+    ]
+  }
+}

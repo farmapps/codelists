@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010189",
+    "name": "Ixiolirion",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ixiolirion"
+      },
+      {
+        "lang": "fr",
+        "name": "Ixiolirion"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010189",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ixiolirion tataricum",
+  "eppoCode": "IXITA"
+}

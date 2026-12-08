@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16989",
+    "name": "Purple Haze",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Purple Haze"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16989",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

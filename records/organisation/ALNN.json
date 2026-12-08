@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "ALNN",
+    "name": "Agrarisch Laboratorium Noord-Nederland",
+    "added": "2015-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrarisch Laboratorium Noord-Nederland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ALNN",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040942",
+    "name": "Japanese honeysuckle",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japanse kamperfoelie"
+      },
+      {
+        "lang": "fr",
+        "name": "Chèvrefeuille japonais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040942",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lonicera japonica",
+  "eppoCode": "LONJA"
+}

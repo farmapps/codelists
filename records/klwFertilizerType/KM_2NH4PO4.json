@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "KM_2NH4PO4",
+    "name": "Di ammonium phosphate",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DAP meststof",
+        "description": "Di ammonium phosphate, as 100% (NH3)2HPO4 (NPK 22-57-0), market mix, at regional storage/RER Economic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KM_2NH4PO4",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "380",
+    "name": "Palm-, cocospitten, oliearm",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2020-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Palm-, cocospitten, oliearm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "380",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18553",
+    "name": "Sweethaert",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sweethaert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18553",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

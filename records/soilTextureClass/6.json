@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilTextureClass",
+  "listEntry": {
+    "entryId": "6",
+    "name": "Clay loam",
+    "added": "2014-01-21T00:00:00Z",
+    "modified": "2022-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lichte klei"
+      },
+      {
+        "lang": "fr",
+        "name": "Argilo limoneux"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6",
+        "schemeId": "cl405"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10883",
+    "name": "Barnet",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barnet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10883",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

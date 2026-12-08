@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11416",
+    "name": "Budena",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Budena"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11416",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

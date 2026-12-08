@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10708",
+    "name": "Avocado",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avocado"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10708",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

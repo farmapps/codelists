@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.applicationArea",
+  "listEntry": {
+    "entryId": "314",
+    "name": "Vaste plantenteelt",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaste plantenteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "314",
+        "schemeId": "cl278"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18924",
+    "name": "Torres",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Torres"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18924",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

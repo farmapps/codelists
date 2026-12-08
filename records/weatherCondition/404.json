@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.weatherCondition",
+  "listEntry": {
+    "entryId": "404",
+    "name": "Temperatuur: Warm (>25 °C)",
+    "added": "2022-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Temperatuur: Warm (>25 °C)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "404",
+        "schemeId": "cl285"
+      }
+    ]
+  }
+}

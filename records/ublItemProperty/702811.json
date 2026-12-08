@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.ublItemProperty",
+  "listEntry": {
+    "entryId": "702811",
+    "name": "Gehalte KALIK2O",
+    "added": "2021-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gehalte KALIK2O"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702811",
+        "schemeId": "cl800"
+      }
+    ]
+  }
+}

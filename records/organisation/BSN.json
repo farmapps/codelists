@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "BSN",
+    "name": "BSN",
+    "added": "2015-05-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BSN"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BSN",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

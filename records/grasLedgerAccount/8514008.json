@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514008",
+    "name": "Vergoeding schade RMO",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vergoeding schade RMO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514008",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

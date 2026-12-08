@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18667",
+    "name": "Tankard",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tankard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18667",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

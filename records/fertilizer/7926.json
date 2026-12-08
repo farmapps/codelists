@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7926",
+    "name": "Entec perfekt 15-5-20",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Entec perfekt 15-5-20"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7926",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17238",
+    "name": "Red One",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red One"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17238",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

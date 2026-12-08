@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030130",
+    "name": "Thuja",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Thuja"
+      },
+      {
+        "lang": "fr",
+        "name": "Thuja"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030130",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Thuja sp",
+  "eppoCode": "THUSS"
+}

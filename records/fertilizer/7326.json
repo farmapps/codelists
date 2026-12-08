@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7326",
+    "name": "NPK 0-15-30 (containing chlorine)",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NPK 0-15-30 chloorhoudend"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7326",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

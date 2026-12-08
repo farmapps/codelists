@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observedObjectPart",
+  "listEntry": {
+    "entryId": "12",
+    "name": "plant - wortels",
+    "added": "2024-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "plant - wortels"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl461"
+      }
+    ]
+  }
+}

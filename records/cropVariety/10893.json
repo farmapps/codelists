@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10893",
+    "name": "Barorlando",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barorlando"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10893",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

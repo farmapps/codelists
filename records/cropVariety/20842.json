@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20842",
+    "name": "MAS 08F",
+    "added": "2024-10-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "MAS 08F"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20842",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

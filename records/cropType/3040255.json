@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040255",
+    "name": "Stock / Gillyflower",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Violier"
+      },
+      {
+        "lang": "fr",
+        "name": "Violet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040255",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Matthiola incana",
+  "eppoCode": "MTLIN"
+}

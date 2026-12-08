@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_MTP",
+    "name": "Meat percentage",
+    "added": "2020-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fokwaarde vlees percentage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EBV_MTP",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

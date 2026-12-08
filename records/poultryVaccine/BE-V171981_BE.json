@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V171981_BE",
+    "name": "Nobilis IB Ma5",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis IB Ma5"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V171981",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

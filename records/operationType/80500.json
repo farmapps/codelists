@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80500",
+    "name": "Hoeing and band spraying",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schoffelen en rijenbespuiten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80500",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12672",
+    "name": "Double You",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Double You"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12672",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

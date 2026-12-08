@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02010518",
+    "name": "Kalverdrijfmest",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalverdrijfmest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02010518",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

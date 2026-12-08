@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153121",
+    "name": "Back weight bone in",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rug gewicht bone in"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153121",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

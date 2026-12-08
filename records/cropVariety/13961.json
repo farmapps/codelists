@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13961",
+    "name": "Hermes",
+    "added": "2012-12-13T00:00:00Z",
+    "deleted": "2020-09-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hermes",
+        "description": "dubbel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13961",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

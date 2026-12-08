@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7690",
+    "name": "Corn Fertilizer 23-0-0 + 0.3B",
+    "added": "2022-03-29T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maismest 23-0-0 +0,3B"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7690",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

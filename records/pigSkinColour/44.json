@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigSkinColour",
+  "listEntry": {
+    "entryId": "44",
+    "name": "Red Berkshire with black patches in red",
+    "added": "2020-01-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "44",
+        "schemeId": "cl645"
+      }
+    ]
+  }
+}

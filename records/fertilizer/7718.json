@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7718",
+    "name": "Powerleaf sulfur",
+    "added": "2022-10-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Powerleaf Zwavel",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7718",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

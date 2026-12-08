@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042196",
+    "name": "Altar lily",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte aronskelk"
+      },
+      {
+        "lang": "fr",
+        "name": "Arum blanc"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042196",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Zantedeschia aethiopica",
+  "eppoCode": "ZNTAE"
+}

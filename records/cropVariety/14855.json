@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14855",
+    "name": "Larka",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Larka"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14855",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

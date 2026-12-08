@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "238",
+    "name": "Hylean Maxgro (238)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hylean Maxgro (238)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "238",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

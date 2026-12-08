@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20916",
+    "name": "Smart Manja KWS",
+    "added": "2025-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smart Manja KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20916",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

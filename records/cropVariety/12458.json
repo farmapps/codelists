@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12458",
+    "name": "Densia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Densia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12458",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

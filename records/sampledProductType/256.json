@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "256",
+    "name": "Snijgraan (alleen blad) vers",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snijgraan (alleen blad) vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "256",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

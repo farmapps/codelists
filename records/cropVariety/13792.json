@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13792",
+    "name": "Gropon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gropon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13792",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

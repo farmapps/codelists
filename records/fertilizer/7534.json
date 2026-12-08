@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7534",
+    "name": "Nutri-Key Copper Shuttle",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutri-Key Copper Shuttle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7534",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

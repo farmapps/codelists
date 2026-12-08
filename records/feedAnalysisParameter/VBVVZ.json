@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBVVZ",
+    "name": "Vluchtige vetzuren uit DVE 2007",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vluchtige vetzuren uit DVE 2007"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBVVZ",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

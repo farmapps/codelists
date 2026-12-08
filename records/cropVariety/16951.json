@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16951",
+    "name": "Providence",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Providence"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16951",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

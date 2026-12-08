@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041826",
+    "name": "Three-leaved cuckooflower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pinksterbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de pivoine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041826",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cardamine trifolia",
+  "eppoCode": "CARTR"
+}

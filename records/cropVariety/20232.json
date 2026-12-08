@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20232",
+    "name": "Cajal",
+    "added": "2020-01-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cajal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20232",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

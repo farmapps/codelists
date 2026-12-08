@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1030207",
+    "name": "Field bean",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veldboon",
+        "description": "Veldboon=tuinboon"
+      },
+      {
+        "lang": "fr",
+        "name": "Haricot des champs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1030207",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Vicia faba",
+  "eppoCode": "VICFX"
+}

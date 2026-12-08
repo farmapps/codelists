@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3168",
+    "name": "WUXAL P-Profi",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wuxal P-Profi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3168",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

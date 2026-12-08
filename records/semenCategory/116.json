@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "116",
+    "name": "Target vlees (116)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Target vlees (116)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "116",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

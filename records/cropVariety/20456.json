@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20456",
+    "name": "La Vie",
+    "added": "2021-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "La Vie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20456",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

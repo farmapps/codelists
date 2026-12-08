@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12505",
+    "name": "Di Piacenza invernale",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Di Piacenza invernale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12505",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

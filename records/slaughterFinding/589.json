@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "589",
+    "name": "Injection spot abdomen",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spuitplek buik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "589",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

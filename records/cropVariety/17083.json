@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17083",
+    "name": "Ramona",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ramona"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17083",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7136",
+    "name": "Beet - Vinasse",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Betterave - Vinasse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7136",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

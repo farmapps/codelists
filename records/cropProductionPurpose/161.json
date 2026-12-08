@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "161",
+    "name": "Zetmeel-voormalers",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zetmeel-voormalers"
+      },
+      {
+        "lang": "fr",
+        "name": "Amidon / pré-broyeurs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "161",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

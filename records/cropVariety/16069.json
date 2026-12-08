@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16069",
+    "name": "Nomura",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nomura"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16069",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

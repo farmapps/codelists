@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.weatherCondition",
+  "listEntry": {
+    "entryId": "201",
+    "name": "Neerslag: Droog",
+    "added": "2022-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Neerslag: Droog"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "201",
+        "schemeId": "cl285"
+      }
+    ]
+  }
+}

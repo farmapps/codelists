@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBDVAM",
+    "name": "Ned rund: Darmverteerbr methionine",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: Darmverteerbr methionine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBDVAM",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "83",
+    "name": "Bloed aftappen",
+    "added": "2007-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloed aftappen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "83",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "150",
+    "name": "fresh food",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Versmarkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Marché du frais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "907",
+    "name": "ePOULTRY, feed deliveries",
+    "added": "2022-06-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ePOULTRY, feed deliveries"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "907",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

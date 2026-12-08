@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19813",
+    "name": "Cobelius",
+    "added": "2016-07-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cobelius"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19813",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

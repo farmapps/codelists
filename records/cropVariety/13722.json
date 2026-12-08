@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13722",
+    "name": "Granny Award",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Granny Award"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13722",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

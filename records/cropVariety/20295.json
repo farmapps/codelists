@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20295",
+    "name": "Manhattan",
+    "added": "2020-06-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Manhattan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20295",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

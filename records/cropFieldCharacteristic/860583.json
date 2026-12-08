@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860583",
+    "name": "Behorende bij een, op deze datum compleet gezet bedrijf",
+    "added": "2018-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Behorende bij een, op deze datum compleet gezet bedrijf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860583",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

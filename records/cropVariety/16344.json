@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16344",
+    "name": "Ottena",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ottena"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16344",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

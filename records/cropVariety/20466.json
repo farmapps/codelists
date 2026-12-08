@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20466",
+    "name": "Loreley",
+    "added": "2021-02-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Loreley"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20466",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

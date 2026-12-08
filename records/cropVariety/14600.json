@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14600",
+    "name": "Koala-1",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koala-1"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14600",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "DEHEUS_01",
+    "name": "De Heus. Ede",
+    "added": "2010-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "De Heus. Ede"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "DEHEUS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

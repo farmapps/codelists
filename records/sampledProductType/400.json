@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "400",
+    "name": "Vet/Olie plantaardig",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-09-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vet/Olie plantaardig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "400",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

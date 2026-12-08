@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10059",
+    "name": "Acustia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Acustia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10059",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

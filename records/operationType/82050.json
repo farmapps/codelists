@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82050",
+    "name": "Pouring",
+    "added": "2018-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aangieten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82050",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

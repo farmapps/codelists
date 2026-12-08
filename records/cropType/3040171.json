@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040171",
+    "name": "Hosta",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hosta"
+      },
+      {
+        "lang": "fr",
+        "name": "Hosta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040171",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hosta sp",
+  "eppoCode": "HSTSS"
+}

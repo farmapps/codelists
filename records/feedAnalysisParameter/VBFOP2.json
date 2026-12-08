@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFOP2",
+    "name": "Ned rund: Ferment.br. Org.Stof Blgg2007 2 uur",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: Ferment.br. Org.Stof Blgg2007 2 uur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFOP2",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

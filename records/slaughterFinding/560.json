@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "560",
+    "name": "Bleeding testicles",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloeding testikels"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "560",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

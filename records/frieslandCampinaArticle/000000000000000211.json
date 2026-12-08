@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000000211",
+    "name": "Inhouding Coöperatieve Weidegangregeling",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Inhouding Coöperatieve Weidegangregeling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000000211",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

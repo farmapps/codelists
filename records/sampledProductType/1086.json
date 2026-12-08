@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1086",
+    "name": "Maiszemelgrint",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maiszemelgrint"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1086",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

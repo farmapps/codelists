@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19807",
+    "name": "Diabolus",
+    "added": "2016-02-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diabolus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19807",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

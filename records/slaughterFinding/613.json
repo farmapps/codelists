@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "613",
+    "name": "tumor vertebra",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tumor wervel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "613",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

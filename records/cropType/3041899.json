@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041899",
+    "name": "Siberian brunnera",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Siberisch vergeet-mij-nietje"
+      },
+      {
+        "lang": "fr",
+        "name": "Myosotis sibérien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041899",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Brunnera sibirica",
+  "eppoCode": "BRRSI"
+}

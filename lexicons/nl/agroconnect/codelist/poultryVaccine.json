@@ -1,0 +1,28 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.poultryVaccine",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Poultry vaccine (AgroConnect code list CL673)",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          },
+          "country": {
+            "type": "string",
+            "maxLength": 1000,
+            "description": "Country in which the product is permitted (ISO 3166 alpha-2)"
+          }
+        }
+      }
+    }
+  }
+}

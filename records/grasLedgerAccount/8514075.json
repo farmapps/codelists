@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514075",
+    "name": "Kwantumtoeslag",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kwantumtoeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514075",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000007145",
+    "name": "Aan te kopen melkcertificaten",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aan te kopen melkcertificaten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000007145",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

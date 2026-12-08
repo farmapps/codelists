@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042099",
+    "name": "Great blue flag",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele vlag iris"
+      },
+      {
+        "lang": "fr",
+        "name": "Iris jaune en flagelle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042099",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Iris virginica",
+  "eppoCode": "IRIVI"
+}

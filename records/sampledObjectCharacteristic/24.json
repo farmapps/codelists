@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectCharacteristic",
+  "listEntry": {
+    "entryId": "24",
+    "name": "Vanggewas aanwezig",
+    "added": "2026-09-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vanggewas aanwezig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "24",
+        "schemeId": "cl408"
+      }
+    ]
+  }
+}

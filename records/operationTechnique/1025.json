@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1025",
+    "name": "Disc-mowing",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maaien met schijvenmaaier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1025",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

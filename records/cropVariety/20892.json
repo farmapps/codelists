@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20892",
+    "name": "SH C 2030",
+    "added": "2025-04-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SH C 2030"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20892",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

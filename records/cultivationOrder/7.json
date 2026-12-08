@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationOrder",
+  "listEntry": {
+    "entryId": "7",
+    "name": "temporarily crop",
+    "added": "2012-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "tijdelijk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7",
+        "schemeId": "cl255"
+      }
+    ]
+  }
+}

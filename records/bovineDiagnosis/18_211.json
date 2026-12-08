@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "18_211",
+    "name": "Epizoötische Hemorragische Ziekte (EHD)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Epizoötische Hemorragische Ziekte (EHD)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "211",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "18"
+}

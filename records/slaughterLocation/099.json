@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "099",
+    "name": "Technische informatie of afzender onbekend",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Technische informatie of afzender onbekend"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "099",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

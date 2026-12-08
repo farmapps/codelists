@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7488",
+    "name": "Bio Terra I",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bio Terra I"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7488",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

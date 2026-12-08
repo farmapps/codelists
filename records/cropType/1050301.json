@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1050301",
+    "name": "Meadow fescue",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beemdlangbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fétuque des prés"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1050301",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Schedonorus pratensis",
+  "eppoCode": "FESPR"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "78",
+    "name": "Farmel (78)",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Farmel (78)",
+        "description": "per 1-7-2021"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "78",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

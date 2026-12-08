@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "367",
+    "name": "Mg-bodemvoorraad",
+    "added": "2020-07-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mg-bodemvoorraad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "367",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "D87"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "30000",
+    "name": "Seed and propagation material pre treatment",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voorbehandelen uitgangsmateriaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "30000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

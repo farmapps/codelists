@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10459",
+    "name": "Apriori",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Apriori"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10459",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

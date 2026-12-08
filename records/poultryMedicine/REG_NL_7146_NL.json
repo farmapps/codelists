@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_7146_NL",
+    "name": "Doxycycline 20% WO",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Doxycycline 20% WO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 7146",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

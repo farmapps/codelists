@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.irrigationWaterSource",
+  "listEntry": {
+    "entryId": "AN",
+    "name": "Anders",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Anders"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AN",
+        "schemeId": "cl017"
+      }
+    ]
+  }
+}

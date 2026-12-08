@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10349",
+    "name": "Amsterdam",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amsterdam"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10349",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

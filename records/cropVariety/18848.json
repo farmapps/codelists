@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18848",
+    "name": "Timpurie de Vidra",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Timpurie de Vidra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18848",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

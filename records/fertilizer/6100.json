@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6100",
+    "name": "NP 20-20 + 0.2B",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NP 20+20 + 0.2B"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6100",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

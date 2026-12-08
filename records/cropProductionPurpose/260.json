@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "260",
+    "name": "Vlokken",
+    "added": "2023-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vlokken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "260",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

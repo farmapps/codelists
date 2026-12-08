@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "434",
+    "name": "abscess tail",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces staart"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "434",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17459",
+    "name": "Rizaleta",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rizaleta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17459",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

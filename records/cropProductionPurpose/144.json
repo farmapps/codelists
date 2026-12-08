@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "144",
+    "name": "Vermeerdering",
+    "added": "2020-07-31T00:00:00Z",
+    "deleted": "2020-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vermeerdering",
+        "description": "zie 143"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "144",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

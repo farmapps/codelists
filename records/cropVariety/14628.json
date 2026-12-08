@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14628",
+    "name": "Kondor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kondor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14628",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

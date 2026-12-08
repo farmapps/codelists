@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "118",
+    "name": "Target groei (118)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Target groei (118)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "118",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

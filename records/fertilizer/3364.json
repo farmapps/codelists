@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3364",
+    "name": "Sulfammo 18",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sulfammo 18"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3364",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBPDVM",
+    "name": "Provimi: DV methionine",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Provimi: DV methionine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBPDVM",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilType",
+  "listEntry": {
+    "entryId": "ZY",
+    "name": "Zand(IJsselmeergronden)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zand(IJsselmeergronden)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ZY",
+        "schemeId": "cl021"
+      }
+    ]
+  }
+}

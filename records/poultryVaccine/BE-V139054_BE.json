@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V139054_BE",
+    "name": "Nobilis Gumboro D78",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis Gumboro D78"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V139054",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

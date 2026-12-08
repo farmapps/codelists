@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "435",
+    "name": "Abscess testicles",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces testikels"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "435",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

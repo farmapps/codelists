@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2182",
+    "name": "Chilean born plus",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chili borium plus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2182",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

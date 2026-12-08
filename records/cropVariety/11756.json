@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11756",
+    "name": "Centerfold",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Centerfold"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11756",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

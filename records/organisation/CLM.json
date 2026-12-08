@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "CLM",
+    "name": "Schoon Water Brabant",
+    "added": "2014-12-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schoon Water Brabant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CLM",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

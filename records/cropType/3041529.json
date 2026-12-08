@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041529",
+    "name": "Galingale",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cypergras"
+      },
+      {
+        "lang": "fr",
+        "name": "Cypergrass"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041529",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cyperus longus",
+  "eppoCode": "CYPLO"
+}

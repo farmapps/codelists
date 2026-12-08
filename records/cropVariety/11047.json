@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11047",
+    "name": "Bernadetta KWS",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bernadetta KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11047",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11394",
+    "name": "Bronte",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bronte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11394",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

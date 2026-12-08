@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3409",
+    "name": "FoliPlus Protein",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foliplus Protein"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3409",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11233",
+    "name": "Bolray Yellow",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bolray Yellow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11233",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

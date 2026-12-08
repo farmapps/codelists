@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11897",
+    "name": "Cilion",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cilion"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11897",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

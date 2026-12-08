@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18133",
+    "name": "Snygold",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snygold"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18133",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

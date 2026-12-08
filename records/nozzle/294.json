@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "294",
+    "name": "Hypro ULD 120-03",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hypro ULD 120-03"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "294",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

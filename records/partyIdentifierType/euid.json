@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "euid",
+    "name": "not specified",
+    "added": "2016-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Europese identifier voor primaire productiebedrijven."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "euid",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

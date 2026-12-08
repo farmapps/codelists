@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "HEYBOER",
+    "name": "Heyboer",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Heyboer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HEYBOER",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

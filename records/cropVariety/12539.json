@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12539",
+    "name": "Dione",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dione"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12539",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

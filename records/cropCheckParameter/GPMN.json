@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropCheckParameter",
+  "listEntry": {
+    "entryId": "GPMN",
+    "name": "Mangaan",
+    "added": "2022-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mangaan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GPMN",
+        "schemeId": "cl448"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MGMKG"
+  }
+}

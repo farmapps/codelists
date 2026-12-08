@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040259",
+    "name": "Purple Wisteria",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paarse Wisteria"
+      },
+      {
+        "lang": "fr",
+        "name": "La glycine pourpre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040259",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Wisteria sinensis",
+  "eppoCode": "WSTSI"
+}

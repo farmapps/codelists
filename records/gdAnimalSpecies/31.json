@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "31",
+    "name": "Kakatoe",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kakatoe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "31",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

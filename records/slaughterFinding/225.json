@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "225",
+    "name": "RIGHT ARM OUT / 62",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Endeldarm eruit / 62"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "225",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

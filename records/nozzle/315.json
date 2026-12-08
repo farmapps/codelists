@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "315",
+    "name": "Lechler ITR 80-01",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lechler ITR 80-01"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "315",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

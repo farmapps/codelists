@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514067",
+    "name": "Pooling toeslag",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pooling toeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514067",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

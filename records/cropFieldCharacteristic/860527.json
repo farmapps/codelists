@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860527",
+    "name": "Veiligheidstermijn",
+    "added": "2015-09-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veiligheidstermijn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860527",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

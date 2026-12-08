@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7022",
+    "name": "Secretory foam, flow",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ecume de secrerie-Flow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7022",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

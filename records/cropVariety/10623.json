@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10623",
+    "name": "Asturion",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Asturion"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10623",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterhouse",
+  "listEntry": {
+    "entryId": "101",
+    "name": "Bor Pluimveeslachterij BV vd NIJKERKERVEEN",
+    "added": "2020-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bor Pluimveeslachterij BV vd NIJKERKERVEEN"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "101",
+        "schemeId": "cl646"
+      }
+    ]
+  }
+}

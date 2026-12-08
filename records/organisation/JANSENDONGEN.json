@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "JANSENDONGEN",
+    "name": "Jansen-Dongen",
+    "added": "2026-10-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jansen-Dongen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "JANSENDONGEN",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1016",
+    "name": "Lijnzaad geplet bestendig",
+    "added": "2021-09-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lijnzaad geplet bestendig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1016",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20996",
+    "name": "Sunred",
+    "added": "2025-09-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sunred"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20996",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

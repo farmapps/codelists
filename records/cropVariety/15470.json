@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15470",
+    "name": "Medway",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Medway"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15470",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

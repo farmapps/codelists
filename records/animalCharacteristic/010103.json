@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "010103",
+    "name": "Weaning weight piglet",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "010103",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

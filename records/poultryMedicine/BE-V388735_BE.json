@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V388735_BE",
+    "name": "Enroshort 100 mg/ml",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Enroshort 100 mg/ml"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V388735",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

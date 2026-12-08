@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1009",
+    "name": "Haverdoppen",
+    "added": "2021-09-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Haverdoppen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1009",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

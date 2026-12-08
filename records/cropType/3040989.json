@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040989",
+    "name": "Multi-pulse hornbeam",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kleinbladige haagbeuk"
+      },
+      {
+        "lang": "fr",
+        "name": "Charme à petites feuilles"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040989",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Carpinus polyneura",
+  "eppoCode": "CIPPO"
+}

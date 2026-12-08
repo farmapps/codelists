@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17405",
+    "name": "Rhinestone",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rhinestone"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17405",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

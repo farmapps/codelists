@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2156",
+    "name": "Monoammonium phosphate",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mono-ammoniumfosfaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2156",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20138",
+    "name": "Lapins",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lapins"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20138",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

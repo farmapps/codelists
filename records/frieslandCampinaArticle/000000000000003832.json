@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003832",
+    "name": "Farmer 2 Farmer / Dairy Development",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Farmer 2 Farmer / Dairy Development"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003832",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

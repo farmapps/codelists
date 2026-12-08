@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V322077_BE",
+    "name": "Promycine 4.800 I.U./mg (Pot)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Promycine 4.800 I.U./mg (Pot)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V322077",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

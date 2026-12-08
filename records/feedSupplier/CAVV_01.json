@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CAVV_01",
+    "name": "CAVV Zuid-Oost Salland u.a., Hellendoorn",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CAVV Zuid-Oost Salland u.a., Hellendoorn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CAVV_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

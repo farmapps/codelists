@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "01.04.03",
+    "name": "Apo-/epifysiolysis - broken hip bones",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afgebroken gewricht (Epi-apofysioloyse)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "01.04.03",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

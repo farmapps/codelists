@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7770",
+    "name": "Granusol WSF 12-7-25",
+    "added": "2025-01-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Granusol WSF 12+7+25",
+        "description": "korrelmeststof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7770",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

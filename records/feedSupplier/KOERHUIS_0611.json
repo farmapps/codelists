@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0611",
+    "name": "Van Triest V.O.F.",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Triest V.O.F."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0611",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

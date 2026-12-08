@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3020103",
+    "name": "Maiden's breath",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pluimgipskruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Plumice grass"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3020103",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Gypsophila paniculata",
+  "eppoCode": "GYPPA"
+}

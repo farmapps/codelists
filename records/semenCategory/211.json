@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "211",
+    "name": "TPP growth E (0211)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TPP growth E (0211)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "211",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

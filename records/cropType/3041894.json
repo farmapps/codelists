@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041894",
+    "name": "Heartleaf foamflower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schuimbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de mousse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041894",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Tiarella cordifolia",
+  "eppoCode": "TIACO"
+}

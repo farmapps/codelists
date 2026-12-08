@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "ROBA",
+    "name": "Roba",
+    "added": "2016-05-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roba"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ROBA",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

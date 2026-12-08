@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "3_207",
+    "name": "Kurkentrekker-klauw",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kurkentrekker-klauw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "207",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "3"
+}

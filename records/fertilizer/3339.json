@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3339",
+    "name": "Red deer manure, solid",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Edelherten vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3339",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

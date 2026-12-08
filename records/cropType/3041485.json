@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041485",
+    "name": "Blue rock bindweed",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauwe winde"
+      },
+      {
+        "lang": "fr",
+        "name": "Liseron bleu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041485",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Convolvulus sabatius",
+  "eppoCode": "CONSB"
+}

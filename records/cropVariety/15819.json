@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15819",
+    "name": "MT Marit",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "MT Marit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15819",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2751",
+    "name": "Pronkbonen, productie",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pronkbonen, productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2751",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

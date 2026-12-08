@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15812",
+    "name": "Mount Helena",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mount Helena"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15812",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

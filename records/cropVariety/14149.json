@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14149",
+    "name": "Imperial Green",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Imperial Green"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14149",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

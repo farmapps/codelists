@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7465",
+    "name": "Sulfazote",
+    "added": "2020-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sulfazote"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7465",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

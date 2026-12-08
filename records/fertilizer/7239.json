@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7239",
+    "name": "Pigeon manure",
+    "added": "2012-10-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vleesduif vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7239",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

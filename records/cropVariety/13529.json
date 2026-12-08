@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13529",
+    "name": "Gevaria",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gevaria"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13529",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

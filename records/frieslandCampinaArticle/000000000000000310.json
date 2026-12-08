@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000000310",
+    "name": "Kwaliteitskorting (2e klasse)",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kwaliteitskorting (2e klasse)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000000310",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

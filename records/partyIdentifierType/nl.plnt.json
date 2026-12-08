@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "nl.plnt",
+    "name": "Plant Identifier",
+    "added": "2019-10-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "fabrieksnummer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "nl.plnt",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

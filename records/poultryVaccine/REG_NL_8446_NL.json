@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_8446_NL",
+    "name": "Poulvac IB Primer",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Poulvac IB Primer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 8446",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

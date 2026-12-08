@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "532",
+    "name": "Contaminat. carcass result slaught. Proc",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bezoedeling karkas t.g.v. slachtproc."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "532",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

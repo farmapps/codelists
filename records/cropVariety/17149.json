@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17149",
+    "name": "RB4020",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "RB4020"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17149",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

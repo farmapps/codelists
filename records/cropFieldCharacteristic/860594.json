@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860594",
+    "name": "Aantal balen ruwvoer van dit perceel.",
+    "added": "2021-01-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantal balen ruwvoer van dit perceel."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860594",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

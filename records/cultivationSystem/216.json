@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "216",
+    "name": "Bedekt forceerteelt",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bedekt forceerteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "216",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

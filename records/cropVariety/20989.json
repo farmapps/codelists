@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20989",
+    "name": "Perdiz",
+    "added": "2025-09-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Perdiz"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20989",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

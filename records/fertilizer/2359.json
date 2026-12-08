@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2359",
+    "name": "Liquid pig manure, cake fraction (43A)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vl.varkensmest koek (43A)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2359",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

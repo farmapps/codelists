@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17022",
+    "name": "Quattro",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Quattro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17022",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

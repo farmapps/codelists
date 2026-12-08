@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110954",
+    "name": "Mother plant rotovating",
+    "added": "2018-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Moederplanten frezen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110954",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

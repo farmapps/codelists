@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBNCA2",
+    "name": "A2: Lactic acid (% in DM)",
+    "added": "2016-03-01T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "A2: Lactic acid (% in DM)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBNCA2",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

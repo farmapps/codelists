@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.weatherCondition",
+  "listEntry": {
+    "entryId": "403",
+    "name": "Temperatuur: Normaal (12-25°C)",
+    "added": "2022-03-22T00:00:00Z",
+    "modified": "2022-04-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Temperatuur: Normaal (12-25°C)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "403",
+        "schemeId": "cl285"
+      }
+    ]
+  }
+}

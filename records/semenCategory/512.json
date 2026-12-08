@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "512",
+    "name": "TDD growth Loverbos-G (8512)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TDD growth Loverbos-G (8512)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "512",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

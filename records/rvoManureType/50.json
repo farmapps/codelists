@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "50",
+    "name": "Varkens: Drijfmest vleesvarkens",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Varkens: Drijfmest vleesvarkens"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "50",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "6.4",
+  "phosphatePerTon": "3.8"
+}

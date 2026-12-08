@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20639",
+    "name": "KWS Sverre",
+    "added": "2022-09-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "KWS Sverre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20639",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

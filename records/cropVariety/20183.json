@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20183",
+    "name": "Sanctus Hubertus",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sanctus Hubertus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20183",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

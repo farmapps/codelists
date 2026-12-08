@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15764",
+    "name": "Montenon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Montenon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15764",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

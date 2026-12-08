@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "QUARTES_01",
+    "name": "QUARTES",
+    "added": "2021-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "QUARTES",
+        "description": "QUARTES, Kapellestraat 71-73, 9800 DEINZE. Onderdeel van Agrifirm."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "QUARTES_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectType",
+  "listEntry": {
+    "entryId": "12",
+    "name": "Substrate",
+    "added": "2022-02-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Substraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl403"
+      }
+    ]
+  }
+}

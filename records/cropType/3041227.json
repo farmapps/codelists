@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041227",
+    "name": "Ash-leaved maple",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vederesdoorn"
+      },
+      {
+        "lang": "fr",
+        "name": "Erable negundo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041227",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Acer negundo",
+  "eppoCode": "ACRNE"
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.37.00",
+    "name": "Cleaning up the data of the management program",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Opschonen bestanden"
+      },
+      {
+        "lang": "de",
+        "name": "Aufraumen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.37.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

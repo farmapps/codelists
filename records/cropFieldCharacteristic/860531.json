@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860531",
+    "name": "Derogatie niveau",
+    "added": "2016-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Derogatie niveau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860531",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

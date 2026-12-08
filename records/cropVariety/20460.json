@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20460",
+    "name": "Skyscraper LG",
+    "added": "2021-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Skyscraper LG"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20460",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

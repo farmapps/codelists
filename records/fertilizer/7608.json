@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7608",
+    "name": "CAN sulfur 27% + 12% SO3",
+    "added": "2021-02-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "KAS Zwavel 27% + 12% SO3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7608",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

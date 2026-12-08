@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.datasetSpecification",
+  "listEntry": {
+    "entryId": "3",
+    "name": "bodemvruchtbaarheidsanalyses",
+    "added": "2012-11-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "bodemvruchtbaarheidsanalyses"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl258"
+      }
+    ]
+  }
+}

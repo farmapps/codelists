@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "39",
+    "name": "Tonsilswab",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tonsilswab"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "39",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

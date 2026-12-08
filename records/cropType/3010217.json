@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010217",
+    "name": "Montbretia",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crocosmia / Montbretia"
+      },
+      {
+        "lang": "fr",
+        "name": "Crocosmia / Montbretia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010217",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Crocosmia x crocosmiiflora",
+  "eppoCode": "TTRCR"
+}

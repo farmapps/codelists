@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7721",
+    "name": "YaraVita Solatrel",
+    "added": "2023-11-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "YaraVita Solatrel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7721",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

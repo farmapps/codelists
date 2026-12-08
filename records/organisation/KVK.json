@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "KVK",
+    "name": "Kamer van Koophandel",
+    "added": "2013-11-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kamer van Koophandel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KVK",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

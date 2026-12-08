@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.gdDetermination",
+  "listEntry": {
+    "entryId": "BVD_AS_ELI",
+    "name": "BVD antistoffen ELISA",
+    "added": "2017-12-26T00:00:00Z",
+    "modified": "2018-03-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BVD antistoffen ELISA"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BVD_AS_ELI",
+        "schemeId": "cl703"
+      }
+    ]
+  }
+}

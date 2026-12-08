@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VFVRFM",
+    "name": "kgFoder per FEM (Optiko, RML)",
+    "added": "2015-12-05T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kgFoder per FEM (Optiko, RML)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VFVRFM",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

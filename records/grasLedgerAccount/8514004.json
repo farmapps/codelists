@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514004",
+    "name": "Vergoeding niet leveren",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vergoeding niet leveren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514004",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

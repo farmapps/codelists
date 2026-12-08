@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040117",
+    "name": "Bellflower",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klokjesbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Campanule"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040117",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Campanula glomerata",
+  "eppoCode": "CMPGL"
+}

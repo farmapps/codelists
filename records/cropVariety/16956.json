@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16956",
+    "name": "Pruktor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pruktor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16956",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V489502_BE",
+    "name": "Solamocta",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Solamocta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V489502",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

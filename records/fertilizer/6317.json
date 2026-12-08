@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6317",
+    "name": "Finishing pig/ Market hog manure, solid",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vleesvarkens vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6317",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

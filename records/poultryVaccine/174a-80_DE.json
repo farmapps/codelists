@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "174a-80_DE",
+    "name": "Nobilis ILT",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis ILT"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "174a/80",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

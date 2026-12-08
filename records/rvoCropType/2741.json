@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2741",
+    "name": "Kroten/rode bieten, productie",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kroten/rode bieten, productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2741",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

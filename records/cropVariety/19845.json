@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19845",
+    "name": "Bagatel",
+    "added": "2017-02-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bagatel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19845",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

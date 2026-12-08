@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041387",
+    "name": "Lace-bark pine",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pijnboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Le pin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041387",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pinus bungeana",
+  "eppoCode": "PIUBU"
+}

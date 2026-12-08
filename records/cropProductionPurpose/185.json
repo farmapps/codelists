@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "185",
+    "name": "Ui-bosui",
+    "added": "2014-10-16T00:00:00Z",
+    "modified": "2018-04-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ui-bosui"
+      },
+      {
+        "lang": "fr",
+        "name": "oignon de printemps"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "185",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

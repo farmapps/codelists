@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14425",
+    "name": "Juvert",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Juvert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14425",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

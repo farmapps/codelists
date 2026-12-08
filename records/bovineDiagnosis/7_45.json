@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "7_45",
+    "name": "Streptococcus uberis (SUB)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Streptococcus uberis (SUB)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "45",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "7"
+}

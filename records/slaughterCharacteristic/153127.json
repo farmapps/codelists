@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153127",
+    "name": "Auto FOM Index points",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Auto FOM Index punten"
+      },
+      {
+        "lang": "de",
+        "name": "INDEX_PUNKTE"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153127",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

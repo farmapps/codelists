@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20653",
+    "name": "Napelo",
+    "added": "2022-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Napelo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20653",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

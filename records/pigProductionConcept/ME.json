@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "ME",
+    "name": "MeatFriends Eco",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "MeatFriends Eco"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ME",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

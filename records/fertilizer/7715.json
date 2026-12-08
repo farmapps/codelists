@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7715",
+    "name": "M Vita Basic+",
+    "added": "2022-10-06T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "M Vita Basic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7715",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V096467_BE",
+    "name": "Nobilis Rismavac (Glas)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis Rismavac (Glas)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V096467",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

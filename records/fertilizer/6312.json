@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6312",
+    "name": "Finishing pig/ Market hog slurry",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vleesvarkens drijfmest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6312",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

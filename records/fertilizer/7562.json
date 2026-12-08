@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7562",
+    "name": "Powerleaf 920 manganese Plus",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Powerleaf 920 Mangaan Plus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7562",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

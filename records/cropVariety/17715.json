@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17715",
+    "name": "S. Giovanni 90",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "S. Giovanni 90"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17715",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

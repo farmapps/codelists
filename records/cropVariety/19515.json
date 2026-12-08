@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19515",
+    "name": "Wilja",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wilja"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19515",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

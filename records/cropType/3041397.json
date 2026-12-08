@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041397",
+    "name": "Sitka spruce",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sitkaspar"
+      },
+      {
+        "lang": "fr",
+        "name": "Epicéa de Sitka"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041397",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Picea sitchensis",
+  "eppoCode": "PIESI"
+}

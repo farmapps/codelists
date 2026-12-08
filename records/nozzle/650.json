@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "650",
+    "name": "Lechler ID 90-020 C",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lechler ID 90-020 C"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "650",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

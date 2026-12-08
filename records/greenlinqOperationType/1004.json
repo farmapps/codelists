@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.greenlinqOperationType",
+  "listEntry": {
+    "entryId": "1004",
+    "name": "insmeren",
+    "added": "2017-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "insmeren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1004",
+        "schemeId": "cl434"
+      }
+    ]
+  }
+}

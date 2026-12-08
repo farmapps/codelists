@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040561",
+    "name": "Native tobacco",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Welriekende tabak"
+      },
+      {
+        "lang": "fr",
+        "name": "Tabac parfumé"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040561",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Nicotiana suaveolens",
+  "eppoCode": "NIOSU"
+}

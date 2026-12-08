@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "345",
+    "name": "Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit een ander gewas dan gras",
+    "added": "2015-01-01T00:00:00Z",
+    "deleted": "2017-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit een ander gewas dan gras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "345",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

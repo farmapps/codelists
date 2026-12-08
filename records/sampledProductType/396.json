@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "396",
+    "name": "Tarwegistconcentraat",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2023-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tarwegistconcentraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "396",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

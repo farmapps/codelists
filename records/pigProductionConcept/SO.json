@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "SO",
+    "name": "GF Balance Standaard Bo/Ge",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GF Balance Standaard Bo/Ge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SO",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

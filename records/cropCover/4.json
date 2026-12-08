@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropCover",
+  "listEntry": {
+    "entryId": "4",
+    "name": "CSV COVAS doek",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CSV COVAS doek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl041"
+      }
+    ]
+  }
+}

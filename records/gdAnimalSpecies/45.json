@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "45",
+    "name": "Lijster",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lijster"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "45",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

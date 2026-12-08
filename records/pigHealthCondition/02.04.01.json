@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "02.04.01",
+    "name": "Abcesses (injection or others)",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abces"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02.04.01",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

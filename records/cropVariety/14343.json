@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14343",
+    "name": "Jetodor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jetodor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14343",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

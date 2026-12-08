@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "217",
+    "name": "Zonder peul",
+    "added": "2015-05-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zonder peul"
+      },
+      {
+        "lang": "fr",
+        "name": "sans gousse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "217",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

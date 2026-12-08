@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18619",
+    "name": "Taleto",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Taleto"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18619",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

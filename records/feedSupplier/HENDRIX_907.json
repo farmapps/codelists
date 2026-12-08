@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_907",
+    "name": "Snijders Jager B.V.",
+    "added": "2010-04-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snijders Jager B.V."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_907",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "996",
+    "name": "Zonnebloemzaadschilfers ged.ontdopt",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zonnebloemzaadschilfers ged.ontdopt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "996",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

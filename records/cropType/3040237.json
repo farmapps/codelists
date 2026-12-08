@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040237",
+    "name": "Turtlehead",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rode schildpadbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de tortue rouge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040237",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Chelone obliqua",
+  "eppoCode": "CHVOB"
+}

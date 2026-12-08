@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1074",
+    "name": "Rolling (seed bed conditioning, packing)",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rollen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1074",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

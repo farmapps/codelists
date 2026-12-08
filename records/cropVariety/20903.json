@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20903",
+    "name": "BTS Smart 9775",
+    "added": "2025-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS Smart 9775"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20903",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040165",
+    "name": "Everlasting Flower / Helychrysum",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kerrieplant"
+      },
+      {
+        "lang": "fr",
+        "name": "Plante de curry"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040165",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Helichrysum italicum",
+  "eppoCode": "HECIT"
+}

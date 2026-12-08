@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoUseTitle",
+  "listEntry": {
+    "entryId": "62",
+    "name": "Eenmalige pacht",
+    "added": "2014-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eenmalige pacht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "62",
+        "schemeId": "cl412"
+      }
+    ]
+  }
+}

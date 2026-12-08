@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7945",
+    "name": "CropActive Aminoplant",
+    "added": "2026-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CropActive Aminoplant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7945",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

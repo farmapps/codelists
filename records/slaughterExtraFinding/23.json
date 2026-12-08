@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "23",
+    "name": "Sleper",
+    "added": "2021-09-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sleper"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "23",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

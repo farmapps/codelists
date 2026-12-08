@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.farmClassification",
+  "listEntry": {
+    "entryId": "3",
+    "name": "bovengemiddeld suikerbieten",
+    "added": "2012-08-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "bovengemiddeld suikerbieten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl254"
+      }
+    ]
+  }
+}

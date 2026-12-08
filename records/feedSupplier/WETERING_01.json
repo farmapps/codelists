@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "WETERING_01",
+    "name": "Van de Wetering Fourage te Elsendorp",
+    "added": "2016-04-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van de Wetering Fourage te Elsendorp"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WETERING_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

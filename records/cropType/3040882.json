@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040882",
+    "name": "Magnolia (Soulangeana hybrids)",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewone magnolia"
+      },
+      {
+        "lang": "fr",
+        "name": "Magnolia ordinaire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040882",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Magnolia x soulangeana",
+  "eppoCode": "MAGSO"
+}

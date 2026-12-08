@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14997",
+    "name": "Limbo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Limbo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14997",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

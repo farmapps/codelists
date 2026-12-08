@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigChargeOrPremium",
+  "listEntry": {
+    "entryId": "08",
+    "name": "IKB-codering",
+    "added": "2023-06-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "IKB-codering"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "08",
+        "schemeId": "cl649"
+      }
+    ]
+  }
+}

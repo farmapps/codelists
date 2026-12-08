@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14959",
+    "name": "LG 3216",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "LG 3216"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14959",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

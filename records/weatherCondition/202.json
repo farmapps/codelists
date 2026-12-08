@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.weatherCondition",
+  "listEntry": {
+    "entryId": "202",
+    "name": "Neerslag: Buiig",
+    "added": "2022-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Neerslag: Buiig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "202",
+        "schemeId": "cl285"
+      }
+    ]
+  }
+}

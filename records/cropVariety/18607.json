@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18607",
+    "name": "Taiga",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Taiga"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18607",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

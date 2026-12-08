@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "501505",
+    "name": "Groenbemester na de teelt",
+    "added": "2017-07-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groenbemester na de teelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "501505",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

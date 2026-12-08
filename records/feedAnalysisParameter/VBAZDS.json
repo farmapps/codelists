@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBAZDS",
+    "name": "Azijnzuur berekend",
+    "added": "2020-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Azijnzuur berekend",
+        "description": "Only for feed code 178"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBAZDS",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

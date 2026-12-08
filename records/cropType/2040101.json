@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2040101",
+    "name": "Head cabbage",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "deleted": "2025-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sluitkool"
+      },
+      {
+        "lang": "fr",
+        "name": "Sluitkool"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2040101",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Brassica oleracea capitata",
+  "eppoCode": "BRSOL"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VOBRA_01",
+    "name": "Vobra Diervoeders Loosbroek B.V., Veghel",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vobra Diervoeders Loosbroek B.V., Veghel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VOBRA_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

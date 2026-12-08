@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0145",
+    "name": "A. Brunsveld B.V.",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "A. Brunsveld B.V."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0145",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

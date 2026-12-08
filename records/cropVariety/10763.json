@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10763",
+    "name": "Baixa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baixa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10763",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

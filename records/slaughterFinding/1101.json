@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1101",
+    "name": "Allowed with indication",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Toegelaten met aanwijzing"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1101",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

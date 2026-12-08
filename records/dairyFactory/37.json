@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "37",
+    "name": "Kaasboerderij Schep",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaasboerderij Schep",
+        "description": "start per 1-5-2025"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "37",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

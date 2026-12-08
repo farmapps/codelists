@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "VECO",
+    "name": "Veco BV",
+    "added": "2017-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veco BV"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VECO",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

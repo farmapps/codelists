@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19439",
+    "name": "Wener Blauwe",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wener Blauwe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19439",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

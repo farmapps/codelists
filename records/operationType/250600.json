@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "250600",
+    "name": "Wetting",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nat maken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "250600",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

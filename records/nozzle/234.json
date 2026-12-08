@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "234",
+    "name": "Lurmark LD 110-03",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lurmark LD 110-03"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "234",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

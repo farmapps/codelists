@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.qualityResult",
+  "listEntry": {
+    "entryId": "0",
+    "name": "single analyses",
+    "added": "2015-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "in enkelvoud"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "0",
+        "schemeId": "cl892"
+      }
+    ]
+  }
+}

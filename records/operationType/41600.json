@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "41600",
+    "name": "Ridging",
+    "added": "2018-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruggen trekken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "41600",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

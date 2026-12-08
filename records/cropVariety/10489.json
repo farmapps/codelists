@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10489",
+    "name": "Aramintha",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aramintha"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10489",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

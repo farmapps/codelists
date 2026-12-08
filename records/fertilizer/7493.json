@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7493",
+    "name": "Calhix Flow",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Calhix Flow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7493",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10379",
+    "name": "Andes",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Andes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10379",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

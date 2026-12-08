@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041568",
+    "name": "European wild ginger",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Europees mansoor"
+      },
+      {
+        "lang": "fr",
+        "name": "Asaret d'Europe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041568",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Asarum europaeum",
+  "eppoCode": "ASUEU"
+}

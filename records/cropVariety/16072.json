@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16072",
+    "name": "Noravoy",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Noravoy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16072",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

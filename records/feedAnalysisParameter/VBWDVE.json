@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBWDVE",
+    "name": "Schothorst: WDVE",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schothorst: WDVE"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBWDVE",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

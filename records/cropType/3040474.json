@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040474",
+    "name": "Purple amaranth",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kleine majer"
+      },
+      {
+        "lang": "fr",
+        "name": "Amarante sauvage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040474",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Amaranthus lividus",
+  "eppoCode": "AMALI"
+}

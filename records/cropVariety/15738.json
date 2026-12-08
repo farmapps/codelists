@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15738",
+    "name": "Montagna",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Montagna"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15738",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

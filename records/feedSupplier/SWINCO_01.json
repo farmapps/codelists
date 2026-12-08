@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "SWINCO_01",
+    "name": "SwiNco, Lunteren",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SwiNco, Lunteren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SWINCO_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

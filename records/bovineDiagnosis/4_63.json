@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "4_63",
+    "name": "Vuilen (< 14 dgn, stinkt)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vuilen (< 14 dgn, stinkt)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "63",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "4",
+  "healingPeriodDays": 25
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041427",
+    "name": "African feathergrass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afrikaans lampenpoetsersgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Pessisetum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041427",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pennisetum macrourum",
+  "eppoCode": "PESMA"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2136",
+    "name": "Corn fertilizer 16-16",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maismest 16-16"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2136",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040860",
+    "name": "Forsythia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Forsythia"
+      },
+      {
+        "lang": "fr",
+        "name": "Forsythia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040860",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Forsythia sp",
+  "eppoCode": "FOSSS"
+}

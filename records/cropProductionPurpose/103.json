@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "103",
+    "name": "nematode control",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bestrijdingsmaatregel AM"
+      },
+      {
+        "lang": "fr",
+        "name": "contrôle des nématodes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "103",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

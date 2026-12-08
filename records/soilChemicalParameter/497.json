@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "497",
+    "name": "Al-plantbeschikbaar vrd",
+    "added": "2026-05-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Al-plantbeschikbaar vrd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "497",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "GRMHAR"
+  }
+}

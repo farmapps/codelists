@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20667",
+    "name": "Daufine",
+    "added": "2022-12-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Daufine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20667",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

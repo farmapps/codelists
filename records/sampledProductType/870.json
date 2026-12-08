@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "870",
+    "name": "Ureum",
+    "added": "2019-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ureum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "870",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

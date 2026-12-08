@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042119",
+    "name": "Rabbit-ear iris",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japanse iris"
+      },
+      {
+        "lang": "fr",
+        "name": "Iris japonais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042119",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Iris laevigata",
+  "eppoCode": "IRILV"
+}

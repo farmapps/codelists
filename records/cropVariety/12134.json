@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12134",
+    "name": "Costamum Yellow",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Costamum Yellow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12134",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

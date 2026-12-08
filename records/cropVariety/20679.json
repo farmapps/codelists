@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20679",
+    "name": "Symphonie",
+    "added": "2022-12-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Symphonie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20679",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11351",
+    "name": "Brevis",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brevis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11351",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

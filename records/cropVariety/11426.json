@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11426",
+    "name": "Bulgaarse Reuzen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bulgaarse Reuzen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11426",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

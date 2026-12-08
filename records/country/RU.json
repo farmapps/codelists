@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.country",
+  "listEntry": {
+    "entryId": "RU",
+    "name": "Russian Federation",
+    "added": "2015-01-01T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "RU",
+        "schemeId": "cl250"
+      }
+    ]
+  }
+}

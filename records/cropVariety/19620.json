@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19620",
+    "name": "Yellow Star",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Yellow Star"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19620",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

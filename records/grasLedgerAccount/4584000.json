@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4584000",
+    "name": "Melkpr. andere levende have",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melkpr. andere levende have"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4584000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

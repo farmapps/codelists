@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040984",
+    "name": "Cherry plum",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kerspruim"
+      },
+      {
+        "lang": "fr",
+        "name": "Prune cerise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040984",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Prunus cerasifera",
+  "eppoCode": "PRNCF"
+}

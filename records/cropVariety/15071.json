@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15071",
+    "name": "Long Island",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Long Island"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15071",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

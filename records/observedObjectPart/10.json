@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observedObjectPart",
+  "listEntry": {
+    "entryId": "10",
+    "name": "plant - jong blad",
+    "added": "2024-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "plant - jong blad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10",
+        "schemeId": "cl461"
+      }
+    ]
+  }
+}

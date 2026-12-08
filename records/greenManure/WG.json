@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.greenManure",
+  "listEntry": {
+    "entryId": "WG",
+    "name": "Wintergerst",
+    "added": "2024-01-31T00:00:00Z",
+    "modified": "2025-03-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wintergerst",
+        "description": "was dubbel met WI"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WG",
+        "schemeId": "cl104"
+      }
+    ]
+  }
+}

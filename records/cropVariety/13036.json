@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13036",
+    "name": "Evostar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Evostar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13036",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

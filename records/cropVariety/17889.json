@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17889",
+    "name": "Scarlet Globe",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Scarlet Globe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17889",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

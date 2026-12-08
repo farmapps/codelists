@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "30502",
+    "name": "Heating",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Opwarmen, gas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "30502",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

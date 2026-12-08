@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19967",
+    "name": "Orwell",
+    "added": "2017-06-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Orwell"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19967",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

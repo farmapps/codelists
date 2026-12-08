@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040267",
+    "name": "Tea Olive / Sweet Olive",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Osmanthus of Schijnhulst"
+      },
+      {
+        "lang": "fr",
+        "name": "Osmanthus ou faux houx"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040267",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Osmanthus fragrans",
+  "eppoCode": "OSUFR"
+}

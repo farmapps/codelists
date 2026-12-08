@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.substrateAnalysisParameter",
+  "listEntry": {
+    "entryId": "GAPH",
+    "name": "Zuurgraad (pH)",
+    "added": "2022-04-04T00:00:00Z",
+    "modified": "2022-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuurgraad (pH)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GAPH",
+        "schemeId": "cl447"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "PH"
+  }
+}

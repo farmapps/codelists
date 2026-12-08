@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12634",
+    "name": "Doric",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Doric"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12634",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

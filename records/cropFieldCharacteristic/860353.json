@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860353",
+    "name": "Laat onkruid",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Laat onkruid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860353",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

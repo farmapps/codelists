@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20296",
+    "name": "Tradex",
+    "added": "2020-06-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tradex"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20296",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

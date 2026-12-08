@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5010109",
+    "name": "French tarragon",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Franse dragon"
+      },
+      {
+        "lang": "fr",
+        "name": "L'estragon français"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5010109",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Artemisia dracunculus",
+  "eppoCode": "ARTDR"
+}

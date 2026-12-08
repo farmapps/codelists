@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.responseStatus",
+  "listEntry": {
+    "entryId": "4",
+    "name": "Gebruiker geblokkeerd",
+    "added": "2015-08-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gebruiker geblokkeerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl410"
+      }
+    ]
+  }
+}

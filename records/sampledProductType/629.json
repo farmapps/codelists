@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "629",
+    "name": "Garnalenmeel",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Garnalenmeel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "629",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

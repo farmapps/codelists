@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0905",
+    "name": "De Zevenster, Zuidhorn, kvk: 89804791",
+    "added": "2026-11-15T00:00:00Z",
+    "modified": "2026-11-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "De Zevenster, Zuidhorn, kvk: 89804791"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0905",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21065",
+    "name": "Petillante",
+    "added": "2026-10-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Petillante"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21065",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

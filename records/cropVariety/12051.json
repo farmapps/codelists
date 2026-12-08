@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12051",
+    "name": "Conservor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Conservor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12051",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

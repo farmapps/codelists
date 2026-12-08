@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "WITTEMOLEN_01",
+    "name": "Witte Molen B.V., Meeuwen",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte Molen B.V., Meeuwen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WITTEMOLEN_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

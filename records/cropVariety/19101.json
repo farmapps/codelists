@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19101",
+    "name": "Unikát",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Unikát"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19101",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

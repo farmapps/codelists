@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "501",
+    "name": "Pb-plantbeschikbaar vrd",
+    "added": "2026-05-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pb-plantbeschikbaar vrd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "501",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "GRMHAR"
+  }
+}

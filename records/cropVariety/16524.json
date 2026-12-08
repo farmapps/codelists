@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16524",
+    "name": "Patent",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Patent"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16524",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

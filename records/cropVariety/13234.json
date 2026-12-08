@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13234",
+    "name": "First Prince",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "First Prince"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13234",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

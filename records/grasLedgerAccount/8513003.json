@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8513003",
+    "name": "Correctie PZ heffing",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Correctie PZ heffing"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8513003",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

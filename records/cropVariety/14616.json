@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14616",
+    "name": "Kolumb",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kolumb"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14616",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

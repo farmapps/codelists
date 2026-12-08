@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.greenlinqOperationType",
+  "listEntry": {
+    "entryId": "100053",
+    "name": "strooien",
+    "added": "2017-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "strooien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "100053",
+        "schemeId": "cl434"
+      }
+    ]
+  }
+}

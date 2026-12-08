@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15970",
+    "name": "Nero",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nero"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15970",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

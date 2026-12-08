@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryChargeOrPremium",
+  "listEntry": {
+    "entryId": "26",
+    "name": "ITW (Initiative Tierwohl)",
+    "added": "2021-04-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ITW (Initiative Tierwohl)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "26",
+        "schemeId": "cl641"
+      }
+    ]
+  }
+}

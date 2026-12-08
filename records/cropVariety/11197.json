@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11197",
+    "name": "Blushing Apeldoorn",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blushing Apeldoorn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11197",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

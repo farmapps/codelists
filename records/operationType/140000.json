@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "140000",
+    "name": "Improve soil structure",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Structuurverbeteren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "140000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_1173",
+    "name": "Bruekers Veevoeders B.V., kvk: 13035136",
+    "added": "2026-11-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bruekers Veevoeders B.V., kvk: 13035136"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_1173",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

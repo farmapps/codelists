@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTiming",
+  "listEntry": {
+    "entryId": "4",
+    "name": "Na de vorst",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Na de vorst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl046"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16678",
+    "name": "Piranha",
+    "added": "2012-12-13T00:00:00Z",
+    "deleted": "2017-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Piranha",
+        "description": "vervallen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16678",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15914",
+    "name": "Nassau",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nassau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15914",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

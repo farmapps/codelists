@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20737",
+    "name": "Sweet Ariana",
+    "added": "2023-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sweet Ariana"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20737",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

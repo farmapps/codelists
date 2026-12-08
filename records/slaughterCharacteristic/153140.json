@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153140",
+    "name": "Auro FOM teller_sch",
+    "added": "2021-07-09T00:00:00Z",
+    "modified": "2021-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Auro FOM teller_sch"
+      },
+      {
+        "lang": "de",
+        "name": "AUTOFOM_TELLER_SCH"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153140",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.influenceReason",
+  "listEntry": {
+    "entryId": "0",
+    "name": "Nee",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nee"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "0",
+        "schemeId": "cl037"
+      }
+    ]
+  }
+}

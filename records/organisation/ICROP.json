@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "ICROP",
+    "name": "iCrop",
+    "added": "2015-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "iCrop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ICROP",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

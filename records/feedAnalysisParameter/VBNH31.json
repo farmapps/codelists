@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBNH31",
+    "name": "Ammoniakfractie als % RE totaal op 1 decimaal",
+    "added": "2016-03-01T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ammoniakfractie als % RE totaal op 1 decimaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBNH31",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1RE"
+  }
+}

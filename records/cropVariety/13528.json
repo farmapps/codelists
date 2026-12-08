@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13528",
+    "name": "Getica",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Getica"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13528",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

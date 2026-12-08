@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "99999_BE",
+    "name": "geen / aucun",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "geen / aucun"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "99999",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "BE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20280",
+    "name": "Bermeo",
+    "added": "2020-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bermeo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20280",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2400",
+    "name": "Beet vinasse",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Biet-vinasse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2400",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

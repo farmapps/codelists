@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "702769",
+    "name": "Contraset",
+    "added": "2015-06-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Contraset"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702769",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

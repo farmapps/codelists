@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7600",
+    "name": "Lebosol-Molybdenum",
+    "added": "2021-01-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lebosol Molybdeen",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7600",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

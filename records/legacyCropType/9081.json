@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9081",
+    "name": "Groene kool",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groene kool"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9081",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

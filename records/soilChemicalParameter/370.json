@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "370",
+    "name": "P-bodemvoorraad (P)",
+    "added": "2020-07-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "P-bodemvoorraad (P)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "370",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MGM100GRM"
+  }
+}

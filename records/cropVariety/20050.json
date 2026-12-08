@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20050",
+    "name": "Invigor L233P",
+    "added": "2018-05-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Invigor L233P"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20050",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

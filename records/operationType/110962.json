@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110962",
+    "name": "Strike out runners",
+    "added": "2018-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ranken doorhalen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110962",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

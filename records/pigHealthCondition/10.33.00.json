@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.33.00",
+    "name": "Wrong pedigree as reason for culling",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onzekere afstamming"
+      },
+      {
+        "lang": "de",
+        "name": "Falschstam"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.33.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

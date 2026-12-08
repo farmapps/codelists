@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "163",
+    "name": "Kleur-zwart",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kleur-zwart"
+      },
+      {
+        "lang": "fr",
+        "name": "coloris noir"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "163",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

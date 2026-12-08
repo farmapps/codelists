@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0545",
+    "name": "Sikma veevoeders b.v.",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sikma veevoeders b.v."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0545",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

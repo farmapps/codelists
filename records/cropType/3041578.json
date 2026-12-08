@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041578",
+    "name": "Cinquefoil",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ganzerik"
+      },
+      {
+        "lang": "fr",
+        "name": "Alouettes communes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041578",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Potentilla nepalensis",
+  "eppoCode": "PTLNE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110982",
+    "name": "Destoning",
+    "added": "2020-09-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontstenen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110982",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

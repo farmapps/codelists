@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "DZSIX_01",
+    "name": "DZ-SIX Diervoeders B.V., Bergambacht",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DZ-SIX Diervoeders B.V., Bergambacht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "DZSIX_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16810",
+    "name": "Precorio",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Precorio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16810",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19350",
+    "name": "Vivianna KWS",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vivianna KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19350",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

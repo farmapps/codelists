@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.12.15",
+    "name": "Catheter is not fixed during insemination",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pipet niet vast"
+      },
+      {
+        "lang": "de",
+        "name": "Pip.lose"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.12.15",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7284",
+    "name": "Top Mix Fruit 2",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Mix fruit 2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7284",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

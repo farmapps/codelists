@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041030",
+    "name": "Marsh andromeda",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lavendelhei"
+      },
+      {
+        "lang": "fr",
+        "name": "Andromède à feuilles de podium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041030",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Andromeda polifolia",
+  "eppoCode": "ADMPO"
+}

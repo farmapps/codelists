@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12617",
+    "name": "Donkey",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Donkey"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12617",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

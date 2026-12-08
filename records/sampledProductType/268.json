@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "268",
+    "name": "Witlof loof vers",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witlof loof vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "268",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

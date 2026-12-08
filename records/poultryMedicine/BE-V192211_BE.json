@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V192211_BE",
+    "name": "Oxytetracycline",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oxytetracycline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V192211",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "339",
+    "name": "pH-CaCl2",
+    "added": "2015-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "pH-CaCl2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "339",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

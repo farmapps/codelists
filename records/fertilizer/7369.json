@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7369",
+    "name": "Exacote Premium 29",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Exacote premium 29"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7369",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

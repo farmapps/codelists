@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20930",
+    "name": "Pulitzer",
+    "added": "2025-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pulitzer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20930",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

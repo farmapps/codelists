@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7130",
+    "name": "Urea, granules",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Urée (granulée)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7130",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

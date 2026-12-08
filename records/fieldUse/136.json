@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "136",
+    "name": "Vermeerdering TBM",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vermeerdering TBM"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "136",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

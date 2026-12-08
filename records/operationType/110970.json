@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110970",
+    "name": "Field inspection",
+    "added": "2018-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veldkeuring"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110970",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15747",
+    "name": "Monte Feu",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monte Feu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15747",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

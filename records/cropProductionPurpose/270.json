@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "270",
+    "name": "Agrarische natuurmengsel",
+    "added": "2024-03-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrarische natuurmengsel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "270",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

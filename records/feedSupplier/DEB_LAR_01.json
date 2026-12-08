@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "DEB_LAR_01",
+    "name": "Debaeke/Laroy",
+    "added": "2026-06-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Debaeke/Laroy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "DEB_LAR_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

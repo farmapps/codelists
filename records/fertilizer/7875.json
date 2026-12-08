@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7875",
+    "name": "Lebosol-nutriplant 8-8-6",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lebosol-nutriplant 8-8-6"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7875",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

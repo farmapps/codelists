@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040470",
+    "name": "Tassel flower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kattestaartamarant"
+      },
+      {
+        "lang": "fr",
+        "name": "Amarante queue de renard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040470",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Amaranthus caudatus",
+  "eppoCode": "AMACA"
+}

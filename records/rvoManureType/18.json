@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "18",
+    "name": "Rundvee: Vleeskalveren, witvlees",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rundvee: Vleeskalveren, witvlees"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "3.2",
+  "phosphatePerTon": "1.2"
+}

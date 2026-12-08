@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16393",
+    "name": "P Bejo 2588",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "P Bejo 2588"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16393",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041425",
+    "name": "Adderswort",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Adderwortel"
+      },
+      {
+        "lang": "fr",
+        "name": "Rénouée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041425",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Bistorta officinalis",
+  "eppoCode": "POLBI"
+}

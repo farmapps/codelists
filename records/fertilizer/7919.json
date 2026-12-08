@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7919",
+    "name": "Easy Starter TE-Max",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Easy Starter TE-Max"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7919",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

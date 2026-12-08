@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20911",
+    "name": "Ludovica KWS",
+    "added": "2025-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ludovica KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20911",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

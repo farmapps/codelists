@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20022",
+    "name": "OB-1723-03",
+    "added": "2018-04-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "OB-1723-03"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20022",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryQualityCharacteristic",
+  "listEntry": {
+    "entryId": "110",
+    "name": "voetzoollaesie score 0 (%)",
+    "added": "2019-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "voetzoollaesie score 0 (%)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110",
+        "schemeId": "cl640"
+      }
+    ]
+  }
+}

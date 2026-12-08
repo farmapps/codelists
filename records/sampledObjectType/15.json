@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectType",
+  "listEntry": {
+    "entryId": "15",
+    "name": "Animal feed",
+    "added": "2023-07-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diervoeder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15",
+        "schemeId": "cl403"
+      }
+    ]
+  }
+}

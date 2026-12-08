@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "010201",
+    "name": "Weight at start rearing (penning weight)",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "010201",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21016",
+    "name": "Spinaker",
+    "added": "2026-01-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spinaker"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21016",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

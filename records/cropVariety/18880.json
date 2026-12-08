@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18880",
+    "name": "Tokyo Top",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tokyo Top"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18880",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

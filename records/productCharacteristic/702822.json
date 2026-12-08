@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "702822",
+    "name": "Nutrient-EW",
+    "added": "2015-03-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutrient-EW"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702822",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

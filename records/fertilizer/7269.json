@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7269",
+    "name": "YaraBela Sulfan",
+    "added": "2019-01-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "YaraBela Sulfan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7269",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18294",
+    "name": "Stanton",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stanton"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18294",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

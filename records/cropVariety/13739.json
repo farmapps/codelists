@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13739",
+    "name": "Green Hubbard",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Green Hubbard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13739",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

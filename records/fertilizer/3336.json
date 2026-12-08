@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3336",
+    "name": "Donkey solid manure",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ezels vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3336",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

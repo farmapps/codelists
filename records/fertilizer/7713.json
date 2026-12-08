@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7713",
+    "name": "Procrop Shield",
+    "added": "2022-09-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Procrop Shield"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7713",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

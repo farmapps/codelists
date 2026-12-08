@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.physicalProperty",
+  "listEntry": {
+    "entryId": "26",
+    "name": "ureaseremmer",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ureaseremmer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "26",
+        "schemeId": "cl370"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21019",
+    "name": "Brunium",
+    "added": "2026-02-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brunium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21019",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

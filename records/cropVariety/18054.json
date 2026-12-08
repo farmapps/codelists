@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18054",
+    "name": "Silvia Feyaerts",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Silvia Feyaerts"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18054",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

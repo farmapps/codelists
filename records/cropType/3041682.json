@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041682",
+    "name": "Chelonopsis",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japanse schildpadkop"
+      },
+      {
+        "lang": "fr",
+        "name": "Tortue japonaise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041682",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Chelonopsis longipes",
+  "eppoCode": "KHNLO"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10863",
+    "name": "Barimero",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barimero"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10863",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

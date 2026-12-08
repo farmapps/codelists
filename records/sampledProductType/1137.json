@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1137",
+    "name": "Mycelium",
+    "added": "2023-12-20T00:00:00Z",
+    "modified": "2024-03-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mycelium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1137",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

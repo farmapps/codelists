@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000007131",
+    "name": "Contante nabetaling",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Contante nabetaling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000007131",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

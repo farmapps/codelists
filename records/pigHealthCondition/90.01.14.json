@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "90.01.14",
+    "name": "Blotchy/stress",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vlekkerig / stress"
+      },
+      {
+        "lang": "de",
+        "name": "Klecksig / stress"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "90.01.14",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

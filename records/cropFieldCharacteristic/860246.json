@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860246",
+    "name": "Aantasting septoria",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantasting septoria"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860246",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14117",
+    "name": "Icicle",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Icicle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14117",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

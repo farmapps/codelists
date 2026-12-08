@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19227",
+    "name": "Verde de Carentan 2",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verde de Carentan 2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19227",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

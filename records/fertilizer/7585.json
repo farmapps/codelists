@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7585",
+    "name": "Top Trace Alimento Fall",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Trace Alimento Najaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7585",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

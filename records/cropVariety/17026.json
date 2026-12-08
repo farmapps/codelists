@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17026",
+    "name": "Queenfish",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Queenfish"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17026",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19702",
+    "name": "Zibline",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zibline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19702",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

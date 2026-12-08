@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2138",
+    "name": "Corn fertilizer 20-20 + 4MgO",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maismest 20+20+4MgO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2138",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

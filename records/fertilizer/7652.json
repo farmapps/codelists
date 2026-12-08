@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7652",
+    "name": "Copfall",
+    "added": "2021-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Copfall",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7652",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "STIMULAN_01",
+    "name": "Stimulan B.V., Heijen",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stimulan B.V., Heijen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "STIMULAN_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

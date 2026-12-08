@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "60",
+    "name": "EDI-Zuivel, totaal bericht",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDI-Zuivel, totaal bericht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040862",
+    "name": "French tamarisk",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Franse tamarisk"
+      },
+      {
+        "lang": "fr",
+        "name": "Tamaris français"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040862",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Tamarix gallica",
+  "eppoCode": "TAAGA"
+}

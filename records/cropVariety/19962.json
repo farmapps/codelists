@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19962",
+    "name": "HMS Medalist",
+    "added": "2017-05-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "HMS Medalist"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19962",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.10.00",
+    "name": "Weak, poor condition",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwak, slechte conditie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.10.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

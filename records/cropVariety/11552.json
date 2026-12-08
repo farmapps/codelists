@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11552",
+    "name": "Candelot",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Candelot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11552",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

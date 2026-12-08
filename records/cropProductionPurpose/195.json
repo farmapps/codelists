@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "195",
+    "name": "Kruiden-gedroogd",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruiden-gedroogd",
+        "description": "Is Droog te oogsten?"
+      },
+      {
+        "lang": "fr",
+        "name": "herbes séchées"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "195",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

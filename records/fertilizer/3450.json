@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3450",
+    "name": "Onion Blend 15-8-21",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uien Blend 15+8+21"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3450",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

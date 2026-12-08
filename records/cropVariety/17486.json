@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17486",
+    "name": "Rocky Yellow",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rocky Yellow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17486",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "416",
+    "name": "John Deere PSLDAQ1002",
+    "added": "2019-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "John Deere PSLDAQ1002"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "416",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

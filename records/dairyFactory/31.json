@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "31",
+    "name": "A-ware",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "A-ware",
+        "description": "per 1-10-2022"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "31",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20253",
+    "name": "Kapitol",
+    "added": "2020-01-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kapitol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20253",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

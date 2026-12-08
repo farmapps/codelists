@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "6976",
+    "name": "Brinkman monam 510",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brinkman monam 510"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6976",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

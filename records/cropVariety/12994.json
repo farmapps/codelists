@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12994",
+    "name": "Eternal Flame",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eternal Flame"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12994",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3222",
+    "name": "NP 26-6 + 11% SO3",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NP + Zwavel (26+6 + 11% SO3)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3222",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

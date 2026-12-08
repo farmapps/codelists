@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010227",
+    "name": "Australian elfin wands",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Engelenhengel"
+      },
+      {
+        "lang": "fr",
+        "name": "Bâton d'ange"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010227",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Dierama pulcherrimum",
+  "eppoCode": "DRMPU"
+}

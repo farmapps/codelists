@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20017",
+    "name": "BMC",
+    "added": "2018-03-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BMC"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20017",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

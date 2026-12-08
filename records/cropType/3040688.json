@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040688",
+    "name": "Sweet buckeye",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amerikaanse paardenkastanje"
+      },
+      {
+        "lang": "fr",
+        "name": "Marronnier à fleures jaunes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040688",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Aesculus octandra",
+  "eppoCode": "AECOC"
+}

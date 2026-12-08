@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "040302",
+    "name": "Meat % HGP",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "040302",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

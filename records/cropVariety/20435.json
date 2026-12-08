@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20435",
+    "name": "Fire Fresh",
+    "added": "2020-12-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fire Fresh"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20435",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

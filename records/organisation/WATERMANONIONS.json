@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "WATERMANONIONS",
+    "name": "Waterman Onions BV.",
+    "added": "2012-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waterman Onions BV."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WATERMANONIONS",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

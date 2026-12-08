@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3421",
+    "name": "Potato Mix",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelmix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3421",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

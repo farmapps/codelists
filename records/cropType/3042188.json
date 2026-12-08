@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042188",
+    "name": "Sea clubrush",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zeebies"
+      },
+      {
+        "lang": "fr",
+        "name": "La ruée commune"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042188",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Bolboschoenus maritimus",
+  "eppoCode": "SCPMA"
+}

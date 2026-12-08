@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17668",
+    "name": "Rs 596",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rs 596"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17668",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030104",
+    "name": "Mountain rose",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bergroos"
+      },
+      {
+        "lang": "fr",
+        "name": "Eglantier à feuilles rouges"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030104",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rosa glauca",
+  "eppoCode": "ROSGL"
+}

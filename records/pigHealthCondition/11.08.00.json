@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "11.08.00",
+    "name": "Autopsy",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Proefslachting (veterinair)"
+      },
+      {
+        "lang": "de",
+        "name": "Kontr-sl"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11.08.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

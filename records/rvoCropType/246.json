@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "246",
+    "name": "Karwijzaad",
+    "added": "2001-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Karwijzaad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "246",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

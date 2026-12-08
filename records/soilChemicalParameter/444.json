@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "444",
+    "name": "NO3-N drg",
+    "added": "2021-04-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NO3-N drg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "444",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7360",
+    "name": "Urea Pro",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Urea Pro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7360",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

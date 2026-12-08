@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPractice",
+  "listEntry": {
+    "entryId": "100",
+    "name": "Profile Improvement",
+    "added": "2014-07-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Profielverbeteren bodem"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "100",
+        "schemeId": "cl291"
+      }
+    ]
+  }
+}

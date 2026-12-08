@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19503",
+    "name": "White Windsor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "White Windsor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19503",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

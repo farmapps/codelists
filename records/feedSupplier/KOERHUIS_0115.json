@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0115",
+    "name": "Brandenburch Holding B.V.",
+    "added": "2015-08-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brandenburch Holding B.V.",
+        "description": "uitmigreren naar BRANDENB_01"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0115",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

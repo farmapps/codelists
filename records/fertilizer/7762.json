@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7762",
+    "name": "Pinkstart PK 28-5",
+    "added": "2024-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PinKstart PK 28-5"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7762",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

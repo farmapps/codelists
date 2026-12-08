@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19132",
+    "name": "Vac 43",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vac 43"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19132",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

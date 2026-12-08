@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20413",
+    "name": "DairyMais® Bio",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DairyMais® Bio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20413",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

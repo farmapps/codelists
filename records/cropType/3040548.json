@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040548",
+    "name": "Texas sunflower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Texaanse zonnebloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Tournesol du Texas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040548",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Helianthus praecox",
+  "eppoCode": "HELPR"
+}

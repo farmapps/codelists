@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514041",
+    "name": "Correctie leveringstoeslag",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Correctie leveringstoeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514041",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

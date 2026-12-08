@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20234",
+    "name": "Dushi",
+    "added": "2020-01-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dushi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20234",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

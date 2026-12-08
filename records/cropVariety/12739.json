@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12739",
+    "name": "Durban",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Durban"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12739",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

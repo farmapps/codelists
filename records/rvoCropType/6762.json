@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6762",
+    "name": "Klaver, rode, groenbemesting, vanggewas",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klaver, rode, groenbemesting, vanggewas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6762",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21055",
+    "name": "Majesko",
+    "added": "2026-10-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Majesko"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21055",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

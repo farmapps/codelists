@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "50900",
+    "name": "Crumbling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grondverkruimelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "50900",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

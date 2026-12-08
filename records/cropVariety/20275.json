@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20275",
+    "name": "Alston",
+    "added": "2020-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alston"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20275",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6521",
+    "name": "Wilde rijst",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wilde rijst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6521",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

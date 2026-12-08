@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "243",
+    "name": "Paardebloem",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paardebloem"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "243",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "40000",
+    "name": "Soil tillage",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grondbewerken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "40000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

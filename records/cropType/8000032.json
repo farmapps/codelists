@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "8000032",
+    "name": "Citrus",
+    "added": "2016-10-26T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Citrus"
+      },
+      {
+        "lang": "fr",
+        "name": "Agrumes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8000032",
+        "schemeId": "cl263"
+      }
+    ]
+  }
+}

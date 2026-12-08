@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "760513",
+    "name": "Uitgangsmateriaal NAK nummer",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uitgangsmateriaal NAK nummer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "760513",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

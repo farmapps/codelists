@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "107",
+    "name": "Fase 1 substraat: n.v.t.",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fase 1 substraat: n.v.t."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "107",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "5.5",
+  "phosphatePerTon": "3.1"
+}

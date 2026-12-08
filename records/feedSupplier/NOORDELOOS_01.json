@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "NOORDELOOS_01",
+    "name": "H.A.B.O. Noordeloos te Noordeloos",
+    "added": "2017-03-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "H.A.B.O. Noordeloos te Noordeloos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NOORDELOOS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

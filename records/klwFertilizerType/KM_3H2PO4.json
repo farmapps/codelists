@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "KM_3H2PO4",
+    "name": "Triple superphosphate",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tripelsuperfosfaat",
+        "description": "Triple superphosphate, as 80% Ca(H2PO4)2 (NPK 0-48-0), at plant/RER Economic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KM_3H2PO4",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

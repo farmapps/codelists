@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0292",
+    "name": "Fa. Hazenberg",
+    "added": "2013-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fa. Hazenberg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0292",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

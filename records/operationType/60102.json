@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "60102",
+    "name": "Reciprocating power harrowing and drilling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schudeggen en zaaien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60102",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

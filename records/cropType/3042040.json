@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042040",
+    "name": "Culver's root",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwarte ereprijs"
+      },
+      {
+        "lang": "fr",
+        "name": "Verveine noire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042040",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Veronicastrum sibiricum",
+  "eppoCode": "VEKSI"
+}

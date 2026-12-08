@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19700",
+    "name": "Zeusz",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zeusz"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19700",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

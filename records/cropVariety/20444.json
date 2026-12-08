@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20444",
+    "name": "Siepel",
+    "added": "2021-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Siepel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20444",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

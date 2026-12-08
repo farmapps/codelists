@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18441",
+    "name": "Sunny Puma",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sunny Puma"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18441",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

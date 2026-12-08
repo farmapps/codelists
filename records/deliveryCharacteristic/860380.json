@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.deliveryCharacteristic",
+  "listEntry": {
+    "entryId": "860380",
+    "name": "860380 LVR_Percentage grondtarra",
+    "added": "2013-04-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "860380 LVR_Percentage grondtarra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860380",
+        "schemeId": "cl267"
+      }
+    ]
+  }
+}

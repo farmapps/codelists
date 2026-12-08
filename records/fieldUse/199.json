@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "199",
+    "name": "Trekheesterproductie",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Trekheesterproductie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "199",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

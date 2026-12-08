@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9089",
+    "name": "Kievitsbonen",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kievitsbonen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9089",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

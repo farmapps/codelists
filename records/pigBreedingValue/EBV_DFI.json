@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_DFI",
+    "name": "Breeding value daily feed intake",
+    "added": "2020-01-30T00:00:00Z",
+    "deleted": "2024-08-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fokwaarde voeder opname",
+        "description": "23aug24: EBV_DFI (EBVDFI) will be removed and replaced by EBV_TFI."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EBV_DFI",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

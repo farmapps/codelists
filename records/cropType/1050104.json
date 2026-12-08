@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1050104",
+    "name": "Italian ryegrass",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Italiaans raaigras"
+      },
+      {
+        "lang": "fr",
+        "name": "Le ray-grass italien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1050104",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lolium multiflorum",
+  "eppoCode": "LOLMU"
+}

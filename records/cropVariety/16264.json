@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16264",
+    "name": "Orange Jewel",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Orange Jewel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16264",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

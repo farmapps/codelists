@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "RVO",
+    "name": "RVO te Assen",
+    "added": "2026-10-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "RVO te Assen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "RVO",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

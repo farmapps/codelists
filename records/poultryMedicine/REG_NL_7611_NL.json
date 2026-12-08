@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_7611_NL",
+    "name": "T.S.-Sol 20/100",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "T.S.-Sol 20/100"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 7611",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

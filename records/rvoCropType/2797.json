@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2797",
+    "name": "Bloemkool, zomer, productie",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloemkool, zomer, productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2797",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

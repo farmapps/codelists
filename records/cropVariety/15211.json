@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15211",
+    "name": "Makiko",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Makiko"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15211",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

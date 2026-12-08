@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.tuberDisease",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Fusarium",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fusarium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl028"
+      }
+    ]
+  }
+}

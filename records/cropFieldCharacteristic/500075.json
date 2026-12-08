@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "500075",
+    "name": "Water: verbruik drainwater",
+    "added": "2020-02-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Water: verbruik drainwater"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "500075",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

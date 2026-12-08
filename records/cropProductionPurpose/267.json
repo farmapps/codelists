@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "267",
+    "name": "Gestort of waterdoor- latend materiaal (bijv. grint, schelpen of grasbeton-tegels)",
+    "added": "2024-02-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gestort of waterdoor- latend materiaal (bijv. grint, schelpen of grasbeton-tegels)"
+      },
+      {
+        "lang": "fr",
+        "name": "Pavage sans joints (ex. asphalte, béton)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "267",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

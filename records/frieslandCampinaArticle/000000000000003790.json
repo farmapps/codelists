@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003790",
+    "name": "Vergoeding groenwaarde (GVO)",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vergoeding groenwaarde (GVO)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003790",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

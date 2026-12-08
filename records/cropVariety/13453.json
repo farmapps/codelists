@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13453",
+    "name": "Gaia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gaia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13453",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

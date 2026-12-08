@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7555",
+    "name": "Plant Care",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Plant Care"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7555",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

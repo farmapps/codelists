@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10886",
+    "name": "Barnum",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barnum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10886",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

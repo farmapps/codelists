@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "37",
+    "name": "Tankmelk Geconserveerd",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tankmelk Geconserveerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "37",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

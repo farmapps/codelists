@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041384",
+    "name": "Yulan",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oosterse magnolia"
+      },
+      {
+        "lang": "fr",
+        "name": "Le magnolia oriental"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041384",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Magnolia denudata",
+  "eppoCode": "MAGDN"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7836",
+    "name": "Nutribor-CE Agro",
+    "added": "2025-08-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutribor CE"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7836",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

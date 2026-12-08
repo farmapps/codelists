@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82020",
+    "name": "Hang out",
+    "added": "2018-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uithangen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82020",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

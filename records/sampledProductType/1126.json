@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1126",
+    "name": "Appelcondens",
+    "added": "2023-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Appelcondens"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1126",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

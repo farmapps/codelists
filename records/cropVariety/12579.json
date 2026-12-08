@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12579",
+    "name": "DKC 3178",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DKC 3178"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12579",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

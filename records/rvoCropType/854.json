@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "854",
+    "name": "Bonen, tuin- (groen te oogsten)",
+    "added": "1970-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonen, tuin- (groen te oogsten)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "854",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

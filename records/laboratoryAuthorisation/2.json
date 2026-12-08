@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.laboratoryAuthorisation",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Bodemvruchtbaarheid",
+    "added": "2014-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bodemvruchtbaarheid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl409"
+      }
+    ]
+  }
+}

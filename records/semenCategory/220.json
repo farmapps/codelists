@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "220",
+    "name": "TPP select St (0220)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TPP select St (0220)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "220",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

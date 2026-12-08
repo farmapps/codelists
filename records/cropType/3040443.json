@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040443",
+    "name": "Bluehead gilia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gilia"
+      },
+      {
+        "lang": "fr",
+        "name": "Gilia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040443",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Gilia capitata",
+  "eppoCode": "GIICA"
+}

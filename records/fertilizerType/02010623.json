@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02010623",
+    "name": "Gier en dunne fractie",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gier en dunne fractie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02010623",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

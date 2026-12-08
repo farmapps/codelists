@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "893",
+    "name": "Overig bladgroente",
+    "added": "2019-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overig bladgroente"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "893",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

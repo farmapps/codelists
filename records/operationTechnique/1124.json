@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1124",
+    "name": "Showering",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Douchen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1124",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

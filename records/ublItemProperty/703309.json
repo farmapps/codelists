@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.ublItemProperty",
+  "listEntry": {
+    "entryId": "703309",
+    "name": "EF80ProcSnijmais",
+    "added": "2021-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EF80ProcSnijmais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "703309",
+        "schemeId": "cl800"
+      }
+    ]
+  }
+}

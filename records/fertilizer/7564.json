@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7564",
+    "name": "Powerleaf nitrogen plus 640",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Powerleaf Stikstof Plus / 640"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7564",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

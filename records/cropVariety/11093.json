@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11093",
+    "name": "Big Event",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Big Event"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11093",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

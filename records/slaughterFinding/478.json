@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "478",
+    "name": "Inflammation skin",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontsteking huid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "478",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

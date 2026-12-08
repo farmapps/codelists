@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041877",
+    "name": "Nettle-leaved bellflower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruig klokje"
+      },
+      {
+        "lang": "fr",
+        "name": "Carillon de jardin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041877",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Campanula trachelium",
+  "eppoCode": "CMPTR"
+}

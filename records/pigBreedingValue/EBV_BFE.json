@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_BFE",
+    "name": "Utrasound backfat",
+    "added": "2020-01-30T00:00:00Z",
+    "modified": "2024-08-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fokwaarde spekdikte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EBV_BFE",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "374",
+    "name": "Erwtenvezel",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2023-11-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Erwtenvezel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "374",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

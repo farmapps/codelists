@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10156",
+    "name": "Albert Heyn",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Albert Heyn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10156",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

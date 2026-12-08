@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "850",
+    "name": "postAbortion",
+    "added": "2023-05-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "postAbortion"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "850",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

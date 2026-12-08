@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9058",
+    "name": "Bloemkool (winter)",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloemkool (winter)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9058",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

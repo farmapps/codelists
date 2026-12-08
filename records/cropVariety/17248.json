@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17248",
+    "name": "Red Revival",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Revival"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17248",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

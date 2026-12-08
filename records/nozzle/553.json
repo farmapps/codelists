@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "553",
+    "name": "Lechler IDK 90-01 C",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lechler IDK 90-01 C"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "553",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

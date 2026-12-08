@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "100501",
+    "name": "Body and condition score",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "100501",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

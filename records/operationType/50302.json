@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "50302",
+    "name": "Sprig tine cultivating and rolling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cultivateren triltand en rollen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "50302",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

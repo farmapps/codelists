@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_10409_NL",
+    "name": "Enrox orale opl 100 mg/ml",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Enrox orale opl 100 mg/ml"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 10409",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

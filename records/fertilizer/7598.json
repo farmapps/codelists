@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7598",
+    "name": "Lebosol-Boron",
+    "added": "2021-01-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lebosol Borium",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7598",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

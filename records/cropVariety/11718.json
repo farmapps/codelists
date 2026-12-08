@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11718",
+    "name": "Catharijne",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Catharijne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11718",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

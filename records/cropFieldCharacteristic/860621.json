@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860621",
+    "name": "Gewasstadium Suikerbiet",
+    "added": "2025-06-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewasstadium Suikerbiet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860621",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

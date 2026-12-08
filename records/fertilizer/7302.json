@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7302",
+    "name": "Grasmix Optimal Se",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasmix Optimaal Se"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7302",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041764",
+    "name": "Tsi",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Moerasanemoon"
+      },
+      {
+        "lang": "fr",
+        "name": "Anémone des marais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041764",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Houttuynia cordata",
+  "eppoCode": "HOTCO"
+}

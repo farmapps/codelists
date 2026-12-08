@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20448",
+    "name": "Covina",
+    "added": "2021-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Covina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20448",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

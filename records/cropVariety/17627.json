@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17627",
+    "name": "Royal Chantenay 3",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Royal Chantenay 3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17627",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

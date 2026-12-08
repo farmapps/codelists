@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15347",
+    "name": "Marner Grüfewi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Marner Grüfewi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15347",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

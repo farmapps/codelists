@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "OCI_UREAN_NOVO",
+    "name": "OCI: Urean NOVO",
+    "added": "2026-01-01T00:00:00Z",
+    "modified": "2026-02-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "OCI: Urean NOVO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "OCI_UREAN_NOVO",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

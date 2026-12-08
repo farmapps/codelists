@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4259000",
+    "name": "Kosten leasen melkquotum",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kosten leasen melkquotum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4259000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

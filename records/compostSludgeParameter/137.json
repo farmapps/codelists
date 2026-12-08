@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.compostSludgeParameter",
+  "listEntry": {
+    "entryId": "137",
+    "name": "Salmonella spp.",
+    "added": "2023-09-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Salmonella spp.",
+        "description": "clusterbemonstering"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "137",
+        "schemeId": "cl499"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LOR012"
+  }
+}

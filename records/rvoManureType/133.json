@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "133",
+    "name": "Struviet (Renure)³: n.v.t.",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Struviet (Renure)³: n.v.t."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "133",
+        "schemeId": "cl440"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BTNDEHAAS_01",
+    "name": "BTN De Haas",
+    "added": "2025-08-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTN De Haas",
+        "description": "BTN De Haas, Osloweg 139, 9723 BK, Groningen, Netherlands"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BTNDEHAAS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

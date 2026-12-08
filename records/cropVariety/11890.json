@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11890",
+    "name": "Chrono",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chrono"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11890",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

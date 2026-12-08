@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1106",
+    "name": "DOS for AM inspection",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dood op stal voor AM keuring"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1106",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

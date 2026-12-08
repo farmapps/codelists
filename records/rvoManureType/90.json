@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "90",
+    "name": "Konijnen: Vaste mest",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Konijnen: Vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "90",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "11.3",
+  "phosphatePerTon": "11.7"
+}

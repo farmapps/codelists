@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040506",
+    "name": "Narrow-leaf zinnia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Perkzinnia"
+      },
+      {
+        "lang": "fr",
+        "name": "Perkzinnia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040506",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Zinnia angustifolia",
+  "eppoCode": "ZIIAN"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "103600",
+    "name": "Transport distribute",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Transp en verdelen (silage wagen)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "103600",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

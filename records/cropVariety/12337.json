@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12337",
+    "name": "Davos",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Davos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12337",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

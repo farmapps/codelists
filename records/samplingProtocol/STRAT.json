@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.samplingProtocol",
+  "listEntry": {
+    "entryId": "STRAT",
+    "name": "Gestratificeerd",
+    "added": "2013-06-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gestratificeerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "STRAT",
+        "schemeId": "cl269"
+      }
+    ]
+  }
+}

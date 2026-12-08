@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19833",
+    "name": "Urselina KWS",
+    "added": "2017-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Urselina KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19833",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

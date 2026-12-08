@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedType",
+  "listEntry": {
+    "entryId": "21",
+    "name": "Pootgoed",
+    "added": "2014-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pootgoed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21",
+        "schemeId": "cl036"
+      }
+    ]
+  }
+}

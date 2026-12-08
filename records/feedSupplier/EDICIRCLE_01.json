@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "EDICIRCLE_01",
+    "name": "EDI Circle",
+    "added": "2010-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDI Circle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EDICIRCLE_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

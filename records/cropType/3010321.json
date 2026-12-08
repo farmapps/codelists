@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010321",
+    "name": "Inch plant",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaderplant"
+      },
+      {
+        "lang": "fr",
+        "name": "Plante mère"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010321",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Zebrina pendula",
+  "eppoCode": "ZEBPE"
+}

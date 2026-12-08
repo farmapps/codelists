@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.mplCharacteristicDomain",
+  "listEntry": {
+    "entryId": "222",
+    "name": "Biodiversiteit (Foqus Planet)",
+    "added": "2020-12-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Biodiversiteit (Foqus Planet)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "222",
+        "schemeId": "cl770"
+      }
+    ]
+  }
+}

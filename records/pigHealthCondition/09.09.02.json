@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.09.02",
+    "name": "Agalactia (little or low milk production)",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lage melkgift"
+      },
+      {
+        "lang": "de",
+        "name": "Kein milch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.09.02",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

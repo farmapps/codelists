@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15180",
+    "name": "Maestro",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maestro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15180",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16875",
+    "name": "Primor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Primor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16875",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

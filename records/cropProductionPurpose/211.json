@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "211",
+    "name": "cultivation",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Opkweek"
+      },
+      {
+        "lang": "fr",
+        "name": "culture"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "211",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

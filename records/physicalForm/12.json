@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.physicalForm",
+  "listEntry": {
+    "entryId": "12",
+    "name": "Flakes",
+    "added": "2012-12-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "vlokken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12",
+        "schemeId": "cl361"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "EU-2-98-006-001-010_DE",
+    "name": "Nobilis IB 4-91 (EU/006)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis IB 4-91 (EU/006)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EU/2/98/006/001-010",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

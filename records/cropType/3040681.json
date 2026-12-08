@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040681",
+    "name": "American potato bean",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amerikaanse grondnoot"
+      },
+      {
+        "lang": "fr",
+        "name": "Haricot sauvage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040681",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Apios americana",
+  "eppoCode": "APOAM"
+}

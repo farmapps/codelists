@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7695",
+    "name": "MaxStim Agriculture+",
+    "added": "2022-03-29T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "MaxStim Agriculture +"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7695",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

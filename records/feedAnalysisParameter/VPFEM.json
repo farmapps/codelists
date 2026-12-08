@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VPFEM",
+    "name": "FEM product (Optiko, RML)",
+    "added": "2015-12-05T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FEM product (Optiko, RML)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VPFEM",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

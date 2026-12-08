@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.containerType",
+  "listEntry": {
+    "entryId": "BUCKET",
+    "name": "bucket",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "emmer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BUCKET",
+        "schemeId": "cl380"
+      }
+    ]
+  }
+}

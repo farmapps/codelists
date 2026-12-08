@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10190",
+    "name": "Alfama",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alfama"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10190",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

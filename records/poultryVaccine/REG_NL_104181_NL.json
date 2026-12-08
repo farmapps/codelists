@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "REG_NL_104181_NL",
+    "name": "Poulvac Bursa Plus",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Poulvac Bursa Plus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 104181",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "NL"
+}

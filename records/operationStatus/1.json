@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationStatus",
+  "listEntry": {
+    "entryId": "1",
+    "name": "proposed",
+    "added": "2012-10-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "geadviseerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl256"
+      }
+    ]
+  }
+}

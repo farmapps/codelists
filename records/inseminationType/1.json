@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.inseminationType",
+  "listEntry": {
+    "entryId": "1",
+    "name": "first insemenation",
+    "added": "2021-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "first insemenation"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl654"
+      }
+    ]
+  }
+}

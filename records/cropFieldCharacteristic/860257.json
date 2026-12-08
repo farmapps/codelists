@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860257",
+    "name": "Merk en type frees",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Merk en type frees"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860257",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

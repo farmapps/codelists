@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860590",
+    "name": "Interne code geweide diergroep.",
+    "added": "2021-01-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Interne code geweide diergroep."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860590",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

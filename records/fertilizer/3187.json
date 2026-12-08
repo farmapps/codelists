@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3187",
+    "name": "NK 17.5-18 + 3MgO",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NK 17,5+18+3MgO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3187",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040434",
+    "name": "Ooached-egg plant",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geelwitte moerasbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de marais jaune et blanche"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040434",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Limnanthes douglasii",
+  "eppoCode": "LMADO"
+}

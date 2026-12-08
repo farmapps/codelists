@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19793",
+    "name": "Avalanche",
+    "added": "2015-02-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avalanche"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19793",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

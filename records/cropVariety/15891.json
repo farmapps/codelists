@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15891",
+    "name": "Nantexo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nantexo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15891",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

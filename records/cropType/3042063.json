@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042063",
+    "name": "Giant agave",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reuze agave"
+      },
+      {
+        "lang": "fr",
+        "name": "Agave géant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042063",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Agave salmiana",
+  "eppoCode": "AGVSA"
+}

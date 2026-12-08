@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7917",
+    "name": "Nutriboost NP 10/45",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutriboost NP 10/45"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7917",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

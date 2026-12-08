@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0721",
+    "name": "Agri-V.A.K., Wierden",
+    "added": "2025-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agri-V.A.K., Wierden",
+        "description": "Agri-V.A.K., Rijssensestraat 9, 7642 NK, Wierden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0721",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

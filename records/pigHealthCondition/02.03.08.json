@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "02.03.08",
+    "name": "Bitten on the ears",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oorbijten"
+      },
+      {
+        "lang": "de",
+        "name": "Ohrnekrose"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02.03.08",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

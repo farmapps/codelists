@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropCover",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Top-tex",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top-tex"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl041"
+      }
+    ]
+  }
+}

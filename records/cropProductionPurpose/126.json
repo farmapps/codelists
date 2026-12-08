@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "126",
+    "name": "Meermalige oogst",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Meermalige oogst"
+      },
+      {
+        "lang": "fr",
+        "name": "récolte multiple"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "126",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

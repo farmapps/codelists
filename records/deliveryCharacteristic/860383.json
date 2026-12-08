@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.deliveryCharacteristic",
+  "listEntry": {
+    "entryId": "860383",
+    "name": "860383 LVR_AminoN gehalte",
+    "added": "2013-04-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "860383 LVR_AminoN gehalte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860383",
+        "schemeId": "cl267"
+      }
+    ]
+  }
+}

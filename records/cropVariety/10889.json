@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10889",
+    "name": "Barola",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barola"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10889",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

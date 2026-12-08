@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18459",
+    "name": "Super Parrot",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Super Parrot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18459",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

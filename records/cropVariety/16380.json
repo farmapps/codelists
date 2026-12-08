@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16380",
+    "name": "Ovambo 1",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ovambo 1"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16380",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

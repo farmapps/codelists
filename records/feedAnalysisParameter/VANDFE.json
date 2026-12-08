@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VANDFE",
+    "name": "NDF onoplosbaar eiwit",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NDF onoplosbaar eiwit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VANDFE",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

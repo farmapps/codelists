@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "169",
+    "name": "Waspeen",
+    "added": "2012-11-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waspeen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "169",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

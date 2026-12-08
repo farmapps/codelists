@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15500",
+    "name": "Menco",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Menco"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15500",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

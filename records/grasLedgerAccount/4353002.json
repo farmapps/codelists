@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4353002",
+    "name": "Tankmelkregeling",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tankmelkregeling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4353002",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

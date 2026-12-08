@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "559",
+    "name": "Bleeding tail",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloeding staart"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "559",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

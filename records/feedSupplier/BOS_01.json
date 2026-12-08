@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BOS_01",
+    "name": "E.J. Bos Mengvoeders B.V., Ederveen",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "E.J. Bos Mengvoeders B.V., Ederveen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BOS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "56",
+    "name": "Schapen: Mest, alle systemen",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schapen: Mest, alle systemen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "56",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "8.5",
+  "phosphatePerTon": "4.7"
+}

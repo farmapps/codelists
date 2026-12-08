@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041138",
+    "name": "Chocolate-vine hybrid",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schijnkomkommer"
+      },
+      {
+        "lang": "fr",
+        "name": "Akébie hybrides"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041138",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Akebia x pentaphylla",
+  "eppoCode": "AKEPE"
+}

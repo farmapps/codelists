@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "253",
+    "name": "Airjet TK-SS 035",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Airjet TK-SS 035"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "253",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

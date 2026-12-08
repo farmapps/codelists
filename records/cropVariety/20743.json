@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20743",
+    "name": "Areko",
+    "added": "2023-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Areko"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20743",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

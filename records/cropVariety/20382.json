@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20382",
+    "name": "Camelia",
+    "added": "2020-12-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Camelia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20382",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

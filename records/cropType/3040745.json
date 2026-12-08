@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040745",
+    "name": "Smooth hydrangea",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bolhortensia"
+      },
+      {
+        "lang": "fr",
+        "name": "Hortensia à boules"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040745",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hydrangea arborescens",
+  "eppoCode": "HYEAR"
+}

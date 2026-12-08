@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "BL",
+    "name": "GF Welfare Beren Luxe",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GF Welfare Beren Luxe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BL",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

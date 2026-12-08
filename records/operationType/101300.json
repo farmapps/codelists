@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "101300",
+    "name": "Mowing and chopping",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maaien en knippen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "101300",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

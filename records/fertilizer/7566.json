@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7566",
+    "name": "Powerstart C2 Microstar",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Powerstart C2 Microstar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7566",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

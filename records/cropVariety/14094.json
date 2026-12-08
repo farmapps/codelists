@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14094",
+    "name": "Ișalnița 60",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ișalnița 60"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14094",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "263",
+    "name": "Bosuien",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bosuien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "263",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

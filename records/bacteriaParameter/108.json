@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.bacteriaParameter",
+  "listEntry": {
+    "entryId": "108",
+    "name": "Pseudomonas syringae",
+    "added": "2022-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pseudomonas syringae"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "108",
+        "schemeId": "cl551"
+      }
+    ]
+  }
+}

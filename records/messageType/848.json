@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "848",
+    "name": "getFarmSynchronisation",
+    "added": "2022-10-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "getFarmSynchronisation"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "848",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

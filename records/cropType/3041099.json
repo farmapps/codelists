@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041099",
+    "name": "Hybrid catalpa",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Purperen trompetboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Trompette pourpre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041099",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Catalpa x erubescens",
+  "eppoCode": "CTLER"
+}

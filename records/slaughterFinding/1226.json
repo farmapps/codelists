@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1226",
+    "name": "wound ham/hip",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wond ham/heup"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1226",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

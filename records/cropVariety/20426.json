@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20426",
+    "name": "Jewel",
+    "added": "2020-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jewel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20426",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

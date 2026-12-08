@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1097",
+    "name": "Soja eiwit concentraat",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Soja eiwit concentraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1097",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

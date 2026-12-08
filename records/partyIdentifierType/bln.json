@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "bln",
+    "name": "business location number Topigs Norsvin",
+    "added": "2021-04-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "business location number Topigs Norsvin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "bln",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

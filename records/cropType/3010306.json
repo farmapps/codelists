@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010306",
+    "name": "Venus-fly-trap",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Venusvliegenval"
+      },
+      {
+        "lang": "fr",
+        "name": "Venus flytrap"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010306",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Dionaea muscipula",
+  "eppoCode": "DJOMU"
+}

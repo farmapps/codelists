@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041488",
+    "name": "Purple rock cress",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauwkussen"
+      },
+      {
+        "lang": "fr",
+        "name": "Coussin bleu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041488",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Aubrieta deltoidea",
+  "eppoCode": "AUBDE"
+}

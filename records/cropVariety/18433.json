@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18433",
+    "name": "Sunnito",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sunnito"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18433",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

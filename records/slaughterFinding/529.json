@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "529",
+    "name": "Contamination slaughter process pelvis",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bezoedeling slachtproces bekken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "529",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

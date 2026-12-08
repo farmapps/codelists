@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "250",
+    "name": "Lurmark DB 025",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lurmark DB 025"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "250",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

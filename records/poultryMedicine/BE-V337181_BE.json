@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V337181_BE",
+    "name": "Pharmasin 250 mg/g premix (PE/Alu/PET zak)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pharmasin 250 mg/g premix (PE/Alu/PET zak)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V337181",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

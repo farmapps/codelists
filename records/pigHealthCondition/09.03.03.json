@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.03.03",
+    "name": "Low production; too many stillborn piglets",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Productie onvoldoende; te veel doodgeboren biggen"
+      },
+      {
+        "lang": "de",
+        "name": "Geringe Produktion; zu viele totgeborene Ferkel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.03.03",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

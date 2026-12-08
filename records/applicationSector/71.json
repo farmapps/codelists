@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.applicationSector",
+  "listEntry": {
+    "entryId": "71",
+    "name": "Openbaar groen",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Openbaar groen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "71",
+        "schemeId": "cl277"
+      }
+    ]
+  }
+}

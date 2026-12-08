@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7529",
+    "name": "Mantrac Pro",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mantrac Pro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7529",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

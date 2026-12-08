@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2010206",
+    "name": "Radicchio rosso",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Radicchio rosso"
+      },
+      {
+        "lang": "fr",
+        "name": "Radicchio rosso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2010206",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cichorium endivia",
+  "eppoCode": "CICEN"
+}

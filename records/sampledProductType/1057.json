@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1057",
+    "name": "Grasbrok (voordroog, kunstmatig gedroogd)",
+    "added": "2021-09-06T00:00:00Z",
+    "modified": "2025-03-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasbrok (voordroog, kunstmatig gedroogd)",
+        "description": "Ivm CFP onderscheid met vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1057",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

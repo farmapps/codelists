@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13753",
+    "name": "Green Windsor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Green Windsor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13753",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

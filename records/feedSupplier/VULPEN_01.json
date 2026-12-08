@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VULPEN_01",
+    "name": "Van Vulpen te Tiel",
+    "added": "2016-04-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Vulpen te Tiel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VULPEN_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20089",
+    "name": "BTS 2510 N",
+    "added": "2018-12-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS 2510 N"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20089",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

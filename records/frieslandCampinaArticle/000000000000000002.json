@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000000002",
+    "name": "Rauwe melk (l)",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rauwe melk (l)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000000002",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

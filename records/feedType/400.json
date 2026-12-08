@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedType",
+  "listEntry": {
+    "entryId": "400",
+    "name": "Mineralenmengsels",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mineralenmengsels"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "400",
+        "schemeId": "cl419"
+      }
+    ]
+  }
+}

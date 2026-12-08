@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19939",
+    "name": "Bannock Russet",
+    "added": "2017-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bannock Russet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19939",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V499422_BE",
+    "name": "Nobilis Rismavac (MLP-zak)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis Rismavac (MLP-zak)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V499422",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

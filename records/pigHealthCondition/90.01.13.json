@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "90.01.13",
+    "name": "Dead on arrival (DOA)",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dood bij aankomst DOA)"
+      },
+      {
+        "lang": "de",
+        "name": "Tot bei ankunft (DOA)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "90.01.13",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

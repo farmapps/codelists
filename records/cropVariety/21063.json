@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21063",
+    "name": "Celtiane",
+    "added": "2026-10-21T00:00:00Z",
+    "modified": "2026-10-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Celtiane"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21063",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

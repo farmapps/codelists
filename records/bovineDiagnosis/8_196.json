@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "8_196",
+    "name": "Mastitis",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mastitis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "196",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "8",
+  "healingPeriodDays": 14
+}

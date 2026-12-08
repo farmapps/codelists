@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "41500",
+    "name": "Rotary hoeing",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rijenfrezen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "41500",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

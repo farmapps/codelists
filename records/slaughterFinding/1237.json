@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1237",
+    "name": "deviant hind leg gait",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afwijkende gang achterpoot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1237",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

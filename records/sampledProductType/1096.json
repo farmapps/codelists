@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1096",
+    "name": "Sesamzaad",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sesamzaad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1096",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

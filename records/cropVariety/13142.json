@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13142",
+    "name": "Federer",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Federer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13142",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

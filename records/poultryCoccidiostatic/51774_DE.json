@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "51774_DE",
+    "name": "Nicarbazin: 250g/kg",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nicarbazin: 250g/kg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "51774",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "DE"
+}

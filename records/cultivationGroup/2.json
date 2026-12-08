@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationGroup",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Vegetable cultivation",
+    "added": "2012-11-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groenteteelt"
+      },
+      {
+        "lang": "fr",
+        "name": "Maraichage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl259"
+      }
+    ]
+  }
+}

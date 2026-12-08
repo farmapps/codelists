@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "87",
+    "name": "Hardi ISO 110-08",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hardi ISO 110-08"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "87",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

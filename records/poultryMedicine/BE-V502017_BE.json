@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V502017_BE",
+    "name": "Flimabo (Pot)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flimabo (Pot)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V502017",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

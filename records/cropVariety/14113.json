@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14113",
+    "name": "Iceman",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Iceman"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14113",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860358",
+    "name": "Aantasting ramularia",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantasting ramularia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860358",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

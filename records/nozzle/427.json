@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "427",
+    "name": "Lechler IDKS 80-04",
+    "added": "2019-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lechler IDKS 80-04"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "427",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1053",
+    "name": "Manual sorting",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Handmatig sorteren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1053",
+        "schemeId": "cl292"
+      }
+    ]
+  }
+}

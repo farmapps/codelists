@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "14",
+    "name": "Producenten Organisatie Melkveehouderij",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Producenten Organisatie Melkveehouderij",
+        "description": "per 1-1-2023"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

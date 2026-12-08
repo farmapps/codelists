@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20394",
+    "name": "Cedrico",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cedrico"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20394",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "250700",
+    "name": "Sieve (wanneer echt zeven is bedoeld)",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zeven mest of compost"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "250700",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

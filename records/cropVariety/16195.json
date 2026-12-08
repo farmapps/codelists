@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16195",
+    "name": "Oklahoma",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oklahoma"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16195",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

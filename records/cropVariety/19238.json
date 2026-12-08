@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19238",
+    "name": "Verita",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verita"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19238",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

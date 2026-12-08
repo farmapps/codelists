@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12589",
+    "name": "Dolce Vita",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dolce Vita"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12589",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBPVLY",
+    "name": "Ned kip: verteerbaar lysine",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned kip: verteerbaar lysine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBPVLY",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

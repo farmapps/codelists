@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17071",
+    "name": "Raketa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Raketa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17071",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

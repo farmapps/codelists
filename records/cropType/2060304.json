@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2060304",
+    "name": "Oriental chives",
+    "added": "2017-12-20T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grove bieslook"
+      },
+      {
+        "lang": "fr",
+        "name": "Ciboulette"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2060304",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Allium cepa",
+  "eppoCode": "ALLTU"
+}

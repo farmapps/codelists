@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1095",
+    "name": "Appels. Aangeplant lopende seizoen.",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Appels. Aangeplant lopende seizoen."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1095",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

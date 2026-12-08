@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "500066",
+    "name": "Energie: totaal verbruik",
+    "added": "2020-02-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Energie: totaal verbruik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "500066",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

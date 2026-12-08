@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "02.03.04",
+    "name": "Bitten in the legs",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pootbijten"
+      },
+      {
+        "lang": "de",
+        "name": "Beinbeissen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02.03.04",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

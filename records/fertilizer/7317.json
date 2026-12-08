@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7317",
+    "name": "Calcium nitrate 19.8%",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalkstikstof 19.8%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7317",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

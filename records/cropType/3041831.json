@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041831",
+    "name": "Pink plume poppy",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pluimpapaver"
+      },
+      {
+        "lang": "fr",
+        "name": "Le pavot à œil d'oiseau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041831",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Macleaya cordata",
+  "eppoCode": "MCYCO"
+}

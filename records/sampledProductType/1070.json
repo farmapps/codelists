@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1070",
+    "name": "Katoenzaadschilfers ged ontdopt",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Katoenzaadschilfers ged ontdopt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1070",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

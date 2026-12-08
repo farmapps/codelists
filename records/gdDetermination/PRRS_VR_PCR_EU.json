@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.gdDetermination",
+  "listEntry": {
+    "entryId": "PRRS_VR_PCR_EU",
+    "name": "PRRS virus PCR Europees",
+    "added": "2026-06-17T00:00:00Z",
+    "modified": "2026-06-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PRRS virus PCR Europees"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PRRS_VR_PCR_EU",
+        "schemeId": "cl703"
+      }
+    ]
+  }
+}

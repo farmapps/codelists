@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15287",
+    "name": "Mareham",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mareham"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15287",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

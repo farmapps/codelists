@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1050403",
+    "name": "Common Timothy",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klein timoteegras"
+      },
+      {
+        "lang": "fr",
+        "name": "Le petit Timothy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1050403",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Phleum pratense subsp. serotinum",
+  "eppoCode": "PHLPB"
+}

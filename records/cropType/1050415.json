@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1050415",
+    "name": "Prairie junegrass",
+    "added": "2017-02-06T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Breed fakkelgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Canapé à larges feuilles"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1050415",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Koeleria pyramidata",
+  "eppoCode": "KOLPY"
+}

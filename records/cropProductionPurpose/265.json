@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "265",
+    "name": "Droog te oogsten, consumptie",
+    "added": "2024-02-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Droog te oogsten, consumptie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "265",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

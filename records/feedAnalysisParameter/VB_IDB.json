@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VB_IDB",
+    "name": "BLGG alle afbraakkenmerken gemeten 1/-",
+    "added": "2015-12-05T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BLGG alle afbraakkenmerken gemeten 1/-"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VB_IDB",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "NONE"
+  }
+}

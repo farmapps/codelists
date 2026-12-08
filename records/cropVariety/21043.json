@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21043",
+    "name": "Capone",
+    "added": "2026-05-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Capone"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21043",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

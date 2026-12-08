@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1153",
+    "name": "Gierst (gehele plant) ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2025-11-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gierst (gehele plant) ingekuild",
+        "description": "PS: aanpassing op doorgevoerd, Splitsing"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1153",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12151",
+    "name": "Coxxto",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Coxxto"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12151",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

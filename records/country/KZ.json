@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.country",
+  "listEntry": {
+    "entryId": "KZ",
+    "name": "Kazakhstan",
+    "added": "2015-01-01T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "KZ",
+        "schemeId": "cl250"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19280",
+    "name": "Vignola",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vignola"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19280",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

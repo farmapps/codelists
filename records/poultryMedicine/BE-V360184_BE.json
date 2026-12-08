@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V360184_BE",
+    "name": "Coliplus",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Coliplus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V360184",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

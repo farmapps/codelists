@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7242",
+    "name": "Pet slurry",
+    "added": "2012-10-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Drijfmest hobbydieren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7242",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

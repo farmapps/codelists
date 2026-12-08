@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_119",
+    "name": "Landwaard Agri Business Ottoland",
+    "added": "2010-04-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Landwaard Agri Business Ottoland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_119",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

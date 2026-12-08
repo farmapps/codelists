@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "107",
+    "name": "Onbedekt niet kerende grondbewerking",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onbedekt niet kerende grondbewerking",
+        "description": "Opmerking"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "107",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCategory",
+  "listEntry": {
+    "entryId": "29",
+    "name": "Grauwe gans",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grauwe gans"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "29",
+        "schemeId": "cl418"
+      }
+    ]
+  }
+}

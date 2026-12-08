@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2342",
+    "name": "Laying hen manure, slatted floor (34)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Legkippenmest roost. (34)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2342",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

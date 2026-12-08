@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041892",
+    "name": "Featherleaf",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schout bij nacht"
+      },
+      {
+        "lang": "fr",
+        "name": "Scout by night"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041892",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rodgersia pinnata",
+  "eppoCode": "RODPI"
+}

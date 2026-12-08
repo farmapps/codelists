@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10524",
+    "name": "Aria Card",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aria Card"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10524",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

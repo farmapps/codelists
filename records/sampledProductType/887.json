@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "887",
+    "name": "Weipoeder delac (nat 30%)",
+    "added": "2019-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weipoeder delac (nat 30%)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "887",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "906",
+    "name": "ePOULTRY, invoice",
+    "added": "2022-06-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ePOULTRY, invoice"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "906",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

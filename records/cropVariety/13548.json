@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13548",
+    "name": "Gibraltar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gibraltar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13548",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

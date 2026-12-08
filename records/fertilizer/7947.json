@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7947",
+    "name": "Gewaskracht REEF",
+    "added": "2026-10-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewaskracht REEF"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7947",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20925",
+    "name": "Delerosa",
+    "added": "2025-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Delerosa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20925",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

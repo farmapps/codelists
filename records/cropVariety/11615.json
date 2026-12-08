@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11615",
+    "name": "Carana",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Carana"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11615",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

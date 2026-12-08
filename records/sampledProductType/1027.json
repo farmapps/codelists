@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1027",
+    "name": "Vet bestendig palmolie hfd-fractie, gehard",
+    "added": "2021-09-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vet bestendig palmolie hfd-fractie, gehard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1027",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

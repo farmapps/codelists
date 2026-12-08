@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9076",
+    "name": "Gemengd graan",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gemengd graan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9076",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

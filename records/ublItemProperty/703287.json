@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.ublItemProperty",
+  "listEntry": {
+    "entryId": "703287",
+    "name": "Gehalte CLChloor",
+    "added": "2021-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gehalte CLChloor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "703287",
+        "schemeId": "cl800"
+      }
+    ]
+  }
+}

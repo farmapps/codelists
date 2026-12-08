@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18300",
+    "name": "Starbor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Starbor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18300",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

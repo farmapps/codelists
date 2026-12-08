@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "154",
+    "name": "Wachtbed",
+    "added": "2016-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wachtbed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "154",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

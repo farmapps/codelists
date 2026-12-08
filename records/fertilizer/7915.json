@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7915",
+    "name": "Novaphos 23",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Novaphos 23"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7915",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

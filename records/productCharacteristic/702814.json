@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "702814",
+    "name": "Nutrient-SO3",
+    "added": "2015-03-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutrient-SO3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702814",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

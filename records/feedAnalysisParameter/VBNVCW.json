@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBNVCW",
+    "name": "NDFvert.br.(%NDF)",
+    "added": "2016-03-01T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NDFvert.br.(%NDF)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBNVCW",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

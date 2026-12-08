@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1026",
+    "name": "Vet/olie plantaardig hg VC",
+    "added": "2021-09-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vet/olie plantaardig hg VC"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1026",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20674",
+    "name": "Podium",
+    "added": "2022-12-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Podium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20674",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "802",
+    "name": "getBoars",
+    "added": "2020-01-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "getBoars"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "802",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

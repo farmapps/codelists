@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15679",
+    "name": "Mojave",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mojave"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15679",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

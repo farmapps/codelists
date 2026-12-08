@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "RAIFF_EV",
+    "name": "Raiffeisen Ems-Vechte",
+    "added": "2021-09-27T00:00:00Z",
+    "deleted": "2021-11-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Raiffeisen Ems-Vechte",
+        "description": "Warengeschäft der Raiffeisenbank Ems-Vechte eG"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "RAIFF_EV",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

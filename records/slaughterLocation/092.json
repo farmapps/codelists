@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "092",
+    "name": "Weidemark Duitsland",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weidemark Duitsland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "092",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20856",
+    "name": "Rafique",
+    "added": "2024-10-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rafique"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20856",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

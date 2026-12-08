@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "510",
+    "name": "EDI-NRS ENIJ",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDI-NRS ENIJ"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "510",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

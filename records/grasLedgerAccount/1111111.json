@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "1111111",
+    "name": "Netto bedrag",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Netto bedrag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1111111",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

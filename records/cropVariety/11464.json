@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11464",
+    "name": "Cabral",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cabral"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11464",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

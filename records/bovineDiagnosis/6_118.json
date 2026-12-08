@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "6_118",
+    "name": "Staphylokokken (STC)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Staphylokokken (STC)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "118",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "6",
+  "healingPeriodDays": 14
+}

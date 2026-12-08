@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectCharacteristic",
+  "listEntry": {
+    "entryId": "11",
+    "name": "Dichtheid (kg/m3) (product)",
+    "added": "2014-11-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dichtheid (kg/m3) (product)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl408"
+      }
+    ]
+  }
+}

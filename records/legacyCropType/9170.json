@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9170",
+    "name": "Wasbonen",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wasbonen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9170",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

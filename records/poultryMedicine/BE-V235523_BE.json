@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V235523_BE",
+    "name": "Emdotrim 10%",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Emdotrim 10%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V235523",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

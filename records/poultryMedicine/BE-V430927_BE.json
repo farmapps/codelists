@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V430927_BE",
+    "name": "Methoxasol-T",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Methoxasol-T"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V430927",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

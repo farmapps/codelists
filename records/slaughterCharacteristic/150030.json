@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "150030",
+    "name": "Weight for sales",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afreken-gewicht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150030",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

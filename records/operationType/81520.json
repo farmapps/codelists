@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "81520",
+    "name": "Bed tiller",
+    "added": "2020-09-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bedden frezen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "81520",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

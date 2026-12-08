@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdSourceMaterial",
+  "listEntry": {
+    "entryId": "43",
+    "name": "Vaginaalswab",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaginaalswab"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "43",
+        "schemeId": "cl704"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19834",
+    "name": "Natassia KWS",
+    "added": "2017-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natassia KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19834",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

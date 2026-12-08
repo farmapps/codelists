@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040556",
+    "name": "Field larkspur",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veldridderspoor"
+      },
+      {
+        "lang": "fr",
+        "name": "Champ de delphinium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040556",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Consolida regalis",
+  "eppoCode": "CNSRE"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "EU-2-02-032-001_DE",
+    "name": "Vaxxitek HVT + IBD",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaxxitek HVT + IBD"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EU/2/02/032/001",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

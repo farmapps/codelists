@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.farmManagementSystem",
+  "listEntry": {
+    "entryId": "4",
+    "name": "Opticrop",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Opticrop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl011"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860563",
+    "name": "Plantaantal beinvloed-reden 6",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Plantaantal beinvloed-reden 6"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860563",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

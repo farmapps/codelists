@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15435",
+    "name": "Maxidor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maxidor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15435",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

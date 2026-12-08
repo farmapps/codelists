@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13276",
+    "name": "Flester",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flester"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13276",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

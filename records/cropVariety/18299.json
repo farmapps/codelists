@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18299",
+    "name": "Star of Parrots",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Star of Parrots"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18299",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

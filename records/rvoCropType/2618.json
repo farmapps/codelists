@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2618",
+    "name": "Windhaag, in een perceel fruitteelt",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Windhaag, in een perceel fruitteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2618",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

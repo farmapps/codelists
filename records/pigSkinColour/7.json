@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigSkinColour",
+  "listEntry": {
+    "entryId": "7",
+    "name": "Unicolour Yellow/ochre",
+    "added": "2020-01-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "7",
+        "schemeId": "cl645"
+      }
+    ]
+  }
+}

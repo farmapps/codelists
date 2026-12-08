@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.tradeProductType",
+  "listEntry": {
+    "entryId": "5",
+    "name": "strooisel",
+    "added": "2022-10-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "strooisel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl416"
+      }
+    ]
+  }
+}

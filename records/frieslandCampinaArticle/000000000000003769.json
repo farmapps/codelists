@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003769",
+    "name": "Extra monster groeiremmende stoffen",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Extra monster groeiremmende stoffen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003769",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

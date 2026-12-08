@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.allocationType",
+  "listEntry": {
+    "entryId": "RUB",
+    "name": "RUB-gewasbeschermingsmiddel, biocide",
+    "added": "2013-10-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "RUB-gewasbeschermingsmiddel, biocide"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "RUB",
+        "schemeId": "cl271"
+      }
+    ]
+  }
+}

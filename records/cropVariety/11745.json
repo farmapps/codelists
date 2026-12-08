@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11745",
+    "name": "Celeste",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Celeste"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11745",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

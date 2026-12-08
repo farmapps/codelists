@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "OXINGROWERS",
+    "name": "Oxin Growers",
+    "added": "2020-01-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oxin Growers",
+        "description": "Ontstaan uit samengaan van Van Nature en BOF."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "OXINGROWERS",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

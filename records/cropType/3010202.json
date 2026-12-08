@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010202",
+    "name": "Tuberous begonia",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Knolbegonia"
+      },
+      {
+        "lang": "fr",
+        "name": "bégonia tubéreux"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010202",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Begonia tuberhybrida hybrids",
+  "eppoCode": "BEGKH"
+}

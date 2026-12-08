@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "121300",
+    "name": "Loading",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Laden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "121300",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

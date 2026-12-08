@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17138",
+    "name": "Ravana",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ravana"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17138",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

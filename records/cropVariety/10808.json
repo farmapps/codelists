@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10808",
+    "name": "Bandolero",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bandolero"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10808",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

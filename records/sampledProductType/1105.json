@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1105",
+    "name": "Vinasse suikerbiet",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vinasse suikerbiet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1105",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

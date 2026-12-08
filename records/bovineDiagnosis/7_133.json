@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "7_133",
+    "name": "Actinomyces pyogenes (APY)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Actinomyces pyogenes (APY)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "133",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "7"
+}

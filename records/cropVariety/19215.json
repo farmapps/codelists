@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19215",
+    "name": "Ventus",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ventus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19215",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20491",
+    "name": "Vitalli",
+    "added": "2021-07-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vitalli"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20491",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

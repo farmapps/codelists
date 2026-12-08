@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042208",
+    "name": "Annemoon",
+    "added": "2017-12-01T00:00:00Z",
+    "modified": "2021-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Annemoon"
+      },
+      {
+        "lang": "fr",
+        "name": "Anémone"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042208",
+        "schemeId": "cl263"
+      }
+    ]
+  }
+}

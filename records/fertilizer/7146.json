@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7146",
+    "name": "Laying hen manure, slatted floor",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fiente de pondeuse - caillebotis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7146",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

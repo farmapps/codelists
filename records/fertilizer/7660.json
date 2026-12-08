@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7660",
+    "name": "Corn Fertilizer NPK 24-0-0 HUMICoat +0.3B",
+    "added": "2021-11-30T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maismest NPK 24-0-0 HUMICoat (+0,3B)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7660",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

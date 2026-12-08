@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20407",
+    "name": "Agrofides",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrofides"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20407",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

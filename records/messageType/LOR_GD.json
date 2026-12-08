@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "LOR_GD",
+    "name": "Laboratory Observation Report; onderzoek dierlijk materiaal",
+    "added": "2018-01-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Laboratory Observation Report; onderzoek dierlijk materiaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LOR_GD",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

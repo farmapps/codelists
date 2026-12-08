@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3243",
+    "name": "Corn booster",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maisbooster"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3243",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

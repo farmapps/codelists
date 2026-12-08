@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "ANL",
+    "name": "AgroConnect",
+    "added": "2023-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AgroConnect"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ANL",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

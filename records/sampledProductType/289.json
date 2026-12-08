@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "289",
+    "name": "Lupinen vers",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2026-04-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lupinen vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "289",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

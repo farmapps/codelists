@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10016",
+    "name": "Aaylston Duo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aaylston Duo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10016",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

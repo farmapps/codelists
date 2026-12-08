@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20044",
+    "name": "SV RR266",
+    "added": "2018-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SV RR266"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20044",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

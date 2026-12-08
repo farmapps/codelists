@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBOEB",
+    "name": "Ned rund: Onbestendig Eiwit balans 1991",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned rund: Onbestendig Eiwit balans 1991"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBOEB",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

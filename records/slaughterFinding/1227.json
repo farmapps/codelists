@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1227",
+    "name": "hind leg wound",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wond achterpoot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1227",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

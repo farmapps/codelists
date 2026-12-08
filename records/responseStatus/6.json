@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.responseStatus",
+  "listEntry": {
+    "entryId": "6",
+    "name": "Berichten in gevraagde versie niet beschikbaar",
+    "added": "2014-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Berichten in gevraagde versie niet beschikbaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6",
+        "schemeId": "cl410"
+      }
+    ]
+  }
+}

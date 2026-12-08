@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "173",
+    "name": "sugar",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Suiker"
+      },
+      {
+        "lang": "fr",
+        "name": "sucre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "173",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

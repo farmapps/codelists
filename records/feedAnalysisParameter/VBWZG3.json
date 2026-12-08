@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBWZG3",
+    "name": "Oplosbr.zetmeel(g) 3 mnd",
+    "added": "2016-03-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oplosbr.zetmeel(g) 3 mnd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBWZG3",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

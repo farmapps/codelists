@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "JONKER_01",
+    "name": "Jonker Petfood B.V., Waalwijk",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jonker Petfood B.V., Waalwijk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "JONKER_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

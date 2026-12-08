@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectType",
+  "listEntry": {
+    "entryId": "13",
+    "name": "Drain",
+    "added": "2022-02-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Drain"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13",
+        "schemeId": "cl403"
+      }
+    ]
+  }
+}

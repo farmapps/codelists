@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8512002",
+    "name": "Definitieve nabetaling",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Definitieve nabetaling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8512002",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.productCharacteristic",
+  "listEntry": {
+    "entryId": "205802",
+    "name": "Nutrient-DS",
+    "added": "2015-03-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutrient-DS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "205802",
+        "schemeId": "cl417"
+      }
+    ]
+  }
+}

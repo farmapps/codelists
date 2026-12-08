@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "WIELINK_01",
+    "name": "Wielink BV | Ketelweg 29, 8251 PP Dronten, Nederland",
+    "added": "2026-11-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wielink BV | Ketelweg 29, 8251 PP Dronten, Nederland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WIELINK_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

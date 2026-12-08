@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HAVENS_01",
+    "name": "Havens Graanhandel N.V., Maashees",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Havens Graanhandel N.V., Maashees"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HAVENS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

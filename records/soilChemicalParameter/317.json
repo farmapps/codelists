@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "317",
+    "name": "K-bezetting",
+    "added": "2015-04-08T00:00:00Z",
+    "modified": "2015-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "K-bezetting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "317",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "TVDESCHAKEL",
+    "name": "TV De Schakel",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TV De Schakel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TVDESCHAKEL",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

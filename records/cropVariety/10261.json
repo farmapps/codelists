@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10261",
+    "name": "Altius",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Altius"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10261",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

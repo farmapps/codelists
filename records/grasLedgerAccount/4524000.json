@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4524000",
+    "name": "Melkpr. schapen,geiten,paarden",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melkpr. schapen,geiten,paarden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4524000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

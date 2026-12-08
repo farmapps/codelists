@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3224",
+    "name": "Root mix",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wortelmix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3224",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

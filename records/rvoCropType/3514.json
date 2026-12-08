@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "3514",
+    "name": "Niger",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Niger"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3514",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

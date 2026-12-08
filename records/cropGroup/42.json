@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropGroup",
+  "listEntry": {
+    "entryId": "42",
+    "name": "Klein fruit",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klein fruit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "42",
+        "schemeId": "cl260"
+      }
+    ]
+  }
+}

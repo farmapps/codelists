@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10873",
+    "name": "Barleduc",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barleduc"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10873",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

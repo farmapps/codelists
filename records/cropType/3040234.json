@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040234",
+    "name": "Rose-heath",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuid-Afrikaanse dophei"
+      },
+      {
+        "lang": "fr",
+        "name": "La santé en Afrique du Sud"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040234",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Erica gracilis",
+  "eppoCode": "EIAGR"
+}

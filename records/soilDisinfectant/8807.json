@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilDisinfectant",
+  "listEntry": {
+    "entryId": "8807",
+    "name": "Vydate 10g Basf",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vydate 10g Basf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8807",
+        "schemeId": "cl241"
+      }
+    ]
+  }
+}

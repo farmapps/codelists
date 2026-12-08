@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20585",
+    "name": "Solen",
+    "added": "2022-06-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Solen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20585",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

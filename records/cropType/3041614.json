@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041614",
+    "name": "Onion couch",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Glanshaver"
+      },
+      {
+        "lang": "fr",
+        "name": "L'avoine à feuilles lisses"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041614",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Arrhenatherum elatius subsp. bulbosum",
+  "eppoCode": "ARREB"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13427",
+    "name": "Fulvio",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fulvio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13427",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

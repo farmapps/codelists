@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040522",
+    "name": "Pinkfairies",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schone clarkia"
+      },
+      {
+        "lang": "fr",
+        "name": "Nettoyer clarkia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040522",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Clarkia pulchella",
+  "eppoCode": "CKAPU"
+}

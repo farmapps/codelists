@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "42",
+    "name": "Varkens: Gier",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Varkens: Gier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "42",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "2",
+  "phosphatePerTon": "0.9"
+}

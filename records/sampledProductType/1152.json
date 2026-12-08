@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1152",
+    "name": "Overige plantaardige schroot",
+    "added": "2025-03-03T00:00:00Z",
+    "modified": "2025-03-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige plantaardige schroot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1152",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

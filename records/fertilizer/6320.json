@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6320",
+    "name": "Sow slurry",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zeugen drijfmest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6320",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

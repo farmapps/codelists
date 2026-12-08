@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10218",
+    "name": "Allegro",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Allegro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10218",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

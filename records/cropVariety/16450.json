@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16450",
+    "name": "Pandie",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pandie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16450",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7535",
+    "name": "Nutri-Key Manganese Shuttle",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nutri-Key Manganese Shuttle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7535",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16040",
+    "name": "NK Baleric",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NK Baleric"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16040",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "220",
+    "name": "Agrotop MD 110-10",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2019-05-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrotop MD 110-10"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "220",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

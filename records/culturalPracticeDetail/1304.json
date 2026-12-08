@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "1304",
+    "name": "Waterbank maintenance",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onderhouden talud"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1304",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

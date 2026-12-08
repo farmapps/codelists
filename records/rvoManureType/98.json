@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "98",
+    "name": "Grauwe gans: Vaste mest",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grauwe gans: Vaste mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "98",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "8.9",
+  "phosphatePerTon": "8.1"
+}

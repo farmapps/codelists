@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16480",
+    "name": "Parkesa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Parkesa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16480",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

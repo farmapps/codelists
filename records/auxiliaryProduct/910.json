@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "910",
+    "name": "Sucrose",
+    "added": "2018-11-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sucrose"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "910",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

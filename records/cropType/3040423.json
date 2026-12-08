@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040423",
+    "name": "Sulphur Cosmos",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cosmea"
+      },
+      {
+        "lang": "fr",
+        "name": "Cosmea"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040423",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cosmos sulphureus",
+  "eppoCode": "CMSSU"
+}

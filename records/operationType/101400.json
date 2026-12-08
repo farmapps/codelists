@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "101400",
+    "name": "Mowing and loading",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maaien en oprapen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "101400",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

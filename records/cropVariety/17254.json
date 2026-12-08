@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17254",
+    "name": "Red Spark",
+    "added": "2012-12-13T00:00:00Z",
+    "deleted": "2014-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Spark",
+        "description": "vervallen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17254",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20647",
+    "name": "KWS Irinia",
+    "added": "2022-11-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "KWS Irinia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20647",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

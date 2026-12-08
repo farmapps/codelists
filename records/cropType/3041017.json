@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041017",
+    "name": "Action plant",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruidje-roer-me-niet"
+      },
+      {
+        "lang": "fr",
+        "name": "L'herbe rampante"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041017",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Mimosa pudica",
+  "eppoCode": "MIMPU"
+}

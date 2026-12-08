@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.mplCharacteristicDomain",
+  "listEntry": {
+    "entryId": "220",
+    "name": "Diergezondheid en -welzijn (Foqus Planet)",
+    "added": "2020-12-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diergezondheid en -welzijn (Foqus Planet)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "220",
+        "schemeId": "cl770"
+      }
+    ]
+  }
+}

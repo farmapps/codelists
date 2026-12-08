@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1303",
+    "name": "43.3 Systematic ilnesses or cachexia",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "43.3 Systemische ziekten of cachexie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1303",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

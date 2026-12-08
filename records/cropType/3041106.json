@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041106",
+    "name": "Oregon alder",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rode els"
+      },
+      {
+        "lang": "fr",
+        "name": "Aulne rouge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041106",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Alnus rubra",
+  "eppoCode": "ALURB"
+}

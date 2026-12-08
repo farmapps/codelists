@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13232",
+    "name": "First of June",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "First of June"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13232",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

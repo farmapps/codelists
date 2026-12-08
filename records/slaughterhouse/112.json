@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterhouse",
+  "listEntry": {
+    "entryId": "112",
+    "name": "Miert Plv.Slacht.BV C.Van BREUKELEN UT",
+    "added": "2020-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Miert Plv.Slacht.BV C.Van BREUKELEN UT"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "112",
+        "schemeId": "cl646"
+      }
+    ]
+  }
+}

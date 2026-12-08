@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010377",
+    "name": "Pincushion",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leucospermum"
+      },
+      {
+        "lang": "fr",
+        "name": "Leucospermum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010377",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Leucospermum sp",
+  "eppoCode": "LCSSS"
+}

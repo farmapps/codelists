@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040196",
+    "name": "Lily of the Valley",
+    "added": "2015-01-22T00:00:00Z",
+    "modified": "2021-12-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lelietje-der-dalen of Meiklokje"
+      },
+      {
+        "lang": "fr",
+        "name": "Muguet ou Mayflower"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040196",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Convallaria majalis",
+  "eppoCode": "CNKMA"
+}

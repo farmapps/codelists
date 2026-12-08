@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "2_22",
+    "name": "Lebmaag- / darmbloeding",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lebmaag- / darmbloeding"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "22",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "2",
+  "healingPeriodDays": 7
+}

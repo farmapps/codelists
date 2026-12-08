@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "168",
+    "name": "Parijse wortelen",
+    "added": "2012-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Parijse wortelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "168",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

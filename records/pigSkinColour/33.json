@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigSkinColour",
+  "listEntry": {
+    "entryId": "33",
+    "name": "White with reddish glow on hind (& head)",
+    "added": "2020-01-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "33",
+        "schemeId": "cl645"
+      }
+    ]
+  }
+}

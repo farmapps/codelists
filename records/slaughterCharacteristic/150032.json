@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "150032",
+    "name": "Organ-lung-liver score",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Orgaan-long-levercode"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150032",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

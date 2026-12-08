@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "369",
+    "name": "Lupinen zaad",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lupinen zaad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "369",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

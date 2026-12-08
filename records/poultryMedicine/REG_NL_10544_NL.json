@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "REG_NL_10544_NL",
+    "name": "Floxamax 10%",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Floxamax 10%",
+        "description": "Niet meer op diergeneesmiddelendatabank beschikbaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "REG NL 10544",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "NL"
+}

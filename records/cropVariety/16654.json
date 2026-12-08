@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16654",
+    "name": "Pink Paradise",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pink Paradise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16654",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041216",
+    "name": "Datura",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Trompetplant"
+      },
+      {
+        "lang": "fr",
+        "name": "Plante de trompette"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041216",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Datura sp",
+  "eppoCode": "DATSS"
+}

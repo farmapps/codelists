@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "CZAV",
+    "name": "CZAV Wemeldinge",
+    "added": "2012-02-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CZAV Wemeldinge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CZAV",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

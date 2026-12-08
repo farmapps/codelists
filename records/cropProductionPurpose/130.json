@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "130",
+    "name": "rootstock",
+    "added": "2012-10-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onderstam"
+      },
+      {
+        "lang": "fr",
+        "name": "porte-greffe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "130",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

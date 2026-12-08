@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V313871_BE",
+    "name": "Soludox 50% - 10 mg/kg (ionomeer sachet)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Soludox 50% - 10 mg/kg (ionomeer sachet)",
+        "description": "Twee toedieningen van hetzelfde medicijn, andere wachttijd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V313871",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

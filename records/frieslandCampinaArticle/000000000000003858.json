@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003858",
+    "name": "Betalingsreg. melkcertificaten",
+    "added": "2026-02-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Betalingsreg. melkcertificaten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003858",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

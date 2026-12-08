@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.12.03",
+    "name": "Death after taking blood/tissue sample",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dood na nemen van bloed/tissue sample"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.12.03",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

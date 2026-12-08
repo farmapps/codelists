@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.28.00",
+    "name": "Low weaning weight",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Laag speengewicht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.28.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

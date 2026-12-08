@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3251",
+    "name": "Power Basic 20-10-0 + 7 SO3",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Power Basic 20+10+0+7 SO3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3251",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

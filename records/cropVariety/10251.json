@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10251",
+    "name": "Alpha Daneza",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alpha Daneza"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10251",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

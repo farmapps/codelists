@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041375",
+    "name": "California redwood",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kustmammoetboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Séquoia géant du littoral"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041375",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Sequoia sempervirens",
+  "eppoCode": "SEQSE"
+}

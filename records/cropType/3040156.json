@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040156",
+    "name": "African Daisy",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gerbera"
+      },
+      {
+        "lang": "fr",
+        "name": "Gerbera"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040156",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Gerbera sp",
+  "eppoCode": "GEBSS"
+}

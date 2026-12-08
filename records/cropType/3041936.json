@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041936",
+    "name": "Tottergrass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Trilgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Tallgrass"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041936",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Briza media",
+  "eppoCode": "BRZME"
+}

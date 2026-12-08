@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7903",
+    "name": "Piamon 33-S",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Piamon 33-S"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7903",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

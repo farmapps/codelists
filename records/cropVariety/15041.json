@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15041",
+    "name": "Little Gem - Ferro",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Little Gem - Ferro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15041",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

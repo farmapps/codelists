@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoUseTitle",
+  "listEntry": {
+    "entryId": "11",
+    "name": "Natuurpacht (reservaats- of beheerspacht)",
+    "added": "2014-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natuurpacht (reservaats- of beheerspacht)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "cl412"
+      }
+    ]
+  }
+}

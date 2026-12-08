@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17926",
+    "name": "Selina",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Selina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17926",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

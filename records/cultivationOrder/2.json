@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationOrder",
+  "listEntry": {
+    "entryId": "2",
+    "name": "second crop",
+    "added": "2012-10-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "2e teelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl255"
+      }
+    ]
+  }
+}

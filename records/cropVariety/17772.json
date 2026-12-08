@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17772",
+    "name": "Salsado",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Salsado"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17772",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

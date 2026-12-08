@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "71100",
+    "name": "Compost spreading",
+    "added": "2012-10-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Compost strooien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "71100",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

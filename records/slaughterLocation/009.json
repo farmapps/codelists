@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "009",
+    "name": "Van Rooi, Helmond",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Rooi, Helmond"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "009",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

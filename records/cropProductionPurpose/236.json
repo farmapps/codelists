@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "236",
+    "name": "Oppervlakte die nog geen productie oplevert",
+    "added": "2015-07-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oppervlakte die nog geen productie oplevert"
+      },
+      {
+        "lang": "fr",
+        "name": "superficie qui ne produit pas encore de production"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "236",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

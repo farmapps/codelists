@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15321",
+    "name": "Maris Peer",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maris Peer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15321",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

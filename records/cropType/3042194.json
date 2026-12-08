@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042194",
+    "name": "Baby cyclamen",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Herfst cyclaam"
+      },
+      {
+        "lang": "fr",
+        "name": "Cyclamen d'automne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042194",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cyclamen hederifolium",
+  "eppoCode": "CYZHE"
+}

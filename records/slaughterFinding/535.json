@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "535",
+    "name": "Defilement pathological shoulder",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bezoedeling pathologisch schouder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "535",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

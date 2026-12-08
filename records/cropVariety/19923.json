@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19923",
+    "name": "Maribo 109",
+    "added": "2017-04-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maribo 109"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19923",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "032",
+    "name": "Sus Campiniae (BE)",
+    "added": "2021-07-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sus Campiniae (BE)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "032",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

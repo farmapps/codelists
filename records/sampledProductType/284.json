@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "284",
+    "name": "Rode bieten (kroten) vers",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rode bieten (kroten) vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "284",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

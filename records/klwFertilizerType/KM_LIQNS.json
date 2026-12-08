@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "KM_LIQNS",
+    "name": "NS (vloeibaar)",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NS (vloeibaar)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KM_LIQNS",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

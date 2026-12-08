@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13322",
+    "name": "Foren",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13322",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

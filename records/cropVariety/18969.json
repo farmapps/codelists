@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18969",
+    "name": "Trento",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Trento"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18969",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

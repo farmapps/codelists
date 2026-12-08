@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6315",
+    "name": "Finishing pig/ Market hog manure, cake",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vleesvarkens koek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6315",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "51771_DE",
+    "name": "Diclazuril 0,5 g/100 g (Clinacox 0,5 % Vormischung)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diclazuril 0,5 g/100 g (Clinacox 0,5 % Vormischung)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "51771",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "DE"
+}

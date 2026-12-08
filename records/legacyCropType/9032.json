@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9032",
+    "name": "Zetmeel/fabrieksaardappel",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zetmeel/fabrieksaardappel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9032",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9118",
+    "name": "Rode kool",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rode kool"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9118",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

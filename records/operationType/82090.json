@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82090",
+    "name": "Spray underneath",
+    "added": "2018-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onderdoor spuiten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82090",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

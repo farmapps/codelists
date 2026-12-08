@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "020402",
+    "name": "Back-fat (P3) at entrance farrowing",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "020402",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.inseminationType",
+  "listEntry": {
+    "entryId": "R",
+    "name": "repeat insemination",
+    "added": "2021-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "repeat insemination"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "R",
+        "schemeId": "cl654"
+      }
+    ]
+  }
+}

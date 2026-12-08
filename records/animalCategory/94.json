@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCategory",
+  "listEntry": {
+    "entryId": "94",
+    "name": "Paard",
+    "added": "2015-03-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "94",
+        "schemeId": "cl418"
+      }
+    ]
+  }
+}

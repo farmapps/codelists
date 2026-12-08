@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "4012",
+    "name": "Basammon (Alzon 25)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Basammon (Alzon 25)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4012",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

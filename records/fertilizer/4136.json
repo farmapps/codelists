@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "4136",
+    "name": "CULTAN fertilization",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cultan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4136",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

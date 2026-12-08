@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1065",
+    "name": "Grondnootschroot niet ontdopt",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grondnootschroot niet ontdopt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1065",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

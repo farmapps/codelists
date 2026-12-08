@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBGEG3",
+    "name": "Dld rund: GE GfE 2023",
+    "added": "2026-04-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dld rund: GE GfE 2023"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBGEG3",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "JK"
+  }
+}

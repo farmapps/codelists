@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13986",
+    "name": "Hikeeper",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hikeeper"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13986",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

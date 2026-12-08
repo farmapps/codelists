@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigSkinColour",
+  "listEntry": {
+    "entryId": "36",
+    "name": "Yellow Hampshire with black patches in yellow",
+    "added": "2020-01-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "36",
+        "schemeId": "cl645"
+      }
+    ]
+  }
+}

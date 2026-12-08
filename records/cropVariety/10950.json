@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10950",
+    "name": "Beatrix",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beatrix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10950",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040885",
+    "name": "Japanese chestnut oak",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gezaagdbladige eik"
+      },
+      {
+        "lang": "fr",
+        "name": "Chêne à feuilles sciées"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040885",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Quercus acutissima",
+  "eppoCode": "QUEAS"
+}

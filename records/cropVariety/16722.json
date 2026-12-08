@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16722",
+    "name": "Plein blanc Lepage",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Plein blanc Lepage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16722",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

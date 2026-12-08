@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80261",
+    "name": "Shielded bed sprayer",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Volvelds driftarme en kantdop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80261",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

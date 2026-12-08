@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040437",
+    "name": "Drumsticks",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele trommelstokje"
+      },
+      {
+        "lang": "fr",
+        "name": "Baguette jaune"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040437",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pycnosorus globosus",
+  "eppoCode": "KRSGL"
+}

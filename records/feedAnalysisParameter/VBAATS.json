@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBAATS",
+    "name": "Nor rund: AAT in ds (Stavanger)",
+    "added": "2015-12-05T00:00:00Z",
+    "modified": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nor rund: AAT in ds (Stavanger)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBAATS",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

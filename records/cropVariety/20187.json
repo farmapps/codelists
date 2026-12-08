@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20187",
+    "name": "Salanova",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Salanova"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20187",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

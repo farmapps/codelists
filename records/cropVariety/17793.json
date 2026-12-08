@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17793",
+    "name": "San Diego",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "San Diego"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17793",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

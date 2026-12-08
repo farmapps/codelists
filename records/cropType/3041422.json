@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041422",
+    "name": "Austrian pine",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwarte den"
+      },
+      {
+        "lang": "fr",
+        "name": "Le pin noir"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041422",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pinus nigra",
+  "eppoCode": "PIUNI"
+}

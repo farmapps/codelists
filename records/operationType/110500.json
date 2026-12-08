@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110500",
+    "name": "Chemical foliage removal",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Loofdoodspuiten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110500",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

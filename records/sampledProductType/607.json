@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "607",
+    "name": "Granen gemengd",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2020-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Granen gemengd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "607",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

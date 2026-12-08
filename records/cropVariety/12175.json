@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12175",
+    "name": "Crispar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crispar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12175",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

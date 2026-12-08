@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11307",
+    "name": "Bourgogne",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bourgogne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11307",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

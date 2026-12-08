@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19744",
+    "name": "Gold River",
+    "added": "2013-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gold River"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19744",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

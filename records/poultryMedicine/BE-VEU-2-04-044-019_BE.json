@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-VEU-2-04-044-019_BE",
+    "name": "Aivlosin",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aivlosin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-VEU/2/04/044/019",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

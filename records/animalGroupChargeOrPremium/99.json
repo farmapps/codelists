@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalGroupChargeOrPremium",
+  "listEntry": {
+    "entryId": "99",
+    "name": "overig",
+    "added": "2020-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "overig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "99",
+        "schemeId": "cl650"
+      }
+    ]
+  }
+}

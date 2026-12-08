@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationType",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Conventional",
+    "added": "2015-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gangbaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl298"
+      }
+    ]
+  }
+}

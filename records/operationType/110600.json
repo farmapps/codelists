@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110600",
+    "name": "Foliage burning",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Loofbranden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110600",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

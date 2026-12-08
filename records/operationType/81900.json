@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "81900",
+    "name": "Mole control",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mollen bestrijden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "81900",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

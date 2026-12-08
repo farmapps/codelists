@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "500067",
+    "name": "Water: totaal verbruik",
+    "added": "2020-02-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Water: totaal verbruik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "500067",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

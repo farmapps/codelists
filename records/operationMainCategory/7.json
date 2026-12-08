@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationMainCategory",
+  "listEntry": {
+    "entryId": "7",
+    "name": "Bemesten",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bemesten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7",
+        "schemeId": "cl018"
+      }
+    ]
+  }
+}

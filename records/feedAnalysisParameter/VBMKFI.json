@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBMKFI",
+    "name": "Metaboliseerbare energie pluimvee (Finland)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Metaboliseerbare energie pluimvee (Finland)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBMKFI",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "JK"
+  }
+}

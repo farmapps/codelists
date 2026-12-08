@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilTurned",
+  "listEntry": {
+    "entryId": "2",
+    "name": "not turned",
+    "added": "2015-05-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "niet kerend"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl301"
+      }
+    ]
+  }
+}

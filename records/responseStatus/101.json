@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.responseStatus",
+  "listEntry": {
+    "entryId": "101",
+    "name": "Geen recht op deze administratie",
+    "added": "2015-08-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geen recht op deze administratie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "101",
+        "schemeId": "cl410"
+      }
+    ]
+  }
+}

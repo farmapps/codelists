@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7314",
+    "name": "Top Cote arborpotentia",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Cote arborpotentia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7314",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

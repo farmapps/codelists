@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.onionGrowthStage",
+  "listEntry": {
+    "entryId": "D",
+    "name": "60% gestreken",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "60% gestreken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "D",
+        "schemeId": "cl039"
+      }
+    ]
+  }
+}

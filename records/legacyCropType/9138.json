@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9138",
+    "name": "Wierbonen",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wierbonen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9138",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

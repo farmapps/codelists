@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12256",
+    "name": "Dacapo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dacapo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12256",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

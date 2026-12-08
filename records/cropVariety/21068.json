@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21068",
+    "name": "Pharlap",
+    "added": "2026-11-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pharlap"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21068",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "RIJNVALLEI_01",
+    "name": "Rijnvallei",
+    "added": "2010-06-01T00:00:00Z",
+    "modified": "2026-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rijnvallei",
+        "description": "3dec26: Paul Groothedde, blijft minimaal tot eind 2027 actief."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "RIJNVALLEI_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041127",
+    "name": "Scarlet hawthorn",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Scharlaken meidoorn"
+      },
+      {
+        "lang": "fr",
+        "name": "Aubépine rouge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041127",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Crataegus pedicellata",
+  "eppoCode": "CSCPE"
+}

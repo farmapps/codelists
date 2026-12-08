@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "120200",
+    "name": "Loading into store",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Inschuren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "120200",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

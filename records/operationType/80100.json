@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80100",
+    "name": "Hoeing",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schoffelen (mechanisch of handmatig)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80100",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

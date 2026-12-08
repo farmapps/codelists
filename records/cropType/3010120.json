@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010120",
+    "name": "Snowdrop / Galanthus",
+    "added": "2015-01-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sneeuwklokje"
+      },
+      {
+        "lang": "fr",
+        "name": "Snowdrop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010120",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Galanthus nivalis",
+  "eppoCode": "GAXNI"
+}

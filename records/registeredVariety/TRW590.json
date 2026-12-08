@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.registeredVariety",
+  "listEntry": {
+    "entryId": "TRW590",
+    "name": "Alsace",
+    "added": "2005-08-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alsace"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TRW590",
+        "schemeId": "cl375"
+      }
+    ]
+  },
+  "crop": "Tarwe"
+}

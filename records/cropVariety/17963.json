@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17963",
+    "name": "Seresta",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Seresta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17963",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

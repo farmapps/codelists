@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1115",
+    "name": "Veldbonen onthuld en getoast",
+    "added": "2022-11-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veldbonen onthuld en getoast"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1115",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

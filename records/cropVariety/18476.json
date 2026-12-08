@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18476",
+    "name": "Supri Fair",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Supri Fair"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18476",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

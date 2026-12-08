@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040877",
+    "name": "Henry's lime",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewimperde linde"
+      },
+      {
+        "lang": "fr",
+        "name": "Chaux souple"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040877",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Tilia henryana",
+  "eppoCode": "TILHE"
+}

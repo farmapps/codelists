@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000007070",
+    "name": "Verrekening coöperatieve regelingen 2020",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verrekening coöperatieve regelingen 2020"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000007070",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

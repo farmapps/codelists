@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBPZ",
+    "name": "Kuilkenner: Propionzuur (berekend)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kuilkenner: Propionzuur (berekend)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBPZ",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

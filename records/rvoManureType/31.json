@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "31",
+    "name": "Kippen: Deeppitstal, kanalenstal",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kippen: Deeppitstal, kanalenstal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "31",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "24.3",
+  "phosphatePerTon": "22.1"
+}

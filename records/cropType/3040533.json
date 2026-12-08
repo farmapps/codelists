@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040533",
+    "name": "Days to Maturity",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spaanse juffer"
+      },
+      {
+        "lang": "fr",
+        "name": "Demoiselle espagnole"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040533",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Nigella papillosa",
+  "eppoCode": "NIGPA"
+}

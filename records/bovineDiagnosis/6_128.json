@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "6_128",
+    "name": "Staphylococ. aureus pen.gevoelig (SAU PG)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Staphylococ. aureus pen.gevoelig (SAU PG)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "128",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "6",
+  "healingPeriodDays": 14
+}

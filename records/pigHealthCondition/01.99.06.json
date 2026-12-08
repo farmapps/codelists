@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "01.99.06",
+    "name": "Problems with position of hind legs",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stand achterbenen"
+      },
+      {
+        "lang": "de",
+        "name": "Hint.beine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "01.99.06",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

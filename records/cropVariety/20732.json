@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20732",
+    "name": "Bonnata",
+    "added": "2023-08-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonnata"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20732",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

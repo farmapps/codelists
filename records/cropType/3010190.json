@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010190",
+    "name": "Wonder Flower / Ornithogalum",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuidenwindlelie"
+      },
+      {
+        "lang": "fr",
+        "name": "Lys des vents du sud"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010190",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ornithogalum thyrsoides",
+  "eppoCode": "OTGTH"
+}

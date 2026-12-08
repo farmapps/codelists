@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_2165",
+    "name": "Bouwman Fourage BV, Ysselsteyn",
+    "added": "2015-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bouwman Fourage BV, Ysselsteyn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_2165",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

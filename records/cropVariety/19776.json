@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19776",
+    "name": "Bio-Annabelle",
+    "added": "2014-05-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bio-Annabelle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19776",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

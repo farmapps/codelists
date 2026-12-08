@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20390",
+    "name": "Agri Mix 2",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agri Mix 2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20390",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

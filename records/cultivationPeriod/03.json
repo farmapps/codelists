@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationPeriod",
+  "listEntry": {
+    "entryId": "03",
+    "name": "meerjarig / overjarig",
+    "added": "2012-10-30T00:00:00Z",
+    "deleted": "2012-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "meerjarig / overjarig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "03",
+        "schemeId": "cl253"
+      }
+    ]
+  }
+}

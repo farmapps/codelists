@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "HENDRIX_941",
+    "name": "Hendrix UTD Noord",
+    "added": "2013-01-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hendrix UTD Noord"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HENDRIX_941",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

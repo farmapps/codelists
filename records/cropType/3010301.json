@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010301",
+    "name": "Areca palm",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Areca palm"
+      },
+      {
+        "lang": "fr",
+        "name": "Areca"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010301",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Dypsis lutescens",
+  "eppoCode": "CWCLU"
+}

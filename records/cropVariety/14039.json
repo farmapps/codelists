@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14039",
+    "name": "Hopkin",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hopkin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14039",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

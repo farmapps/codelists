@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860215",
+    "name": "Aantal jaar pootgoed vermeerderd",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantal jaar pootgoed vermeerderd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860215",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

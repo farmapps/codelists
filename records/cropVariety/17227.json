@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17227",
+    "name": "Red Lasoda",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Lasoda"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17227",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

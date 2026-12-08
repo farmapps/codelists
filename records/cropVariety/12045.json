@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12045",
+    "name": "Connecticut King",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Connecticut King"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12045",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

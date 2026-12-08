@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "536",
+    "name": "Defilement pathological breast",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bezoedeling pathologisch borst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "536",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

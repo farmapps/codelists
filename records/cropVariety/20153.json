@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20153",
+    "name": "Oesterzwam Grijs",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oesterzwam Grijs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20153",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

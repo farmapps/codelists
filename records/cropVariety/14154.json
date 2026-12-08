@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14154",
+    "name": "Impuls",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Impuls"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14154",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

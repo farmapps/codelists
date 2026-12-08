@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16944",
+    "name": "Proton",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Proton"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16944",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "161000",
+    "name": "Ditch cleaning with mowing bucket",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maaikorven"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "161000",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

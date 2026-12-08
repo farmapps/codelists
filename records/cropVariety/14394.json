@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14394",
+    "name": "Jubilee Hysor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jubilee Hysor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14394",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040190",
+    "name": "Hardheads / Centaurea",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Korenbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Bleuet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040190",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Centaurea cyanus",
+  "eppoCode": "CENCY"
+}

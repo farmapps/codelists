@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20682",
+    "name": "EXP 36-217",
+    "added": "2023-01-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EXP 36-217"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20682",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1080",
+    "name": "Luzerne meel",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luzerne meel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1080",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

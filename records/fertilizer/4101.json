@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "4101",
+    "name": "Turkey manure 50%",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Putenmist 50%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4101",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

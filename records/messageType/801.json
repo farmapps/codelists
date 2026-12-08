@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "801",
+    "name": "getAssessmentReports, ePIGS",
+    "added": "2019-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "getAssessmentReports, ePIGS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "801",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

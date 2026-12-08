@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VOERGRPZUID_01",
+    "name": "Voergroep Zuid te Deurne",
+    "added": "2017-03-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voergroep Zuid te Deurne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VOERGRPZUID_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

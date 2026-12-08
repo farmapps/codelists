@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030109",
+    "name": "Downy rose",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Viltroos"
+      },
+      {
+        "lang": "fr",
+        "name": "Feltroos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030109",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rosa villosa",
+  "eppoCode": "ROSVL"
+}

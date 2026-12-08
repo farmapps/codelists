@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "120400",
+    "name": "Cooling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "120400",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

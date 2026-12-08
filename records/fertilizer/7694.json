@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7694",
+    "name": "Soil-Set",
+    "added": "2022-03-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Soil-Set"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7694",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

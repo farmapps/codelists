@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10529",
+    "name": "Aries",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aries"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10529",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

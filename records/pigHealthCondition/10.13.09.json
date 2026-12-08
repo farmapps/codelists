@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.13.09",
+    "name": "Deviant ears",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Afwijkende oren"
+      },
+      {
+        "lang": "de",
+        "name": "Abweichende ohren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.13.09",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

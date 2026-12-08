@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16171",
+    "name": "Oceanis",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oceanis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16171",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20464",
+    "name": "Trimtop",
+    "added": "2021-02-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Trimtop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20464",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20405",
+    "name": "Redlander",
+    "added": "2020-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Redlander"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20405",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

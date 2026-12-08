@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "GOURMETBV",
+    "name": "Gourmet BV",
+    "added": "2012-02-14T00:00:00Z",
+    "modified": "2017-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gourmet BV"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GOURMETBV",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

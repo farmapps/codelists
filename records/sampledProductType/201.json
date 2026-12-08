@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "201",
+    "name": "Grashooi kruidenrijk",
+    "added": "2022-08-17T00:00:00Z",
+    "modified": "2025-03-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grashooi kruidenrijk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "201",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

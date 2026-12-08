@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0690",
+    "name": "N.J. Zeeman Diervoeders B.V., 't Zand",
+    "added": "2015-08-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "N.J. Zeeman Diervoeders B.V., 't Zand",
+        "description": "uitmigreren naar ZEEMAN_01"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0690",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

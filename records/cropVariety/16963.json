@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16963",
+    "name": "Ptujski spomladanski",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ptujski spomladanski"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16963",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

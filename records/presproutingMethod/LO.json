@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.presproutingMethod",
+  "listEntry": {
+    "entryId": "LO",
+    "name": "Los",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Los"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LO",
+        "schemeId": "cl137"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8511000",
+    "name": "Melkopbr voor aftrek PZ en MVH",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melkopbr voor aftrek PZ en MVH"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8511000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

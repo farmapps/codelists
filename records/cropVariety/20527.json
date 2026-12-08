@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20527",
+    "name": "Ostria",
+    "added": "2021-11-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ostria"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20527",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

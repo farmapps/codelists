@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040675",
+    "name": "Sweetgum",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amberboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Copalme"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040675",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Liquidambar styraciflua",
+  "eppoCode": "LIQST"
+}

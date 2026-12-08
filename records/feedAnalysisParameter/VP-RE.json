@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VP-RE",
+    "name": "Ruw eiwit in product (krachtvoergrondst.)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruw eiwit in product (krachtvoergrondst.)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VP#RE",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "GRMKGM"
+  }
+}

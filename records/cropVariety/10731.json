@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10731",
+    "name": "Baby Love",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baby Love"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10731",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

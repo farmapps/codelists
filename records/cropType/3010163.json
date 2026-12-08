@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010163",
+    "name": "White pineapple lily",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte kuiflelie"
+      },
+      {
+        "lang": "fr",
+        "name": "Lys blanc à crête"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010163",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Eucomis autumnalis",
+  "eppoCode": "EVCAU"
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010238",
+    "name": "Spring snowflake",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lenteklokje"
+      },
+      {
+        "lang": "fr",
+        "name": "Le flocon de neige du printemps"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010238",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Leucojum vernum",
+  "eppoCode": "LEJVE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17064",
+    "name": "Rainier",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rainier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17064",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

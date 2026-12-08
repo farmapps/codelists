@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.calamity",
+  "listEntry": {
+    "entryId": "EXTDRG",
+    "name": "Extreme droogte",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Extreme droogte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EXTDRG",
+        "schemeId": "cl019"
+      }
+    ]
+  }
+}

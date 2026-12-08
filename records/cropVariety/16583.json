@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16583",
+    "name": "Peregrine",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Peregrine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16583",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

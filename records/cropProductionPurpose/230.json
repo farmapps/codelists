@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "230",
+    "name": "Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit blijvend gras",
+    "added": "2015-06-25T00:00:00Z",
+    "deleted": "2024-03-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit blijvend gras"
+      },
+      {
+        "lang": "fr",
+        "name": "Bordure, adjacente à des terres arables, principalement constituées d'herbe permanente"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "230",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

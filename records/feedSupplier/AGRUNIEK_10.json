@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "AGRUNIEK_10",
+    "name": "AgruniekRijnvallei Plant B.V. | Zandweistraat 20, 4181 CG, Waardenburg",
+    "added": "2026-10-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AgruniekRijnvallei Plant B.V. | Zandweistraat 20, 4181 CG, Waardenburg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AGRUNIEK_10",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

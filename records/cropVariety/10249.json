@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10249",
+    "name": "Alpha 6",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alpha 6"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10249",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

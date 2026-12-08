@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13840",
+    "name": "Hades",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hades"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13840",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "171",
+    "name": "Vultarwe",
+    "added": "2012-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vultarwe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "171",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

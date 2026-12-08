@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.registeredVariety",
+  "listEntry": {
+    "entryId": "UIG842",
+    "name": "Action",
+    "added": "2013-11-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Action"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "UIG842",
+        "schemeId": "cl375"
+      }
+    ]
+  },
+  "crop": "Ui"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.weather",
+  "listEntry": {
+    "entryId": "BKW",
+    "name": "Buiig - Krachtige wind (>4 m/s)",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Buiig - Krachtige wind (>4 m/s)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BKW",
+        "schemeId": "cl270"
+      }
+    ]
+  }
+}

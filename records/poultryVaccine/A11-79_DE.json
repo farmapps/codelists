@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "A11-79_DE",
+    "name": "Avipro ND HB1",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avipro ND HB1"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "A11/79",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "DE"
+}

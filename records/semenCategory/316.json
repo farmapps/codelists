@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "316",
+    "name": "TEE growth Hobuco (8316)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TEE growth Hobuco (8316)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "316",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

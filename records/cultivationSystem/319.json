@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "319",
+    "name": "Tijdelijk bedekt zaaibed",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt zaaibed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "319",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

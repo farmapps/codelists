@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "58",
+    "name": "Parelhoen",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Parelhoen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "58",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

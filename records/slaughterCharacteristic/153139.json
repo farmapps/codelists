@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153139",
+    "name": "Auto FOM Loin-dept",
+    "added": "2021-07-09T00:00:00Z",
+    "modified": "2021-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Auto FOM spierdikte"
+      },
+      {
+        "lang": "de",
+        "name": "AUTOFOM_FLEISCHMAS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153139",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

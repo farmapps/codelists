@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "760034",
+    "name": "Groenbemester",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groenbemester"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "760034",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3460",
+    "name": "Stimplex",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stimplex"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3460",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

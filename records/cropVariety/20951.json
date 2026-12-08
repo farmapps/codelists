@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20951",
+    "name": "Mavilo",
+    "added": "2025-06-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mavilo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20951",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

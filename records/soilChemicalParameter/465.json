@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "465",
+    "name": "Na-adsorptie ratio",
+    "added": "2026-05-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Na-adsorptie ratio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "465",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

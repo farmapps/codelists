@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041047",
+    "name": "Oregon grape",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mahoniestruik of Druifjesstruik"
+      },
+      {
+        "lang": "fr",
+        "name": "Acajou ou vigne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041047",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Mahonia x media",
+  "eppoCode": "MAHME"
+}

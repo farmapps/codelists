@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14866",
+    "name": "Laterra",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Laterra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14866",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

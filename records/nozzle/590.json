@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "590",
+    "name": "AirMac 110-03",
+    "added": "2024-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "AirMac 110-03"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "590",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

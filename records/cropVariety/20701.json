@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20701",
+    "name": "Barmelie",
+    "added": "2023-02-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Barmelie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20701",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

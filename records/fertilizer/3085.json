@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3085",
+    "name": "Potassium nitrate + MgO",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalisalpeter + MgO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3085",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

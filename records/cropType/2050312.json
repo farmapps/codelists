@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2050312",
+    "name": "Yacón",
+    "added": "2013-10-11T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Yacon"
+      },
+      {
+        "lang": "fr",
+        "name": "Yacon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2050312",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Polymnia sonchifolia",
+  "eppoCode": "POMSO"
+}

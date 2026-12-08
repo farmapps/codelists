@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.partyIdentifierType",
+  "listEntry": {
+    "entryId": "sms",
+    "name": "business location number Hypor",
+    "added": "2023-06-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "business location number Hypor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "sms",
+        "schemeId": "cl709"
+      }
+    ]
+  }
+}

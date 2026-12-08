@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15920",
+    "name": "Natsu Komachi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natsu Komachi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15920",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

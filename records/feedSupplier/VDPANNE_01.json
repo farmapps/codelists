@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VDPANNE_01",
+    "name": "W. van der Panne te IJsseltein",
+    "added": "2016-04-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "W. van der Panne te IJsseltein"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VDPANNE_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

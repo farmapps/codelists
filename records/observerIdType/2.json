@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observerIdType",
+  "listEntry": {
+    "entryId": "2",
+    "name": "RFID",
+    "added": "2023-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "RFID"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl677"
+      }
+    ]
+  }
+}

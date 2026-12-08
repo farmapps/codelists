@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "401",
+    "name": "Suitable for consumption",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geschikt voor consumptie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "401",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

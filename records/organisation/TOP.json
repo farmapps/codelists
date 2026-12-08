@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "TOP",
+    "name": "Top",
+    "added": "2012-10-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TOP",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

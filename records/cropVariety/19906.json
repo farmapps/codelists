@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19906",
+    "name": "Crystal 572RR",
+    "added": "2017-04-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crystal 572RR"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19906",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

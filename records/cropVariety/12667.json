@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12667",
+    "name": "Double Sensation",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Double Sensation"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12667",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

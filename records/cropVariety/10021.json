@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10021",
+    "name": "Abba Orange",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Abba Orange"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10021",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

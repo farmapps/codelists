@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.pigSkinColour",
+  "listEntry": {
+    "entryId": "14",
+    "name": "Yellow & Black patches",
+    "added": "2020-01-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "14",
+        "schemeId": "cl645"
+      }
+    ]
+  }
+}

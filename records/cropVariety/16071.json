@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16071",
+    "name": "Noordhollandse Strogele",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Noordhollandse Strogele"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16071",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

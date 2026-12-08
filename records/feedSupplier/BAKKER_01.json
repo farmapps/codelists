@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BAKKER_01",
+    "name": "Jan Bakker Fourages B.V., Oldebroek",
+    "added": "2015-12-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jan Bakker Fourages B.V., Oldebroek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BAKKER_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

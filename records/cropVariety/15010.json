@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15010",
+    "name": "Lindurian",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lindurian"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15010",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

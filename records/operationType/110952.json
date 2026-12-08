@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110952",
+    "name": "Mowing",
+    "added": "2018-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maaien DN Keulmac"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110952",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

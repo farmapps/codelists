@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9172",
+    "name": "Gele wortels",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele wortels"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9172",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

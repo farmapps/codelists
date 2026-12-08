@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14803",
+    "name": "Lake Carey",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lake Carey"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14803",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040391",
+    "name": "Apple geranium",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Appelgeranium"
+      },
+      {
+        "lang": "fr",
+        "name": "Pelargonium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040391",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pelargonium odoratissimum",
+  "eppoCode": "PELOD"
+}

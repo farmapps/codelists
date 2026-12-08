@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-VEU-2-11-135-003_BE",
+    "name": "Panacur Aquasol",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Panacur Aquasol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-VEU/2/11/135/003",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

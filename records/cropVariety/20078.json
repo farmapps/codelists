@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20078",
+    "name": "Charger",
+    "added": "2018-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Charger",
+        "description": "oud: 20071"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20078",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

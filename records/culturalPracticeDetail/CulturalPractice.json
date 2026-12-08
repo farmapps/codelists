@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "CulturalPractice",
+    "name": "CulturalPractice (ENG)",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CulturalPractice (NL)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CulturalPractice",
+        "schemeId": "cl293"
+      }
+    ]
+  }
+}

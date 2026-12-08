@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15843",
+    "name": "'Muscat Bleu'",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "'Muscat Bleu'"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15843",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

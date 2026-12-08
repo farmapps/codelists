@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14290",
+    "name": "Jamai",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jamai"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14290",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

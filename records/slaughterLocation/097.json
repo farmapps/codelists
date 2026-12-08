@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "097",
+    "name": "Tomassen Vlees Someren",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tomassen Vlees Someren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "097",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

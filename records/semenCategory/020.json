@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "020",
+    "name": "TAA St (0020)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TAA St (0020)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "020",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

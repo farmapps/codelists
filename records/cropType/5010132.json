@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5010132",
+    "name": "Garlic",
+    "added": "2014-07-03T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Look"
+      },
+      {
+        "lang": "fr",
+        "name": "Ail"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5010132",
+        "schemeId": "cl263"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.calamity",
+  "listEntry": {
+    "entryId": "VORST",
+    "name": "Vorst",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vorst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VORST",
+        "schemeId": "cl019"
+      }
+    ]
+  }
+}

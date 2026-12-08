@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16715",
+    "name": "Plautus",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Plautus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16715",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

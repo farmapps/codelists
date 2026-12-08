@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14596",
+    "name": "Klondike",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klondike"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14596",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

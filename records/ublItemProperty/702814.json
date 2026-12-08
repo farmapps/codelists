@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.ublItemProperty",
+  "listEntry": {
+    "entryId": "702814",
+    "name": "Gehalte SO3",
+    "added": "2021-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gehalte SO3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "702814",
+        "schemeId": "cl800"
+      }
+    ]
+  }
+}

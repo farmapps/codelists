@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860321",
+    "name": "Gemiddeld onderwatergewicht",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gemiddeld onderwatergewicht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860321",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

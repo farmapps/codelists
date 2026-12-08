@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030121",
+    "name": "Ash",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Es"
+      },
+      {
+        "lang": "fr",
+        "name": "Ash"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030121",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Fraxinus excelsior",
+  "eppoCode": "FRXEX"
+}

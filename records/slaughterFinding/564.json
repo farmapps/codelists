@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "564",
+    "name": "Bleeding peritoneum",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloeding buikvlies"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "564",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

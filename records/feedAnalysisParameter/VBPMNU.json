@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBPMNU",
+    "name": "PMN UFA AG",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PMN UFA AG"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBPMNU",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

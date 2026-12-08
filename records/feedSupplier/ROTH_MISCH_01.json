@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "ROTH_MISCH_01",
+    "name": "Rothkötter Mischfutterwerk GmbH",
+    "added": "2024-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rothkötter Mischfutterwerk GmbH",
+        "description": "Rothkötter Mischfutterwerk GmbH, Heerweg 21, 49716 Meppen-Versen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ROTH_MISCH_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

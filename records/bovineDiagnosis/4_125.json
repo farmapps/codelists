@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "4_125",
+    "name": "Baarmoederontsteking + koorts",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Baarmoederontsteking + koorts"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "125",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "4",
+  "healingPeriodDays": 25
+}

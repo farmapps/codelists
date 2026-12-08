@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041065",
+    "name": "Common oleander",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oleander"
+      },
+      {
+        "lang": "fr",
+        "name": "Laurier-rose"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041065",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Nerium oleander",
+  "eppoCode": "NEROL"
+}

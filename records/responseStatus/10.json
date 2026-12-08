@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.responseStatus",
+  "listEntry": {
+    "entryId": "10",
+    "name": "Geen gegevens beschikbaar ivm systeemonderhoud",
+    "added": "2014-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geen gegevens beschikbaar ivm systeemonderhoud"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10",
+        "schemeId": "cl410"
+      }
+    ]
+  }
+}

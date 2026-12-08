@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3413",
+    "name": "FoliPlus Mg carbonate",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foliplus Mangaancarbonaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3413",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

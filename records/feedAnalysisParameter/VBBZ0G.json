@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBBZ0G",
+    "name": "Bestendigheid zetmeel (g) 0 mnd (=VBBZTM)",
+    "added": "2016-03-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bestendigheid zetmeel (g) 0 mnd (=VBBZTM)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBBZ0G",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

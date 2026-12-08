@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20259",
+    "name": "Promotion",
+    "added": "2020-03-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Promotion"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20259",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "400100",
+    "name": "Remote sensing",
+    "added": "2014-08-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Remote sensing"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "400100",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

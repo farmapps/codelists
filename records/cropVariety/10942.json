@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10942",
+    "name": "Bay Meadows Cemes",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bay Meadows Cemes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10942",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

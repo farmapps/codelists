@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19827",
+    "name": "Norland Early",
+    "added": "2016-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Norland Early"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19827",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

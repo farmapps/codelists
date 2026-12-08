@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalIdType",
+  "listEntry": {
+    "entryId": "30",
+    "name": "Hypor animal id",
+    "added": "2023-07-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "30",
+        "schemeId": "cl607"
+      }
+    ]
+  }
+}

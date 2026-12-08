@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "507",
+    "name": "Mg/K-ratio",
+    "added": "2026-05-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mg/K-ratio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "507",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

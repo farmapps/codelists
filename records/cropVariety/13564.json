@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13564",
+    "name": "Gigantus",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gigantus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13564",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

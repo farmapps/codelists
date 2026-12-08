@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "50310",
+    "name": "Seedbed combination",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zaaibedcombinatie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "50310",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

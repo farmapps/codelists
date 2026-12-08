@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16546",
+    "name": "Pays Bas",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pays Bas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16546",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "E774_NL",
+    "name": "Nicarbazin (nicarbazin)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nicarbazin (nicarbazin)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "E774",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "NL"
+}

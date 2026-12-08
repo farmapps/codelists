@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2015",
+    "name": "Aardappelen, poot NAK",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappelen, poot NAK"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2015",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

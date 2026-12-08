@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18834",
+    "name": "Tiger",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tiger"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18834",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8514021",
+    "name": "Wintertoeslag/zomerheffing",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wintertoeslag/zomerheffing"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8514021",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

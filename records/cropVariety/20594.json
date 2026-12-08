@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20594",
+    "name": "Ecrine",
+    "added": "2022-06-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ecrine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20594",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

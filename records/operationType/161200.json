@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "161200",
+    "name": "Damming or blocking",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dammen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "161200",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12171",
+    "name": "Crestor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crestor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12171",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7517",
+    "name": "Florakal SFL",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Florakal-SFL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7517",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

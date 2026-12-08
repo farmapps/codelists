@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryBreed",
+  "listEntry": {
+    "entryId": "13",
+    "name": "Hubbard JA 787",
+    "added": "2021-11-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hubbard JA 787"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13",
+        "schemeId": "cl659"
+      }
+    ]
+  }
+}

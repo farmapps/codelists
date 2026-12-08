@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBVCW4",
+    "name": "NDF verteerbaarheid 24 uur",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NDF verteerbaarheid 24 uur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBVCW4",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

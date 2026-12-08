@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040685",
+    "name": "Flowering cornel",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Amerikaanse kornoelje"
+      },
+      {
+        "lang": "fr",
+        "name": "Cornouiller"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040685",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cornus florida",
+  "eppoCode": "CRWFL"
+}

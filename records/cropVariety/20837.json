@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20837",
+    "name": "Comtesse",
+    "added": "2024-10-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Comtesse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20837",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

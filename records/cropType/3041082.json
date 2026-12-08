@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041082",
+    "name": "Persian ironwood",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Perzisch ijzerhout"
+      },
+      {
+        "lang": "fr",
+        "name": "Le bois de fer persan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041082",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Parrotia persica",
+  "eppoCode": "PTTPE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860578",
+    "name": "SamplingProtocol",
+    "added": "2017-11-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SamplingProtocol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860578",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

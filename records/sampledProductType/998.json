@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "998",
+    "name": "Wortelstoomschillen",
+    "added": "2020-06-29T00:00:00Z",
+    "modified": "2020-07-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wortelstoomschillen",
+        "description": "Wortelstoomschillen: bijproduct dat ontstaat tijdens de verwerking van wortelen tot conservengroente (buitenste laag wortel wordt doormiddel van stoom losgeweekt)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "998",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBLYS",
+    "name": "Lysine (g/kg ds / 6,25)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lysine (g/kg ds / 6,25)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBLYS",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

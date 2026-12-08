@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1042",
+    "name": "Aardappeldiksap",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardappeldiksap"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1042",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

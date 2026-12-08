@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19085",
+    "name": "Ukama",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ukama"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19085",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003817",
+    "name": "Extra Kwaliteitskorting ivm Boterzuur",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Extra Kwaliteitskorting ivm Boterzuur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003817",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

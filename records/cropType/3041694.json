@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041694",
+    "name": "Fingerleaf Rodgersia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kastanjebladige astilbe"
+      },
+      {
+        "lang": "fr",
+        "name": "Astilbe à feuilles de châtaignier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041694",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Rodgersia aesculifolia",
+  "eppoCode": "RODAE"
+}

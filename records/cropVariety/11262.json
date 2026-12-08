@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11262",
+    "name": "Bonne Louise dAvranches",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonne Louise dAvranches"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11262",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003869",
+    "name": "Terugbetaling entreepremie",
+    "added": "2024-10-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Terugbetaling entreepremie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003869",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

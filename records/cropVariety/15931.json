@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15931",
+    "name": "Navarra",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Navarra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15931",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

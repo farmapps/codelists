@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdAnimalSpecies",
+  "listEntry": {
+    "entryId": "68",
+    "name": "Spreeuw",
+    "added": "2017-12-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spreeuw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "68",
+        "schemeId": "cl702"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041817",
+    "name": "Scrambling gromwell",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Parelzaad of Steenzaad"
+      },
+      {
+        "lang": "fr",
+        "name": "Punaise ou orpin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041817",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lithodora diffusa",
+  "eppoCode": "LTDDI"
+}

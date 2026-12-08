@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21077",
+    "name": "Farmodena",
+    "added": "2026-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Farmodena"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21077",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

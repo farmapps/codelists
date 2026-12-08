@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16044",
+    "name": "NK Magitop",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NK Magitop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16044",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

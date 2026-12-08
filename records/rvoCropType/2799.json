@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2799",
+    "name": "Prei, winter, productie",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Prei, winter, productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2799",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

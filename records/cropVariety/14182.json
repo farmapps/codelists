@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14182",
+    "name": "Integra",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Integra"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14182",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

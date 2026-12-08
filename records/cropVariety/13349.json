@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13349",
+    "name": "Foxy Foxtrot",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Foxy Foxtrot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13349",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

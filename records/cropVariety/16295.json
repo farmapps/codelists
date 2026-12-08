@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16295",
+    "name": "Organdi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Organdi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16295",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

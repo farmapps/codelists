@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "713",
+    "name": "Overige paddestoelen",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige paddestoelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "713",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

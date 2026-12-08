@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19390",
+    "name": "Vyatovo",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vyatovo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19390",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

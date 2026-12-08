@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "402204.00.00_DE",
+    "name": "Mycoflor 200 mg/ml",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mycoflor 200 mg/ml"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "402204.00.00",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "DE"
+}

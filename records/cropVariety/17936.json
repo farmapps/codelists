@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17936",
+    "name": "Senator",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Senator"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17936",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2040104",
+    "name": "Green Savoy Cabbage",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groene savooiekool"
+      },
+      {
+        "lang": "fr",
+        "name": "Groene savooiekool"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2040104",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Brassica oleracea convar. capitata var. sabauda",
+  "eppoCode": "BRSOS"
+}

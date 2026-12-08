@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4518000",
+    "name": "Melkpr. eig. bedr. melk/fokvee",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melkpr. eig. bedr. melk/fokvee"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4518000",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18820",
+    "name": "Thunderbolt",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Thunderbolt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18820",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20324",
+    "name": "Ramires",
+    "added": "2020-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ramires"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20324",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041722",
+    "name": "Silver Mullein",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koningskaars"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle royal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041722",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Verbascum bombyciferum",
+  "eppoCode": "VESBM"
+}

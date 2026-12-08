@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042114",
+    "name": "Common water plantain",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grote waterweegbree"
+      },
+      {
+        "lang": "fr",
+        "name": "Plantain d'eau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042114",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Alisma plantago-aquatica",
+  "eppoCode": "ALSPA"
+}

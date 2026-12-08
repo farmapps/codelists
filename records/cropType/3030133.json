@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030133",
+    "name": "Carob tree",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Johannesbroodboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Caroubier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030133",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ceratonia siliqua",
+  "eppoCode": "CEQSI"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14553",
+    "name": "Kiklop",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kiklop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14553",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

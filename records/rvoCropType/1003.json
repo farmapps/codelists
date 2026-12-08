@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1003",
+    "name": "Narcis, bloembollen en -knollen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Narcis, bloembollen en -knollen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1003",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

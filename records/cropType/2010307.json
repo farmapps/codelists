@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2010307",
+    "name": "Winter purslane",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Winterpostelein"
+      },
+      {
+        "lang": "fr",
+        "name": "Le pourpier d'hiver"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2010307",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Claytonia perfoliata",
+  "eppoCode": "CLAPE"
+}

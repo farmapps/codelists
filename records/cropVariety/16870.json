@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16870",
+    "name": "Primerenca",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Primerenca"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16870",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

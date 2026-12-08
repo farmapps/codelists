@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V308874_BE",
+    "name": "Tylan 100 vet premix",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tylan 100 vet premix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V308874",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.applicationArea",
+  "listEntry": {
+    "entryId": "925",
+    "name": "Vijvers",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vijvers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "925",
+        "schemeId": "cl278"
+      }
+    ]
+  }
+}

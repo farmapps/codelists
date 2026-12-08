@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20230",
+    "name": "BTS 4665 RHC",
+    "added": "2020-01-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS 4665 RHC"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20230",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

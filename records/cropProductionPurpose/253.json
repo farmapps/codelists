@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "253",
+    "name": "Grasdrogen",
+    "added": "2021-01-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasdrogen"
+      },
+      {
+        "lang": "fr",
+        "name": "Séchage d'herbe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "253",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

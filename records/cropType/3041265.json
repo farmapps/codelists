@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041265",
+    "name": "Higan cherry",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Winterbloeiende kers"
+      },
+      {
+        "lang": "fr",
+        "name": "Cerisier à floraison hivernale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041265",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Prunus subhirtella",
+  "eppoCode": "PRNSU"
+}

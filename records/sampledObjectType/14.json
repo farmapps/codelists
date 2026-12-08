@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectType",
+  "listEntry": {
+    "entryId": "14",
+    "name": "Leaf",
+    "added": "2022-02-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bladsap"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14",
+        "schemeId": "cl403"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledObjectCharacteristic",
+  "listEntry": {
+    "entryId": "30",
+    "name": "Wijze van bemonsteren",
+    "added": "2026-09-21T00:00:00Z",
+    "modified": "2026-10-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wijze van bemonsteren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "30",
+        "schemeId": "cl408"
+      }
+    ]
+  }
+}

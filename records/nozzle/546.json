@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "546",
+    "name": "John Deere Twin Fluïd TKSS 10/042",
+    "added": "2017-09-04T00:00:00Z",
+    "modified": "2021-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "John Deere Twin Fluïd TKSS 10/042"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "546",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

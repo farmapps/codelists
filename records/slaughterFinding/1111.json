@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1111",
+    "name": "Cat. 2",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cat.2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1111",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.schemeIdType",
+  "listEntry": {
+    "entryId": "REF",
+    "name": "random reference",
+    "added": "2019-09-02T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "REF",
+        "schemeId": "cl604"
+      }
+    ]
+  }
+}

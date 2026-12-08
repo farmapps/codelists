@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
+  "listEntry": {
+    "entryId": "PAMLCH",
+    "name": "Me.chitwoodi_plt_25of10",
+    "added": "2018-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Me.chitwoodi_plt_25of10",
+        "description": "nieuw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PAMLCH",
+        "schemeId": "cl074"
+      }
+    ]
+  }
+}

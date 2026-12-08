@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "225",
+    "name": "Delavan RF 06",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Delavan RF 06"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "225",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

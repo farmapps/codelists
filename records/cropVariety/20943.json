@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20943",
+    "name": "Caruso",
+    "added": "2025-06-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Caruso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20943",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

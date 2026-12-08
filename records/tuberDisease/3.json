@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.tuberDisease",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Natrot",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natrot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl028"
+      }
+    ]
+  }
+}

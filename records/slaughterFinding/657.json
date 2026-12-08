@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "657",
+    "name": "Edema abdomen",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oedeem buik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "657",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1053",
+    "name": "Palmen, pot- en containervelden",
+    "added": "2018-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Palmen, pot- en containervelden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1053",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

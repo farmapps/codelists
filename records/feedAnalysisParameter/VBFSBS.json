@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBFSBS",
+    "name": "Schothorst: Ferm.tr.br. S Balans",
+    "added": "2021-03-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schothorst: Ferm.tr.br. S Balans"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBFSBS",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

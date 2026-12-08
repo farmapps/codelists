@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041067",
+    "name": "Ebbing's silverberry",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Olijfwilg"
+      },
+      {
+        "lang": "fr",
+        "name": "Saule d'olive"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041067",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Elaeagnus x submacrophylla",
+  "eppoCode": "ELGEB"
+}

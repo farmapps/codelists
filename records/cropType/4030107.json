@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4030107",
+    "name": "Japanese plum",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japanse pruim"
+      },
+      {
+        "lang": "fr",
+        "name": "Prune japonaise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4030107",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Prunus salicina",
+  "eppoCode": "PRNSC"
+}

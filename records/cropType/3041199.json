@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041199",
+    "name": "Sweet birch",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Suikerberk"
+      },
+      {
+        "lang": "fr",
+        "name": "Bouleau à sucre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041199",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Betula lenta",
+  "eppoCode": "BETLE"
+}

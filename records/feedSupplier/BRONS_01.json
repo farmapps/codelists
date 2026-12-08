@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BRONS_01",
+    "name": "Brons Voorthuizen B.V., Voorthuizen",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brons Voorthuizen B.V., Voorthuizen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BRONS_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

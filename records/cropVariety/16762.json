@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16762",
+    "name": "Popeye",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Popeye"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16762",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

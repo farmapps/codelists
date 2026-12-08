@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.animalGroupChargeOrPremium",
+  "listEntry": {
+    "entryId": "06",
+    "name": "berevlees",
+    "added": "2020-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "berevlees"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "06",
+        "schemeId": "cl650"
+      }
+    ]
+  }
+}

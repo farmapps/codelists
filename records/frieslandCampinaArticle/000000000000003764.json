@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003764",
+    "name": "Extra monster vet eiwit lactose ureum",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Extra monster vet eiwit lactose ureum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003764",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

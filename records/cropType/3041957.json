@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041957",
+    "name": "Horsetail Feather Grass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vedergras"
+      },
+      {
+        "lang": "fr",
+        "name": "Herbe à plumes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041957",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Stipa tirsa",
+  "eppoCode": "STDTI"
+}

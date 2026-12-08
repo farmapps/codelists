@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040478",
+    "name": "Wild bugloss",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kromhals"
+      },
+      {
+        "lang": "fr",
+        "name": "Buglosse des champs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040478",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Anchusa arvensis",
+  "eppoCode": "LYCAR"
+}

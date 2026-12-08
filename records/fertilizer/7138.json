@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7138",
+    "name": "Wastewater treatment plant sludge",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boules de stations d épuration"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7138",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

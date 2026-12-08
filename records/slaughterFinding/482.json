@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "482",
+    "name": "kidney inflammation",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ontsteking nier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "482",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

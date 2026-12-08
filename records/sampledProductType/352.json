@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "352",
+    "name": "Gerst+Erwten(50%) ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2026-03-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gerst+Erwten(50%) ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "352",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

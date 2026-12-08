@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0016",
+    "name": "Beijer Mengvoeders BV te Driel",
+    "added": "2025-08-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Beijer Mengvoeders BV te Driel",
+        "description": "Beijer Mengvoeders BV, Molenstraat 10, 6665 BA, Driel, NL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0016",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

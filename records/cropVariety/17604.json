@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17604",
+    "name": "Rosy Wonder",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rosy Wonder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17604",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

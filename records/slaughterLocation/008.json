@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "008",
+    "name": "Porchof IJsselstein",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Porchof IJsselstein"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "008",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

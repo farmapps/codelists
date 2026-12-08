@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20377",
+    "name": "Avenger",
+    "added": "2020-10-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Avenger"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20377",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

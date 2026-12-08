@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20116",
+    "name": "Lombarts Calville",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lombarts Calville"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20116",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

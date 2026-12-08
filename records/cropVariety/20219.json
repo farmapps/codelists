@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20219",
+    "name": "Fleur bleue",
+    "added": "2019-07-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fleur bleue"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20219",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

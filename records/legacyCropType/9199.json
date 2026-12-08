@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9199",
+    "name": "Pepermunt",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pepermunt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9199",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

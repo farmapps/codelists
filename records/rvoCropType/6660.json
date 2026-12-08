@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6660",
+    "name": "Uien, gele zaai-",
+    "added": "2022-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uien, gele zaai-"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6660",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

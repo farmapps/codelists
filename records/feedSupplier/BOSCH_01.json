@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BOSCH_01",
+    "name": "Bosch Daarle",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bosch Daarle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BOSCH_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

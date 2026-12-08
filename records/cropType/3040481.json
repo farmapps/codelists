@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040481",
+    "name": "Trumpet gilia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Linanthus"
+      },
+      {
+        "lang": "fr",
+        "name": "Linanthus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040481",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Linanthus androsaceus",
+  "eppoCode": "LNNAN"
+}

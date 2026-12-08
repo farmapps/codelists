@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBWFRE",
+    "name": "Schothorst: WFRE",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schothorst: WFRE"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBWFRE",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

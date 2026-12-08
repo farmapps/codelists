@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "634",
+    "name": "Krachtvoer Paarden",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Krachtvoer Paarden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "634",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

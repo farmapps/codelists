@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "42",
+    "name": "Melkexpress Int.",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melkexpress Int."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "42",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16313",
+    "name": "Orlik",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Orlik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16313",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

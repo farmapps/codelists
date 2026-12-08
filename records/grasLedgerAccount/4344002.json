@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "4344002",
+    "name": "Reinigingsmiddelen",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reinigingsmiddelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4344002",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040576",
+    "name": "Sea-side madwort",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zilverschildzaad"
+      },
+      {
+        "lang": "fr",
+        "name": "Graine de lait d'argent"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040576",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lobularia maritima",
+  "eppoCode": "LOUMA"
+}

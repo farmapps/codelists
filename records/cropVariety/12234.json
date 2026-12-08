@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12234",
+    "name": "Curling",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Curling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12234",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

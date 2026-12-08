@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "271",
+    "name": "Gras+luzerne vers",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2026-04-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gras+luzerne vers"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "271",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041143",
+    "name": "Shumard red oak",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Shumard's eik"
+      },
+      {
+        "lang": "fr",
+        "name": "Chêne Shumard"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041143",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Quercus shumardii",
+  "eppoCode": "QUESH"
+}

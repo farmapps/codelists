@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "8888888",
+    "name": "Crop mixture",
+    "added": "2023-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mengteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8888888",
+        "schemeId": "cl263"
+      }
+    ]
+  }
+}

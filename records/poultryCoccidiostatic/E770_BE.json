@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "E770_BE",
+    "name": "Maduramycine",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maduramycine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "E770",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "BE"
+}

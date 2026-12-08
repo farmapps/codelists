@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "E765_DE",
+    "name": "Narasin 100g/kg (Monteban, Monteban G 100)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Narasin 100g/kg (Monteban, Monteban G 100)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "E765",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "DE"
+}

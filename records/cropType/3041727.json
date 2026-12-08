@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041727",
+    "name": "Himalayan whorlflower",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kransbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de couronnes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041727",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Morina longifolia",
+  "eppoCode": "MRJLO"
+}

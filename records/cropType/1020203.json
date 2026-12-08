@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1020203",
+    "name": "Spring rye",
+    "added": "2013-10-02T00:00:00Z",
+    "modified": "2025-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zomerrogge",
+        "description": "discussie 19-11-15"
+      },
+      {
+        "lang": "fr",
+        "name": "Seigle de printemps"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1020203",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Secale cereale",
+  "eppoCode": "SECCS"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7445",
+    "name": "Substrafeed CALSAL",
+    "added": "2019-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Substrafeed CALSAL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7445",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

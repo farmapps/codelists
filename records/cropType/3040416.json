@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040416",
+    "name": "Calibrachoa",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Calibrachoa"
+      },
+      {
+        "lang": "fr",
+        "name": "Calibrachoa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040416",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Calibrachoa sp",
+  "eppoCode": "KBCSS"
+}

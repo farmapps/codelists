@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13873",
+    "name": "Happy Generation",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Happy Generation"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13873",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

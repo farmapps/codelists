@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "04.02.01",
+    "name": "White diarrhoea due to e.coli",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte diarree (Coli)"
+      },
+      {
+        "lang": "de",
+        "name": "Coli"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "04.02.01",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "040310",
+    "name": "Auto FOM Loin-depth",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "040310",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

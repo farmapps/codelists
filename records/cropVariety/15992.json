@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15992",
+    "name": "Newhall",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Newhall"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15992",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

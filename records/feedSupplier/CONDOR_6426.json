@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_6426",
+    "name": "Landwaard Agro, Gilze",
+    "added": "2018-05-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Landwaard Agro, Gilze"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_6426",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

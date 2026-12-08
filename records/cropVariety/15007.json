@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15007",
+    "name": "Lindita",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lindita"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15007",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

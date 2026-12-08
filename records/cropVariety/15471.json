@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15471",
+    "name": "Meerdere rassen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Meerdere rassen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15471",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

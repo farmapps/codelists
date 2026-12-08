@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VENTE_01",
+    "name": "Vente Diervoeding, Nieuwekerk ad Ijssel",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vente Diervoeding, Nieuwekerk ad Ijssel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VENTE_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15820",
+    "name": "MT Megalix",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "MT Megalix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15820",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

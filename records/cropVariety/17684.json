@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17684",
+    "name": "Rubis",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rubis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17684",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

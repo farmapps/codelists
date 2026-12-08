@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15725",
+    "name": "Monpeso",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monpeso"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15725",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

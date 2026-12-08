@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBRNB",
+    "name": "Dld rund: RNBDuits (0 decimalen)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dld rund: RNBDuits (0 decimalen)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBRNB",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

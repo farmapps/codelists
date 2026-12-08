@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6752",
+    "name": "Festulolium, graszaad",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Festulolium, graszaad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6752",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

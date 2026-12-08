@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040181",
+    "name": "Purple Loosetrife",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grote kattenstaart"
+      },
+      {
+        "lang": "fr",
+        "name": "Grande quenouille"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040181",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lythrum salicaria",
+  "eppoCode": "LYTSA"
+}

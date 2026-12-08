@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13511",
+    "name": "Genesis",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Genesis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13511",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

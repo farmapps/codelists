@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBSFK",
+    "name": "Fnm: SFK",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fnm: SFK"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBSFK",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

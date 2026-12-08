@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11831",
+    "name": "Chasselas Rosé",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chasselas Rosé"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11831",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

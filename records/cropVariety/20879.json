@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20879",
+    "name": "Nostro",
+    "added": "2025-01-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nostro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20879",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

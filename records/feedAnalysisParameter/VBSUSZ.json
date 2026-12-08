@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBSUSZ",
+    "name": "Schothorst: SUSAZ",
+    "added": "2017-08-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schothorst: SUSAZ"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBSUSZ",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

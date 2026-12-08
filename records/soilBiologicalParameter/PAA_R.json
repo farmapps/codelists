@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
+  "listEntry": {
+    "entryId": "PAA_R",
+    "name": "Ap.ritzemabosi_plt_25of10",
+    "added": "2018-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ap.ritzemabosi_plt_25of10",
+        "description": "nieuw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PAA_R",
+        "schemeId": "cl074"
+      }
+    ]
+  }
+}

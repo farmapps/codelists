@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19819",
+    "name": "Carolina",
+    "added": "2016-07-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Carolina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19819",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

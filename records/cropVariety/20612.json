@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20612",
+    "name": "Platinus",
+    "added": "2022-07-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Platinus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20612",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

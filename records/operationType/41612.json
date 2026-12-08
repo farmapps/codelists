@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "41612",
+    "name": "Bed forming",
+    "added": "2019-03-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Opbouw bedden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "41612",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

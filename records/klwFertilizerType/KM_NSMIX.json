@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "KM_NSMIX",
+    "name": "NS blend (korrel)",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NS blend (korrel)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KM_NSMIX",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

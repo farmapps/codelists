@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17054",
+    "name": "Radio",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Radio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17054",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

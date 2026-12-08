@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010369",
+    "name": "Satsuki azalea",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Satsuki azalea"
+      },
+      {
+        "lang": "fr",
+        "name": "Satsuki azalée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010369",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Azalea indica",
+  "eppoCode": "RHOIN"
+}

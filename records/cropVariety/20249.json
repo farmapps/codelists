@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20249",
+    "name": "Gleam",
+    "added": "2020-01-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gleam"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20249",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

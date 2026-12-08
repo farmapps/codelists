@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "COSUNBEETCOMP",
+    "name": "Cosun Beet Company",
+    "added": "2025-10-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cosun Beet Company"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "COSUNBEETCOMP",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

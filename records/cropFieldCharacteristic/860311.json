@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860311",
+    "name": "Knolziekte pootgoed",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Knolziekte pootgoed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860311",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

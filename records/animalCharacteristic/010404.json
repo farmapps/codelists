@@ -1,0 +1,14 @@
+{
+  "$type": "nl.agroconnect.codelist.animalCharacteristic",
+  "listEntry": {
+    "entryId": "010404",
+    "name": "Weight at exit farrowing",
+    "added": "2021-04-30T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "010404",
+        "schemeId": "cl609"
+      }
+    ]
+  }
+}

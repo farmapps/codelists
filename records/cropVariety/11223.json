@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11223",
+    "name": "Bolero",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bolero"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11223",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

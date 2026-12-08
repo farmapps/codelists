@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19277",
+    "name": "Vienna",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vienna"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19277",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

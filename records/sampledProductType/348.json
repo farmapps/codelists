@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "348",
+    "name": "Quinoa ingekuild",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2026-09-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Quinoa ingekuild"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "348",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

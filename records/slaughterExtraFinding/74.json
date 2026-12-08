@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterExtraFinding",
+  "listEntry": {
+    "entryId": "74",
+    "name": "Tumoren (incl. leucose)",
+    "added": "2007-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tumoren (incl. leucose)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "74",
+        "schemeId": "cl658"
+      }
+    ]
+  }
+}

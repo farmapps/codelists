@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7268",
+    "name": "Zinc sulfate",
+    "added": "2018-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zinksulfaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7268",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

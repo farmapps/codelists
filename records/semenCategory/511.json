@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "511",
+    "name": "TDD growth E (0511)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "TDD growth E (0511)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "511",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

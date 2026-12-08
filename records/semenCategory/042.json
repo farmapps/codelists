@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "042",
+    "name": "Fins Landras (042)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fins Landras (042)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "042",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

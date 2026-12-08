@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V388726_BE",
+    "name": "Enroshort (HDPE fles)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Enroshort (HDPE fles)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V388726",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

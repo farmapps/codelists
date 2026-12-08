@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.farmClassification",
+  "listEntry": {
+    "entryId": "2",
+    "name": "bovengemiddeld aardappelen",
+    "added": "2012-08-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "bovengemiddeld aardappelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl254"
+      }
+    ]
+  }
+}

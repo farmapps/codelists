@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "881",
+    "name": "Weipoeder (droog)",
+    "added": "2019-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weipoeder (droog)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "881",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

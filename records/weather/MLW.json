@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.weather",
+  "listEntry": {
+    "entryId": "MLW",
+    "name": "Motregen\\Mist - Lichte wind (0,2 - 2 m/s)",
+    "added": "2017-09-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Motregen\\Mist - Lichte wind (0,2 - 2 m/s)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MLW",
+        "schemeId": "cl270"
+      }
+    ]
+  }
+}

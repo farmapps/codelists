@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "372",
+    "name": "Bacteriële biomassa",
+    "added": "2020-07-13T00:00:00Z",
+    "modified": "2020-10-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bacteriële biomassa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "372",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "MGMKG"
+  }
+}

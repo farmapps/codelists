@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20642",
+    "name": "KWS Wallace",
+    "added": "2022-11-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "KWS Wallace"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20642",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

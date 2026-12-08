@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1035",
+    "name": "Glycerol raapzaad",
+    "added": "2021-09-03T00:00:00Z",
+    "modified": "2024-12-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Glycerol raapzaad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1035",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

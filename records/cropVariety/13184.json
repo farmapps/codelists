@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13184",
+    "name": "Fijne Krul Groen",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fijne Krul Groen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13184",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

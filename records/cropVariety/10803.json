@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10803",
+    "name": "Bambino",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bambino"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10803",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

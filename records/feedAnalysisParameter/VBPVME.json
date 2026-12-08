@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBPVME",
+    "name": "Ned kip: verteerbaar methionine",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ned kip: verteerbaar methionine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBPVME",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

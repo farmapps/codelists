@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14360",
+    "name": "Jolant",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Jolant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14360",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

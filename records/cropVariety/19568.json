@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19568",
+    "name": "Wonka",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wonka"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19568",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12408",
+    "name": "Delias",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Delias"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12408",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

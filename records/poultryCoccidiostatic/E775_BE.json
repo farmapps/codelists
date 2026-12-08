@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryCoccidiostatic",
+  "listEntry": {
+    "entryId": "E775_BE",
+    "name": "Diclazuril (Coxiril 0.5g/100g)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diclazuril (Coxiril 0.5g/100g)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "E775",
+        "schemeId": "cl671"
+      }
+    ]
+  },
+  "country": "BE"
+}

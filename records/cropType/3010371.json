@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010371",
+    "name": "Croton",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Croton"
+      },
+      {
+        "lang": "fr",
+        "name": "Croton"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010371",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Croton sp",
+  "eppoCode": "CVNSS"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "301",
+    "name": "Gerst (korrel, DS=870 g/kg)",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gerst (korrel, DS=870 g/kg)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "301",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

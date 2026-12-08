@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sugarBeetRegion",
+  "listEntry": {
+    "entryId": "41",
+    "name": "Weser / Ems",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Weser / Ems"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "41",
+        "schemeId": "cl044"
+      }
+    ]
+  }
+}

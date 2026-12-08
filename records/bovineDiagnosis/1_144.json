@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "1_144",
+    "name": "Milde longontsteking (versnelde ademhaling, hoesten, neusvloei)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Milde longontsteking (versnelde ademhaling, hoesten, neusvloei)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "144",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "1",
+  "healingPeriodDays": 21
+}

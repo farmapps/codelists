@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000007158",
+    "name": "Via melkgeldnota",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Via melkgeldnota"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000007158",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

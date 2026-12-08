@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3173",
+    "name": "Kristalon Red",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kristalon Rood"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3173",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

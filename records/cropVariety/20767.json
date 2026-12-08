@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20767",
+    "name": "Vitanoire",
+    "added": "2024-03-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vitanoire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20767",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

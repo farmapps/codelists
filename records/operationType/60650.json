@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "60650",
+    "name": "Planting for propagation of cuttings",
+    "added": "2018-04-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Planten voor stekvermeerdering"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60650",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

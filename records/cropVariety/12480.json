@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12480",
+    "name": "Dessert 74",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dessert 74"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12480",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

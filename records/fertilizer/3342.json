@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3342",
+    "name": "Goose solid manure (Tufted Goose)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ganzen vaste mest (Knobbelgans"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3342",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

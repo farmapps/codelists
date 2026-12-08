@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16305",
+    "name": "Oriolus",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oriolus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16305",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

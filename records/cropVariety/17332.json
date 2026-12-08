@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17332",
+    "name": "Remonta",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Remonta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17332",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

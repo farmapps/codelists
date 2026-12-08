@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13482",
+    "name": "Garnet",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Garnet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13482",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

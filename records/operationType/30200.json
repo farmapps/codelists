@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "30200",
+    "name": "Manual Sorting",
+    "added": "2014-08-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Handmatig sorteren uitgangmateriaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "30200",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

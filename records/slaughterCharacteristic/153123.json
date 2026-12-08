@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterCharacteristic",
+  "listEntry": {
+    "entryId": "153123",
+    "name": "Shoulder weight bone in",
+    "added": "2021-07-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Shouder gewicht bone in"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "153123",
+        "schemeId": "cl652"
+      }
+    ]
+  }
+}

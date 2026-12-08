@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040477",
+    "name": "Lamb's succory",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Korensla"
+      },
+      {
+        "lang": "fr",
+        "name": "Arnoséris"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040477",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Arnoseris minima",
+  "eppoCode": "ARZMI"
+}

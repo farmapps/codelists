@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V115814_BE",
+    "name": "Tylan Solube 100% (1000 G)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tylan Solube 100% (1000 G)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V115814",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

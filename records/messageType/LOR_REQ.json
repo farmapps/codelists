@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "LOR_REQ",
+    "name": "Laboratory Analysis Request",
+    "added": "2023-01-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Laboratory Analysis Request"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LOR_REQ",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

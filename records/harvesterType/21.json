@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.harvesterType",
+  "listEntry": {
+    "entryId": "21",
+    "name": "2-rijig zelfrijdende bunkerrooier",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "2-rijig zelfrijdende bunkerrooier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21",
+        "schemeId": "cl040"
+      }
+    ]
+  }
+}

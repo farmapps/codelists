@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.ublItemProperty",
+  "listEntry": {
+    "entryId": "205809",
+    "name": "Melkmonitor",
+    "added": "2021-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Melkmonitor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "205809",
+        "schemeId": "cl800"
+      }
+    ]
+  }
+}

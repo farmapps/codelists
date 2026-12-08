@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1017",
+    "name": "Kuifhyacint, droogbloemen",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kuifhyacint, droogbloemen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1017",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

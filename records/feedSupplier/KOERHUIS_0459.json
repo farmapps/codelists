@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "KOERHUIS_0459",
+    "name": "Van Deursen Diervoeders",
+    "added": "2024-12-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van Deursen Diervoeders",
+        "description": "Van Deursen Diervoeders, Industrieweg 8, Sint-Oedenrode"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KOERHUIS_0459",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

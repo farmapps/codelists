@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "392",
+    "name": "500-1000 µm",
+    "added": "2020-10-14T00:00:00Z",
+    "modified": "2020-10-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "500-1000 µm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "392",
+        "schemeId": "cl035"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  }
+}

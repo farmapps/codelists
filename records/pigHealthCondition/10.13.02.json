@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "10.13.02",
+    "name": "Only one testicle in scrotum, other still in abdomen",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Binnenbeer"
+      },
+      {
+        "lang": "de",
+        "name": "Binneneber"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10.13.02",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

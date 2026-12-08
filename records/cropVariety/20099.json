@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20099",
+    "name": "Sangria",
+    "added": "2019-01-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sangria"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20099",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

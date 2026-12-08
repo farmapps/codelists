@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040221",
+    "name": "Virginia Creeper / Parthenocissus",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wilde wingerd"
+      },
+      {
+        "lang": "fr",
+        "name": "Vigne sauvage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040221",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Parthenocissus tricuspidata",
+  "eppoCode": "PRTTR"
+}

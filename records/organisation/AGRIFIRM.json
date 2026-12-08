@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "AGRIFIRM",
+    "name": "Agrifirm",
+    "added": "2012-10-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrifirm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "AGRIFIRM",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

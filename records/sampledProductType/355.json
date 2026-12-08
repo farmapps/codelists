@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "355",
+    "name": "Teff hooi",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Teff hooi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "355",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

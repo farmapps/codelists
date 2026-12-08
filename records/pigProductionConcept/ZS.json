@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "ZS",
+    "name": "Starzeugen ongeklst",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Starzeugen ongeklst"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ZS",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

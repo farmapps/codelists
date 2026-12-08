@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_2120",
+    "name": "De Jong Foodrecycling, St. Nicolaasga",
+    "added": "2015-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "De Jong Foodrecycling, St. Nicolaasga"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_2120",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

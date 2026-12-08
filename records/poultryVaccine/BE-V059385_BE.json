@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryVaccine",
+  "listEntry": {
+    "entryId": "BE-V059385_BE",
+    "name": "Nobilis IB H120",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nobilis IB H120"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V059385",
+        "schemeId": "cl673"
+      }
+    ]
+  },
+  "country": "BE"
+}

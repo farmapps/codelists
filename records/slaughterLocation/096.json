@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "096",
+    "name": "V.d.Boom Erp",
+    "added": "2021-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "V.d.Boom Erp"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "096",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

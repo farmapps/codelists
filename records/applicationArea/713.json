@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.applicationArea",
+  "listEntry": {
+    "entryId": "713",
+    "name": "Kruidachtige beplanting",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruidachtige beplanting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "713",
+        "schemeId": "cl278"
+      }
+    ]
+  }
+}

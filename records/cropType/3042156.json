@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042156",
+    "name": "Narrow buckler fern",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smalle stekelvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Fougère épineuse étroite"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042156",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Dryopteris carthusiana",
+  "eppoCode": "DYOCA"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.ublItemProperty",
+  "listEntry": {
+    "entryId": "204583",
+    "name": "Artikelgroep code",
+    "added": "2021-06-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Artikelgroep code"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "204583",
+        "schemeId": "cl800"
+      }
+    ]
+  }
+}

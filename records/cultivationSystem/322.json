@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationSystem",
+  "listEntry": {
+    "entryId": "322",
+    "name": "Tijdelijk bedekt vrijster of vroege teelt met oogst juni/juli",
+    "added": "2015-02-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tijdelijk bedekt vrijster of vroege teelt met oogst juni/juli"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "322",
+        "schemeId": "cl297"
+      }
+    ]
+  }
+}

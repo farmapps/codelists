@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19767",
+    "name": "Mulika",
+    "added": "2014-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mulika"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19767",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

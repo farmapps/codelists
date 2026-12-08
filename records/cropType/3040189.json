@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040189",
+    "name": "Air Pine",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kokerbromelia"
+      },
+      {
+        "lang": "fr",
+        "name": "Vase d'argent"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040189",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Aechmea fasciata",
+  "eppoCode": "AEMFA"
+}

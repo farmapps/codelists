@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20670",
+    "name": "Harmonie",
+    "added": "2022-12-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Harmonie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20670",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82118",
+    "name": "Plant recognision based intra row weeding",
+    "added": "2019-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schoffelen in de rij (met plantherkenning)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82118",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

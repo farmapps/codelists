@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V362266_BE",
+    "name": "Phenoxypen (Combi-tin)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Phenoxypen (Combi-tin)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V362266",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

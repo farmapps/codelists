@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBUFV",
+    "name": "Fra rund: UFV",
+    "added": "2015-12-05T00:00:00Z",
+    "deleted": "2020-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fra rund: UFV"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBUFV",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041005",
+    "name": "Beauty bush",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koninginnestruik"
+      },
+      {
+        "lang": "fr",
+        "name": "Le buisson de la Reine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041005",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Kolkwitzia amabilis",
+  "eppoCode": "KOKAM"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18141",
+    "name": "Sogetta",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sogetta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18141",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

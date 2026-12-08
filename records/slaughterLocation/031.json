@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterLocation",
+  "listEntry": {
+    "entryId": "031",
+    "name": "Pali Group",
+    "added": "2021-07-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pali Group"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "031",
+        "schemeId": "cl656"
+      }
+    ]
+  }
+}

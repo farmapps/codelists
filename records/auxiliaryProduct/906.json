@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.auxiliaryProduct",
+  "listEntry": {
+    "entryId": "906",
+    "name": "Houtskool gemengd met klei",
+    "added": "2018-11-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Houtskool gemengd met klei"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "906",
+        "schemeId": "cl034"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMHAR"
+  }
+}

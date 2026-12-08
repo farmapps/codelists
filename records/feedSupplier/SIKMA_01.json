@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "SIKMA_01",
+    "name": "Sikma Veevoeders B.V., Stroobos",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sikma Veevoeders B.V., Stroobos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SIKMA_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

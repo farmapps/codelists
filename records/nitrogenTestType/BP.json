@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nitrogenTestType",
+  "listEntry": {
+    "entryId": "BP",
+    "name": "Bladsteeltjesmethode in ppm",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bladsteeltjesmethode in ppm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BP",
+        "schemeId": "cl024"
+      }
+    ]
+  }
+}

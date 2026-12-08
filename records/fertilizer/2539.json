@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2539",
+    "name": "Phos plus",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Phos plus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2539",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

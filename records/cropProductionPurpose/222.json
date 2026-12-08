@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "222",
+    "name": "Verse groente",
+    "added": "2015-05-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verse groente"
+      },
+      {
+        "lang": "fr",
+        "name": "légume frais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "222",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

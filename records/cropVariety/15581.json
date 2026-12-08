@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15581",
+    "name": "Midor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Midor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15581",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

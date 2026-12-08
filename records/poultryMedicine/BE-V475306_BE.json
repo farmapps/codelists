@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V475306_BE",
+    "name": "Doxivet (dosis 10mg/kg)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Doxivet (dosis 10mg/kg)",
+        "description": "Twee toedieningen van hetzelfde medicijn, andere wachttijd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V475306",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

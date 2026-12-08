@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041620",
+    "name": "Golden-star",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Goudkorfje"
+      },
+      {
+        "lang": "fr",
+        "name": "Goldenbush"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041620",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Chrysogonum virginianum",
+  "eppoCode": "CGUVI"
+}

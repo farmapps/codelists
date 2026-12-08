@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "SLOTEN_01",
+    "name": "Sloten B.V., Deventer",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sloten B.V., Deventer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SLOTEN_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "263",
+    "name": "Uien, zilver-",
+    "added": "2001-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uien, zilver-"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "263",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

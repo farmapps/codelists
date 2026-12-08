@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041999",
+    "name": "Woodsia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wimpelvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Fougère tachetée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041999",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Woodsia sp",
+  "eppoCode": "WODSS"
+}

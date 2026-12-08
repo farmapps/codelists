@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20965",
+    "name": "Agrine",
+    "added": "2025-07-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agrine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20965",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

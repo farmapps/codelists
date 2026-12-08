@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6025",
+    "name": "Ammonium sulfate nitrate (ASN)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ammonsulfaatsalpeter (ASS)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6025",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

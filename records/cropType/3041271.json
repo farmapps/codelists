@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041271",
+    "name": "Viburnum",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wintersneeuwbal"
+      },
+      {
+        "lang": "fr",
+        "name": "Boule de neige d'hiver"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041271",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Viburnum x bodnantense",
+  "eppoCode": "VIBBO"
+}

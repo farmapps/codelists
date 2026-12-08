@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoUseTitle",
+  "listEntry": {
+    "entryId": "2",
+    "name": "Reguliere pacht",
+    "added": "2014-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Reguliere pacht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2",
+        "schemeId": "cl412"
+      }
+    ]
+  }
+}

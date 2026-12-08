@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13506",
+    "name": "Gelria",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gelria"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13506",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

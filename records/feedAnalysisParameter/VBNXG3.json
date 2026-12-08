@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBNXG3",
+    "name": "Dld rund: SIDP GfE 2023",
+    "added": "2025-12-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dld rund: SIDP GfE 2023"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBNXG3",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

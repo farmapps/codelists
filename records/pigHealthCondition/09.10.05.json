@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.10.05",
+    "name": "Flabby uterus",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Slappe baarmoeder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.10.05",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

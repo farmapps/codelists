@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigBreedingValue",
+  "listEntry": {
+    "entryId": "EBV_LMO",
+    "name": "Litter mortality",
+    "added": "2020-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fokwaarde big uitval tot spenen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "EBV_LMO",
+        "schemeId": "cl643"
+      }
+    ]
+  }
+}

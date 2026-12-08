@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "9_80",
+    "name": "Kopziekte (Magnesium tekort) (Mg)",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kopziekte (Magnesium tekort) (Mg)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "9"
+}

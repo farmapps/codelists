@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "619",
+    "name": "Albuz EXA Groen",
+    "added": "2026-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Albuz EXA Groen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "619",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

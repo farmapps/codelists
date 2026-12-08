@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2340",
+    "name": "Laying hen manure, dry (32A)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Legkippenmest drog. (32A)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2340",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

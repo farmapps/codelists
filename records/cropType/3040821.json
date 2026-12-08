@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040821",
+    "name": "Long-stiped disanthus",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dubbelbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Double calice"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040821",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Disanthus cercidifolius",
+  "eppoCode": "DSNCE"
+}

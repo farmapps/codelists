@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7882",
+    "name": "Yara Mila Mais",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Yara Mila Mais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7882",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

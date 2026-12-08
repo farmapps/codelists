@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "171",
+    "name": "Tarwe-vultarwe",
+    "added": "2012-11-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tarwe-vultarwe"
+      },
+      {
+        "lang": "fr",
+        "name": "blé de remplissage de blé"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "171",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

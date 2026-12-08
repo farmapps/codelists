@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7299",
+    "name": "Grasmix Complete Se",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasmix Compleet Se"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7299",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

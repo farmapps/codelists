@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7675",
+    "name": "GroMaize 25-5 + 0.2B, liquid",
+    "added": "2021-12-01T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GroMaize 25-5 + 0.2B liquid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7675",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

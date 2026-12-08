@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "91",
+    "name": "Willig, koe",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Willig, koe",
+        "description": "22mei19: aangepast van 90 in 91"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "91",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

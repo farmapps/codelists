@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010361",
+    "name": "China rose",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Chinese roos"
+      },
+      {
+        "lang": "fr",
+        "name": "Rose chinoise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010361",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hibiscus rosa-sinensis",
+  "eppoCode": "HIBRS"
+}

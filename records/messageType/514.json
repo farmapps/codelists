@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "514",
+    "name": "EDI-NRS ESMA",
+    "added": "2019-05-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EDI-NRS ESMA"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "514",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

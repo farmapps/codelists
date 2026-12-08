@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "6789",
+    "name": "Veldbeemdgras, groenbemesting, vanggewas",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veldbeemdgras, groenbemesting, vanggewas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6789",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

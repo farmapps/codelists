@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1036",
+    "name": "Glycerol soja",
+    "added": "2021-09-03T00:00:00Z",
+    "modified": "2024-12-04T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Glycerol soja"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1036",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

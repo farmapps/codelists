@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3352",
+    "name": "Gold hamster manure",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Goudhamstermest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3352",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

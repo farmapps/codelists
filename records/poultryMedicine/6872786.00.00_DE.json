@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "6872786.00.00_DE",
+    "name": "Sulfadimidin-Na 100%",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sulfadimidin-Na 100%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6872786.00.00",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "DE"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBBZGP",
+    "name": "Bestendig zetmeel Plus (hulpvariabele)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bestendig zetmeel Plus (hulpvariabele)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBBZGP",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

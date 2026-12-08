@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040219",
+    "name": "Paper-Flower",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Papierbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur en papier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040219",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Xeranthemum annuum",
+  "eppoCode": "XEAAN"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3399",
+    "name": "OrgaPlus Flower bulbs",
+    "added": "2016-10-19T00:00:00Z",
+    "modified": "2019-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "OrgaPlus Bloembollen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3399",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

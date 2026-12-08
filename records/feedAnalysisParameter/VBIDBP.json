@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBIDBP",
+    "name": "ForFarmers: IdBepaald(1,2)Ber(0)",
+    "added": "2020-05-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ForFarmers: IdBepaald(1,2)Ber(0)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBIDBP",
+        "schemeId": "cl404"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "NONE"
+  }
+}

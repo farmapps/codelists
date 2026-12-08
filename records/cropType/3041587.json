@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041587",
+    "name": "Barren strawberry",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele aardbei of Goudaardbei"
+      },
+      {
+        "lang": "fr",
+        "name": "Fraise jaune ou fraise dorée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041587",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Waldsteinia ternata",
+  "eppoCode": "WADTE"
+}

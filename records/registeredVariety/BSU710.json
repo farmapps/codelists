@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.registeredVariety",
+  "listEntry": {
+    "entryId": "BSU710",
+    "name": "Aligator",
+    "added": "2001-11-22T00:00:00Z",
+    "deleted": "2001-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aligator"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BSU710",
+        "schemeId": "cl375"
+      }
+    ]
+  },
+  "crop": "Suikerbiet"
+}

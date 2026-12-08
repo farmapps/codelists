@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19940",
+    "name": "Clearwater Russet",
+    "added": "2017-05-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Clearwater Russet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19940",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

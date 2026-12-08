@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "PEPSICO",
+    "name": "PepsiCo",
+    "added": "2026-10-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PepsiCo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PEPSICO",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

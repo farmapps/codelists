@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "91",
+    "name": "Konijnen: Drijfmest met percentage droge stof < 2,5%",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Konijnen: Drijfmest met percentage droge stof < 2,5%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "91",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "0.81",
+  "phosphatePerTon": "0.14"
+}

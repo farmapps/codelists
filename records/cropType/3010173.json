@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010173",
+    "name": "Blue anemone",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauwe anemoon"
+      },
+      {
+        "lang": "fr",
+        "name": "Anémone des Apennins"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010173",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Anemone apennina",
+  "eppoCode": "ANMAP"
+}

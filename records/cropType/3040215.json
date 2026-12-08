@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040215",
+    "name": "Nasturtium / Indian Cress",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oostindische kers"
+      },
+      {
+        "lang": "fr",
+        "name": "Cerise orientale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040215",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Tropaeolum majus",
+  "eppoCode": "TOPMA"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18717",
+    "name": "Taylor's horticultural",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Taylor's horticultural"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18717",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

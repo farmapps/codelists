@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "7125",
+    "name": "Overige groenbemesters, niet-vlinderbloemige-, niet zijnde gras",
+    "added": "2024-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige groenbemesters, niet-vlinderbloemige-, niet zijnde gras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7125",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9166",
+    "name": "Schijvenpeen",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schijvenpeen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9166",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

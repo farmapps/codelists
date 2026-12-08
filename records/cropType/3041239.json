@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041239",
+    "name": "Scarlet firethorn",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vuurdoorn"
+      },
+      {
+        "lang": "fr",
+        "name": "Firethorn"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041239",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pyracantha coccinea",
+  "eppoCode": "PYECO"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17418",
+    "name": "Ricardinio",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ricardinio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17418",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

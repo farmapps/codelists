@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041154",
+    "name": "Pear tree",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sierpeer"
+      },
+      {
+        "lang": "fr",
+        "name": "Poire ornementale"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041154",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pyrus x canescens",
+  "eppoCode": "PYUCN"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7306",
+    "name": "Grasmix Start Kali",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grasmix Start Kali"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7306",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

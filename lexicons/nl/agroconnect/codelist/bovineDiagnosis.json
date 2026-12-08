@@ -1,0 +1,32 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.bovineDiagnosis",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Bovine diagnosis (AgroConnect code list CL772)",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          },
+          "diagnosisType": {
+            "type": "string",
+            "maxLength": 1000,
+            "description": "Diagnosis type: 1 respiratory, 2 stomach/intestines, 3 legs/claws, ... (see CL772)"
+          },
+          "healingPeriodDays": {
+            "type": "integer",
+            "description": "Healing period in days"
+          }
+        }
+      }
+    }
+  }
+}

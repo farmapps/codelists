@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observerType",
+  "listEntry": {
+    "entryId": "3",
+    "name": "feeding system",
+    "added": "2023-07-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "feeding system"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl675"
+      }
+    ]
+  }
+}

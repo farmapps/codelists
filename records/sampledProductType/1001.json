@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1001",
+    "name": "Conservenerwten (bijproduct)",
+    "added": "2020-07-06T00:00:00Z",
+    "modified": "2020-07-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Conservenerwten (bijproduct)",
+        "description": "Bijprodukt dat ontstaat tijden de verwerking van doperwten tot conservengroente."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1001",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

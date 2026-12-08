@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.presproutingMethod",
+  "listEntry": {
+    "entryId": "BB",
+    "name": "Bigbags",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bigbags"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BB",
+        "schemeId": "cl137"
+      }
+    ]
+  }
+}

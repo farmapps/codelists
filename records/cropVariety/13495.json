@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13495",
+    "name": "Gazelle",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gazelle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13495",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

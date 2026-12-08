@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15066",
+    "name": "Lombacad",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lombacad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15066",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

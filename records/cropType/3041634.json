@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041634",
+    "name": "Dwarf white-stripe bamboo",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Groenwit gestreepte dwergbamboe"
+      },
+      {
+        "lang": "fr",
+        "name": "Bambou nain rayé vert et blanc"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041634",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Pleioblastus variegatus",
+  "eppoCode": "ABHVA"
+}

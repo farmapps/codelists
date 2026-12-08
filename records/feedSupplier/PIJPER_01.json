@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "PIJPER_01",
+    "name": "Pijper Handel B.V. te Woerden",
+    "added": "2018-02-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pijper Handel B.V. te Woerden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PIJPER_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

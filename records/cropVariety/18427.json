@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18427",
+    "name": "Sundance",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sundance"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18427",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

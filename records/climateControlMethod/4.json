@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.climateControlMethod",
+  "listEntry": {
+    "entryId": "4",
+    "name": "Mech. Koeling",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mech. Koeling"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl007"
+      }
+    ]
+  }
+}

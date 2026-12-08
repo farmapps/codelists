@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VAOEWN",
+    "name": "Buffer oplosbr eiwit (NIRS)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Buffer oplosbr eiwit (NIRS)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VAOEWN",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16744",
+    "name": "Polka",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Polka"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16744",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

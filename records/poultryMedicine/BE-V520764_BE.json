@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.poultryMedicine",
+  "listEntry": {
+    "entryId": "BE-V520764_BE",
+    "name": "T.S. Sol 20 mg/ml - 100 mg/ml (Fles)",
+    "added": "2023-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "T.S. Sol 20 mg/ml - 100 mg/ml (Fles)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BE-V520764",
+        "schemeId": "cl672"
+      }
+    ]
+  },
+  "country": "BE"
+}

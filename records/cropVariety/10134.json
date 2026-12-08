@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10134",
+    "name": "Air",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Air"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10134",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

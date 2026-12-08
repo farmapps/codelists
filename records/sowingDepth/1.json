@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sowingDepth",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Ondiep (< 0,5 cm)",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ondiep (< 0,5 cm)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl050"
+      }
+    ]
+  }
+}

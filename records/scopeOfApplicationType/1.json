@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.scopeOfApplicationType",
+  "listEntry": {
+    "entryId": "1",
+    "name": "Arable production",
+    "added": "2013-02-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Akkerbouw"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl364"
+      }
+    ]
+  }
+}

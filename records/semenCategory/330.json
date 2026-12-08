@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "330",
+    "name": "Tempo (TPI3)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tempo (TPI3)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "330",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

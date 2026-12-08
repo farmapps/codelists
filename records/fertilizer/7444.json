@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7444",
+    "name": "Fertigro CN (calcium nitrate)",
+    "added": "2019-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fertigro C.N."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7444",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

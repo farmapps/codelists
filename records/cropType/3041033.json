@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041033",
+    "name": "Switch Ivy",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Leucothoe"
+      },
+      {
+        "lang": "fr",
+        "name": "Leucothoe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041033",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Leucothoe keiskei",
+  "eppoCode": "LUTKE"
+}

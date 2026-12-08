@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20607",
+    "name": "Solidus",
+    "added": "2022-07-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Solidus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20607",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

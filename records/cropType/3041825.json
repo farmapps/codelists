@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041825",
+    "name": "Bentgrass",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pijpenstrootje"
+      },
+      {
+        "lang": "fr",
+        "name": "Fétuque"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041825",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Molinia arundinacea",
+  "eppoCode": "MOICA"
+}

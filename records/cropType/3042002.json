@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042002",
+    "name": "White butterbur",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wit hoefblad"
+      },
+      {
+        "lang": "fr",
+        "name": "Tussilage blanc"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042002",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Petasites albus",
+  "eppoCode": "PEDAL"
+}

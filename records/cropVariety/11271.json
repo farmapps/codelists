@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11271",
+    "name": "Boogie Woogie",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boogie Woogie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11271",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

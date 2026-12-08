@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3371",
+    "name": "NP 10-34, liquid",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NP 10-34 vloeibaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3371",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

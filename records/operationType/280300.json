@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "280300",
+    "name": "Evaluation",
+    "added": "2014-08-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Evalueren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "280300",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

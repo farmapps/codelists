@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "120820",
+    "name": "Washing",
+    "added": "2019-03-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spoelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "120820",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

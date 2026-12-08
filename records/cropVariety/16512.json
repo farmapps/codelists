@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16512",
+    "name": "Passaat",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Passaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16512",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

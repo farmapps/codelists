@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "196",
+    "name": "Kruidenproductie (zaad)",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruidenproductie (zaad)",
+        "description": "Is Zaaizaad?"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "196",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

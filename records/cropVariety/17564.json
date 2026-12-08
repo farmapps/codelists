@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17564",
+    "name": "Roodkop",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roodkop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17564",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

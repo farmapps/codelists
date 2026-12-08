@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationOrder",
+  "listEntry": {
+    "entryId": "1",
+    "name": "first crop",
+    "added": "2012-10-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "1e teelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1",
+        "schemeId": "cl255"
+      }
+    ]
+  }
+}

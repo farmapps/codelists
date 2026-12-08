@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "402",
+    "name": "Tarwe DDGS (graanspoeling)",
+    "added": "2015-01-01T00:00:00Z",
+    "modified": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tarwe DDGS (graanspoeling)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "402",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

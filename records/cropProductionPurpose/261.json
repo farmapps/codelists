@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "261",
+    "name": "Intense tomaat",
+    "added": "2023-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Intense tomaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "261",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

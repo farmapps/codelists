@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20077",
+    "name": "Florida 47",
+    "added": "2018-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Florida 47",
+        "description": "oud: 20070"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20077",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

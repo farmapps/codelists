@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.insulation",
+  "listEntry": {
+    "entryId": "5",
+    "name": "Stro",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stro"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl008"
+      }
+    ]
+  }
+}

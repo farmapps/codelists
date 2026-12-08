@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "WL",
+    "name": "Welfare Luxe",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Welfare Luxe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "WL",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

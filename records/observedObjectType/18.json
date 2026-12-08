@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.observedObjectType",
+  "listEntry": {
+    "entryId": "18",
+    "name": "animal pen",
+    "added": "2023-07-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "animal pen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18",
+        "schemeId": "cl676"
+      }
+    ]
+  }
+}

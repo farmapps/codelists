@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19365",
+    "name": "Vorbote 3",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vorbote 3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19365",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "16300",
+    "name": "Orient Surprise",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Orient Surprise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "16300",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

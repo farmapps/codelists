@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9083",
+    "name": "Hop",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9083",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041235",
+    "name": "Erica hybrid",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voorjaarsheide"
+      },
+      {
+        "lang": "fr",
+        "name": "Bruyère de printemps"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041235",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Erica x darleyensis",
+  "eppoCode": "EIADA"
+}

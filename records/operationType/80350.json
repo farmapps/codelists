@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80350",
+    "name": "Band spraying with air suspension",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rijenspuit luchtondersteund"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80350",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

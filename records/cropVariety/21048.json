@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21048",
+    "name": "Soupir (Sut)",
+    "added": "2026-10-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Soupir (Sut)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21048",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

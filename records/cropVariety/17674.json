@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17674",
+    "name": "Rubben",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rubben"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17674",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

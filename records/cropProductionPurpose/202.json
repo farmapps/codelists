@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "202",
+    "name": "Onderstammenproductie",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Onderstammenproductie"
+      },
+      {
+        "lang": "fr",
+        "name": "Production de porte-greffes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "202",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

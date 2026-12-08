@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "10375",
+    "name": "Andalor",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Andalor"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10375",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

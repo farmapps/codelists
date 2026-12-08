@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15761",
+    "name": "Monteco",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monteco"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15761",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

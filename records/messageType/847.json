@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "847",
+    "name": "getAnimalSynchronisation",
+    "added": "2022-10-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "getAnimalSynchronisation"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "847",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

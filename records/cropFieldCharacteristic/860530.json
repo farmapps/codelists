@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860530",
+    "name": "Verdeling zand",
+    "added": "2016-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verdeling zand"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860530",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

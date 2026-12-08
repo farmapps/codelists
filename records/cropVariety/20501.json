@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20501",
+    "name": "SHC 1010",
+    "added": "2021-07-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SHC 1010"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20501",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

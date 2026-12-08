@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.presproutingMethod",
+  "listEntry": {
+    "entryId": "VH",
+    "name": "Houten kisten",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Houten kisten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VH",
+        "schemeId": "cl137"
+      }
+    ]
+  }
+}

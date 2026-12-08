@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "459",
+    "name": "Multiple abscesses generalized",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Multipele abces generaliseerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "459",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

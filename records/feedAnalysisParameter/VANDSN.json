@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VANDSN",
+    "name": "NDF v. Soest (NIRS)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NDF v. Soest (NIRS)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VANDSN",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7777",
+    "name": "Horti-Cote Plus 16-6-11 + 2MgO 6M",
+    "added": "2025-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Horti-Cote Plus 16+6+11 + 2MgO 6M"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7777",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

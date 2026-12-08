@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12952",
+    "name": "Es Enjoy",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Es Enjoy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12952",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

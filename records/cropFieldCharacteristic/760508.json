@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "760508",
+    "name": "Uitgangsmateriaal potermaat",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uitgangsmateriaal potermaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "760508",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

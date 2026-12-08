@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040243",
+    "name": "Sweet viburnum",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sneeuwbal"
+      },
+      {
+        "lang": "fr",
+        "name": "Boule de neige"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040243",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Viburnum cassinoides",
+  "eppoCode": "VIBCS"
+}

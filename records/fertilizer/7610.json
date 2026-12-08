@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7610",
+    "name": "Sulfur 87%, granules",
+    "added": "2021-05-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwavel granulaat 87%"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7610",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

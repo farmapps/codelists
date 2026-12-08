@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20908",
+    "name": "Calledia KWS",
+    "added": "2025-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Calledia KWS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20908",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

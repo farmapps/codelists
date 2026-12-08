@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "11.04.00",
+    "name": "Sold as teaser boar",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zoekbeer"
+      },
+      {
+        "lang": "de",
+        "name": "Sucheber"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11.04.00",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

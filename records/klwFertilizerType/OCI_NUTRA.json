@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "OCI_NUTRA",
+    "name": "OCI: Nutramon",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "OCI: Nutramon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "OCI_NUTRA",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

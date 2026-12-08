@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.grasLedgerAccount",
+  "listEntry": {
+    "entryId": "8518003",
+    "name": "Diepvriesprodukten",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diepvriesprodukten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8518003",
+        "schemeId": "cl764"
+      }
+    ]
+  }
+}

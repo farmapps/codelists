@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "BBDEURNE_01",
+    "name": "Boerenbond Deurne Voeders B.V.",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boerenbond Deurne Voeders B.V."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BBDEURNE_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

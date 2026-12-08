@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7552",
+    "name": "Phylgreen Kuma",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Phylgreen Kuma"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7552",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

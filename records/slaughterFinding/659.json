@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "659",
+    "name": "Edema hind leg",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oedeem achterpoot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "659",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

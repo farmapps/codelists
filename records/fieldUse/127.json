@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "127",
+    "name": "Natuur maaigrasland",
+    "added": "2016-03-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natuur maaigrasland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "127",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

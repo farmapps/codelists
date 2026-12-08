@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "551",
+    "name": "Bleeding neck",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloeding nek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "551",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

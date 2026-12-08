@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.semenCategory",
+  "listEntry": {
+    "entryId": "174",
+    "name": "Topigs P-lijn NN (174)",
+    "added": "2021-05-27T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Topigs P-lijn NN (174)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "174",
+        "schemeId": "cl655"
+      }
+    ]
+  }
+}

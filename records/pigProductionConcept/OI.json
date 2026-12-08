@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.pigProductionConcept",
+  "listEntry": {
+    "entryId": "OI",
+    "name": "Overig IKB",
+    "added": "2021-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overig IKB"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "OI",
+        "schemeId": "cl657"
+      }
+    ]
+  }
+}

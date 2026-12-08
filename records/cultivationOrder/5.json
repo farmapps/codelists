@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cultivationOrder",
+  "listEntry": {
+    "entryId": "5",
+    "name": "multiple year",
+    "added": "2012-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "meerjarig / overjarig"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5",
+        "schemeId": "cl255"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.allocationType",
+  "listEntry": {
+    "entryId": "ORGANIC",
+    "name": "Organische mest",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Organische mest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ORGANIC",
+        "schemeId": "cl271"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17582",
+    "name": "Rosanova",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rosanova"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17582",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

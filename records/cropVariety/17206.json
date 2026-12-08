@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17206",
+    "name": "Red Epicure",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Red Epicure"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17206",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

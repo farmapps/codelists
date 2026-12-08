@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13770",
+    "name": "Grenoble",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grenoble"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13770",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

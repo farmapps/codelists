@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15972",
+    "name": "Nervi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nervi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15972",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

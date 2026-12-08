@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7639",
+    "name": "M Vita Power",
+    "added": "2021-09-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "M Vita Power",
+        "description": "Mertens"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7639",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

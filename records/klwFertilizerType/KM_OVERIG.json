@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.klwFertilizerType",
+  "listEntry": {
+    "entryId": "KM_OVERIG",
+    "name": "Overige kunstmestsoort",
+    "added": "2026-01-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige kunstmestsoort",
+        "description": "Wanneer een kunstmest niet in één van Bovenstaande deze catagorieën valt dient de leverancier voor *Overig te kiezen."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KM_OVERIG",
+        "schemeId": "cl903"
+      }
+    ]
+  }
+}

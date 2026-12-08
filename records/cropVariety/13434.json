@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13434",
+    "name": "Fured",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fured"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13434",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

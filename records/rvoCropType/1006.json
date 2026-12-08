@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "1006",
+    "name": "Overige bloemen, bloembollen en -knollen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige bloemen, bloembollen en -knollen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1006",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

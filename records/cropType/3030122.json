@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030122",
+    "name": "Maple-tree",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewone esdoorn"
+      },
+      {
+        "lang": "fr",
+        "name": "Erable sycomore"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030122",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Acer pseudoplatanus",
+  "eppoCode": "ACRPP"
+}

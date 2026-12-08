@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042074",
+    "name": "Jewel orchid",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aardorchidee"
+      },
+      {
+        "lang": "fr",
+        "name": "Orchidée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042074",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Ludisia discolor",
+  "eppoCode": "LXDDI"
+}

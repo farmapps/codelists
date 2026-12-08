@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7404",
+    "name": "FoliPlus Bo + Ca + N",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FoliPlus BoCaN"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7404",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

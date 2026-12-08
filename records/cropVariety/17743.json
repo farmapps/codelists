@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17743",
+    "name": "Sakira",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sakira"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17743",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

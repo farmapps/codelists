@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19494",
+    "name": "White Shadow",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "White Shadow"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19494",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

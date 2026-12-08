@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.presproutingMethod",
+  "listEntry": {
+    "entryId": "VV",
+    "name": "Voorkiemzakken",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voorkiemzakken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VV",
+        "schemeId": "cl137"
+      }
+    ]
+  }
+}

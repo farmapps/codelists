@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VDGRIFT_01",
+    "name": "Van de Grift Fourage, Voskuilersteeg 12, Hattemerbroek, kvk: 70933340",
+    "added": "2026-07-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Van de Grift Fourage, Voskuilersteeg 12, Hattemerbroek, kvk: 70933340"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VDGRIFT_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoCropType",
+  "listEntry": {
+    "entryId": "2708",
+    "name": "Andijvie, productie",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Andijvie, productie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2708",
+        "schemeId": "cl411"
+      }
+    ]
+  }
+}

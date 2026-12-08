@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11946",
+    "name": "Cleveland",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cleveland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11946",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

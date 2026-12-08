@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15648",
+    "name": "Miss Bianka",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Miss Bianka"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15648",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

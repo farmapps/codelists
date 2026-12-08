@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003767",
+    "name": "Extra monster chloroform",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Extra monster chloroform"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003767",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

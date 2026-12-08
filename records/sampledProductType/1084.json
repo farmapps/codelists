@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1084",
+    "name": "Maiskiemzemelschroot",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maiskiemzemelschroot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1084",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

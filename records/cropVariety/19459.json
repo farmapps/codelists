@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19459",
+    "name": "White ebenezer/silvermoon",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "White ebenezer/silvermoon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19459",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

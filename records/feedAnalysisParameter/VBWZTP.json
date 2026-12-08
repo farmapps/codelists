@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VBWZTP",
+    "name": "Oplosbr zetm.Plus",
+    "added": "2016-03-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Oplosbr zetm.Plus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VBWZTP",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

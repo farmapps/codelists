@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14776",
+    "name": "Lady Christl",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lady Christl"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14776",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

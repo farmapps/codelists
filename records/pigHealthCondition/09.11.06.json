@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.pigHealthCondition",
+  "listEntry": {
+    "entryId": "09.11.06",
+    "name": "Sow in heat in the farrowing house",
+    "added": "2019-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kraamstal berig"
+      },
+      {
+        "lang": "de",
+        "name": "Fruh raush"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "09.11.06",
+        "schemeId": "cl550"
+      }
+    ]
+  }
+}

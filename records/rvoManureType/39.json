@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.rvoManureType",
+  "listEntry": {
+    "entryId": "39",
+    "name": "Vleeskuikens en parelhoenders: Mest, alle systemen",
+    "added": "2026-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vleeskuikens en parelhoenders: Mest, alle systemen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "39",
+        "schemeId": "cl440"
+      }
+    ]
+  },
+  "nitrogenPerTon": "31.1",
+  "phosphatePerTon": "15.4"
+}

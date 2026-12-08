@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19246",
+    "name": "Verona Sunrise",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verona Sunrise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19246",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

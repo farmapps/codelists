@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.insulation",
+  "listEntry": {
+    "entryId": "3",
+    "name": "Isolatiepanelen",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Isolatiepanelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3",
+        "schemeId": "cl008"
+      }
+    ]
+  }
+}

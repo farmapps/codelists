@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropProductionPurpose",
+  "listEntry": {
+    "entryId": "252",
+    "name": "Bloten weiland",
+    "added": "2021-01-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloten weiland"
+      },
+      {
+        "lang": "fr",
+        "name": "Praire permanente"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "252",
+        "schemeId": "cl251"
+      }
+    ]
+  }
+}

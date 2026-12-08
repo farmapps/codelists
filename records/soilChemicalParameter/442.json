@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.soilChemicalParameter",
+  "listEntry": {
+    "entryId": "442",
+    "name": "C/org.stof-ratio",
+    "added": "2021-03-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "C/org.stof-ratio"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "442",
+        "schemeId": "cl035"
+      }
+    ]
+  }
+}

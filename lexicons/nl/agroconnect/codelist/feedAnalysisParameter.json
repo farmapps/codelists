@@ -1,0 +1,28 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Feed, silage and crop analysis parameter (AgroConnect code list CL404)",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          },
+          "unit": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#codeType",
+            "description": "Unit, a code from the units of measurement code list (CL020)"
+          }
+        }
+      }
+    }
+  }
+}

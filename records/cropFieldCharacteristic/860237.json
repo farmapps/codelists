@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860237",
+    "name": "Wortelvliegbestrijding tweede vlucht",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wortelvliegbestrijding tweede vlucht"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860237",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

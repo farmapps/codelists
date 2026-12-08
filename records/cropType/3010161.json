@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010161",
+    "name": "Spring fumewort",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vingerhelmbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur d'aigle"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010161",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Corydalis solida",
+  "eppoCode": "COYSO"
+}

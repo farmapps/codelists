@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "RANKSM_01",
+    "name": "Ranks Meel, Ameide",
+    "added": "2015-07-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ranks Meel, Ameide"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "RANKSM_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15024",
+    "name": "Lion King",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lion King"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15024",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

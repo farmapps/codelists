@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "271",
+    "name": "Stengelgroenten",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stengelgroenten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "271",
+        "schemeId": "cl261"
+      }
+    ]
+  }
+}

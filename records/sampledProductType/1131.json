@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1131",
+    "name": "Suikermaisresten",
+    "added": "2023-12-20T00:00:00Z",
+    "modified": "2024-01-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Suikermaisresten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1131",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

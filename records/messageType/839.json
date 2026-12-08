@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.messageType",
+  "listEntry": {
+    "entryId": "839",
+    "name": "deleteCrossFostering",
+    "added": "2021-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "deleteCrossFostering"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "839",
+        "schemeId": "cl400"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13740",
+    "name": "Green Lunar",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Green Lunar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13740",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

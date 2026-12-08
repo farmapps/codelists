@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7486",
+    "name": "ArgicinPlus",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Argicin Plus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7486",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

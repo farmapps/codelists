@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
+  "listEntry": {
+    "entryId": "VARE_N",
+    "name": "Ruw eiwit (NIRS)",
+    "added": "2015-12-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ruw eiwit (NIRS)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VARE_N",
+        "schemeId": "cl404"
+      }
+    ]
+  }
+}

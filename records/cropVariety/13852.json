@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13852",
+    "name": "Hamasodachi",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hamasodachi"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13852",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.status",
+  "listEntry": {
+    "entryId": "GD",
+    "name": "Goedgekeurd",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Goedgekeurd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GD",
+        "schemeId": "cl047"
+      }
+    ]
+  }
+}

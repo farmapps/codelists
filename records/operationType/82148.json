@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82148",
+    "name": "Dipping",
+    "added": "2025-06-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dompelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82148",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

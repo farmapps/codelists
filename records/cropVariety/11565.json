@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "11565",
+    "name": "Candy Pink",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Candy Pink"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11565",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

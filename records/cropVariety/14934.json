@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14934",
+    "name": "Lexis",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lexis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14934",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

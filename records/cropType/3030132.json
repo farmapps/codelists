@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030132",
+    "name": "Acacia / Wattle",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Acacia"
+      },
+      {
+        "lang": "fr",
+        "name": "Acacia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030132",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Robinia pseudacacia",
+  "eppoCode": "ROBPS"
+}

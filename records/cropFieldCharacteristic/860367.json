@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860367",
+    "name": "Bewaring onder",
+    "added": "2013-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bewaring onder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860367",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

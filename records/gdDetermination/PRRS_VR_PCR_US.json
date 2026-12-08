@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.gdDetermination",
+  "listEntry": {
+    "entryId": "PRRS_VR_PCR_US",
+    "name": "PRRS virus PCR Amerikaans",
+    "added": "2026-06-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "PRRS virus PCR Amerikaans"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PRRS_VR_PCR_US",
+        "schemeId": "cl703"
+      }
+    ]
+  }
+}

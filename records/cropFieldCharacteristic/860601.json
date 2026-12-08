@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860601",
+    "name": "Percentage driftreductie",
+    "added": "2021-12-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Percentage driftreductie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860601",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

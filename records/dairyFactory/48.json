@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.dairyFactory",
+  "listEntry": {
+    "entryId": "48",
+    "name": "Rouveen, schaap",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rouveen, schaap"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "48",
+        "schemeId": "cl763"
+      }
+    ]
+  }
+}

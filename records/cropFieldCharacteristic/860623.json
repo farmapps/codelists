@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "860623",
+    "name": "Zaaidtijdstip groenbemester",
+    "added": "2025-07-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zaaidtijdstip groenbemester"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "860623",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

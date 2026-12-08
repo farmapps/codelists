@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.frieslandCampinaArticle",
+  "listEntry": {
+    "entryId": "000000000000003835",
+    "name": "Landliebe Vlogtoeslag",
+    "added": "2018-07-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Landliebe Vlogtoeslag"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "000000000000003835",
+        "schemeId": "cl761"
+      }
+    ]
+  }
+}

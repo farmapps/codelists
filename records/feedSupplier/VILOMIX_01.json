@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "VILOMIX_01",
+    "name": "Deutsche Vilomix Tierernährung",
+    "added": "2024-12-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Deutsche Vilomix Tierernährung",
+        "description": "Deutsche Vilomix Tierernährung GmbH is onderdeel van het Deense Vilofoss"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VILOMIX_01",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "1109",
+    "name": "Zonnebl.zaad ontdopt",
+    "added": "2021-09-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zonnebl.zaad ontdopt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1109",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "51100",
+    "name": "Wheel soil press",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wiel aan wiel vastrijden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "51100",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
+  "listEntry": {
+    "entryId": "500071",
+    "name": "Energie: verbruik gas",
+    "added": "2020-02-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Energie: verbruik gas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "500071",
+        "schemeId": "cl265"
+      }
+    ]
+  }
+}

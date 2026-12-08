@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "100652",
+    "name": "Separate foliage flailing an digging",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Loofklappen en rooien in aparte werkgangen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "100652",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

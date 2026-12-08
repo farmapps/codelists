@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.slaughterFinding",
+  "listEntry": {
+    "entryId": "1229",
+    "name": "fracture/fracture forelimb",
+    "added": "2023-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fraktuur/breuk voorpoot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1229",
+        "schemeId": "cl614"
+      }
+    ]
+  }
+}

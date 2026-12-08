@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nozzle",
+  "listEntry": {
+    "entryId": "436",
+    "name": "Lechler IDTA 120-04C",
+    "added": "2019-03-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lechler IDTA 120-04C"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "436",
+        "schemeId": "cl131"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.feedSupplier",
+  "listEntry": {
+    "entryId": "CONDOR_2173",
+    "name": "Agri-Handel Broere, Lekkerkerk",
+    "added": "2017-01-04T00:00:00Z",
+    "deleted": "2021-06-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Agri-Handel Broere, Lekkerkerk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CONDOR_2173",
+        "schemeId": "cl420"
+      }
+    ]
+  }
+}

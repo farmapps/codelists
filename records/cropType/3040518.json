@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040518",
+    "name": "Mealy sage",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Salie"
+      },
+      {
+        "lang": "fr",
+        "name": "Sage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040518",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Salvia involucrata",
+  "eppoCode": "SALFA"
+}

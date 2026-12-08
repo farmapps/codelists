@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041255",
+    "name": "Common honeysuckle",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wilde kamperfoelie"
+      },
+      {
+        "lang": "fr",
+        "name": "Chèvrefeuille sauvage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041255",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lonicera periclymenum",
+  "eppoCode": "LONPE"
+}

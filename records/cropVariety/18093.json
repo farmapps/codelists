@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "18093",
+    "name": "Skawa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Skawa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18093",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

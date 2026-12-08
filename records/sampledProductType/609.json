@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.sampledProductType",
+  "listEntry": {
+    "entryId": "609",
+    "name": "Bloedmeel",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bloedmeel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "609",
+        "schemeId": "cl406"
+      }
+    ]
+  }
+}

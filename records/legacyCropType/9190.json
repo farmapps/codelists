@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9190",
+    "name": "Angelica",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Angelica"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9190",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

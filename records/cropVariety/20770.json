@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20770",
+    "name": "Virgil",
+    "added": "2024-04-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Virgil"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20770",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

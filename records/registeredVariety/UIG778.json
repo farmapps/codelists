@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.registeredVariety",
+  "listEntry": {
+    "entryId": "UIG778",
+    "name": "Adriano",
+    "added": "2013-06-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Adriano"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "UIG778",
+        "schemeId": "cl375"
+      }
+    ]
+  },
+  "crop": "Ui"
+}

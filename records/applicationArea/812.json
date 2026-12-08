@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.applicationArea",
+  "listEntry": {
+    "entryId": "812",
+    "name": "Naaldhout",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Naaldhout"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "812",
+        "schemeId": "cl278"
+      }
+    ]
+  }
+}

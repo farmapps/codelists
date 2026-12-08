@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15984",
+    "name": "New Summer King",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "New Summer King"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15984",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

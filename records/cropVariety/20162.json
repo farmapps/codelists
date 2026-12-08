@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20162",
+    "name": "Tromette",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tromette"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20162",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

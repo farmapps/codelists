@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "14148",
+    "name": "Imperial Day",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Imperial Day"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14148",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

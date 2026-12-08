@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040968",
+    "name": "Scarlet trumpet honeysuckle",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kamperfoelie"
+      },
+      {
+        "lang": "fr",
+        "name": "Chèvrefeuille"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040968",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Lonicera x brownii",
+  "eppoCode": "LONBW"
+}

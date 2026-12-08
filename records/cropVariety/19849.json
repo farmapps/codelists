@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "19849",
+    "name": "Progression",
+    "added": "2017-02-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Progression"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19849",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

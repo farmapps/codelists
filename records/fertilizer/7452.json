@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7452",
+    "name": "Calcium nitrate 15.5%",
+    "added": "2020-06-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Calciumnitraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7452",
+        "schemeId": "cl022"
+      }
+    ]
+  }
+}

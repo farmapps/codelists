@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "400400",
+    "name": "Weather observation",
+    "added": "2014-08-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waarnemen weer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "400400",
+        "schemeId": "cl127"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010205",
+    "name": "Guernsey Lily",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kliplelie"
+      },
+      {
+        "lang": "fr",
+        "name": "Lys en grappe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010205",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Nerine bowdenii",
+  "eppoCode": "NRIBO"
+}

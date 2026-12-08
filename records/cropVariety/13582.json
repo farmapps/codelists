@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "13582",
+    "name": "Glacier",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Glacier"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13582",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "20297",
+    "name": "Arminta",
+    "added": "2020-06-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Arminta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20297",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15238",
+    "name": "Manas",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Manas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15238",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

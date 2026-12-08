@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "17448",
+    "name": "Rissa",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rissa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17448",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

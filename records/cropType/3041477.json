@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041477",
+    "name": "Blue liverleaf",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauw leverbloempje"
+      },
+      {
+        "lang": "fr",
+        "name": "L'hépatique bleue"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041477",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Hepatica transsilvanica",
+  "eppoCode": "HPTTR"
+}

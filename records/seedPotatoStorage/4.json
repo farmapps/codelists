@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.seedPotatoStorage",
+  "listEntry": {
+    "entryId": "4",
+    "name": "50 kg zakken",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "50 kg zakken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4",
+        "schemeId": "cl005"
+      }
+    ]
+  }
+}

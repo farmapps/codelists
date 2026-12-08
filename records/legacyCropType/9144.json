@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.legacyCropType",
+  "listEntry": {
+    "entryId": "9144",
+    "name": "Zaaiuien",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zaaiuien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9144",
+        "schemeId": "cl163"
+      }
+    ]
+  }
+}

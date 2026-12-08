@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "12562",
+    "name": "Divita",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Divita"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12562",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

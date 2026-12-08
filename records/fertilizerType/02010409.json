@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizerType",
+  "listEntry": {
+    "entryId": "02010409",
+    "name": "Vaste Paardenmest",
+    "added": "2016-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vaste Paardenmest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "02010409",
+        "schemeId": "cl372"
+      }
+    ]
+  }
+}

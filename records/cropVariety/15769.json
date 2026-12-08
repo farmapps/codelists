@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "15769",
+    "name": "Montneige",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Montneige"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "15769",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.nematodeTest",
+  "listEntry": {
+    "entryId": "0",
+    "name": "Geen onderzoek",
+    "added": "2015-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Geen onderzoek"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "0",
+        "schemeId": "cl045"
+      }
+    ]
+  }
+}

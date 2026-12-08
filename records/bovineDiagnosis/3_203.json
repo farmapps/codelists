@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.bovineDiagnosis",
+  "listEntry": {
+    "entryId": "3_203",
+    "name": "Knik",
+    "added": "2018-09-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Knik"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "203",
+        "schemeId": "cl772"
+      }
+    ]
+  },
+  "diagnosisType": "3"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.organisation",
+  "listEntry": {
+    "entryId": "TOPONIONS",
+    "name": "Top Onions",
+    "added": "2019-03-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Top Onions"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TOPONIONS",
+        "schemeId": "cl031"
+      }
+    ]
+  }
+}

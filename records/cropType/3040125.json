@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040125",
+    "name": "Dracaena",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cordyline"
+      },
+      {
+        "lang": "fr",
+        "name": "Cordyline"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040125",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "botanicalName": "Cordyline sp",
+  "eppoCode": "CDLSS"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.fieldUse",
+  "listEntry": {
+    "entryId": "242",
+    "name": "Op stellingen, wachtbed",
+    "added": "2015-07-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Op stellingen, wachtbed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "242",
+        "schemeId": "cl888"
+      }
+    ]
+  }
+}

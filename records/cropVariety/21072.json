@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.cropVariety",
+  "listEntry": {
+    "entryId": "21072",
+    "name": "Gavilan",
+    "added": "2026-11-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gavilan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21072",
+        "schemeId": "cl232"
+      }
+    ]
+  }
+}
