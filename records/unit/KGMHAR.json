@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "KGMHAR",
+    "name": "kilogram per hectare",
+    "added": "2014-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kilogram per hectare"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KGMHAR",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "kg/ha",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.nutrient",
+  "listEntry": {
+    "entryId": "40",
+    "name": "P2O5-oplosbaar in 2% citroenzuur",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "P2O5-oplosbaar in 2% citroenzuur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "40",
+        "schemeId": "nl.agroconnect.codelist.cl363"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "parentChild": "child"
+}

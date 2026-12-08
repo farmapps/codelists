@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MGMKG",
+    "name": "milligram per kilogram",
+    "added": "2014-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "milligram per kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MGMKG",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "mg/kg",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

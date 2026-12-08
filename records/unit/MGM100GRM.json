@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MGM100GRM",
+    "name": "milligram per hundred gram",
+    "added": "2014-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "milligram per 100 gram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MGM100GRM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "mg/100g",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

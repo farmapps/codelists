@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "P1",
+    "name": "percent",
+    "added": "2013-09-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "percent"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "P1",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "%",
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

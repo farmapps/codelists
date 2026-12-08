@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "59",
+    "name": "part per million",
+    "added": "2014-10-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "aantal per miljoen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "59",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "ppm",
+  "unitType": "composed",
+  "uneceCommonCode": true
+}

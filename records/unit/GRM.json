@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "GRM",
+    "name": "gram",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "gram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GRM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "g",
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

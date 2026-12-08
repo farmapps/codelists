@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MC100GRM",
+    "name": "microgram per hectogram",
+    "added": "2022-02-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "microgram per 100 gram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MC100GRM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "µg/hg",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

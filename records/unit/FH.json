@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "FH",
+    "name": "micromole",
+    "added": "2022-06-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "micromol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FH",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "µmol",
+  "uneceCommonCode": true
+}

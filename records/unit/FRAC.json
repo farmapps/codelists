@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "FRAC",
+    "name": "fraction",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "fractie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FRAC",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "unitType": "basic",
+  "uneceCommonCode": false
+}

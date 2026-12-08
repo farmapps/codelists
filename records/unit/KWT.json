@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "KWT",
+    "name": "kilowatt",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kilowatt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KWT",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "kW",
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "KVEGRM",
+    "name": "KVE per gram",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kve per gram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KVEGRM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "kve/g",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

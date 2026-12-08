@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MGMKGF",
+    "name": "milligram per kilogram fat",
+    "added": "2025-05-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "milligram per kilogram vet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MGMKGF",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "mg/kg fat",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

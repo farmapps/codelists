@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.nutrient",
+  "listEntry": {
+    "entryId": "37",
+    "name": "P2O5-oplosbaar in water en neutraal ammoniumcitraat",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "P2O5-oplosbaar in water en neutraal ammoniumcitraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "37",
+        "schemeId": "nl.agroconnect.codelist.cl363"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "parentChild": "child"
+}

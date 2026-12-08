@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.nutrient",
+  "listEntry": {
+    "entryId": "45",
+    "name": "Cu-EDTA",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cu-EDTA"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "45",
+        "schemeId": "nl.agroconnect.codelist.cl363"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "parentChild": "child"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "VEMKGM",
+    "name": "VEM per kilogram",
+    "added": "2015-09-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "VEM per kg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VEMKGM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "VEM/kg",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

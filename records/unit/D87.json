@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "D87",
+    "name": "millimol per kilogram",
+    "added": "2014-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "millimol per kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "D87",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "mmol/kg",
+  "unitType": "composed",
+  "uneceCommonCode": true
+}

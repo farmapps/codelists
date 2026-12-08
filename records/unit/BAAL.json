@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "BAAL",
+    "name": "baal",
+    "added": "2020-02-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "baal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BAAL",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "unitType": "basic",
+  "uneceCommonCode": false
+}

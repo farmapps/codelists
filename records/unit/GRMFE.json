@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "GRMFE",
+    "name": "gram per FE",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "gram per FE"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GRMFE",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

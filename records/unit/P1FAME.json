@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "P1FAME",
+    "name": "percent FAME",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "procent FAME"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "P1FAME",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "unitType": "basic",
+  "uneceCommonCode": false
+}

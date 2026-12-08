@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.nutrient",
+  "listEntry": {
+    "entryId": "11",
+    "name": "Cu-total",
+    "added": "2013-01-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cu-totaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11",
+        "schemeId": "nl.agroconnect.codelist.cl363"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "parentChild": "parent"
+}

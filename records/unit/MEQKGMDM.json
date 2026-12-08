@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MEQKGMDM",
+    "name": "milli equivalent per kilogram dry matter",
+    "added": "2023-09-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "milli equivalent per kg droge stof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MEQKGMDM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "mEq/kg ds",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

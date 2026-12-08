@@ -1,0 +1,15 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "CMQ",
+    "name": "cubic centimetre",
+    "added": "2020-08-24T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "CMQ",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "uneceCommonCode": true
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "C15KGM",
+    "name": "millijoule per kilogram",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "millijoule per kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "C15KGM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "mJ/kg",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

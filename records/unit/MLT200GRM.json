@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MLT200GRM",
+    "name": "millilitre per 200 gram",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "milliliter per 200 gram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MLT200GRM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "ml/200g",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

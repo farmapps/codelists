@@ -1,0 +1,16 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "GLI",
+    "name": "gallon (UK)",
+    "added": "2020-08-24T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "GLI",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

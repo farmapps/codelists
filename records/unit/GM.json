@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "GM",
+    "name": "gram per square metre",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "gram per m2"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "g/m2",
+  "unitType": "composed",
+  "uneceCommonCode": true
+}

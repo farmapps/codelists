@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "3B",
+    "name": "megajoule",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "megajoule"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3B",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "MJ",
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

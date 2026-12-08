@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "KWHKMT",
+    "name": "kilowatt hour per kilometre",
+    "added": "2025-12-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kilowattuur per kilometer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KWHKMT",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "kWh/km",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

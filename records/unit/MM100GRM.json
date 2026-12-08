@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MM100GRM",
+    "name": "millimole/100 gram",
+    "added": "2022-02-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "mmol/100 gram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MM100GRM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "mmol/100 gram",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

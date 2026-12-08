@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MTQHUR",
+    "name": "kubieke meter per uur",
+    "added": "2020-06-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kubieke meter per uur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MTQHUR",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

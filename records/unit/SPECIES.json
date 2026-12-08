@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "SPECIES",
+    "name": "species",
+    "added": "2016-05-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "soort"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SPECIES",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "soort",
+  "unitType": "basic",
+  "uneceCommonCode": false
+}

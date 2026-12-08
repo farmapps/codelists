@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "PER100KGM",
+    "name": "per 100 kilogram",
+    "added": "2018-10-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "per 100 kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PER100KGM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "per 100kg",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "LTR100LTR",
+    "name": "litre per 100 litre",
+    "added": "2016-03-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "liter per 100 liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LTR100LTR",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "l/100 l",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

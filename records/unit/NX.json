@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "NX",
+    "name": "part per thousand",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "aantal per duizend"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NX",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "ppt",
+  "unitType": "composed",
+  "uneceCommonCode": true
+}

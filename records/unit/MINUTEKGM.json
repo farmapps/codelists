@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MINUTEKGM",
+    "name": "minuut per kilogram",
+    "added": "2015-07-24T00:00:00Z",
+    "deleted": "2015-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "minuut per kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MINUTEKGM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

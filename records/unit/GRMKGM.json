@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "GRMKGM",
+    "name": "gram per kilogram",
+    "added": "2013-09-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "gram per kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GRMKGM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "g/kg",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

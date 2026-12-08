@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MC",
+    "name": "microgram",
+    "added": "2014-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "microgram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MC",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "µg of mcg",
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "GRM100GRM",
+    "name": "gram per hundred gram",
+    "added": "2018-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "gram per 100 gram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GRM100GRM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "g/100g",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

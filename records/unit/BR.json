@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "BR",
+    "name": "brick pak",
+    "added": "2016-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "brick pak"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BR",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "unitType": "basic",
+  "uneceCommonCode": false
+}

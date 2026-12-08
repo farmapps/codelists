@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MGMLTR",
+    "name": "milligram/liter",
+    "added": "2014-05-19T00:00:00Z",
+    "deleted": "2015-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "milligram/liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MGMLTR",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

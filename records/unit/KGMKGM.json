@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "KGMKGM",
+    "name": "kilogram per kilogram",
+    "added": "2017-10-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kilogram per kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KGMKGM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "kg/kg",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

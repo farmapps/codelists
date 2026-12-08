@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "FAH",
+    "name": "degree Fahrenheit",
+    "added": "2013-12-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "graden Fahrenheit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FAH",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "°F",
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

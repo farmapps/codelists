@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MTK",
+    "name": "square metre",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "vierkante meter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MTK",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "m2",
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "LOR011",
+    "name": "Number/ 600mL",
+    "added": "2015-09-14T00:00:00Z",
+    "modified": "2015-10-21T00:00:00Z",
+    "deleted": "2020-02-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantal per 600mL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LOR011",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

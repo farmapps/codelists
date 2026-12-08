@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MCALKGM",
+    "name": "megacalorie per kilogram",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "mcal per kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MCALKGM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "Mcal/kg",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MBR",
+    "name": "millibar",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "millibar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MBR",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "mbar",
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

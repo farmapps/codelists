@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "C15",
+    "name": "millijoule",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "millijoule"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "C15",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "mJ",
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "CO2EQFPCM",
+    "name": "kilogram CO2 equivalent per kilogram fat and protein corrected milk",
+    "added": "2020-12-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kg CO2-eq/kg FPCM",
+        "description": "kilogrammen CO2 equivalenten / kilogram Fat Protein Corrected Milk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CO2EQFPCM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

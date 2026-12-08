@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "PERITEM",
+    "name": "per item",
+    "added": "2018-10-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "per stuk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PERITEM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "per item",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "LOR013",
+    "name": "Number/ 1000mL",
+    "added": "2015-09-14T00:00:00Z",
+    "deleted": "2015-10-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aantal per 1000mL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LOR013",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

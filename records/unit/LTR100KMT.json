@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "LTR100KMT",
+    "name": "litre per 100kilimetre",
+    "added": "2025-12-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "liter per 100 kilometer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LTR100KMT",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "ltr/100km",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

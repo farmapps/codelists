@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MSCME",
+    "name": "milliSiemens/centimeter",
+    "added": "2021-03-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "milliSiemens/centimeter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MSCME",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "mS/cm",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

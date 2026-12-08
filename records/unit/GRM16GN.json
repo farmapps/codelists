@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "GRM16GN",
+    "name": "?",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "gram per 16gN"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GRM16GN",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "g/16gN",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

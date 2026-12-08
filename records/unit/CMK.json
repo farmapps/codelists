@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "CMK",
+    "name": "square centimetre",
+    "added": "2023-09-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "vierkante centimeter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CMK",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

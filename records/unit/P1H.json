@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "P1H",
+    "name": "percent per hour",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "procent per uur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "P1H",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "%/h",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

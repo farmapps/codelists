@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MLT",
+    "name": "millilitre",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "milliliter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MLT",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "ml",
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

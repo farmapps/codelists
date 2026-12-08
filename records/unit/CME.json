@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "CME",
+    "name": "centimetre",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "centimeter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CME",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "cm",
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

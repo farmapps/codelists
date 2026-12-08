@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MTQ",
+    "name": "cubic metre",
+    "added": "2015-09-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kubieke meter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MTQ",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "m3",
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

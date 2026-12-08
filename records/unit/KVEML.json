@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "KVEML",
+    "name": "KVE per millilitre",
+    "added": "2022-02-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kve per milliliter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KVEML",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "kve/ml",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

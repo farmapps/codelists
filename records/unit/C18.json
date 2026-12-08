@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "C18",
+    "name": "millimole",
+    "added": "2014-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "millimol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "C18",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "mmol",
+  "unitType": "basic",
+  "uneceCommonCode": true
+}

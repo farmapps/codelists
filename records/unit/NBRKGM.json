@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "NBRKGM",
+    "name": "number per kilogram",
+    "added": "2018-09-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "aantal per kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NBRKGM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "count/kg",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

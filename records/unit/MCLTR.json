@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MCLTR",
+    "name": "microgram per liter",
+    "added": "2015-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "microgram per liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MCLTR",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "µg/l of mcg/l",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

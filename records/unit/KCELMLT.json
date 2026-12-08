@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "KCELMLT",
+    "name": "10^3 cells per ml",
+    "added": "2022-02-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "10^3 cellen per ml"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KCELMLT",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "10^3 cellen per ml",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

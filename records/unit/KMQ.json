@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "KMQ",
+    "name": "kilogram per cubic metre",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kg per kubieke meter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KMQ",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "kg/m3",
+  "unitType": "composed",
+  "uneceCommonCode": true
+}

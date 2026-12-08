@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "CMQHAR",
+    "name": "cubic centimeter per hectare",
+    "added": "2020-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kubieke cm per hectare"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CMQHAR",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "cubic centimetre",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

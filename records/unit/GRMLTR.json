@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "GRMLTR",
+    "name": "gram per liter",
+    "description": "Replaced by GL",
+    "added": "2013-09-30T00:00:00Z",
+    "deleted": "2014-04-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "gram per liter",
+        "description": "vervangen door GL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GRMLTR",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

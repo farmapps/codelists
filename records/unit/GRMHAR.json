@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "GRMHAR",
+    "name": "gram per hectare",
+    "added": "2015-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "gram per hectare"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "GRMHAR",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "g/ha",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "100KGM",
+    "name": "100 kilogram",
+    "added": "2020-04-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "100 kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "100KGM",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "100kg",
+  "unitType": "basic",
+  "uneceCommonCode": false
+}

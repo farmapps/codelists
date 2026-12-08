@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "NMRHAR",
+    "name": "number per hectare",
+    "added": "2013-10-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "eenheden per hectare"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NMRHAR",
+        "schemeId": "nl.agroconnect.codelist.cl020"
+      }
+    ]
+  },
+  "symbol": "count/ha",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}
