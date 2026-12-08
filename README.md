@@ -97,6 +97,20 @@ with their code as record key, e.g. with `com.atproto.repo.putRecord` or batched
 `com.atproto.repo.applyWrites`. There are about 26,000 records, so batch the writes and
 stay within the PDS rate limits.
 
+## Space and permission set
+
+- `nl.agroconnect.codelist.space` declares a space type for code list records. The space
+  key (`key: any`) names a code list set.
+- `nl.agroconnect.codelist.authManage` is a permission set that an app can request. It
+  grants read, create, update and delete on those collections in any
+  `nl.agroconnect.codelist.space`, and create, update and delete in the user's own
+  repository.
+
+For now both are limited to the collections of the code lists in `docs/min clset.txt`.
+That list also names mapping tables (CL264, CL290, CL296, CL421, CL510, CL889). They are
+not converted, so they have no collection. When a list is added to the set, add its
+collection to both files.
+
 ## Lists that are not converted
 
 Mapping tables (e.g. CL264, CL296, CL421), drafts, files that do not contain one code list,

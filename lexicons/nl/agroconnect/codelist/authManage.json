@@ -1,0 +1,100 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.authManage",
+  "defs": {
+    "main": {
+      "type": "permission-set",
+      "title": "Manage AgroConnect code lists",
+      "title:lang": {
+        "nl": "AgroConnect codelijsten beheren"
+      },
+      "detail": "Read and maintain AgroConnect code list records in code list spaces and publish them in your repository.",
+      "detail:lang": {
+        "nl": "AgroConnect codelijstrecords lezen en beheren in codelijst-spaces en publiceren in je repository."
+      },
+      "permissions": [
+        {
+          "type": "permission",
+          "resource": "space",
+          "spaceType": "nl.agroconnect.codelist.space",
+          "authority": "*",
+          "collection": [
+            "nl.agroconnect.codelist.allocationType",
+            "nl.agroconnect.codelist.cropFieldCharacteristic",
+            "nl.agroconnect.codelist.cropProductionPurpose",
+            "nl.agroconnect.codelist.cropType",
+            "nl.agroconnect.codelist.cropVariety",
+            "nl.agroconnect.codelist.cultivationGroup",
+            "nl.agroconnect.codelist.culturalPractice",
+            "nl.agroconnect.codelist.culturalPracticeDetail",
+            "nl.agroconnect.codelist.feedAnalysisParameter",
+            "nl.agroconnect.codelist.fertilizer",
+            "nl.agroconnect.codelist.fieldPhase",
+            "nl.agroconnect.codelist.fieldUse",
+            "nl.agroconnect.codelist.greenManure",
+            "nl.agroconnect.codelist.irrigationWaterSource",
+            "nl.agroconnect.codelist.manureAnalysisParameter",
+            "nl.agroconnect.codelist.nutrient",
+            "nl.agroconnect.codelist.operationMainCategory",
+            "nl.agroconnect.codelist.operationStatus",
+            "nl.agroconnect.codelist.operationTechnique",
+            "nl.agroconnect.codelist.operationType",
+            "nl.agroconnect.codelist.rvoCropCategory",
+            "nl.agroconnect.codelist.rvoCropType",
+            "nl.agroconnect.codelist.rvoUseTitle",
+            "nl.agroconnect.codelist.soilBiologicalParameter",
+            "nl.agroconnect.codelist.soilChemicalParameter",
+            "nl.agroconnect.codelist.soilTextureClass",
+            "nl.agroconnect.codelist.soilType",
+            "nl.agroconnect.codelist.unit"
+          ],
+          "action": [
+            "read",
+            "create",
+            "update",
+            "delete"
+          ]
+        },
+        {
+          "type": "permission",
+          "resource": "repo",
+          "collection": [
+            "nl.agroconnect.codelist.allocationType",
+            "nl.agroconnect.codelist.cropFieldCharacteristic",
+            "nl.agroconnect.codelist.cropProductionPurpose",
+            "nl.agroconnect.codelist.cropType",
+            "nl.agroconnect.codelist.cropVariety",
+            "nl.agroconnect.codelist.cultivationGroup",
+            "nl.agroconnect.codelist.culturalPractice",
+            "nl.agroconnect.codelist.culturalPracticeDetail",
+            "nl.agroconnect.codelist.feedAnalysisParameter",
+            "nl.agroconnect.codelist.fertilizer",
+            "nl.agroconnect.codelist.fieldPhase",
+            "nl.agroconnect.codelist.fieldUse",
+            "nl.agroconnect.codelist.greenManure",
+            "nl.agroconnect.codelist.irrigationWaterSource",
+            "nl.agroconnect.codelist.manureAnalysisParameter",
+            "nl.agroconnect.codelist.nutrient",
+            "nl.agroconnect.codelist.operationMainCategory",
+            "nl.agroconnect.codelist.operationStatus",
+            "nl.agroconnect.codelist.operationTechnique",
+            "nl.agroconnect.codelist.operationType",
+            "nl.agroconnect.codelist.rvoCropCategory",
+            "nl.agroconnect.codelist.rvoCropType",
+            "nl.agroconnect.codelist.rvoUseTitle",
+            "nl.agroconnect.codelist.soilBiologicalParameter",
+            "nl.agroconnect.codelist.soilChemicalParameter",
+            "nl.agroconnect.codelist.soilTextureClass",
+            "nl.agroconnect.codelist.soilType",
+            "nl.agroconnect.codelist.unit"
+          ],
+          "action": [
+            "create",
+            "update",
+            "delete"
+          ]
+        }
+      ]
+    }
+  }
+}
