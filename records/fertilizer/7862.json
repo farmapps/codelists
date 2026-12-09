@@ -17,5 +17,48 @@
         "schemeId": "cl022"
       }
     ]
-  }
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 4
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "15"
+      },
+      "value": 3
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "67"
+      },
+      "value": 3
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "17"
+      },
+      "value": 9
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "9"
+      },
+      "value": 1
+    }
+  ],
+  "compositionText": "1+O1532+L1532:A1532:X1532"
 }

@@ -20,14 +20,11 @@ npm start          # copies lexicons and records into public/, then http://127.0
 
 `npm start` runs `scripts/dev-data.mjs` first. That script copies the lexicons and records
 of this repository into `public/lexicons` and `public/dev-records`; both are git-ignored.
-The fertilizer lexicon and records are taken from the
-[fertilizer proposal](../docs/proposals/fertilizer-lexicon/README.md), the test case for
-the editor, together with the nutrient and unit codes that proposal adds:
+The fertilizer records, with their composition, are the test case for the editor. To try
+other fertilizer records:
 
 ```sh
-node scripts/dev-data.mjs                                    # proposal lexicon, its 1,609 records and new codes
-node scripts/dev-data.mjs --fertilizer-records <dir>         # proposal lexicon, fertilizer records from <dir>
-node scripts/dev-data.mjs --published-fertilizer             # the fertilizer lexicon and records of this repository
+node scripts/dev-data.mjs --fertilizer-records <dir>         # fertilizer records from <dir>
 ```
 
 Use 127.0.0.1, not localhost: the OAuth loopback client only accepts the IP address.
@@ -106,4 +103,4 @@ npm test
 
 The edit model test runs every record in `public/dev-records` through the edit model and
 back, and validates the result with `@atproto/lexicon`. That is all 212 collections of this
-repository, plus the fertilizer records of the proposal.
+repository.

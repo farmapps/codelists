@@ -17,5 +17,14 @@
         "schemeId": "cl022"
       }
     ]
-  }
+  },
+  "fertilizerType": "inorganic",
+  "density": {
+    "value": 1370
+  },
+  "amountUnit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTR"
+  },
+  "compositionText": "215 g/l Mo"
 }

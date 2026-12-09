@@ -17,5 +17,42 @@
         "schemeId": "cl022"
       }
     ]
-  }
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "scaleFactor": -1,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 30
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "15"
+      },
+      "value": 91
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "42"
+      },
+      "value": 16
+    }
+  ],
+  "density": {
+    "value": 1100
+  },
+  "amountUnit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTR"
+  },
+  "compositionText": "1,6% SO3"
 }

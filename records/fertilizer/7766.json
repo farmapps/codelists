@@ -18,5 +18,49 @@
         "schemeId": "cl022"
       }
     ]
-  }
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "scaleFactor": -1,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 14
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "18"
+      },
+      "value": 2
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "11"
+      },
+      "value": 8
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "24"
+      },
+      "value": 12
+    }
+  ],
+  "density": {
+    "value": 1230
+  },
+  "amountUnit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTR"
+  },
+  "compositionText": "1,4%N; 0,8%Cu; 0,2%Mn; 1,2%Zn"
 }

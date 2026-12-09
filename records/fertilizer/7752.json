@@ -17,5 +17,13 @@
         "schemeId": "cl022"
       }
     ]
+  },
+  "fertilizerType": "inorganic",
+  "density": {
+    "value": 1407
+  },
+  "amountUnit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTR"
   }
 }

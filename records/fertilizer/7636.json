@@ -18,5 +18,34 @@
         "schemeId": "cl022"
       }
     ]
-  }
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 5
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "17"
+      },
+      "value": 8
+    }
+  ],
+  "density": {
+    "value": 1230
+  },
+  "amountUnit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTR"
+  },
+  "compositionText": "5%N, 8%CaO"
 }

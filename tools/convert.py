@@ -30,9 +30,17 @@ Configuration per list (tools/codelists.json, "lists" -> "CLnnn"):
   extra        record property -> {"col": spec, "map": {...}, "ref": list nsid,
                "type": "string"|"boolean"|"integer"}; see lexicon generation below
   fixup        name of a Python fixup function in FIXUPS
+  add          code -> {en, nl, added (yyyy-mm-dd), extra: {property: raw cell value}}: codes
+               that are not in the spreadsheet (yet), converted like a row
+  restore      code -> date (yyyy-mm-dd): deleted codes that are still used; the deleted
+               date is removed and modified set
+  composition  CL022: mapping of the fertilizer columns (type, unit, one column per nutrient
+               -> CL363 code, density, composition text, amount unit), see add_composition
   manual_lexicon  true when the lexicon file is maintained by hand
 """
+import collections
 import datetime
+import decimal
 import glob
 import io
 import json
@@ -214,6 +222,74 @@ def find_header(rows, spec):
     return None
 
 
+def iso_date(value):
+    """yyyy-mm-dd (used in tools/codelists.json) -> atproto datetime, or None."""
+    if value and re.fullmatch(r'\d{4}-\d{2}-\d{2}', value):
+        return value + 'T00:00:00Z'
+    return None
+
+
+def scaled(value):
+    """A cell value as (Decimal, exponent of its last decimal, at most 0)."""
+    d = decimal.Decimal('%.10g' % float(value)).normalize()
+    return d, min(d.as_tuple().exponent, 0)
+
+
+def composition_columns(sheet, c):
+    cols = [c['type']['col'], c['unit']['col'], *c['nutrients'], *c['empty'], c['density'], c['text'],
+            c['amount_unit']['col']]
+    return [sheet.index(h) for h in cols]
+
+
+def check_composition(sheet, c):
+    composition_columns(sheet, c)  # raises KeyError when a column is missing
+    for h in c['empty']:
+        i = sheet.index(h)
+        if any(i < len(r) and r[i].strip() not in EMPTY for r in sheet.rows[sheet.header_row + 1:]):
+            raise ValueError(f'column {h!r} has values but no nutrient code (composition.empty)')
+
+
+def add_composition(record, sheet, r, c, units, report):
+    """CL022: type, composition, density, amount unit and composition text of a fertilizer."""
+    nsid = lambda name, content: {'listId': f'{NSID_PREFIX}.{name}', 'content': content}  # noqa: E731
+    stats = report['composition']
+    t = sheet.value(r, c['type']['col'])
+    if t:
+        record['fertilizerType'] = c['type']['map'][t]
+        stats[record['fertilizerType']] += 1
+    values = [(n, sheet.value(r, h)) for h, n in c['nutrients'].items() if sheet.value(r, h)]
+    if values:
+        uom = sheet.value(r, c['unit']['col'])
+        unit = c['unit']['map'].get(uom)
+        if unit is None or unit not in units:
+            report['unknown_units'].add(uom)
+        else:
+            parsed = [(n, *scaled(v)) for n, v in values]
+            sf = min(e for _, _, e in parsed)
+            record['unitOfMeasurement'] = nsid('unit', unit)  # one unit for all values
+            if sf:
+                record['scaleFactor'] = sf
+            record['composition'] = [{'nutrient': nsid('nutrient', n), 'value': int(d.scaleb(-sf))}
+                                     for n, d, _ in parsed]
+            stats['with composition'] += 1
+            stats['composition values'] += len(parsed)
+    density = sheet.value(r, c['density'])
+    if density:
+        d, e = scaled(density)
+        record['density'] = {'value': int(d.scaleb(-e))} | ({'scaleFactor': e} if e else {})
+        stats['with density'] += 1
+    note = sheet.value(r, c['amount_unit']['col']).lower()
+    for text, unit in c['amount_unit']['match'].items():
+        if text in note:
+            record['amountUnit'] = nsid('unit', unit)
+            stats['with amount unit'] += 1
+            break
+    text = sheet.value(r, c['text'])
+    if text:
+        record['compositionText'] = truncate(text, 300)
+        stats['with composition text'] += 1
+
+
 # ---------------------------------------------------------------- conversion
 
 def convert(cl, cfg, zf, units, overview, tmp):
@@ -241,7 +317,7 @@ def convert(cl, cfg, zf, units, overview, tmp):
     extra = cfg.get('extra', {})
     fixup = FIXUPS.get(cfg.get('fixup'))
     report = {'skipped': [], 'fallback_added': 0, 'truncated': 0, 'unknown_units': set(),
-              'rkey_changed': 0, 'duplicates': []}
+              'rkey_changed': 0, 'duplicates': [], 'composition': collections.Counter()}
 
     def code_of(r):
         if isinstance(cols['code'], dict):
@@ -251,7 +327,7 @@ def convert(cl, cfg, zf, units, overview, tmp):
     list_added = excel_date(overview.get(cl, {}).get('added')) or \
         f"{re.search(r'v(\d{4})', cfg['file']).group(1)}-01-01T00:00:00Z"
     accepted_ids = {cl} | set(cfg.get('listid_also', []))
-    records, seen = {}, {}
+    rows = []
     for r in sheet.rows[sheet.header_row + 1:]:
         if not any(r):
             continue
@@ -267,8 +343,23 @@ def convert(cl, cfg, zf, units, overview, tmp):
         f['code'] = code
         f['extra'] = {p: sheet.value(r, x['col']) for p, x in extra.items()}
         f['description'] = ''
+        f['row'] = r
         if fixup:
             f = fixup(f)
+        rows.append(f)
+    # codes that are not (or no longer) in the spreadsheet; see "add" in the module docstring
+    for code, a in cfg.get('add', {}).items():
+        f = {role: '' for role in ROLES} | {k: v for k, v in a.items() if k != 'extra'}
+        f.update(code=code, description='', row=None,
+                 extra={p: a.get('extra', {}).get(p, '') for p in extra})
+        rows.append(f)
+
+    composition = cfg.get('composition')
+    if composition:
+        check_composition(sheet, composition)
+    records, seen = {}, {}
+    for f in rows:
+        r = f['row']
         code = f['code']
         name = f['en'] or f['nl'] or f['de'] or f['fr']
         if not name:
@@ -307,7 +398,7 @@ def convert(cl, cfg, zf, units, overview, tmp):
             entry['description'] = f['description']
         elif f['notes'] and notes_lang == 'en':
             entry['description'] = truncate(f['notes'], 300)
-        added = excel_date(f['added'])
+        added = excel_date(f['added']) or iso_date(f['added'])
         if not added:
             added = list_added
             report['fallback_added'] += 1
@@ -354,6 +445,11 @@ def convert(cl, cfg, zf, units, overview, tmp):
             else:
                 value = truncate(raw, 1000)
             record[prop] = value
+        if composition and r is not None:
+            add_composition(record, sheet, r, composition, units, report)
+        if rkey in cfg.get('restore', {}):
+            entry.pop('deleted', None)
+            entry['modified'] = iso_date(cfg['restore'][rkey])
         records[rkey] = record
 
     used = set()
@@ -363,6 +459,8 @@ def convert(cl, cfg, zf, units, overview, tmp):
         used.update(sheet.used(x['col']))
     if listid_col is not None:
         used.add(listid_col)
+    if composition:
+        used.update(composition_columns(sheet, composition))
     if cfg.get('key'):
         used.update(sheet.used(re.sub(r'\{@[^}]+\}', '', cfg['key'])))
     unused = [h for i, h in enumerate(sheet.rows[sheet.header_row]) if h.strip() and i not in used]
@@ -448,6 +546,12 @@ def write_report(results, skipped_lists, config):
             notes.append(f"{rep['truncated']} names truncated to {MAX_NAME} characters")
         if rep['unknown_units']:
             notes.append(f"unit codes not in CL020 dropped: {', '.join(sorted(rep['unknown_units']))}")
+        if rep['composition']:
+            notes.append('composition: ' + ', '.join(f'{v} {k}' for k, v in sorted(rep['composition'].items())))
+        if cfg.get('add'):
+            notes.append(f"codes added that are not in the spreadsheet: {', '.join(cfg['add'])}")
+        if cfg.get('restore'):
+            notes.append(f"deleted codes restored: {', '.join(cfg['restore'])}")
         if rep['unused']:
             notes.append('not converted: ' + ', '.join(re.sub(r'\s+', ' ', h) for h in rep['unused']))
         lines.append(f"| {cl} | `{cfg['lexicon']}` | {cfg['file']} | {len(records)} | {deleted} | "

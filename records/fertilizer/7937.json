@@ -16,5 +16,9 @@
         "schemeId": "cl022"
       }
     ]
+  },
+  "fertilizerType": "inorganic",
+  "density": {
+    "value": 1200
   }
 }

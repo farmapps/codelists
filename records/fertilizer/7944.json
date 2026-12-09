@@ -16,5 +16,23 @@
         "schemeId": "cl022"
       }
     ]
-  }
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "80"
+      },
+      "value": 12
+    }
+  ],
+  "density": {
+    "value": 1120
+  },
+  "compositionText": "pH 8,3, Organische stof 12%, Droge stof 19,2%"
 }

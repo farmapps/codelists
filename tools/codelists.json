@@ -237,6 +237,18 @@
     "modified": "Changed",
     "deleted": "Depricated",
     "notes": "Notes"
+   },
+   "add": {
+    "KGM100LTR": {
+     "en": "kilogram per 100 litre",
+     "nl": "kilogram per 100 liter",
+     "added": "2026-12-09",
+     "extra": {
+      "symbol": "kg/100 l",
+      "unitType": "Unit, composed",
+      "uneceCommonCode": "0"
+     }
+    }
    }
   },
   "CL021": {
@@ -262,6 +274,60 @@
     "deleted": "Vervallen",
     "notes": "Opmerking",
     "en": "Description"
+   },
+   "manual_lexicon": true,
+   "composition": {
+    "type": {
+     "col": "Type",
+     "map": {
+      "MAN": "inorganic",
+      "MOR": "organic",
+      "MOR/MAN": "organoMineral"
+     }
+    },
+    "unit": {
+     "col": "UoM",
+     "map": {
+      "%": "P1",
+      "kg/ton": "KGMTNE",
+      "g/l": "GL",
+      "kg/100L": "KGM100LTR"
+     }
+    },
+    "nutrients": {
+     "Org. subst.": "80",
+     "N": "1",
+     "NH4": "6",
+     "Nitraat": "66",
+     "P2O5": "15",
+     "K2O": "67",
+     "SO3": "42",
+     "S-water oplosbaar": "22",
+     "Fe": "12",
+     "NaO": "10",
+     "CaO": "17",
+     "Mn": "18",
+     "Cu": "11",
+     "MgO": "9",
+     "Mg": "68",
+     "Zn": "24",
+     "Bo": "23",
+     "Si": "69",
+     "Mo": "25"
+    },
+    "empty": [
+     "NH3",
+     "Ca"
+    ],
+    "density": "Density g/l",
+    "text": "Samenstelling",
+    "amount_unit": {
+     "col": "Opmerking",
+     "match": {
+      "uitgedrukt in liter": "LTR",
+      "uitgedrukt in kg": "KGM"
+     }
+    }
    }
   },
   "CL023": {
@@ -1365,6 +1431,47 @@
     "en": "naam Engels",
     "added": "Datum toegevoegd",
     "deleted": "Datum vervallen"
+   },
+   "add": {
+    "66": {
+     "en": "NO3",
+     "nl": "NO3 (nitraat)",
+     "added": "2026-12-09",
+     "extra": {
+      "unit": "procent",
+      "parentChild": "C"
+     }
+    },
+    "67": {
+     "en": "K2O-total",
+     "nl": "K2O-totaal",
+     "added": "2026-12-09",
+     "extra": {
+      "unit": "procent",
+      "parentChild": "P"
+     }
+    },
+    "68": {
+     "en": "Mg",
+     "nl": "Mg",
+     "added": "2026-12-09",
+     "extra": {
+      "unit": "procent",
+      "parentChild": "P"
+     }
+    },
+    "69": {
+     "en": "Si",
+     "nl": "Si",
+     "added": "2026-12-09",
+     "extra": {
+      "unit": "procent",
+      "parentChild": "P"
+     }
+    }
+   },
+   "restore": {
+    "22": "2026-12-09"
    }
   },
   "CL364": {

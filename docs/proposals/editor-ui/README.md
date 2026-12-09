@@ -5,7 +5,7 @@ Status: draft, for discussion.
 A web application to view and edit the code list records published in the code list
 space. It generates its forms from the lexicons, so it works for every code list without
 code per list. That includes the fertilizer lexicon with composition
-([proposal](../fertilizer-lexicon/README.md)).
+([CL022](../../../README.md#fertilizer-composition-cl022)).
 
 Stack: Angular 22 (standalone components, signals, zoneless, signal forms), Angular
 Material 22, and the official atproto TypeScript packages.
@@ -239,12 +239,12 @@ These come on top of the lexicon. They are the same for every list:
 
 ## Walkthrough: fertilizer
 
-What the editor shows for the [draft fertilizer lexicon](../fertilizer-lexicon/lexicons/nl/agroconnect/codelist/fertilizer.json):
+What the editor shows for the [fertilizer lexicon](../../../lexicons/nl/agroconnect/codelist/fertilizer.json):
 
 | Field | Control |
 |---|---|
 | `listEntry` | Header: code 2501 (read-only), English name, tabs for the Dutch name and description, dates |
-| `fertilizerType` | Autocomplete: organic / anorganic / organoMineral, or another value |
+| `fertilizerType` | Autocomplete: organic / inorganic / organoMineral, or another value |
 | `unitOfMeasurement` | Code picker on the units list: `KGMTNE` – kilogram per tonne |
 | `composition` | A list with one row per nutrient: a code picker on the nutrient list (`1` – N-total) and a decimal field (8.5). Rows can be added, removed and reordered. |
 | `scaleFactor` | Not shown; calculated from the composition values when saving |

@@ -53,6 +53,64 @@ for some lists. This is code 1 of the nutrient list (CL363):
 - References to other code lists use `nl.agroconnect.codelist.defs#codeType`
   (`listId` + `content`), e.g. the `unit` field refers to the units list (CL020).
 
+## Fertilizer composition (CL022)
+
+The fertilizer records describe the fertilizer itself, not only its name. This is
+Betacal-Carbo (`records/fertilizer/2501.json`), 8.5 kg N, 20.4 kg P2O5 and 0.6 kg K2O per
+ton (`listEntry` left out):
+
+```json
+"fertilizerType": "inorganic",
+"unitOfMeasurement": { "listId": "nl.agroconnect.codelist.unit", "content": "KGMTNE" },
+"scaleFactor": -1,
+"composition": [
+  { "nutrient": { "listId": "nl.agroconnect.codelist.nutrient", "content": "1" },  "value": 85 },
+  { "nutrient": { "listId": "nl.agroconnect.codelist.nutrient", "content": "15" }, "value": 204 },
+  { "nutrient": { "listId": "nl.agroconnect.codelist.nutrient", "content": "67" }, "value": 6 }
+]
+```
+
+- **Nutrients are codes, not fields.** Each nutrient column of the spreadsheet maps to a
+  code in the nutrient list (CL363), set in the `composition` entry of CL022 in
+  `tools/codelists.json`. A new element needs a CL363 code and one line there; the lexicon
+  doesn't change.
+- **Each code states the form the value is expressed in**: Nitraat is NO3 (66), not
+  N-nitrate (5).
+- **Only determined values are listed.** An empty cell is unknown, not zero; an explicit 0
+  is listed as 0.
+- **One unit per fertilizer.** `unitOfMeasurement` (a CL020 code) applies to all
+  composition values.
+- **Values are integers with one `scaleFactor` per record**: real value = value ×
+  10^scaleFactor, because atproto has no floating point numbers.
+- `fertilizerType` is `organic` (MOR), `inorganic` (MAN) or `organoMineral` (MOR/MAN).
+  `density` (g/l), `amountUnit` (from the notes: amount in litres or kg) and
+  `compositionText` (the Samenstelling column, for display only) are optional.
+
+### Codes not in the AgroConnect spreadsheets
+
+The composition needs codes that CL363 and CL020 don't have. They are added through `add`
+and `restore` in `tools/codelists.json`, and still have to be added to the AgroConnect
+spreadsheets. The numbers 66–69 are the next free ones; AgroConnect assigns the final
+codes.
+
+| List | Code | Name (en / nl) | For |
+|---|---|---|---|
+| CL363 nutrient | 66 | NO3 / NO3 (nitraat), child | column Nitraat |
+| CL363 nutrient | 67 | K2O-total / K2O-totaal, parent | column K2O (CL363 only has K2O-ws, 19) |
+| CL363 nutrient | 68 | Mg / Mg, parent | column Mg |
+| CL363 nutrient | 69 | Si / Si, parent | column Si (SiO2, 13, is a different quantity) |
+| CL363 nutrient | 22 | S-ws, **restored**: deleted in 2015 but still used | column S-water oplosbaar |
+| CL020 unit | KGM100LTR | kilogram per 100 litre / kilogram per 100 liter, `kg/100 l` | UoM kg/100L |
+
+### Known gaps in the source
+
+- `Samenstelling` sometimes names more nutrients than the columns hold (29 times in 23
+  fertilizers; 7729 says `30 %N, 20% SO3, 7% CaO, 2% MgO`, but only N is filled in). The
+  text is kept as `compositionText`, not parsed; the columns should be filled in at the
+  source.
+- Other information in the notes (source, supplier, N efficiency) stays in the description.
+- `Aangepast` is `1` instead of a date for 3385 and 3386.
+
 ## Converting the code lists
 
 Requires Python 3 (standard library only). Publishing to a space requires Go 1.27 or later.
@@ -63,8 +121,8 @@ python3 tools/convert.py CL363     # one or more lists
 ```
 
 The converter reads the spreadsheets straight from the zip. For each list it replaces
-`records/<list>/` and writes the lexicon. The lexicons of `nutrient` (CL363) and `unit`
-(CL020) are maintained by hand and are not overwritten.
+`records/<list>/` and writes the lexicon. The lexicons of `nutrient` (CL363), `unit`
+(CL020) and `fertilizer` (CL022) are maintained by hand and are not overwritten.
 
 To read the old `.xls` files (CL762, CL767), the converter needs LibreOffice Calc
 (`soffice`).
