@@ -1,0 +1,86 @@
+@let f = field();
+@let s = spec();
+@switch (widget()) {
+  @case ('hidden') {}
+  @case ('code') {
+    @if (value() === null) {
+      <div class="unset"><span class="name">{{ title() }}</span> not set</div>
+    } @else {
+      <cl-code-field [spec]="s" [field]="f" />
+    }
+  }
+  @case ('string') {
+    <mat-form-field subscriptSizing="dynamic" [title]="s.description ?? ''">
+      <mat-label>{{ title() }}</mat-label>
+      <input matInput [formField]="asString()" />
+      @if (hint()) { <mat-hint>{{ hint() }}</mat-hint> }
+      @for (e of errors(); track $index) { <mat-error>{{ e.message ?? e.kind }}</mat-error> }
+    </mat-form-field>
+  }
+  @case ('textarea') {
+    <mat-form-field subscriptSizing="dynamic" class="wide" [title]="s.description ?? ''">
+      <mat-label>{{ title() }}</mat-label>
+      <textarea matInput [formField]="asString()" rows="2"></textarea>
+      @for (e of errors(); track $index) { <mat-error>{{ e.message ?? e.kind }}</mat-error> }
+    </mat-form-field>
+  }
+  @case ('integer') {
+    <mat-form-field subscriptSizing="dynamic" [title]="s.description ?? ''">
+      <mat-label>{{ title() }}</mat-label>
+      <input matInput type="number" step="1" [formField]="asNumber()" />
+      @for (e of errors(); track $index) { <mat-error>{{ e.message ?? e.kind }}</mat-error> }
+    </mat-form-field>
+  }
+  @case ('decimal') {
+    <mat-form-field subscriptSizing="dynamic" [title]="s.description ?? ''">
+      <mat-label>{{ title() }}</mat-label>
+      <input matInput type="number" step="any" [formField]="asNumber()" />
+      <mat-hint>decimal</mat-hint>
+      @for (e of errors(); track $index) { <mat-error>{{ e.message ?? e.kind }}</mat-error> }
+    </mat-form-field>
+  }
+  @case ('boolean') {
+    <mat-checkbox [formField]="asBoolean()">{{ title() }}</mat-checkbox>
+  }
+  @case ('object') {
+    @if (value() === null) {
+      <div class="unset"><span class="name">{{ title() }}</span> not set</div>
+    } @else if (label()) {
+      <div class="row">
+        @for (c of children(); track c.key) {
+          <cl-field [spec]="c.spec" [field]="child(c.key)" />
+        }
+      </div>
+    } @else {
+      <fieldset [title]="s.description ?? ''">
+        <legend>{{ title() }}</legend>
+        @if (s.description) { <p class="description">{{ s.description }}</p> }
+        <div class="fields">
+          @for (c of children(); track c.key) {
+            <cl-field [spec]="c.spec" [field]="child(c.key)" />
+          }
+        </div>
+      </fieldset>
+    }
+  }
+  @case ('array') {
+    <fieldset class="array" [title]="s.description ?? ''">
+      <legend>{{ title() }} <span class="count">({{ items().length }})</span></legend>
+      @if (s.description) { <p class="description">{{ s.description }}</p> }
+      @for (i of items(); track i) {
+        <div class="item">
+          <span class="index">{{ i + 1 }}</span>
+          <cl-field [spec]="itemSpec()!" [field]="child(i)" [label]="title() + ' ' + (i + 1)" />
+        </div>
+      } @empty {
+        <div class="unset">none</div>
+      }
+    </fieldset>
+  }
+  @default {
+    <div class="json">
+      <span class="name">{{ title() }}</span>
+      <pre>{{ value() | json }}</pre>
+    </div>
+  }
+}

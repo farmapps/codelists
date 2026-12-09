@@ -1,0 +1,67 @@
+<nav class="crumbs">
+  <a routerLink="/">Code lists</a> ›
+  <a [routerLink]="['/c', collection()]">{{ shortName() }}</a> › {{ rkey() }}
+</nav>
+@if (loaded.isLoading()) { <mat-progress-bar mode="indeterminate" /> }
+@if (loaded.error(); as e) { <p class="error">{{ message(e) }}</p> }
+
+@if (editor(); as ed) {
+  @let le = listEntry();
+  <header>
+    <div class="code">{{ rkey() }}</div>
+    <div>
+      <h1>{{ name() }}</h1>
+      @if (nlName() && nlName() !== name()) { <p class="nl">{{ nlName() }}</p> }
+      <mat-chip-set>
+        <mat-chip disabled>added {{ le.added | date }}</mat-chip>
+        @if (le.modified) { <mat-chip disabled>modified {{ le.modified | date }}</mat-chip> }
+        @if (le.deleted) { <mat-chip class="deleted" highlighted>deleted {{ le.deleted | date }}</mat-chip> }
+        @for (id of le.thirdPartyIds ?? []; track $index) { <mat-chip disabled>{{ id.schemeId }}: {{ id.content }}</mat-chip> }
+        <mat-chip disabled>read-only</mat-chip>
+      </mat-chip-set>
+    </div>
+  </header>
+
+  <div class="layout">
+    <section class="form">
+      <h2>List entry <span class="muted">shared by all code lists</span></h2>
+      <div class="list-entry">
+        @for (f of ed.entryFields; track f[0]) {
+          <cl-field [spec]="f[1]" [field]="entryField(f[0])" />
+        }
+      </div>
+      <h2>{{ shortName() }} <span class="muted">specific to this code list</span></h2>
+      @for (f of ed.fields; track f[0]) {
+        <cl-field [spec]="f[1]" [field]="field(f[0])" />
+      } @empty {
+        <p class="muted">This code list has no properties besides the list entry.</p>
+      }
+    </section>
+
+    <aside>
+      <div class="checks">
+        <div [class.ok]="validation()?.ok" [class.bad]="!validation()?.ok">
+          {{ validation()?.ok ? '✓' : '✗' }} {{ validation()?.message }}
+        </div>
+        <div [class.ok]="roundTripEqual()" [class.bad]="!roundTripEqual()">
+          {{ roundTripEqual() ? '✓ Edit model round trip equals the published record' : '✗ Round trip differs from the published record' }}
+        </div>
+        <div [class.ok]="formValid()" [class.bad]="!formValid()">
+          {{ formValid() ? '✓ Form rules pass' : '✗ Form rules report errors' }}
+        </div>
+        <div class="muted">Lexicon: {{ (loaded.hasValue() ? loaded.value() : undefined)?.from }} · CID: {{ (loaded.hasValue() ? loaded.value() : undefined)?.rec?.cid || '(bundled, none)' }}</div>
+      </div>
+      <mat-tab-group animationDuration="0ms">
+        <mat-tab label="Published">
+          <pre>{{ (loaded.hasValue() ? loaded.value() : undefined)?.rec?.value | json }}</pre>
+        </mat-tab>
+        <mat-tab label="Edit model">
+          <pre>{{ ed.model() | json }}</pre>
+        </mat-tab>
+        <mat-tab label="As saved">
+          <pre>{{ roundTrip() | json }}</pre>
+        </mat-tab>
+      </mat-tab-group>
+    </aside>
+  </div>
+}

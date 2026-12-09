@@ -1,0 +1,12 @@
+{
+  "client_id": "https://codelist.agroconnect.nl/editor/client-metadata.json",
+  "client_name": "AgroConnect code list editor",
+  "client_uri": "https://codelist.agroconnect.nl/editor/",
+  "redirect_uris": ["https://codelist.agroconnect.nl/editor/"],
+  "scope": "atproto include:nl.agroconnect.codelist.authManage",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "application_type": "web",
+  "dpop_bound_access_tokens": true
+}

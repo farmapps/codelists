@@ -1,0 +1,27 @@
+:host { display: block; }
+:host:has(> mat-form-field), :host:has(> cl-code-field), :host:has(> mat-checkbox) { display: inline-block; vertical-align: top; }
+mat-form-field { width: 16rem; margin: 0 0.75rem 0.75rem 0; }
+mat-form-field.wide { width: 100%; max-width: 40rem; }
+fieldset {
+  border: 1px solid var(--mat-sys-outline-variant);
+  border-radius: 12px;
+  padding: 0.5rem 1rem 0.25rem;
+  margin: 0 0 1rem;
+}
+legend { font: var(--mat-sys-title-small); padding: 0 0.25rem; }
+.count { color: var(--mat-sys-on-surface-variant); font-weight: normal; }
+.description { font: var(--mat-sys-body-small); color: var(--mat-sys-on-surface-variant); margin: 0 0 0.75rem; max-width: 50rem; }
+.fields { display: block; }
+.item { display: flex; gap: 0.5rem; align-items: flex-start; }
+.item > cl-field { flex: 1; }
+.item fieldset { margin-bottom: 0.5rem; }
+.index {
+  font: var(--mat-sys-label-medium);
+  color: var(--mat-sys-on-surface-variant);
+  min-width: 1.5rem; padding-top: 1.1rem; text-align: right;
+}
+.unset { color: var(--mat-sys-on-surface-variant); margin: 0 0 0.75rem; font: var(--mat-sys-body-small); }
+.name { font: var(--mat-sys-label-large); color: var(--mat-sys-on-surface); margin-right: 0.5rem; }
+pre { font-size: 12px; background: var(--mat-sys-surface-container); padding: 0.5rem; border-radius: 8px; }
+.row { display: flex; flex-wrap: wrap; align-items: flex-start; }
+.row > cl-field { flex: 0 0 auto; }
