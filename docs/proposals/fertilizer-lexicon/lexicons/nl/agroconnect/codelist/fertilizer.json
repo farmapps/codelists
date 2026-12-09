@@ -1,0 +1,102 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.fertilizer",
+  "defs": {
+    "main": {
+      "type": "record",
+      "key": "any",
+      "description": "Fertilizer (AgroConnect code list CL022)",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          },
+          "fertilizerType": {
+            "type": "string",
+            "description": "Organic (MOR), inorganic (MAN) or both (MOR/MAN).",
+            "knownValues": [
+              "organic",
+              "anorganic",
+              "organoMineral"
+            ]
+          },
+          "composition": {
+            "type": "array",
+            "description": "Nutrient contents. Each item refers to a code in a nutrient list, normally nl.agroconnect.codelist.nutrient (CL363); a new element is registered by adding a code there. Only determined contents are listed: a missing nutrient is unknown, not zero.",
+            "maxLength": 100,
+            "items": {
+              "type": "ref",
+              "ref": "#nutrientContent"
+            }
+          },
+          "unitOfMeasurement": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#codeType",
+            "description": "Unit of the composition values (nl.agroconnect.codelist.unit), e.g. P1 (%), KGMTNE (kg/ton), GL (g/l)."
+          },
+          "scaleFactor": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#scaleFactor",
+            "description": "Power of 10 applied to the composition values: real value = value * 10^scaleFactor. Default 0."
+          },
+          "density": {
+            "type": "ref",
+            "ref": "#density"
+          },
+          "amountUnit": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#codeType",
+            "description": "Unit in which applied amounts of this fertilizer are expressed, e.g. LTR for liquids, KGM for solids."
+          },
+          "compositionText": {
+            "type": "string",
+            "maxLength": 3000,
+            "maxGraphemes": 300,
+            "description": "Composition as written in the source (Samenstelling), for display. Not authoritative: use composition."
+          }
+        }
+      }
+    },
+    "nutrientContent": {
+      "type": "object",
+      "required": [
+        "nutrient",
+        "value"
+      ],
+      "properties": {
+        "nutrient": {
+          "type": "ref",
+          "ref": "nl.agroconnect.codelist.defs#codeType",
+          "description": "Nutrient code, e.g. {listId: nl.agroconnect.codelist.nutrient, content: 1} for N-total."
+        },
+        "value": {
+          "type": "ref",
+          "ref": "nl.agroconnect.codelist.defs#scaledValue",
+          "description": "Content in unitOfMeasurement, scaled by the record's scaleFactor."
+        }
+      }
+    },
+    "density": {
+      "type": "object",
+      "description": "Density in grams per litre: real value = value * 10^scaleFactor.",
+      "required": [
+        "value"
+      ],
+      "properties": {
+        "value": {
+          "type": "ref",
+          "ref": "nl.agroconnect.codelist.defs#scaledValue"
+        },
+        "scaleFactor": {
+          "type": "ref",
+          "ref": "nl.agroconnect.codelist.defs#scaleFactor"
+        }
+      }
+    }
+  }
+}

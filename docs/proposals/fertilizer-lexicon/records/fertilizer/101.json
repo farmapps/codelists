@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "101",
+    "name": "Blend, liquid",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2022-09-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mengmest, blend",
+        "description": "Wordt gebruikt voor mengmeststoffen en zelf samengestelde blends; zowel voor MOR als voor MAN."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "101",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "organoMineral"
+}
