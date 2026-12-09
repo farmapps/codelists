@@ -5,23 +5,23 @@ Excel sources into [atproto](https://atproto.com) lexicons and records under the
 prefix `nl.agroconnect.codelist`.
 
 Each code list is one record lexicon, and each code in that list is one record. The code
-is the record key, so a code can be referenced as an AT URI:
+is the record key, so a code is addressed by its collection and code, e.g.
+`nl.agroconnect.codelist.nutrient/1`.
 
-```
-at://codelist.agroconnect.nl/nl.agroconnect.codelist.nutrient/1
-```
+The records are published to an atproto space (see [Publishing](#publishing)).
 
 ## Repository layout
 
 | Path | Contents |
 |---|---|
 | `docs/codelists/Code_lists_AgroConnect_master.zip` | The source spreadsheets (one per code list) and the overview of all lists |
-| `lexicons/nl/agroconnect/codelist/` | `defs.json` (shared types) and one record lexicon per code list |
+| `lexicons/nl/agroconnect/codelist/` | `defs.json` (shared types), one record lexicon per code list, `space.json` and `authManage.json` |
 | `records/<list>/<code>.json` | One record per code, e.g. `records/nutrient/1.json` |
 | `tools/convert.py` | Converts the spreadsheets to records and lexicons |
 | `tools/codelists.json` | Conversion settings for each code list |
 | `tools/spacepub/` | Publishes selected code lists to an atproto space (Go) |
 | `docs/conversion-report.md` | What was converted per list, what was adjusted, and which lists are not converted |
+| `docs/min clset.txt` | The code lists in the first space (one CL number per line) |
 
 ## Record format
 
@@ -55,7 +55,7 @@ for some lists. This is code 1 of the nutrient list (CL363):
 
 ## Converting the code lists
 
-Requires Python 3 (standard library only).
+Requires Python 3 (standard library only). Publishing to a space requires Go 1.27 or later.
 
 ```sh
 python3 tools/convert.py           # all lists, also rewrites docs/conversion-report.md
@@ -89,21 +89,17 @@ With [goat](https://github.com/bluesky-social/goat):
 goat lex lint lexicons
 find records -name '*.json' -print0 \
   | xargs -0 -P 8 -n 1 sh -c 'goat lex validate -c lexicons "$0" >/dev/null || echo "FAIL $0"'
+go test ./tools/spacepub
 ```
 
-## Publishing
-
-Publish the lexicons first (`goat lex publish`), then the records. Records must be written
-with their code as record key, e.g. with `com.atproto.repo.putRecord` or batched with
-`com.atproto.repo.applyWrites`. There are about 26,000 records, so batch the writes and
-stay within the PDS rate limits.
+The tests run `spacepub` against an in-memory fake PDS, with both publish methods.
 
 ## Space and permission set
 
-- `nl.agroconnect.codelist.space` declares a space type for code list records. The space
-  key (`key: any`) names a code list set.
+- `nl.agroconnect.codelist.space` declares a space type for code list records and lists
+  the collections a space may hold. The space key (`key: any`) names a code list set.
 - `nl.agroconnect.codelist.authManage` is a permission set that an app can request. It
-  grants read, create, update and delete on those collections in any
+  grants read, create, update and delete on the code list collections in any
   `nl.agroconnect.codelist.space`, and create, update and delete in the user's own
   repository.
 
@@ -112,7 +108,34 @@ That list also names mapping tables (CL264, CL290, CL296, CL421, CL510, CL889). 
 not converted, so they have no collection. When a list is added to the set, add its
 collection to both files.
 
-## Publishing to a space
+## Publishing
+
+Publish the lexicons first, then the records.
+
+### Lexicons
+
+The lexicons are published as schema records by the account `ecrop.agroconnect.nl`
+(`did:plc:nx3sjjz4dgur3lroujerlh3r`). The DNS record `_lexicon.codelist.agroconnect.nl`
+already points to it.
+
+```sh
+goat lex status lexicons                                  # compare with what is published
+goat lex publish --username ecrop.agroconnect.nl lexicons # publish new lexicons
+```
+
+`goat lex publish` publishes only new lexicons. To replace a published lexicon, add
+`--update`, but check the differences with `goat lex status` first. Published lexicons
+that differ from this repository:
+
+- `defs` and `nutrient`: the local versions only add optional fields.
+- `fertilizer`: the published version has the fields `composition`, `fertilizerType`,
+  `scaleFactor` and `unitOfMeasurement`. The version converted from CL022 doesn't.
+- `unitOfMeasurement`: published, but not in this repository (replaced by `unit`).
+
+To publish a subset, such as the lexicons of one space, copy those files into a separate
+`lexicons/` directory and publish that. Include `defs.json`.
+
+### Records in a space
 
 `tools/spacepub` (Go) writes selected code lists to a member space with a public read
 policy. The space is `at:space/<account DID>/nl.agroconnect.codelist.space/<skey>`, and
@@ -132,7 +155,7 @@ go run ./tools/spacepub CL363 CL020 cropType                 # CL numbers or lex
     5 MB archive.
   - `-method writes` sends only the changes with `com.atproto.space.applyWrites`, 200 per
     call, and is subject to those limits.
-- **An import replaces the whole repo.** Records of collections that were not selected
+- **An import replaces the account's whole repo in the space.** Records of collections that were not selected
   are read from the space and included unchanged. The PDS manages the policy and member
   records itself.
 - **Re-running is safe.** If nothing changed, nothing is sent. Records that no longer
@@ -144,8 +167,13 @@ go run ./tools/spacepub CL363 CL020 cropType                 # CL numbers or lex
 - `-skey` sets the space key (default `min`). `-pds-host` skips resolving the PDS from the
   account. `-star-out <file>` also saves the archive. `-batch` sets the number of writes
   per `applyWrites` call.
-- `go test ./tools/spacepub` runs both methods against an in-memory fake PDS. The fake
-  checks each archive the way the reference PDS does.
+
+### Records in the account repo
+
+Records can also be written to the account's public repo with
+`com.atproto.repo.putRecord` or `applyWrites`, with the code as record key. The PDS limits
+writes to 5,000 points per hour and 35,000 per day, and a create costs 3 points. Writing
+all 26,000 records that way takes several days.
 
 ## Lists that are not converted
 
