@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041992",
+    "name": "Breckland mugwort",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wilde averuit"
+      },
+      {
+        "lang": "fr",
+        "name": "Armoise champêtre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041992",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "341"
+  },
+  "botanicalName": "Artemisia campestris",
+  "eppoCode": "ARTCM"
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropGroup",
+  "listEntry": {
+    "entryId": "91",
+    "name": "niet gespecificeerd",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "niet gespecificeerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "91",
+        "schemeId": "cl260"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "9"
+  }
+}

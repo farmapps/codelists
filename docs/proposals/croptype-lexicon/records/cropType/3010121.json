@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010121",
+    "name": "Spanish Bluebell",
+    "added": "2015-01-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spaanse Hyacint"
+      },
+      {
+        "lang": "fr",
+        "name": "Jacinthe d'Espagne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010121",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "31"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "311"
+  },
+  "botanicalName": "Hyacinthoides hispanica",
+  "eppoCode": "HCJHI"
+}

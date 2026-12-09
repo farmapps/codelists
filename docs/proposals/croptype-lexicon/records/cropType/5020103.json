@@ -1,0 +1,35 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5020103",
+    "name": "Greater burnet saxifrage",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bevernelwortel"
+      },
+      {
+        "lang": "fr",
+        "name": "Beaverroot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5020103",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "52"
+  },
+  "botanicalName": "Pimpinella saxifraga",
+  "eppoCode": "PIMSA"
+}

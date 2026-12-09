@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropGroup",
+  "listEntry": {
+    "entryId": "51",
+    "name": "Aromatische kruidgewassen",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aromatische kruidgewassen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "51",
+        "schemeId": "cl260"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  }
+}

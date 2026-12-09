@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040273",
+    "name": "Garden Grape Hyacinth",
+    "added": "2017-01-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Allium"
+      },
+      {
+        "lang": "fr",
+        "name": "Muscaris"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040273",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006665",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "31"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "311"
+  },
+  "botanicalName": "Muscari botryoides",
+  "eppoCode": "MUSBO"
+}

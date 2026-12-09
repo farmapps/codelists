@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040265",
+    "name": "Sea Holly",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauwe distel of Kruisdistel"
+      },
+      {
+        "lang": "fr",
+        "name": "Chardon bleu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040265",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006480",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "341"
+  },
+  "botanicalName": "Eryngium planum",
+  "eppoCode": "ERXPL"
+}

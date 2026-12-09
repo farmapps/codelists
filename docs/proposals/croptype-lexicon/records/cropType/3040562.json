@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040562",
+    "name": "Bee's nest",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wilde peen"
+      },
+      {
+        "lang": "fr",
+        "name": "Carotte sauvage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040562",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "25"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "252"
+  },
+  "botanicalName": "Daucus carota",
+  "eppoCode": "DAUCA"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041178",
+    "name": "mountain snowdrop",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sneeuwklokjesboom"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbre à perce-neige"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041178",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "33"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "331"
+  },
+  "botanicalName": "Halesia carolina var. monticola",
+  "eppoCode": "HASCM"
+}

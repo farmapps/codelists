@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040727",
+    "name": "Purple osier",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bittere wilg"
+      },
+      {
+        "lang": "fr",
+        "name": "Le saule amer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040727",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "33"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "331"
+  },
+  "botanicalName": "Salix purpurea",
+  "eppoCode": "SAXPU"
+}

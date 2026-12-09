@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2050314",
+    "name": "Cassava",
+    "added": "2017-02-06T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cassave"
+      },
+      {
+        "lang": "fr",
+        "name": "Cassave"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2050314",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "25"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "253"
+  },
+  "botanicalName": "Manihot esculenta",
+  "eppoCode": "MANES"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030129",
+    "name": "Fir",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zilverspar"
+      },
+      {
+        "lang": "fr",
+        "name": "Sapin subalpin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030129",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10003714",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "33"
+  },
+  "botanicalName": "Abies lasiocarpa",
+  "eppoCode": "ABILA"
+}

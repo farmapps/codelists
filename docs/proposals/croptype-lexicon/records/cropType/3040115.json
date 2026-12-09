@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040115",
+    "name": "Bromeliad / Flaming Sword",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bromelia"
+      },
+      {
+        "lang": "fr",
+        "name": "Bromélia / épée flamboyante"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040115",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006584",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "32"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "322"
+  },
+  "botanicalName": "Bromelia sp",
+  "eppoCode": "BRMSS"
+}

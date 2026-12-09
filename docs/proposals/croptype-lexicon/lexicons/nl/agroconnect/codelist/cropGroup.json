@@ -1,0 +1,29 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.cropGroup",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Crop group (AgroConnect code list CL260)",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry",
+          "cultivationGroup"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          },
+          "cultivationGroup": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#codeType",
+            "description": "Cultivation group this crop group belongs to (nl.agroconnect.codelist.cultivationGroup, CL259)."
+          }
+        }
+      }
+    }
+  }
+}

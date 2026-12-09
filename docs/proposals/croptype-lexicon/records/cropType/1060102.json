@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1060102",
+    "name": "Sea kale",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Crambe"
+      },
+      {
+        "lang": "fr",
+        "name": "Crambe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1060102",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006458",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "16"
+  },
+  "botanicalName": "Crambe abyssinica",
+  "eppoCode": "CRMAB"
+}

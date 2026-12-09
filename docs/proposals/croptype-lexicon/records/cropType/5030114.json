@@ -1,0 +1,34 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5030114",
+    "name": "Yellow coneflower",
+    "added": "2021-03-15T00:00:00Z",
+    "modified": "2021-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele zonnehoed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5030114",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "341"
+  },
+  "botanicalName": "Rudbeckia fulgida"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042064",
+    "name": "Welwitschia",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Welwitschia"
+      },
+      {
+        "lang": "fr",
+        "name": "Welwitschia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042064",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "342"
+  },
+  "botanicalName": "Welwitschia mirabilis",
+  "eppoCode": "WEWMI"
+}

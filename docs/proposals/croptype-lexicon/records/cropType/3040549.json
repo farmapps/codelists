@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040549",
+    "name": "Scarlet geranium",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tuingeranium"
+      },
+      {
+        "lang": "fr",
+        "name": "Fingeranium de jardin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040549",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "32"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "321"
+  },
+  "botanicalName": "Pelargonium x hortorum",
+  "eppoCode": "PELZO"
+}

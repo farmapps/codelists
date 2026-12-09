@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2020102",
+    "name": "String Bean",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stamsnijboon"
+      },
+      {
+        "lang": "fr",
+        "name": "Haricot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2020102",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "22"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "221"
+  },
+  "botanicalName": "Phaseolus vulgaris subsp. nanus",
+  "eppoCode": "PHSVN"
+}

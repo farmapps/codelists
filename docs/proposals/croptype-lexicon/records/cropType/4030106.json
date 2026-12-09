@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4030106",
+    "name": "Common date palm",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dadel"
+      },
+      {
+        "lang": "fr",
+        "name": "Date"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4030106",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "4"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "41"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "412"
+  },
+  "botanicalName": "Phoenix dactylifera",
+  "eppoCode": "PHXDA"
+}

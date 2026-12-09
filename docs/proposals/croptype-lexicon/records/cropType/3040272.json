@@ -1,0 +1,34 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040272",
+    "name": "Good King Henry",
+    "added": "2017-02-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Brave hendrik"
+      },
+      {
+        "lang": "fr",
+        "name": "Myrtille rouge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040272",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "18"
+  },
+  "botanicalName": "Chenopodium bonus-henricus",
+  "eppoCode": "CHEBH"
+}

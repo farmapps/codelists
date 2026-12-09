@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040187",
+    "name": "Globflower",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kogelbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fiche d'information"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040187",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10003714",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "33"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "331"
+  },
+  "botanicalName": "Cephalanthus occidentalis",
+  "eppoCode": "CPLOC"
+}

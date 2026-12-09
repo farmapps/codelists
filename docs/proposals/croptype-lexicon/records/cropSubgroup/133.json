@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "133",
+    "name": "Klaver",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klaver"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "133",
+        "schemeId": "cl261"
+      }
+    ]
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "13"
+  }
+}

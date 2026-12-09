@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041590",
+    "name": "Trailing ice plant",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele ijsbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de glace jaune"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041590",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "341"
+  },
+  "botanicalName": "Lampranthus aureus",
+  "eppoCode": "LMPAU"
+}

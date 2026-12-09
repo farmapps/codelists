@@ -1,0 +1,44 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1030404",
+    "name": "White Lupine",
+    "added": "2015-01-19T00:00:00Z",
+    "modified": "2024-03-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Witte Lupine",
+        "description": "Hersteld"
+      },
+      {
+        "lang": "fr",
+        "name": "Lupin blanc"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1030404",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006661",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "13"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "134"
+  },
+  "botanicalName": "Lupinus albus",
+  "eppoCode": "LUPAL"
+}

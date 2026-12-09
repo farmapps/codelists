@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2040103",
+    "name": "Yellow Savoy Cabbage",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gele savooiekool"
+      },
+      {
+        "lang": "fr",
+        "name": "Gele savooiekool"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2040103",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006000",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "24"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "241"
+  },
+  "botanicalName": "Brassica oleracea convar. capitata var. sabauda",
+  "eppoCode": "BRSOS"
+}

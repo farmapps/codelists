@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1060109",
+    "name": "Sunflower",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zonnebloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Tournesol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1060109",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006637",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "16"
+  },
+  "botanicalName": "Helanthium",
+  "eppoCode": "HELAN"
+}

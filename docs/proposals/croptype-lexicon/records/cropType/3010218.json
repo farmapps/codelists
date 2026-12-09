@@ -1,0 +1,34 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010218",
+    "name": "Siberian iris",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Siberische lis"
+      },
+      {
+        "lang": "fr",
+        "name": "Lys de Sibérie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010218",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "35"
+  },
+  "botanicalName": "Iris sibirica",
+  "eppoCode": "IRISI"
+}

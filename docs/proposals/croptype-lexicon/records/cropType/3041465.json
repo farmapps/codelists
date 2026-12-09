@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041465",
+    "name": "Mountain Mint",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bergmunt"
+      },
+      {
+        "lang": "fr",
+        "name": "Menthe de montagne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041465",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "341"
+  },
+  "botanicalName": "Pycnanthemum pilosum",
+  "eppoCode": "PJHPI"
+}

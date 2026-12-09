@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040108",
+    "name": "Japanese astilbe",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Prachtspirea"
+      },
+      {
+        "lang": "fr",
+        "name": "Beautifulspirea"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040108",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006526",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "341"
+  },
+  "botanicalName": "Astilbe japonica",
+  "eppoCode": "ATLJA"
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "252",
+    "name": "Wortelgewassen",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wortelgewassen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "252",
+        "schemeId": "cl261"
+      }
+    ]
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "25"
+  }
+}

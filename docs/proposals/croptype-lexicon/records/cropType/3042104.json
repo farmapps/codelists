@@ -1,0 +1,34 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042104",
+    "name": "Common water starwort",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gevleugeld sterrenkroos"
+      },
+      {
+        "lang": "fr",
+        "name": "L'astrance ailée"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042104",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "35"
+  },
+  "botanicalName": "Callitriche stagnalis",
+  "eppoCode": "CLTST"
+}

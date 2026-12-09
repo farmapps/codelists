@@ -1,0 +1,35 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5040104",
+    "name": "Anise",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Anijs"
+      },
+      {
+        "lang": "fr",
+        "name": "Anis"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5040104",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "51"
+  },
+  "botanicalName": "Pimpinella anisum",
+  "eppoCode": "PIMAN"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1040105",
+    "name": "Black Mustard",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zwarte mosterd"
+      },
+      {
+        "lang": "fr",
+        "name": "Moutarde noire"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1040105",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "14"
+  },
+  "botanicalName": "Brassica nigra",
+  "eppoCode": "BRSNI"
+}

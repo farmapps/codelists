@@ -1,0 +1,35 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5030108",
+    "name": "Blessed milkthistle",
+    "added": "2013-10-11T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mariadistel"
+      },
+      {
+        "lang": "fr",
+        "name": "Chardon-Marie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5030108",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "53"
+  },
+  "botanicalName": "Silybum marianum",
+  "eppoCode": "SLYMA"
+}

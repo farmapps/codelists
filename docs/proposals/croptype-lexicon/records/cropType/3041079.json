@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3041079",
+    "name": "Common passionfruit",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Passievrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Le fruit de la passion"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3041079",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "33"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "331"
+  },
+  "botanicalName": "Passiflora edulis",
+  "eppoCode": "PAQED"
+}

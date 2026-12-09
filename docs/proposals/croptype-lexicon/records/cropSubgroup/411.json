@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "411",
+    "name": "Pitvruchten",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pitvruchten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "411",
+        "schemeId": "cl261"
+      }
+    ]
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "41"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040143",
+    "name": "Euryops",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuid Afrikaanse Margriet of Euryops"
+      },
+      {
+        "lang": "fr",
+        "name": "Marguerite sud-africaine ou Euryops"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040143",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006622",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "33"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "331"
+  },
+  "botanicalName": "Euryops speciosissimus",
+  "eppoCode": "EYOSP"
+}

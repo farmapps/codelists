@@ -1,0 +1,52 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.cropType",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Crop type (AgroConnect code list CL263). A crop type states its place in the cultivation group / crop group / crop subgroup hierarchy. GS1 GPC brick codes are listed in listEntry.thirdPartyIds (schemeId gs1-gpc).",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          },
+          "cultivationGroup": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#codeType",
+            "description": "Cultivation group (nl.agroconnect.codelist.cultivationGroup, CL259), e.g. 1 for arable crops."
+          },
+          "cropGroup": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#codeType",
+            "description": "Crop group (nl.agroconnect.codelist.cropGroup, CL260), e.g. 11 for root and tuber crops."
+          },
+          "cropSubgroup": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#codeType",
+            "description": "Crop subgroup (nl.agroconnect.codelist.cropSubgroup, CL261), e.g. 111 for potatoes. Left out when the subgroup is not specified."
+          },
+          "botanicalName": {
+            "type": "string",
+            "maxLength": 1000,
+            "description": "Botanical (Latin) name"
+          },
+          "eppoCode": {
+            "type": "string",
+            "maxLength": 1000,
+            "description": "EPPO code of the crop"
+          },
+          "provisional": {
+            "type": "boolean",
+            "description": "True for a provisional code (Voorlopige code), which is not yet placed in a crop group. Default false."
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040204",
+    "name": "Tickseed",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luizenbloem of Meisjesogen"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de puceron ou poils de jeune fille"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040204",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006580",
+        "schemeId": "gs1-gpc"
+      },
+      {
+        "content": "10006599",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "341"
+  },
+  "botanicalName": "Coreopsis verticillata",
+  "eppoCode": "CRLVE"
+}

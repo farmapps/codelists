@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4030132",
+    "name": "Prickly custard apple",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zuurzak"
+      },
+      {
+        "lang": "fr",
+        "name": "Soursop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4030132",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "4"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "41"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "414"
+  },
+  "botanicalName": "Annona muricata",
+  "eppoCode": "ANUMU"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010209",
+    "name": "Pink Lily",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Roze aronskelk"
+      },
+      {
+        "lang": "fr",
+        "name": "Arum rose"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010209",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "31"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "311"
+  },
+  "botanicalName": "Zantedeschia rehmannii",
+  "eppoCode": "ZNTRE"
+}

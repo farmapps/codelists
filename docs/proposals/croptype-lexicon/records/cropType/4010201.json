@@ -1,0 +1,47 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4010201",
+    "name": "Sweet cherry",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kers"
+      },
+      {
+        "lang": "fr",
+        "name": "Cherry"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4010201",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10005907",
+        "schemeId": "gs1-gpc"
+      },
+      {
+        "content": "10005908",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "4"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "41"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "412"
+  },
+  "botanicalName": "Prunus avium",
+  "eppoCode": "PRNAV"
+}

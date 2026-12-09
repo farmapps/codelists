@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2040404",
+    "name": "Blue-violet kohlrabi",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Blauwviolette koolrabi"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou-rave bleu-violet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2040404",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006146",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "24"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "244"
+  },
+  "botanicalName": "Brassica oleracea var. gongylodes",
+  "eppoCode": "BRSOG"
+}

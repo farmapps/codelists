@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040145",
+    "name": "Ficus",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ficus"
+      },
+      {
+        "lang": "fr",
+        "name": "Ficus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040145",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006635",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "32"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "322"
+  },
+  "botanicalName": "Ficus sp",
+  "eppoCode": "FIUSS"
+}

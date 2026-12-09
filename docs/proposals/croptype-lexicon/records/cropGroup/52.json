@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropGroup",
+  "listEntry": {
+    "entryId": "52",
+    "name": "Aromatische wortelgewassen",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aromatische wortelgewassen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "52",
+        "schemeId": "cl260"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5010112",
+    "name": "Coriander",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koriander"
+      },
+      {
+        "lang": "fr",
+        "name": "Coriandre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5010112",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006054",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "51"
+  },
+  "botanicalName": "Coriandrum sativum",
+  "eppoCode": "CORSA"
+}

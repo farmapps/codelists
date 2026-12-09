@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "261",
+    "name": "Uien",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Uien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "261",
+        "schemeId": "cl261"
+      }
+    ]
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "26"
+  }
+}

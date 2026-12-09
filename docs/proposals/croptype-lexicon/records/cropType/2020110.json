@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2020110",
+    "name": "Snap bean",
+    "added": "2017-02-06T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stamboon"
+      },
+      {
+        "lang": "fr",
+        "name": "Haricot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2020110",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "22"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "221"
+  },
+  "botanicalName": "Phaseolus vulgaris subsp. nanus",
+  "eppoCode": "PHSVN"
+}

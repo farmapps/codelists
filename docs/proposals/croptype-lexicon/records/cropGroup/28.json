@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropGroup",
+  "listEntry": {
+    "entryId": "28",
+    "name": "Suikermais",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Suikermais"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "28",
+        "schemeId": "cl260"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  }
+}

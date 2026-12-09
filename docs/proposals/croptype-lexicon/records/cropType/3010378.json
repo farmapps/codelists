@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010378",
+    "name": "Winter aconite",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2018-01-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Winterakoniet"
+      },
+      {
+        "lang": "fr",
+        "name": "L'aconit de l'hiver"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010378",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "31"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "311"
+  },
+  "botanicalName": "Eranthis hyemalis",
+  "eppoCode": "ETHHI"
+}

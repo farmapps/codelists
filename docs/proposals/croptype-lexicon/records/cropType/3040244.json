@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040244",
+    "name": "Star of Bethlehem",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Klokje"
+      },
+      {
+        "lang": "fr",
+        "name": "Campanule"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040244",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006621",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "341"
+  },
+  "botanicalName": "Campanula sp",
+  "eppoCode": "CMPSS"
+}

@@ -1,0 +1,37 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042205",
+    "name": "Pernetya",
+    "added": "2017-12-01T00:00:00Z",
+    "modified": "2021-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pernetya"
+      },
+      {
+        "lang": "fr",
+        "name": "Pernetya"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042205",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "33"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "331"
+  }
+}

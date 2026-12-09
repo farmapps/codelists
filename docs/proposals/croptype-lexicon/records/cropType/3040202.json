@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040202",
+    "name": "Lobelia",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lobelia"
+      },
+      {
+        "lang": "fr",
+        "name": "Lobelia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040202",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006659",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "32"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "321"
+  },
+  "botanicalName": "Lobelia sp",
+  "eppoCode": "LOBSS"
+}

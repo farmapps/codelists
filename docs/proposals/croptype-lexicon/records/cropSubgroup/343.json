@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "343",
+    "name": "1-2-jarige plant",
+    "added": "2026-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "1-2-jarige plant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "343",
+        "schemeId": "cl261"
+      }
+    ]
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  }
+}

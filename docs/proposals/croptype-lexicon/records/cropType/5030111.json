@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5030111",
+    "name": "Dandelion",
+    "added": "2015-01-22T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paardenbloem"
+      },
+      {
+        "lang": "fr",
+        "name": "Pissenlit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5030111",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006089",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "53"
+  },
+  "botanicalName": "Taraxacum officinale",
+  "eppoCode": "TAROF"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010366",
+    "name": "Rose geranium",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Citroengeranium"
+      },
+      {
+        "lang": "fr",
+        "name": "Géranium citronné"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010366",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "32"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "322"
+  },
+  "botanicalName": "Pelargonium graveolens",
+  "eppoCode": "PELGV"
+}

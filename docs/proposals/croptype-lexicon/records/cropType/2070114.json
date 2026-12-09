@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2070114",
+    "name": "Purple asparagus",
+    "added": "2019-03-18T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paarse asperge"
+      },
+      {
+        "lang": "fr",
+        "name": "Asperges violettes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2070114",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006129",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "27"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "271"
+  },
+  "botanicalName": "Asparagus officinalis",
+  "eppoCode": "ASPOF"
+}

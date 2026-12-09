@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2010404",
+    "name": "Lambs Lettuce / Corn Salad",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Veldsla"
+      },
+      {
+        "lang": "fr",
+        "name": "Salade de maïs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2010404",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006086",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "21"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "214"
+  },
+  "botanicalName": "Valerianella locusta",
+  "eppoCode": "VLLLO"
+}

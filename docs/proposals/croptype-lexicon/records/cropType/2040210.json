@@ -1,0 +1,37 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2040210",
+    "name": "Winter cauliflower",
+    "added": "2019-03-18T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Winter bloemkool"
+      },
+      {
+        "lang": "fr",
+        "name": "Bloemkool d'hiver"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2040210",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "24"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "242"
+  }
+}

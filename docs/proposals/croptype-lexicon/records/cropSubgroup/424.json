@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "424",
+    "name": "Braam- en framboos- achtigen (Rubus spp.)",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Braam- en framboos- achtigen (Rubus spp.)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "424",
+        "schemeId": "cl261"
+      }
+    ]
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "42"
+  }
+}

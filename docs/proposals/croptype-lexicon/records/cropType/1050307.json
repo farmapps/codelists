@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1050307",
+    "name": "Narrow-leaved meadowgrass",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Smal beemdgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Pâturin des prés à tige étroite"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1050307",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "15"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "153"
+  },
+  "botanicalName": "Poa angustifolia",
+  "eppoCode": "POAAG"
+}

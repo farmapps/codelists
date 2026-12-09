@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040198",
+    "name": "Snowflake",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Narcisklokje / Leucojum"
+      },
+      {
+        "lang": "fr",
+        "name": "Fleur de jonquille / Leucojum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040198",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10003290",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "botanicalName": "Leucojum sp",
+  "eppoCode": "LEJSS"
+}

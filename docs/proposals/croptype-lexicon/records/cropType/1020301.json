@@ -1,0 +1,40 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1020301",
+    "name": "Japanese oats",
+    "added": "2013-10-02T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japanse haver",
+        "description": "naar groenbemesters"
+      },
+      {
+        "lang": "fr",
+        "name": "L'avoine japonaise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1020301",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "12"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "123"
+  },
+  "botanicalName": "Avena strigosa",
+  "eppoCode": "AVESG"
+}

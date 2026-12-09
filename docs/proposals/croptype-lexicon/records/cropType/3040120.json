@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040120",
+    "name": "Jessamine",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cestrum"
+      },
+      {
+        "lang": "fr",
+        "name": "Cestrum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040120",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10003714",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "botanicalName": "Cestrum sp",
+  "eppoCode": "CEMSS"
+}

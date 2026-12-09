@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2030201",
+    "name": "Cucurbit / Calabash",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pompoen of Kalebas"
+      },
+      {
+        "lang": "fr",
+        "name": "Pompoen de Kalebas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2030201",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006038",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "23"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "232"
+  },
+  "botanicalName": "Cucurbita pepo",
+  "eppoCode": "CUUPE"
+}

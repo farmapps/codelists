@@ -1,0 +1,35 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5040102",
+    "name": "Asiatic ginseng",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ginseng"
+      },
+      {
+        "lang": "fr",
+        "name": "Ginseng"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5040102",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "54"
+  },
+  "botanicalName": "Panax ginseng",
+  "eppoCode": "PNXGI"
+}

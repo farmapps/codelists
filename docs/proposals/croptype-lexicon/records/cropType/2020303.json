@@ -1,0 +1,44 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2020303",
+    "name": "Sugar Snap pea",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "deleted": "2019-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eikenbladsla"
+      },
+      {
+        "lang": "fr",
+        "name": "Laitue à feuilles de chêne"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2020303",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006270",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "22"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "223"
+  },
+  "botanicalName": "Pisum sativum subsp. sativum convar. axiphium",
+  "eppoCode": "PIBSZ"
+}

@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5010127",
+    "name": "Fennel herb",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Venkel"
+      },
+      {
+        "lang": "fr",
+        "name": "Fennel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5010127",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006052",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "51"
+  },
+  "botanicalName": "Foeniculum vulgare",
+  "eppoCode": "FOEVU"
+}

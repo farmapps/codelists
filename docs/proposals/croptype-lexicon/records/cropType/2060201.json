@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2060201",
+    "name": "Shallot",
+    "added": "2014-10-17T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sjalot"
+      },
+      {
+        "lang": "fr",
+        "name": "Shallot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2060201",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006009",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "26"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "262"
+  },
+  "botanicalName": "Allium cepa var. aggregatum",
+  "eppoCode": "ALLAS"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2040313",
+    "name": "Bimi broccoli",
+    "added": "2026-05-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bimi broccoli"
+      },
+      {
+        "lang": "fr",
+        "name": "Bimi broccoli"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2040313",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "24"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "242"
+  },
+  "botanicalName": "Brassica oleracea var. italica x Brassica oleracea var. Alboglabra",
+  "eppoCode": "BRSIA"
+}

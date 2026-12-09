@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2010201",
+    "name": "Endive",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Andijvie"
+      },
+      {
+        "lang": "fr",
+        "name": "Endive"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2010201",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006155",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "21"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "212"
+  },
+  "botanicalName": "Cichorium endivia",
+  "eppoCode": "CICEN"
+}

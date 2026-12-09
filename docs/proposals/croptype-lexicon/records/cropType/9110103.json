@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "9110103",
+    "name": "Little Gem",
+    "added": "2017-10-20T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Little Gem"
+      },
+      {
+        "lang": "fr",
+        "name": "Petite pierre précieuse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "9110103",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "provisional": true
+}

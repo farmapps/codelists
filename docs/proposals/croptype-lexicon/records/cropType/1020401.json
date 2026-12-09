@@ -1,0 +1,44 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1020401",
+    "name": "Corn",
+    "added": "2013-10-02T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maïs",
+        "description": "discussie 19-11-15"
+      },
+      {
+        "lang": "fr",
+        "name": "Maïs"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1020401",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006147",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "12"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "124"
+  },
+  "botanicalName": "Zea mays",
+  "eppoCode": "ZEAMX"
+}

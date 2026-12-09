@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040164",
+    "name": "Shrubby Veronica",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hebe"
+      },
+      {
+        "lang": "fr",
+        "name": "Hebe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040164",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006517",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "botanicalName": "Hebe sp",
+  "eppoCode": "HBESS"
+}

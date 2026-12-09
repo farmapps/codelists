@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropSubgroup",
+  "listEntry": {
+    "entryId": "234",
+    "name": "Vruchtgroenten van Malvaceae",
+    "added": "2021-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vruchtgroenten van Malvaceae"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "234",
+        "schemeId": "cl261"
+      }
+    ]
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "23"
+  }
+}

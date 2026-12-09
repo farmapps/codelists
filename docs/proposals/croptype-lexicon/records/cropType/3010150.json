@@ -1,0 +1,37 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010150",
+    "name": "Tulip",
+    "added": "2016-03-01T00:00:00Z",
+    "modified": "2021-12-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dwergtulp"
+      },
+      {
+        "lang": "fr",
+        "name": "Tulipe naine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010150",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "31"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "311"
+  }
+}

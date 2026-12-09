@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1050401",
+    "name": "Crested Hair-grass",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2025-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fakkelgras"
+      },
+      {
+        "lang": "fr",
+        "name": "L'herbe aux flambeaux"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1050401",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "15"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "154"
+  },
+  "botanicalName": "Koeleria glauca",
+  "eppoCode": "KOLSS"
+}

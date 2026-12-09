@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010373",
+    "name": "Dracaena",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dracaena"
+      },
+      {
+        "lang": "fr",
+        "name": "Dracaena"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010373",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006616",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "botanicalName": "Dracaena sp",
+  "eppoCode": "DRNSS"
+}

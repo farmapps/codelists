@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2030205",
+    "name": "Cantaloupe",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Netmeloen"
+      },
+      {
+        "lang": "fr",
+        "name": "Netmeloen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2030205",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "23"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "232"
+  },
+  "botanicalName": "Cucumis melo",
+  "eppoCode": "CUMMR"
+}

@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4020207",
+    "name": "Cowberry",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rode bosbes"
+      },
+      {
+        "lang": "fr",
+        "name": "Myrtille rouge"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4020207",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006431",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "4"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "42"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "422"
+  },
+  "botanicalName": "Vaccinium vitis-idaea",
+  "eppoCode": "VACVI"
+}

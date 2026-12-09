@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2020108",
+    "name": "Yardlong Bean / Asparagous Bean",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kouseband of Aspergeboon"
+      },
+      {
+        "lang": "fr",
+        "name": "Haricots longs ou asperges"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2020108",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006158",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "22"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "221"
+  },
+  "botanicalName": "Vigna unguiculata subsp. cylindrica",
+  "eppoCode": "VIGSC"
+}

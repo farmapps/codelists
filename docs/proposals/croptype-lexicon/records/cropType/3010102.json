@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010102",
+    "name": "Dahlia",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dahlia"
+      },
+      {
+        "lang": "fr",
+        "name": "Dahlia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010102",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006609",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "31"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "311"
+  },
+  "botanicalName": "Dahlia sp",
+  "eppoCode": "DAHSS"
+}

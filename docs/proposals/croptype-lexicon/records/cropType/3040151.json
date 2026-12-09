@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040151",
+    "name": "Cape Jasmin",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kaapse Jasmijn"
+      },
+      {
+        "lang": "fr",
+        "name": "Le Cap Jasmin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040151",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006628",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "33"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "331"
+  },
+  "botanicalName": "Gardenia jasminoides",
+  "eppoCode": "GADJA"
+}

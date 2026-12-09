@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040154",
+    "name": "Gentian",
+    "added": "2015-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gentiaan"
+      },
+      {
+        "lang": "fr",
+        "name": "Gentiane"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040154",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006631",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "341"
+  },
+  "botanicalName": "Gentiana sp",
+  "eppoCode": "GETSS"
+}

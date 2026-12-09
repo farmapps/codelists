@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1030106",
+    "name": "Lentil",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Linzen"
+      },
+      {
+        "lang": "fr",
+        "name": "Lentille"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1030106",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006454",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "13"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "131"
+  },
+  "botanicalName": "Lens culinaris",
+  "eppoCode": "LENCU"
+}

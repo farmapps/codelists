@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4010103",
+    "name": "Japanese pear",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Japanse peer"
+      },
+      {
+        "lang": "fr",
+        "name": "Poire japonaise"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4010103",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "4"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "41"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "411"
+  },
+  "botanicalName": "Pyrus pyrifolia var. culta",
+  "eppoCode": "PYUPC"
+}

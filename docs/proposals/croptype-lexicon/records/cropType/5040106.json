@@ -1,0 +1,35 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5040106",
+    "name": "Lemon thyme",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Citroentijm"
+      },
+      {
+        "lang": "fr",
+        "name": "Thym citronné"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5040106",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "51"
+  },
+  "botanicalName": "Thymus x citriodorus",
+  "eppoCode": "THYCI"
+}

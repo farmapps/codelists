@@ -1,0 +1,35 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1040113",
+    "name": "Rape",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zomerkoolzaad"
+      },
+      {
+        "lang": "fr",
+        "name": "Le viol de printemps"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1040113",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "14"
+  },
+  "botanicalName": "Sinapis arvensis",
+  "eppoCode": "BRSNN"
+}

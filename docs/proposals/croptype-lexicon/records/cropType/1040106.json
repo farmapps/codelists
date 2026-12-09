@@ -1,0 +1,35 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1040106",
+    "name": "Rape",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Winterkoolzaad"
+      },
+      {
+        "lang": "fr",
+        "name": "Graine de chou d'hiver"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1040106",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "14"
+  },
+  "botanicalName": "Sinapis arvensis",
+  "eppoCode": "BRSNN"
+}

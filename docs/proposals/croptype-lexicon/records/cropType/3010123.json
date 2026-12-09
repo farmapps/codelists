@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010123",
+    "name": "Sprekelia",
+    "added": "2015-01-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sprekelia"
+      },
+      {
+        "lang": "fr",
+        "name": "Sprekelia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010123",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10003290",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "31"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "311"
+  },
+  "botanicalName": "Sprekelia formosissima",
+  "eppoCode": "ZPRFO"
+}

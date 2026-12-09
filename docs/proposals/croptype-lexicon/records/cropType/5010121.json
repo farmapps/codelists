@@ -1,0 +1,35 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5010121",
+    "name": "Wild marjoram",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wilde marjolein"
+      },
+      {
+        "lang": "fr",
+        "name": "Marjolaine sauvage"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5010121",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "51"
+  },
+  "botanicalName": "Origanum vulgare",
+  "eppoCode": "ORIVU"
+}

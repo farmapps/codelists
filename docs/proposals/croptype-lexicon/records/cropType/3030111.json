@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3030111",
+    "name": "Buxwood",
+    "added": "2014-02-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Buxus"
+      },
+      {
+        "lang": "fr",
+        "name": "Buxus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3030111",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10003714",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "33"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "331"
+  },
+  "botanicalName": "Buxus sp",
+  "eppoCode": "BUXSS"
+}

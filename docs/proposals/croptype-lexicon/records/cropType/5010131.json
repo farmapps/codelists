@@ -1,0 +1,37 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5010131",
+    "name": "Houseleek",
+    "added": "2014-07-03T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Huislook"
+      },
+      {
+        "lang": "fr",
+        "name": "Ail domestique"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5010131",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006707",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "51"
+  }
+}

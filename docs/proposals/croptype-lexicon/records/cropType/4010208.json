@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4010208",
+    "name": "Acerola / Barbados Cherry",
+    "added": "2015-01-22T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "West Indische Kers of Acerola"
+      },
+      {
+        "lang": "fr",
+        "name": "Cerise ou acérola des Antilles"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4010208",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10005911",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "4"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "41"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "412"
+  },
+  "botanicalName": "Malpighia punicifolia",
+  "eppoCode": "MLPPU"
+}

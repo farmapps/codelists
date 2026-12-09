@@ -1,0 +1,44 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2060101",
+    "name": "Onion",
+    "added": "2014-10-17T00:00:00Z",
+    "modified": "2024-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ui",
+        "description": "betreft een gewas uien waarbij de uien gezaaid zijn en niet als platuitjes geplant zijn."
+      },
+      {
+        "lang": "fr",
+        "name": "Oignon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2060101",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006006",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "26"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "261"
+  },
+  "botanicalName": "Allium cepa",
+  "eppoCode": "ALLCE"
+}

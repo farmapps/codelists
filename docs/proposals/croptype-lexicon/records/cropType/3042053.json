@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3042053",
+    "name": "Rock soapwort",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Muurzeepkruid of Rotszeepkruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Savonnerie murale ou savonnerie de roche"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3042053",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "34"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "341"
+  },
+  "botanicalName": "Saponaria ocymoides",
+  "eppoCode": "SAWOC"
+}

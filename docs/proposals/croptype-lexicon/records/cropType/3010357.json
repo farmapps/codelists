@@ -1,0 +1,36 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010357",
+    "name": "Bird's-nest fern",
+    "added": "2016-03-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vogelnestvaren"
+      },
+      {
+        "lang": "fr",
+        "name": "Fougère nid d'oiseau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010357",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "32"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "335"
+  }
+}

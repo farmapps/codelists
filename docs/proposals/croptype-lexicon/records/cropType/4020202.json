@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "4020202",
+    "name": "Gooseberry",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kruisbes"
+      },
+      {
+        "lang": "fr",
+        "name": "Groseille à maquereau"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4020202",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10005932",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "4"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "42"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "422"
+  },
+  "botanicalName": "Ribes uva-crispa",
+  "eppoCode": "RIBUC"
+}

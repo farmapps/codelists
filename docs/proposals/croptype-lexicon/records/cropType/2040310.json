@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2040310",
+    "name": "Curly kale",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Boerenkool"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou frisé"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2040310",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006144",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "24"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "243"
+  },
+  "botanicalName": "Brassica oleracea var. sabellica",
+  "eppoCode": "BRSOC"
+}

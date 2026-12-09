@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.cropGroup",
+  "listEntry": {
+    "entryId": "90",
+    "name": "Mengteelt",
+    "added": "2026-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mengteelt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "90",
+        "schemeId": "cl260"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "9"
+  }
+}

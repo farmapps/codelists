@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5010119",
+    "name": "Sweet marjoram",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Echte marjolein"
+      },
+      {
+        "lang": "fr",
+        "name": "Marjolaine"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5010119",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006059",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "51"
+  },
+  "botanicalName": "Origanum majorana",
+  "eppoCode": "MAJHO"
+}

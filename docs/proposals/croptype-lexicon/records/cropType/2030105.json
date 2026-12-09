@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2030105",
+    "name": "Courgette green",
+    "added": "2015-09-01T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Courgette groen"
+      },
+      {
+        "lang": "fr",
+        "name": "Zucchini vert"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2030105",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006015",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "23"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "231"
+  },
+  "botanicalName": "Cucurbitaceae",
+  "eppoCode": "CUUPG"
+}

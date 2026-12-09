@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2040312",
+    "name": "Palm cabbage",
+    "added": "2018-12-12T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Palmkool"
+      },
+      {
+        "lang": "fr",
+        "name": "Palmkool"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2040312",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "24"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "243"
+  },
+  "botanicalName": "Brassica oleracea var. palmifolia"
+}

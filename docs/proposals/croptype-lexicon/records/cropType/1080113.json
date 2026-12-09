@@ -1,0 +1,35 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1080113",
+    "name": "Wild woad",
+    "added": "2017-02-06T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wouw"
+      },
+      {
+        "lang": "fr",
+        "name": "Cerf-volant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1080113",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "18"
+  },
+  "botanicalName": "Reseda luteola",
+  "eppoCode": "RESLT"
+}

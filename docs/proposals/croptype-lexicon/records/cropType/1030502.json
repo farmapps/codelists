@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1030502",
+    "name": "Fodder Vetch",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonte wikke"
+      },
+      {
+        "lang": "fr",
+        "name": "Vesce du Piémont"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1030502",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "13"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "135"
+  },
+  "botanicalName": "Vicia villosa",
+  "eppoCode": "VICVI"
+}

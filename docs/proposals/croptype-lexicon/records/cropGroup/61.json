@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.cropGroup",
+  "listEntry": {
+    "entryId": "61",
+    "name": "Voedergrasland",
+    "added": "2021-12-17T00:00:00Z",
+    "modified": "2021-12-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Voedergrasland"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "61",
+        "schemeId": "cl260"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "6"
+  }
+}

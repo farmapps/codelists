@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1050405",
+    "name": "Elephant grass",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Olifantsgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Herbe à éléphant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1050405",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "15"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "154"
+  },
+  "botanicalName": "Pennisetum purpureum",
+  "eppoCode": "PESPU"
+}

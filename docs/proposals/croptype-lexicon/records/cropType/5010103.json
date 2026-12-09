@@ -1,0 +1,35 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5010103",
+    "name": "Garlic chives",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Knoflook-bieslook"
+      },
+      {
+        "lang": "fr",
+        "name": "Ail-Ciboulette"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5010103",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "51"
+  },
+  "botanicalName": "Allium tuberosum",
+  "eppoCode": "ALLTU"
+}

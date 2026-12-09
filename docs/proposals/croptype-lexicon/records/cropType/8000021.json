@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "8000021",
+    "name": "Leaf mustard",
+    "added": "2014-12-03T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mosterdkool"
+      },
+      {
+        "lang": "fr",
+        "name": "Mosterdkool"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "8000021",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006339",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "24"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "243"
+  },
+  "botanicalName": "Brassica juncea",
+  "eppoCode": "BRSJU"
+}

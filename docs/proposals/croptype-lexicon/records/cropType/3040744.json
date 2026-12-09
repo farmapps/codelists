@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3040744",
+    "name": "Globe prunis",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2021-12-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bol prunus"
+      },
+      {
+        "lang": "fr",
+        "name": "Globe prunus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3040744",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "33"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "331"
+  },
+  "botanicalName": "Prunus eminens 'Umbraculifera'",
+  "eppoCode": "PRNEN"
+}

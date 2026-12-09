@@ -1,0 +1,34 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5010123",
+    "name": "Burnet",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2025-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pimpernel"
+      },
+      {
+        "lang": "fr",
+        "name": "Pimpernel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5010123",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "51"
+  },
+  "eppoCode": "SANMI"
+}

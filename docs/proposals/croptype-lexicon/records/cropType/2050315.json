@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2050315",
+    "name": "Bean of India",
+    "added": "2017-02-06T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lotuswortel"
+      },
+      {
+        "lang": "fr",
+        "name": "Racine de lotus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2050315",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "25"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "253"
+  },
+  "botanicalName": "Nelumbo nucifera",
+  "eppoCode": "NELNU"
+}

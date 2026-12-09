@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "7130109",
+    "name": "Blue stalk mushroom",
+    "added": "2017-02-07T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Paarse schijnridderzwam"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle violet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7130109",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "7"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "71"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "713"
+  },
+  "botanicalName": "Lepista nuda",
+  "eppoCode": "LPSTNU"
+}

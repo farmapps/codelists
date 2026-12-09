@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "5010104",
+    "name": "Savory",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bonenkruid"
+      },
+      {
+        "lang": "fr",
+        "name": "Germes de haricots"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "5010104",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006045",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "5"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "51"
+  },
+  "botanicalName": "Satureja hortensis",
+  "eppoCode": "STIHO"
+}

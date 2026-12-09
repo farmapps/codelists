@@ -1,0 +1,33 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "6120101",
+    "name": "Sod cultivation",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Graszodenteelt"
+      },
+      {
+        "lang": "fr",
+        "name": "Gazon en plaque"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6120101",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "6"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "63"
+  }
+}

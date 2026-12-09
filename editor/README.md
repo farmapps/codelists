@@ -25,6 +25,7 @@ other fertilizer records:
 
 ```sh
 node scripts/dev-data.mjs --fertilizer-records <dir>         # fertilizer records from <dir>
+node scripts/dev-data.mjs --proposal ../docs/proposals/croptype-lexicon   # a proposal's lexicons and records on top
 ```
 
 Use 127.0.0.1, not localhost: the OAuth loopback client only accepts the IP address.

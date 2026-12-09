@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010324",
+    "name": "Blushing bride",
+    "added": "2017-02-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tillandsia"
+      },
+      {
+        "lang": "fr",
+        "name": "Tillandsia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010324",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "32"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "322"
+  },
+  "botanicalName": "Tillandsia ionantha",
+  "eppoCode": "TLDIO"
+}

@@ -1,0 +1,40 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "2060102",
+    "name": "Bulb onion",
+    "added": "2017-12-20T00:00:00Z",
+    "modified": "2024-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Plantui",
+        "description": "betreft een gewas waarvan de uien als platuitjes geplant zijn en niet gezaaid zijn."
+      },
+      {
+        "lang": "fr",
+        "name": "Sets d'oignons"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2060102",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "2"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "26"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "261"
+  },
+  "botanicalName": "Allium cepa",
+  "eppoCode": "ALLCE"
+}

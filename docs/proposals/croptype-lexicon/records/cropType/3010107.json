@@ -1,0 +1,42 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "3010107",
+    "name": "Tulip",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tulp"
+      },
+      {
+        "lang": "fr",
+        "name": "Tulipe"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3010107",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006716",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "3"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "31"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "311"
+  },
+  "botanicalName": "Tulipa sp",
+  "eppoCode": "TULSS"
+}

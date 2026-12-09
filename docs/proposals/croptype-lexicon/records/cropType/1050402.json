@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1050402",
+    "name": "Crested dogstail grass",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kamgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Gazon de canapé"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1050402",
+        "schemeId": "cl263"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "15"
+  },
+  "cropSubgroup": {
+    "listId": "nl.agroconnect.codelist.cropSubgroup",
+    "content": "154"
+  },
+  "botanicalName": "Cynosurus cristatus",
+  "eppoCode": "CYXCR"
+}

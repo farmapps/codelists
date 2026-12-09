@@ -1,0 +1,39 @@
+{
+  "$type": "nl.agroconnect.codelist.cropType",
+  "listEntry": {
+    "entryId": "1040111",
+    "name": "Indian brown mustard",
+    "added": "2013-10-11T00:00:00Z",
+    "modified": "2024-02-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sarepta mosterd"
+      },
+      {
+        "lang": "fr",
+        "name": "Moutarde de Sarepta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1040111",
+        "schemeId": "cl263"
+      },
+      {
+        "content": "10006341",
+        "schemeId": "gs1-gpc"
+      }
+    ]
+  },
+  "cultivationGroup": {
+    "listId": "nl.agroconnect.codelist.cultivationGroup",
+    "content": "1"
+  },
+  "cropGroup": {
+    "listId": "nl.agroconnect.codelist.cropGroup",
+    "content": "14"
+  },
+  "botanicalName": "Brassica juncea",
+  "eppoCode": "BRSJU"
+}
