@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2520",
+    "name": "Foam clay",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schuimaarde"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2520",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "organic"
+}

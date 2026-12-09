@@ -1,0 +1,23 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "KGM100LTR",
+    "name": "kilogram per 100 litre",
+    "added": "2026-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kilogram per 100 liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KGM100LTR",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "symbol": "kg/100 l",
+  "unitType": "composed",
+  "uneceCommonCode": false
+}

@@ -1,0 +1,52 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7648",
+    "name": "Fervent boron",
+    "added": "2021-10-30T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Fervent Borium",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7648",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "scaleFactor": -1,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "67"
+      },
+      "value": 190
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "23"
+      },
+      "value": 47
+    }
+  ],
+  "density": {
+    "value": 1400
+  },
+  "amountUnit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTR"
+  },
+  "compositionText": "19% K2O; 4,7% B"
+}

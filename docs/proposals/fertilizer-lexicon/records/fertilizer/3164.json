@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3164",
+    "name": "Grass salt, yellow",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Graszout Geel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3164",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

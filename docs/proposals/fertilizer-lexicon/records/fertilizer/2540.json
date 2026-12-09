@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2540",
+    "name": "Sulpha N",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sulpha N"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2540",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

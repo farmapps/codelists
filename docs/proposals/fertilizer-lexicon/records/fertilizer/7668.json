@@ -1,0 +1,36 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7668",
+    "name": "GroGrass Tasty",
+    "added": "2021-12-01T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GroGrass Smakelijk"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7668",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 15
+    }
+  ],
+  "compositionText": "16% Na2O"
+}

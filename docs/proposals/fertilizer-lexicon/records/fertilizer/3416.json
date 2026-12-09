@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3416",
+    "name": "Power Leaf kali PlusS",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Power Leaf Kali PlusS"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3416",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

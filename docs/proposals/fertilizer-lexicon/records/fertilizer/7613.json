@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7613",
+    "name": "DCM Mix 3",
+    "added": "2021-05-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DCM Mix 3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7613",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

@@ -18,7 +18,7 @@
       }
     ]
   },
-  "fertilizerType": "anorganic",
+  "fertilizerType": "inorganic",
   "unitOfMeasurement": {
     "listId": "nl.agroconnect.codelist.unit",
     "content": "KGMTNE"
@@ -42,7 +42,7 @@
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "19"
+        "content": "67"
       },
       "value": 6
     }

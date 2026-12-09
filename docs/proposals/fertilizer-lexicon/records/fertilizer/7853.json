@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7853",
+    "name": "CoteN 4M 42-0-0",
+    "added": "2026-01-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CoteN 4M 42-0-0"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7853",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7450",
+    "name": "Iron chelate DTPA 6% solid",
+    "added": "2019-12-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "IJzerchelaat DTPA 6% vast"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7450",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

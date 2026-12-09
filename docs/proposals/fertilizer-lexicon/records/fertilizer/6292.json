@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6292",
+    "name": "Bull/calf slurry",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stieren/kalveren drijfmest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6292",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "organic"
+}

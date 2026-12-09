@@ -18,7 +18,7 @@
       }
     ]
   },
-  "fertilizerType": "anorganic",
+  "fertilizerType": "inorganic",
   "unitOfMeasurement": {
     "listId": "nl.agroconnect.codelist.unit",
     "content": "P1"

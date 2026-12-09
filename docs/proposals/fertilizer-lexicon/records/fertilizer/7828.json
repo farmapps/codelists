@@ -1,0 +1,75 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7828",
+    "name": "Green On Sugar Beet",
+    "added": "2025-08-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Green On Zuckerrübe",
+        "description": "hoeveelheid uitgedrukt in kg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7828",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "scaleFactor": -1,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 37
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "42"
+      },
+      "value": 210
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "18"
+      },
+      "value": 111
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "11"
+      },
+      "value": 28
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "24"
+      },
+      "value": 32
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "23"
+      },
+      "value": 47
+    }
+  ],
+  "amountUnit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGM"
+  }
+}

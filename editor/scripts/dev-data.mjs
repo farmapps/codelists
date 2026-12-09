@@ -4,7 +4,8 @@
 //   node scripts/dev-data.mjs [--published-fertilizer] [--fertilizer-records <dir>]
 //
 // By default the fertilizer lexicon and records come from the fertilizer proposal
-// (docs/proposals/fertilizer-lexicon), the test case for the editor.
+// (docs/proposals/fertilizer-lexicon), the test case for the editor, together with the
+// nutrient and unit codes the proposal adds.
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -37,19 +38,25 @@ if (!usePublished) {
 }
 
 // Records, one file per collection in the listRecords shape: public/dev-records/<nsid>.json
+// The proposal's records (fertilizer, and the nutrient and unit codes it adds) replace or
+// add to those of this repository, unless --published-fertilizer is given.
 const recSrc = join(root, 'records');
+const overlay = (list) => {
+  if (usePublished) return [];
+  if (list === 'fertilizer' && recordsArg >= 0) return [resolve(args[recordsArg + 1])];
+  const dir = join(proposal, 'records', list);
+  return existsSync(dir) ? [dir] : [];
+};
 const index = {};
 for (const list of readdirSync(recSrc)) {
-  let dir = join(recSrc, list);
-  if (list === 'fertilizer' && !usePublished) {
-    dir = recordsArg >= 0 ? resolve(args[recordsArg + 1]) : join(proposal, 'records/fertilizer');
+  const byKey = new Map();
+  for (const dir of [join(recSrc, list), ...overlay(list)]) {
+    for (const f of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
+      const value = JSON.parse(readFileSync(join(dir, f), 'utf8'));
+      byKey.set(f.slice(0, -5), { collection: value.$type, rkey: f.slice(0, -5), cid: '', value });
+    }
   }
-  if (!existsSync(dir)) continue;
-  const records = [];
-  for (const f of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
-    const value = JSON.parse(readFileSync(join(dir, f), 'utf8'));
-    records.push({ collection: value.$type, rkey: f.slice(0, -5), cid: '', value });
-  }
+  const records = [...byKey.values()];
   if (!records.length) continue;
   const nsid = records[0].collection;
   writeFileSync(join(recDir, `${nsid}.json`), JSON.stringify({ records }));

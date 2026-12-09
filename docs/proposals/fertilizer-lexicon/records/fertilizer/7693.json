@@ -1,0 +1,51 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7693",
+    "name": "Monterra Bio 13-0-0",
+    "added": "2022-03-29T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Monterra Bio 13"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7693",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "scaleFactor": -1,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 130
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "15"
+      },
+      "value": 5
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "67"
+      },
+      "value": 5
+    }
+  ],
+  "compositionText": "13% N; 0,5 P2O5; 0,5% K2O"
+}

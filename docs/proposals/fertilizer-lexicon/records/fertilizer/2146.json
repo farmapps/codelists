@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2146",
+    "name": "Ammonium sulfate nitrate",
+    "added": "2012-02-24T00:00:00Z",
+    "modified": "2021-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ammon.sulfa.salpeter."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2146",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

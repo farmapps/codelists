@@ -1,0 +1,49 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3386",
+    "name": "Betafert digestate (thin fraction)",
+    "added": "2012-04-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Digestaat Betafert (dunne fractie)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3386",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMTNE"
+  },
+  "scaleFactor": -1,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 45
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "15"
+      },
+      "value": 19
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "67"
+      },
+      "value": 49
+    }
+  ]
+}

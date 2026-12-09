@@ -1,0 +1,49 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7242",
+    "name": "Pet slurry",
+    "added": "2012-10-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Drijfmest hobbydieren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7242",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "organic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMTNE"
+  },
+  "scaleFactor": -1,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 350
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "15"
+      },
+      "value": 363
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "67"
+      },
+      "value": 238
+    }
+  ]
+}

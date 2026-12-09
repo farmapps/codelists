@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "4096",
+    "name": "Dried chicken manure",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hühnertrockenkot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4096",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "organic"
+}

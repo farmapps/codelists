@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3391",
+    "name": "Vegetal+",
+    "added": "2012-10-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vegetal+"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3391",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

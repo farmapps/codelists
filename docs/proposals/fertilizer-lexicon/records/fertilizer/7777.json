@@ -1,0 +1,48 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7777",
+    "name": "Horti-Cote Plus 16-6-11 + 2MgO 6M",
+    "added": "2025-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Horti-Cote Plus 16+6+11 + 2MgO 6M"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7777",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 16
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "15"
+      },
+      "value": 6
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "67"
+      },
+      "value": 11
+    }
+  ]
+}

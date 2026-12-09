@@ -1,0 +1,57 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7849",
+    "name": "Cattle (66.5%)-horse (28.5%) manure mixture with biochar (5%)",
+    "added": "2025-11-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rund(66.5%)-paarden(28.5%)mest mengsel met biochar (5%)",
+        "description": "alleen N is bepaald"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7849",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMTNE"
+  },
+  "scaleFactor": -2,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "80"
+      },
+      "value": 54500
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 1128
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "15"
+      },
+      "value": 0
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "67"
+      },
+      "value": 0
+    }
+  ]
+}

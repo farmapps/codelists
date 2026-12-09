@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7525",
+    "name": "Copper, liquid (250 g/l)",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koper Vloeibaar (250 gr/l)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7525",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

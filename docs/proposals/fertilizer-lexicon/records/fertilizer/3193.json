@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3193",
+    "name": "Manganese/ Magnesium nitrate",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mangaan-/Magnesiumnitraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3193",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

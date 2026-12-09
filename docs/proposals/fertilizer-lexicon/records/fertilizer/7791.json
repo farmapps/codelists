@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7791",
+    "name": "SuperSpoor Maxi-Mix Special",
+    "added": "2025-06-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SuperSpoor Maxi-Mix Special"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7791",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

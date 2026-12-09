@@ -1,0 +1,43 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7662",
+    "name": "Drainage water",
+    "added": "2021-11-30T00:00:00Z",
+    "modified": "2025-01-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spuiwater"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7662",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "organic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMTNE"
+  },
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 50
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "42"
+      },
+      "value": 150
+    }
+  ],
+  "compositionText": "50 kg/ton N, 150kg/ton SO3"
+}

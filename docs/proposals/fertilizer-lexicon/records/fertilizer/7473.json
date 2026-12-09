@@ -1,0 +1,38 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7473",
+    "name": "Lebosol APS Manganese Chelate",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ACS Mangaanchelaat (Lebosol)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7473",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "scaleFactor": -1,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "67"
+      },
+      "value": 105
+    }
+  ],
+  "density": {
+    "value": 1320
+  }
+}

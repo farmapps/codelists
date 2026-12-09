@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7614",
+    "name": "BlueN",
+    "added": "2021-05-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BlueN",
+        "description": "N bindende bacterie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7614",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

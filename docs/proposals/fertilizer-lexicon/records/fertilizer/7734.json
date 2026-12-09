@@ -1,0 +1,50 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7734",
+    "name": "NK 13-25 + 5MgO",
+    "added": "2024-12-17T00:00:00Z",
+    "modified": "2025-05-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NK 13+25+ 5MgO"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7734",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 13
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "67"
+      },
+      "value": 25
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "9"
+      },
+      "value": 5
+    }
+  ],
+  "compositionText": "13%N; 25%K2O; 5%MgO"
+}

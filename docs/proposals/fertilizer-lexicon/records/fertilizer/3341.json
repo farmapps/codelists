@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3341",
+    "name": "Water bufalo manure, solid",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waterbuffel vaste fmest"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3341",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "organic"
+}

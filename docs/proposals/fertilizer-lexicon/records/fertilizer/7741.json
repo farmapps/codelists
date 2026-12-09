@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7741",
+    "name": "Copper chelate EDTA (15% Cu)",
+    "added": "2024-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Koperchelaat EDTA 15% Cu"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7741",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

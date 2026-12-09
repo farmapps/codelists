@@ -1,0 +1,41 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7666",
+    "name": "GroGrass potassium",
+    "added": "2021-12-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "GroGrass Kali"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7666",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 19
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "67"
+      },
+      "value": 22
+    }
+  ]
+}

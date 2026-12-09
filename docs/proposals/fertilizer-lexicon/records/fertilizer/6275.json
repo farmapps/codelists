@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "6275",
+    "name": "Laying hen solid manure, aviary",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Legkippen vaste mest - volière"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "6275",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "organic"
+}

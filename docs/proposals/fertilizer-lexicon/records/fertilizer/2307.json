@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "2307",
+    "name": "Liquid pig manure – watery fraction (44A)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vl.varkensmest w.f. (44A)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "2307",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "organic"
+}

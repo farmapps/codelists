@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3461",
+    "name": "Maxi Start Microgranules 10+3",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maxi Start Microgranulaat 10+3"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3461",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

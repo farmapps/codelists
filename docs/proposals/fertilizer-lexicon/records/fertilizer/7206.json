@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7206",
+    "name": "HydroPlus zinc Nitrate",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "HydroPlus Nitrate de zinc"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7206",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

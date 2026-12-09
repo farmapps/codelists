@@ -1,0 +1,57 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7946",
+    "name": "Effluent",
+    "added": "2026-10-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Effluent"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7946",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "organic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "KGMTNE"
+  },
+  "scaleFactor": -2,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "80"
+      },
+      "value": 360
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 4
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "67"
+      },
+      "value": 37
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "9"
+      },
+      "value": 1
+    }
+  ],
+  "compositionText": "N 0.04 kg/ton, P 0.02 kg/ton, K 0.37 kg/ton, MgO 0.01 kg/ton, Ds% 1.25, organische stof 3.6 kg/ton"
+}

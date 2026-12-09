@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7468",
+    "name": "Alfalfa organic pellets",
+    "added": "2020-10-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Luzerne EKO pellets"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7468",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

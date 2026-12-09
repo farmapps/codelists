@@ -1,0 +1,72 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7717",
+    "name": "Vigro wood Compost",
+    "added": "2022-10-25T00:00:00Z",
+    "modified": "2026-03-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Vigro Houtcompost"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7717",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "organic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "scaleFactor": -1,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "80"
+      },
+      "value": 220
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 48
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "15"
+      },
+      "value": 22
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "67"
+      },
+      "value": 43
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "17"
+      },
+      "value": 75
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "9"
+      },
+      "value": 17
+    }
+  ],
+  "compositionText": "MgO 1,7; CaCo3 7,5; SO3 2,0 in kg/ton; 22% org.st; 64% droge stof"
+}

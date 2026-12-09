@@ -1,0 +1,56 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7869",
+    "name": "Bitterzout Epso CombiTop",
+    "added": "2026-04-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bitterzout Epso CombiTop"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7869",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "42"
+      },
+      "value": 34
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "18"
+      },
+      "value": 4
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "9"
+      },
+      "value": 13
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "24"
+      },
+      "value": 1
+    }
+  ],
+  "compositionText": "MgO 13%, SO3 34%, Mn 4%, Zn 1%"
+}

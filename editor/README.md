@@ -22,11 +22,11 @@ npm start          # copies lexicons and records into public/, then http://127.0
 of this repository into `public/lexicons` and `public/dev-records`; both are git-ignored.
 The fertilizer lexicon and records are taken from the
 [fertilizer proposal](../docs/proposals/fertilizer-lexicon/README.md), the test case for
-the editor:
+the editor, together with the nutrient and unit codes that proposal adds:
 
 ```sh
-node scripts/dev-data.mjs                                    # proposal lexicon, its 5 sample records
-node scripts/dev-data.mjs --fertilizer-records <dir>         # proposal lexicon, records from <dir>
+node scripts/dev-data.mjs                                    # proposal lexicon, its 1,609 records and new codes
+node scripts/dev-data.mjs --fertilizer-records <dir>         # proposal lexicon, fertilizer records from <dir>
 node scripts/dev-data.mjs --published-fertilizer             # the fertilizer lexicon and records of this repository
 ```
 

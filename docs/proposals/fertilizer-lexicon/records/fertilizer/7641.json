@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7641",
+    "name": "Prince",
+    "added": "2021-09-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Prins",
+        "description": "AgroVilal, Magnesiumnitraat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7641",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

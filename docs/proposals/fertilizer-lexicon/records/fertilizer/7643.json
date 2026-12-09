@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7643",
+    "name": "Optima Sugar+",
+    "added": "2021-09-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Optima Sugar+",
+        "description": "Soiltech"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7643",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

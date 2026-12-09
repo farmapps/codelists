@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7612",
+    "name": "DCM PN-Mix 10-17-0, minigran",
+    "added": "2021-05-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "DCM PN-Mix 10-17-0 minigran"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7612",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

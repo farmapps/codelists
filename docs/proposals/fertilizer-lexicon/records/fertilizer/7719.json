@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7719",
+    "name": "Organic pig manure, solid",
+    "added": "2023-04-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Varkensmest vast biologisch"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7719",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "organic"
+}

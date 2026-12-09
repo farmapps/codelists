@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3360",
+    "name": "Turbo ammonium sulfate",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Turbo (Ammoniumsulfaat)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3360",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

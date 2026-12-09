@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7168",
+    "name": "Vinasse potassium (minimal chloride)",
+    "added": "2012-02-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Potassium de Vinasse (chloré minime)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7168",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "organic"
+}

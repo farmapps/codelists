@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7855",
+    "name": "HaifaStim KIR",
+    "added": "2026-01-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "HaifaStim KIR"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7855",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

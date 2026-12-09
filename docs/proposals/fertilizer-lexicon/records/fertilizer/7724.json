@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7724",
+    "name": "Infolen",
+    "added": "2024-07-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Infolen",
+        "description": "Bladmeststof: https://www.timac-agro.nl/infolen-nieuwe-stikstof-bladmeststof"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7724",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

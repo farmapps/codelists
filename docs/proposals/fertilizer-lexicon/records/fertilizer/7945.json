@@ -1,0 +1,46 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7945",
+    "name": "CropActive Aminoplant",
+    "added": "2026-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "CropActive Aminoplant"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7945",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "P1"
+  },
+  "scaleFactor": -1,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "80"
+      },
+      "value": 350
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "1"
+      },
+      "value": 46
+    }
+  ],
+  "density": {
+    "value": 1120
+  },
+  "compositionText": "4,6% N, 35% ds, 1120 soortelijk gewicht"
+}

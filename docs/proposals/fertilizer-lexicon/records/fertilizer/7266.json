@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7266",
+    "name": "Zinc metasolate 6.8% L",
+    "added": "2018-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zinkmetasolaat 6.8% ltr."
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7266",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

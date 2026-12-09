@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7442",
+    "name": "Sodium molybdate",
+    "added": "2019-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Natriummolybdeen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7442",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

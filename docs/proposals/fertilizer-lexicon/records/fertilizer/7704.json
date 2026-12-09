@@ -1,0 +1,29 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7704",
+    "name": "Algomel PROACT",
+    "added": "2022-07-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Algomel Proact",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7704",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "density": {
+    "value": 1100
+  },
+  "amountUnit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "LTR"
+  }
+}

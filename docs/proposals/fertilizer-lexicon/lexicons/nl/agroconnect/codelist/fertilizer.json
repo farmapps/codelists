@@ -18,16 +18,16 @@
           },
           "fertilizerType": {
             "type": "string",
-            "description": "Organic (MOR), inorganic (MAN) or both (MOR/MAN).",
+            "description": "Organic (MOR), inorganic (MAN) or organo-mineral, both (MOR/MAN).",
             "knownValues": [
               "organic",
-              "anorganic",
+              "inorganic",
               "organoMineral"
             ]
           },
           "composition": {
             "type": "array",
-            "description": "Nutrient contents. Each item refers to a code in a nutrient list, normally nl.agroconnect.codelist.nutrient (CL363); a new element is registered by adding a code there. Only determined contents are listed: a missing nutrient is unknown, not zero.",
+            "description": "Nutrient contents, all in unitOfMeasurement. Each item refers to a code in a nutrient list, normally nl.agroconnect.codelist.nutrient (CL363); a new element is registered by adding a code there. Each item states the form the content is expressed in, e.g. NO3 (66) rather than N-nitrate (5). Only determined contents are listed: a missing nutrient is unknown, not zero.",
             "maxLength": 100,
             "items": {
               "type": "ref",
@@ -37,7 +37,7 @@
           "unitOfMeasurement": {
             "type": "ref",
             "ref": "nl.agroconnect.codelist.defs#codeType",
-            "description": "Unit of the composition values (nl.agroconnect.codelist.unit), e.g. P1 (%), KGMTNE (kg/ton), GL (g/l)."
+            "description": "Unit of all composition values of this fertilizer (nl.agroconnect.codelist.unit), e.g. P1 (%), KGMTNE (kg/ton), GL (g/l), KGM100LTR (kg/100 l). One unit per fertilizer; required when composition is present."
           },
           "scaleFactor": {
             "type": "ref",

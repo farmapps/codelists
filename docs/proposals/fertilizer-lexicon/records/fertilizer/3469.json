@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3469",
+    "name": "N-xt Calcium N9 Ca B",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "N-xt Calcium N9 Ca B"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3469",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7742",
+    "name": "Hortispoor Molybdenum, 39.5% Mo",
+    "added": "2024-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Hortispoor Molybdeen 39,5% Mo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7742",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic"
+}
