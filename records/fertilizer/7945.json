@@ -27,14 +27,14 @@
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "80"
+        "content": "organic-matter"
       },
       "value": 350
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "1"
+        "content": "N-total"
       },
       "value": 46
     }

@@ -27,28 +27,28 @@
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "18"
+        "content": "Mn-total"
       },
       "value": 620
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "11"
+        "content": "Cu-total"
       },
       "value": 60
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "24"
+        "content": "Zn-total"
       },
       "value": 300
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "25"
+        "content": "Mo-ws"
       },
       "value": 13
     }

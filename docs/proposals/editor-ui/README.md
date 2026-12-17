@@ -246,7 +246,7 @@ What the editor shows for the [fertilizer lexicon](../../../lexicons/nl/agroconn
 | `listEntry` | Header: code 2501 (read-only), English name, tabs for the Dutch name and description, dates |
 | `fertilizerType` | Autocomplete: organic / inorganic / organoMineral, or another value |
 | `unitOfMeasurement` | Code picker on the units list: `KGMTNE` – kilogram per tonne |
-| `composition` | A list with one row per nutrient: a code picker on the nutrient list (`1` – N-total) and a decimal field (8.5). Rows can be added, removed and reordered. |
+| `composition` | A list with one row per nutrient: a code picker on the nutrient list (`N-total`) and a decimal field (8.5). Rows can be added, removed and reordered. |
 | `scaleFactor` | Not shown; calculated from the composition values when saving |
 | `density` | Decimal field in g/l |
 | `amountUnit` | Code picker on the units list: `LTR` – litre |

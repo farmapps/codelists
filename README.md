@@ -6,7 +6,9 @@ prefix `nl.agroconnect.codelist`.
 
 Each code list is one record lexicon, and each code in that list is one record. The code
 is the record key, so a code is addressed by its collection and code, e.g.
-`nl.agroconnect.codelist.nutrient/1`.
+`nl.agroconnect.codelist.unit/KGM`. The nutrient list uses readable keys instead of its
+numbers, e.g. `nl.agroconnect.codelist.nutrient/N-total` (see
+[Readable keys for nutrients](#readable-keys-for-nutrients-cl363)).
 
 The records are published to an atproto space (see [Publishing](#publishing)).
 
@@ -16,7 +18,7 @@ The records are published to an atproto space (see [Publishing](#publishing)).
 |---|---|
 | `docs/codelists/Code_lists_AgroConnect_master.zip` | The source spreadsheets (one per code list) and the overview of all lists |
 | `lexicons/nl/agroconnect/codelist/` | `defs.json` (shared types), one record lexicon per code list, `space.json` and `authManage.json` |
-| `records/<list>/<code>.json` | One record per code, e.g. `records/nutrient/1.json` |
+| `records/<list>/<code>.json` | One record per code, e.g. `records/unit/KGM.json`, `records/nutrient/N-total.json` |
 | `tools/convert.py` | Converts the spreadsheets to records and lexicons |
 | `tools/codelists.json` | Conversion settings for each code list |
 | `tools/spacepub/` | Publishes selected code lists to an atproto space (Go) |
@@ -26,13 +28,13 @@ The records are published to an atproto space (see [Publishing](#publishing)).
 ## Record format
 
 Every record has a `listEntry` (`nl.agroconnect.codelist.defs#listEntry`), plus extra fields
-for some lists. This is code 1 of the nutrient list (CL363):
+for some lists. This is code 1 of the nutrient list (CL363), N-total:
 
 ```json
 {
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
-    "entryId": "1",
+    "entryId": "N-total",
     "name": "N-total",
     "added": "2013-01-08T00:00:00Z",
     "localized": [{ "lang": "nl", "name": "N-totaal" }],
@@ -49,7 +51,8 @@ for some lists. This is code 1 of the nutrient list (CL363):
   so existing references keep resolving.
 - `thirdPartyIds` holds the original AgroConnect code. Its `schemeId` is the list id in
   lowercase (`cl363`). The original code differs from `entryId` when it is not a valid record key:
-  `VBBZ%0` becomes `VBBZpct0`, `I&RMLD` becomes `IandRMLD`, and spaces become `_`.
+  `VBBZ%0` becomes `VBBZpct0`, `I&RMLD` becomes `IandRMLD`, and spaces become `_`. In the
+  nutrient list, `entryId` is the readable key and `thirdPartyIds` the CL363 number.
 - References to other code lists use `nl.agroconnect.codelist.defs#codeType`
   (`listId` + `content`), e.g. the `unit` field refers to the units list (CL020).
 
@@ -64,9 +67,9 @@ ton (`listEntry` left out):
 "unitOfMeasurement": { "listId": "nl.agroconnect.codelist.unit", "content": "KGMTNE" },
 "scaleFactor": -1,
 "composition": [
-  { "nutrient": { "listId": "nl.agroconnect.codelist.nutrient", "content": "1" },  "value": 85 },
-  { "nutrient": { "listId": "nl.agroconnect.codelist.nutrient", "content": "15" }, "value": 204 },
-  { "nutrient": { "listId": "nl.agroconnect.codelist.nutrient", "content": "67" }, "value": 6 }
+  { "nutrient": { "listId": "nl.agroconnect.codelist.nutrient", "content": "N-total" },    "value": 85 },
+  { "nutrient": { "listId": "nl.agroconnect.codelist.nutrient", "content": "P2O5-total" }, "value": 204 },
+  { "nutrient": { "listId": "nl.agroconnect.codelist.nutrient", "content": "K2O-total" },  "value": 6 }
 ]
 ```
 
@@ -74,8 +77,8 @@ ton (`listEntry` left out):
   code in the nutrient list (CL363), set in the `composition` entry of CL022 in
   `tools/codelists.json`. A new element needs a CL363 code and one line there; the lexicon
   doesn't change.
-- **Each code states the form the value is expressed in**: Nitraat is NO3 (66), not
-  N-nitrate (5).
+- **Each code states the form the value is expressed in**: Nitraat is `NO3`, not
+  `N-NO3` (nitrate nitrogen).
 - **Only determined values are listed.** An empty cell is unknown, not zero; an explicit 0
   is listed as 0.
 - **One unit per fertilizer.** `unitOfMeasurement` (a CL020 code) applies to all
@@ -90,17 +93,17 @@ ton (`listEntry` left out):
 
 The composition needs codes that CL363 and CL020 don't have. They are added through `add`
 and `restore` in `tools/codelists.json`, and still have to be added to the AgroConnect
-spreadsheets. The numbers 66–69 are the next free ones; AgroConnect assigns the final
-codes.
+spreadsheets. The new nutrients have no CL363 number yet, so they have no `cl363` entry in
+`thirdPartyIds`; add it (`"code"` in their `add` entry) once AgroConnect assigns one.
 
-| List | Code | Name (en / nl) | For |
+| List | Key | Name (en / nl) | For |
 |---|---|---|---|
-| CL363 nutrient | 66 | NO3 / NO3 (nitraat), child | column Nitraat |
-| CL363 nutrient | 67 | K2O-total / K2O-totaal, parent | column K2O (CL363 only has K2O-ws, 19) |
-| CL363 nutrient | 68 | Mg / Mg, parent | column Mg |
-| CL363 nutrient | 69 | Si / Si, parent | column Si (SiO2, 13, is a different quantity) |
-| CL363 nutrient | 22 | S-ws, **restored**: deleted in 2015 but still used | column S-water oplosbaar |
-| CL020 unit | KGM100LTR | kilogram per 100 litre / kilogram per 100 liter, `kg/100 l` | UoM kg/100L |
+| CL363 nutrient | `NO3` | NO3 / NO3 (nitraat), child | column Nitraat |
+| CL363 nutrient | `K2O-total` | K2O-total / K2O-totaal, parent | column K2O (CL363 only has `K2O-ws`) |
+| CL363 nutrient | `Mg` | Mg / Mg, parent | column Mg |
+| CL363 nutrient | `Si` | Si / Si, parent | column Si (`SiO2` is a different quantity) |
+| CL363 nutrient | `S-ws` (22) | S-ws, **restored**: deleted in 2015 but still used | column S-water oplosbaar |
+| CL020 unit | `KGM100LTR` | kilogram per 100 litre / kilogram per 100 liter, `kg/100 l` | UoM kg/100L |
 
 ### Known gaps in the source
 
@@ -110,6 +113,42 @@ codes.
   source.
 - Other information in the notes (source, supplier, N efficiency) stays in the description.
 - `Aangepast` is `1` instead of a date for 3385 and 3386.
+
+## Readable keys for nutrients (CL363)
+
+The nutrient records have readable keys instead of their CL363 numbers, so a composition
+says `K2O-total` rather than `67`. The keys are set in `keys` of CL363 in
+`tools/codelists.json`; the CL363 number stays in `listEntry.thirdPartyIds`
+(`{content: "67", schemeId: "cl363"}`), so systems that exchange the numbers can map both ways.
+
+Rules for a key:
+
+1. **The formula of what the value is expressed as**, in chemical notation and case: `N`,
+   `P2O5`, `K2O`, `MgO`, `Na2O`, `SO3`, `Fe`, `NO3`.
+2. **Then the form or solubility**, after a `-`: `total`, `ws` (water soluble), `chelated`;
+   a chelating agent or form in its usual abbreviation (`EDTA`, `DTPA`, `EDDHA`, `NO3`, `NH4`,
+   `CDU`, `IBDU`, `UF` for ureaformaldehyde, `MOP`); otherwise short English words
+   (`organic`, `urea`, `neutral-citrate`, `formic-acid`).
+3. **No form when the source gives none**: `Se`, `Cl`, `Mg`, `Si`, `Na2O`, `SiO2`, `pH`. When
+   the Dutch name says *totaal* and the English one doesn't, the key follows the Dutch name
+   (`Mn-total`).
+4. **A form of an element, expressed as that element, puts the element first**: `N-NO3` is
+   nitrate nitrogen, `NO3` is nitrate.
+5. **Syntax:** a letter or digit, then letters, digits, `.`, `-` and `_`. Keys don't differ
+   only in case and are never all digits, so they can't be mistaken for CL363 numbers.
+
+A new CL363 code without a key stops the conversion, so it gets a readable key before it is
+published. Deleted codes have keys too.
+
+Some keys make a question for AgroConnect visible, because the English and Dutch names
+differ:
+
+- `Fe-ws` (12) and `Mo-ws` (25): English "Fe" and "Mo", Dutch *water soluble*. The CL022
+  columns Fe and Mo map to them, so 17 and 22 fertilizers say their Fe or Mo is water soluble.
+  Should the columns be total Fe and Mo, which CL363 doesn't have?
+- `Mn-total`, `B-total`, `Zn-total`, `Co-total`: the English names leave out "total".
+- `organic-matter` (80): the only key without a formula; its English name in the source is
+  Dutch ("Organische stof").
 
 ## Converting the code lists
 
@@ -185,10 +224,7 @@ goat lex publish --username ecrop.agroconnect.nl lexicons # publish new lexicons
 `--update`, but check the differences with `goat lex status` first. Published lexicons
 that differ from this repository:
 
-- `defs` and `nutrient`: the local versions only add optional fields.
-- `fertilizer`: the published version has the fields `composition`, `fertilizerType`,
-  `scaleFactor` and `unitOfMeasurement`. The version converted from CL022 doesn't.
-- `unitOfMeasurement`: published, but not in this repository (replaced by `unit`).
+- `nutrient` and `fertilizer`: only descriptions differ (the readable nutrient keys).
 
 To publish a subset, such as the lexicons of one space, copy those files into a separate
 `lexicons/` directory and publish that. Include `defs.json`.

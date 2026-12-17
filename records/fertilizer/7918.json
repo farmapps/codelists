@@ -26,35 +26,35 @@
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "1"
+        "content": "N-total"
       },
       "value": 12
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "6"
+        "content": "N-NH4"
       },
       "value": 12
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "15"
+        "content": "P2O5-total"
       },
       "value": 40
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "42"
+        "content": "SO3-total"
       },
       "value": 5
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "24"
+        "content": "Zn-total"
       },
       "value": 1
     }

@@ -27,14 +27,14 @@
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "18"
+        "content": "Mn-total"
       },
       "value": 6
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "9"
+        "content": "MgO-total"
       },
       "value": 6
     }

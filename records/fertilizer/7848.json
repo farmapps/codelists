@@ -28,28 +28,28 @@
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "80"
+        "content": "organic-matter"
       },
       "value": 57500
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "1"
+        "content": "N-total"
       },
       "value": 1273
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "15"
+        "content": "P2O5-total"
       },
       "value": 0
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "67"
+        "content": "K2O-total"
       },
       "value": 0
     }

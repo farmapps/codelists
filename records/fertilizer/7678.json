@@ -28,28 +28,28 @@
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "1"
+        "content": "N-total"
       },
       "value": 180
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "67"
+        "content": "K2O-total"
       },
       "value": 180
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "42"
+        "content": "SO3-total"
       },
       "value": 60
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "23"
+        "content": "B-total"
       },
       "value": 2
     }

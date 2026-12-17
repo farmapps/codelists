@@ -295,25 +295,25 @@
      }
     },
     "nutrients": {
-     "Org. subst.": "80",
-     "N": "1",
-     "NH4": "6",
-     "Nitraat": "66",
-     "P2O5": "15",
-     "K2O": "67",
-     "SO3": "42",
-     "S-water oplosbaar": "22",
-     "Fe": "12",
-     "NaO": "10",
-     "CaO": "17",
-     "Mn": "18",
-     "Cu": "11",
-     "MgO": "9",
-     "Mg": "68",
-     "Zn": "24",
-     "Bo": "23",
-     "Si": "69",
-     "Mo": "25"
+     "Org. subst.": "organic-matter",
+     "N": "N-total",
+     "NH4": "N-NH4",
+     "Nitraat": "NO3",
+     "P2O5": "P2O5-total",
+     "K2O": "K2O-total",
+     "SO3": "SO3-total",
+     "S-water oplosbaar": "S-ws",
+     "Fe": "Fe-ws",
+     "NaO": "Na2O",
+     "CaO": "CaO-total",
+     "Mn": "Mn-total",
+     "Cu": "Cu-total",
+     "MgO": "MgO-total",
+     "Mg": "Mg",
+     "Zn": "Zn-total",
+     "Bo": "B-total",
+     "Si": "Si",
+     "Mo": "Mo-ws"
     },
     "empty": [
      "NH3",
@@ -1403,6 +1403,73 @@
    "title": "Nutrient",
    "file": "CL363.Nutrienten.v2022p01.xlsx",
    "manual_lexicon": true,
+   "keys": {
+    "1": "N-total",
+    "2": "N-organic",
+    "3": "N-mineral",
+    "4": "N-amide",
+    "5": "N-NO3",
+    "6": "N-NH4",
+    "7": "N-other",
+    "8": "MgO-ws",
+    "9": "MgO-total",
+    "10": "Na2O",
+    "11": "Cu-total",
+    "12": "Fe-ws",
+    "13": "SiO2",
+    "14": "P2O5-ws",
+    "15": "P2O5-total",
+    "16": "CaO-ws",
+    "17": "CaO-total",
+    "18": "Mn-total",
+    "19": "K2O-ws",
+    "20": "K2O-MOP",
+    "21": "SO3-ws",
+    "22": "S-ws",
+    "23": "B-total",
+    "24": "Zn-total",
+    "25": "Mo-ws",
+    "26": "Se",
+    "27": "Co-total",
+    "28": "Cl",
+    "30": "pH",
+    "31": "Pb",
+    "32": "N-urea",
+    "33": "N-UF-cold-water",
+    "34": "N-UF-hot-water-only",
+    "35": "N-CDU",
+    "36": "N-IBDU",
+    "37": "P2O5-ws-neutral-citrate",
+    "38": "P2O5-neutral-citrate-only",
+    "39": "P2O5-formic-acid",
+    "40": "P2O5-citric-acid",
+    "41": "P2O5-alkaline-citrate",
+    "42": "SO3-total",
+    "43": "Cu-ws",
+    "44": "Cu-chelated",
+    "45": "Cu-EDTA",
+    "46": "Cu-DTPA",
+    "47": "Fe-chelated",
+    "48": "Fe-EDTA",
+    "49": "Fe-DTPA",
+    "50": "Fe-EDDHA",
+    "51": "Fe-EDDHMA",
+    "52": "Fe-HEDTA",
+    "53": "Mn-ws",
+    "54": "Mn-chelated",
+    "55": "Mn-EDTA",
+    "56": "Mn-DTPA",
+    "57": "B-ws",
+    "58": "Zn-ws",
+    "59": "Zn-chelated",
+    "60": "Zn-EDTA",
+    "61": "Zn-DTPA",
+    "62": "Zn-HEEDTA",
+    "63": "Co-ws",
+    "64": "Co-chelated",
+    "65": "Co-EDTA",
+    "80": "organic-matter"
+   },
    "extra": {
     "unit": {
      "col": "eenheid",
@@ -1433,7 +1500,7 @@
     "deleted": "Datum vervallen"
    },
    "add": {
-    "66": {
+    "NO3": {
      "en": "NO3",
      "nl": "NO3 (nitraat)",
      "added": "2026-12-09",
@@ -1442,7 +1509,7 @@
       "parentChild": "C"
      }
     },
-    "67": {
+    "K2O-total": {
      "en": "K2O-total",
      "nl": "K2O-totaal",
      "added": "2026-12-09",
@@ -1451,7 +1518,7 @@
       "parentChild": "P"
      }
     },
-    "68": {
+    "Mg": {
      "en": "Mg",
      "nl": "Mg",
      "added": "2026-12-09",
@@ -1460,7 +1527,7 @@
       "parentChild": "P"
      }
     },
-    "69": {
+    "Si": {
      "en": "Si",
      "nl": "Si",
      "added": "2026-12-09",
@@ -1471,7 +1538,7 @@
     }
    },
    "restore": {
-    "22": "2026-12-09"
+    "S-ws": "2026-12-09"
    }
   },
   "CL364": {

@@ -28,14 +28,14 @@
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "17"
+        "content": "CaO-total"
       },
       "value": 46
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "69"
+        "content": "Si"
       },
       "value": 6
     }

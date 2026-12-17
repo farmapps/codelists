@@ -27,28 +27,28 @@
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "1"
+        "content": "N-total"
       },
       "value": 10
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "15"
+        "content": "P2O5-total"
       },
       "value": 50
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "67"
+        "content": "K2O-total"
       },
       "value": 10
     },
     {
       "nutrient": {
         "listId": "nl.agroconnect.codelist.nutrient",
-        "content": "9"
+        "content": "MgO-total"
       },
       "value": 2
     }

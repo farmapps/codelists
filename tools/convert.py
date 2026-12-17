@@ -30,9 +30,13 @@ Configuration per list (tools/codelists.json, "lists" -> "CLnnn"):
   extra        record property -> {"col": spec, "map": {...}, "ref": list nsid,
                "type": "string"|"boolean"|"integer"}; see lexicon generation below
   fixup        name of a Python fixup function in FIXUPS
+  keys         code -> record key: readable record keys instead of the codes (CL363). Every
+               code needs one, or the conversion stops. The code stays in thirdPartyIds.
   add          code -> {en, nl, added (yyyy-mm-dd), extra: {property: raw cell value}}: codes
-               that are not in the spreadsheet (yet), converted like a row
-  restore      code -> date (yyyy-mm-dd): deleted codes that are still used; the deleted
+               that are not in the spreadsheet (yet), converted like a row. With keys, the
+               dict key is the record key, and an optional "code" is the code in the source
+               list once it is assigned (thirdPartyIds).
+  restore      record key -> date (yyyy-mm-dd): deleted codes that are still used; the deleted
                date is removed and modified set
   composition  CL022: mapping of the fertilizer columns (type, unit, one column per nutrient
                -> CL363 code, density, composition text, amount unit), see add_composition
@@ -317,7 +321,7 @@ def convert(cl, cfg, zf, units, overview, tmp):
     extra = cfg.get('extra', {})
     fixup = FIXUPS.get(cfg.get('fixup'))
     report = {'skipped': [], 'fallback_added': 0, 'truncated': 0, 'unknown_units': set(),
-              'rkey_changed': 0, 'duplicates': [], 'composition': collections.Counter()}
+              'rkey_changed': 0, 'duplicates': [], 'composition': collections.Counter(), 'keyed': 0}
 
     def code_of(r):
         if isinstance(cols['code'], dict):
@@ -350,7 +354,7 @@ def convert(cl, cfg, zf, units, overview, tmp):
     # codes that are not (or no longer) in the spreadsheet; see "add" in the module docstring
     for code, a in cfg.get('add', {}).items():
         f = {role: '' for role in ROLES} | {k: v for k, v in a.items() if k != 'extra'}
-        f.update(code=code, description='', row=None,
+        f.update(code=code, description='', row=None, added_entry=True,
                  extra={p: a.get('extra', {}).get(p, '') for p in extra})
         rows.append(f)
 
@@ -365,7 +369,14 @@ def convert(cl, cfg, zf, units, overview, tmp):
         if not name:
             report['skipped'].append((code, 'no name'))
             continue
-        if cfg.get('key'):
+        keys = cfg.get('keys')
+        if keys and not f.get('added_entry'):
+            if code not in keys:
+                raise ValueError(f'{cl}: code {code!r} has no record key in "keys"')
+            raw_key = keys[code]
+            if to_rkey(raw_key) != raw_key or re.fullmatch(r'\d+', raw_key):
+                raise ValueError(f'{cl}: {raw_key!r} (code {code!r}) is not a readable record key')
+        elif cfg.get('key'):
             key_spec = cfg['key']
             for prop, x in extra.items():  # {@prop}: mapped value of an extra property
                 if '{@' + prop + '}' in key_spec:
@@ -379,6 +390,8 @@ def convert(cl, cfg, zf, units, overview, tmp):
             continue
         if rkey != raw_key:
             report['rkey_changed'] += 1
+        if keys and not f.get('added_entry'):
+            report['keyed'] += 1
         if rkey in records:
             if cfg.get('duplicates') == 'error':
                 raise ValueError(f'{cl}: duplicate record key {rkey!r} (code {code!r})')
@@ -415,8 +428,11 @@ def convert(cl, cfg, zf, units, overview, tmp):
                 localized.append(loc)
         if localized:
             entry['localized'] = localized
-        tp = [{'content': code.replace('|', ''), 'schemeId': cl.lower()}]
-        entry['thirdPartyIds'] = tp
+        source_code = code
+        if f.get('added_entry') and keys:
+            source_code = cfg['add'][code].get('code')  # None until the code is assigned
+        if source_code:
+            entry['thirdPartyIds'] = [{'content': source_code.replace('|', ''), 'schemeId': cl.lower()}]
         record = {'$type': f"{NSID_PREFIX}.{cfg['lexicon']}", 'listEntry': entry}
 
         for prop, x in extra.items():
@@ -538,6 +554,8 @@ def write_report(results, skipped_lists, config):
                          f"({', '.join(rep['duplicates'][:5])})")
         if cfg.get('listid_also'):
             notes.append(f"rows marked with list id {', '.join(cfg['listid_also'])} included (typo in the source)")
+        if rep['keyed']:
+            notes.append(f"readable record keys (keys), the code is in thirdPartyIds")
         if rep['rkey_changed']:
             notes.append(f"{rep['rkey_changed']} codes changed to fit the record key syntax")
         if rep['fallback_added']:

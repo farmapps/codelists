@@ -5,7 +5,8 @@
 //
 // --proposal overlays a proposal folder (e.g. ../docs/proposals/croptype-lexicon): its
 // lexicons/nl/agroconnect/codelist/*.json replace those of this repository, and its
-// records/<list>/ replace or add records.
+// records/<list>/ replace or add records. A file records/<list>/.replace replaces the whole
+// list, e.g. when a proposal changes record keys.
 // --fertilizer-records replaces the fertilizer records with those in <dir>.
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -50,6 +51,7 @@ const index = {};
 for (const list of readdirSync(recSrc)) {
   const byKey = new Map();
   for (const dir of [join(recSrc, list), ...overlay(list)]) {
+    if (existsSync(join(dir, '.replace'))) byKey.clear();
     for (const f of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
       const value = JSON.parse(readFileSync(join(dir, f), 'utf8'));
       byKey.set(f.slice(0, -5), { collection: value.$type, rkey: f.slice(0, -5), cid: '', value });
