@@ -6,6 +6,12 @@
 //	go run ./tools/spacepub -set "docs/min clset.txt"
 //	go run ./tools/spacepub CL363 CL020 cropType
 //
+// Another family of code lists in the same structure, e.g. the Farmapps lists:
+//
+//	go run ./tools/spacepub -prefix org.farmapps.codelists. -skey main \
+//	  -space-lexicon ../farmapps/lexicons/org/farmapps/codelists/space.json \
+//	  -records ../farmapps/data/codelists ctgbProduct
+//
 // By default the records are uploaded in one com.atproto.space.importRepo call
 // (a STAR archive of the account's whole repo in the space), which is not
 // subject to the per-record write rate limits. -method writes uses
@@ -43,9 +49,12 @@ import (
 	"github.com/multiformats/go-multihash"
 )
 
-const nsidPrefix = "nl.agroconnect.codelist."
+// defaultPrefix is the NSID prefix of the AgroConnect code lists; -prefix publishes
+// another family of code lists in the same structure (org.farmapps.codelists.).
+const defaultPrefix = "nl.agroconnect.codelist."
 
 type options struct {
+	prefix                      string
 	username, password, pdsHost string
 	spaceType, skey             string
 	recordsDir, configPath      string
@@ -61,7 +70,8 @@ func main() {
 	flag.StringVar(&o.username, "username", envFirst("CODELIST_USERNAME", "GOAT_USERNAME", "ATP_USERNAME"), "account handle or DID (env CODELIST_USERNAME)")
 	flag.StringVar(&o.password, "password", envFirst("CODELIST_PASSWORD", "GOAT_PASSWORD", "ATP_PASSWORD"), "account app password (env CODELIST_PASSWORD)")
 	flag.StringVar(&o.pdsHost, "pds-host", "", "PDS URL; resolved from the account when empty")
-	flag.StringVar(&o.spaceType, "space-type", nsidPrefix+"space", "space type NSID")
+	flag.StringVar(&o.prefix, "prefix", defaultPrefix, "NSID prefix of the code list collections")
+	flag.StringVar(&o.spaceType, "space-type", "", "space type NSID (default: <prefix>space)")
 	flag.StringVar(&o.skey, "skey", "min", "space key")
 	flag.StringVar(&o.recordsDir, "records", "records", "records directory")
 	flag.StringVar(&o.configPath, "config", "tools/codelists.json", "conversion config (maps CL numbers to lexicons)")
@@ -100,6 +110,15 @@ func envFirst(names ...string) string {
 type records map[string]map[string]json.RawMessage
 
 func run(ctx context.Context, o options, args []string) error {
+	if o.prefix == "" {
+		o.prefix = defaultPrefix
+	}
+	if !strings.HasSuffix(o.prefix, ".") {
+		o.prefix += "."
+	}
+	if o.spaceType == "" {
+		o.spaceType = o.prefix + "space"
+	}
 	if o.method != "import" && o.method != "writes" {
 		return errors.New("-method must be import or writes")
 	}
@@ -128,7 +147,7 @@ func run(ctx context.Context, o options, args []string) error {
 	var colls []string
 	total := 0
 	for _, lex := range lexicons {
-		coll := nsidPrefix + lex
+		coll := o.prefix + lex
 		recs, err := loadRecords(filepath.Join(o.recordsDir, lex), coll)
 		if err != nil {
 			return err
@@ -459,7 +478,7 @@ func selectLists(o options, args []string) ([]string, error) {
 	seen := map[string]bool{}
 	var out []string
 	for _, n := range names {
-		lex := strings.TrimPrefix(n, nsidPrefix)
+		lex := strings.TrimPrefix(n, o.prefix)
 		if cl := strings.ToUpper(n); strings.HasPrefix(cl, "CL") {
 			if l, ok := cfg.Lists[cl]; ok {
 				lex = l.Lexicon
@@ -506,8 +525,8 @@ func checkDeclared(o options, lexicons []string) error {
 	}
 	var missing []string
 	for _, lex := range lexicons {
-		if !slices.Contains(doc.Defs.Main.Collections, nsidPrefix+lex) {
-			missing = append(missing, nsidPrefix+lex)
+		if !slices.Contains(doc.Defs.Main.Collections, o.prefix+lex) {
+			missing = append(missing, o.prefix+lex)
 		}
 	}
 	if len(missing) > 0 {

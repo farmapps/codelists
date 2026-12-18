@@ -304,6 +304,15 @@ go run ./tools/spacepub CL363 CL020 cropType                 # CL numbers or lex
 - `-skey` sets the space key (default `min`). `-pds-host` skips resolving the PDS from the
   account. `-star-out <file>` also saves the archive. `-batch` sets the number of writes
   per `applyWrites` call.
+- **Other code list families.** `-prefix` publishes code lists in the same structure under
+  another NSID prefix, into `<prefix>space` (unless `-space-type` says otherwise), e.g. the
+  Farmapps lists:
+
+  ```sh
+  go run ./tools/spacepub -prefix org.farmapps.codelists. -skey main \
+    -space-lexicon ../farmapps/lexicons/org/farmapps/codelists/space.json \
+    -records ../farmapps/data/codelists ctgbProduct
+  ```
 
 ### Records in the account repo
 

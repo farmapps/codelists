@@ -26,8 +26,9 @@ type fakePDS struct {
 	mu      sync.Mutex
 	policy  map[string]any // nil: space does not exist
 	records records
-	writes  int // records written with applyWrites
-	imports int // importRepo calls
+	writes  int    // records written with applyWrites
+	imports int    // importRepo calls
+	space   string // the space last asked about
 }
 
 func (f *fakePDS) ServeHTTP(w http.ResponseWriter, r *http.Request) {
@@ -47,6 +48,7 @@ func (f *fakePDS) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 	case "/xrpc/com.atproto.server.createSession":
 		reply(200, map[string]string{"did": testDID, "handle": "test.example", "accessJwt": "a", "refreshJwt": "r"})
 	case "/xrpc/com.atproto.space.getSpace":
+		f.space = r.URL.Query().Get("space")
 		if f.policy == nil {
 			fail(400, "SpaceNotFound", "")
 			return
@@ -287,15 +289,52 @@ func testPublish(t *testing.T, method string) {
 }
 
 // The real min set must encode into an archive the reference checks accept.
+// Another family of code lists in the same structure: the collections and the
+// default space type follow -prefix.
+func TestPublishOtherPrefix(t *testing.T) {
+	dir := t.TempDir()
+	write := func(p, s string) {
+		t.Helper()
+		os.MkdirAll(filepath.Dir(filepath.Join(dir, p)), 0o755)
+		if err := os.WriteFile(filepath.Join(dir, p), []byte(s), 0o644); err != nil {
+			t.Fatal(err)
+		}
+	}
+	write("space.json", `{"id":"org.farmapps.codelists.space","defs":{"main":{"collections":["org.farmapps.codelists.ctgbProduct"]}}}`)
+	write("records/ctgbProduct/11297.json", `{"$type":"org.farmapps.codelists.ctgbProduct","listEntry":{"entryId":"11297"},"category":"PPP"}`)
+	pds := &fakePDS{records: records{}}
+	srv := httptest.NewServer(pds)
+	defer srv.Close()
+	o := options{
+		username: "test.example", password: "pw", pdsHost: srv.URL, prefix: "org.farmapps.codelists", skey: "main", method: "import",
+		recordsDir: filepath.Join(dir, "records"), configPath: filepath.Join(dir, "none.json"), spaceLexicon: filepath.Join(dir, "space.json"), batch: 1,
+	}
+	write("none.json", `{"lists":{}}`)
+	if err := run(context.Background(), o, []string{"org.farmapps.codelists.ctgbProduct"}); err != nil {
+		t.Fatal(err)
+	}
+	if want := "at:space/" + testDID + "/org.farmapps.codelists.space/main"; pds.space != want {
+		t.Fatalf("space = %q, want %q", pds.space, want)
+	}
+	if len(pds.records["org.farmapps.codelists.ctgbProduct"]) != 1 {
+		t.Fatalf("records = %v", pds.records)
+	}
+	// A collection the space doesn't declare is refused.
+	write("records/other/1.json", `{"$type":"org.farmapps.codelists.other","listEntry":{"entryId":"1"}}`)
+	if err := run(context.Background(), o, []string{"other"}); err == nil || !strings.Contains(err.Error(), "org.farmapps.codelists.other") {
+		t.Fatalf("undeclared collection: %v", err)
+	}
+}
+
 func TestBuildRepoStarRealRecords(t *testing.T) {
 	root := "../.."
 	want := records{}
 	for _, lex := range []string{"nutrient", "unit", "cropType"} {
-		recs, err := loadRecords(filepath.Join(root, "records", lex), nsidPrefix+lex)
+		recs, err := loadRecords(filepath.Join(root, "records", lex), defaultPrefix+lex)
 		if err != nil {
 			t.Fatal(err)
 		}
-		want[nsidPrefix+lex] = recs
+		want[defaultPrefix+lex] = recs
 	}
 	archive, err := buildRepoStar(testDID, "at:space/"+testDID+"/nl.agroconnect.codelist.space/min", want)
 	if err != nil {
