@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1223",
+    "name": "Mechanical netting",
+    "added": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Machinaal verpakken in net"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1223",
+        "schemeId": "cl292"
+      }
+    ]
+  },
+  "culturalPracticeDetails": [
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "908"
+    }
+  ]
+}

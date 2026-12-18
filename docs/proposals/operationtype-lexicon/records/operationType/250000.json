@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "250000",
+    "name": "Manure and compost handling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mest en compostverwerking"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "250000",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "900"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "999"
+  }
+}

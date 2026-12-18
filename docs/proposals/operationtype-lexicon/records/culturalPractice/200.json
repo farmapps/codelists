@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPractice",
+  "listEntry": {
+    "entryId": "200",
+    "name": "Tillage",
+    "added": "2014-07-31T00:00:00Z",
+    "modified": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grondbewerken"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "200",
+        "schemeId": "cl291"
+      }
+    ]
+  }
+}

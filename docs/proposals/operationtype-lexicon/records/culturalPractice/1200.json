@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPractice",
+  "listEntry": {
+    "entryId": "1200",
+    "name": "Crop observation",
+    "added": "2014-07-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waarnemen gewas"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1200",
+        "schemeId": "cl291"
+      }
+    ]
+  }
+}

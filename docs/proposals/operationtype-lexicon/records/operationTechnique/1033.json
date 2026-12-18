@@ -1,0 +1,30 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1033",
+    "name": "Full field granulate application",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Granulaat toedienen volvelds"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1033",
+        "schemeId": "cl292"
+      }
+    ]
+  },
+  "culturalPracticeDetails": [
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "403"
+    },
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "499"
+    }
+  ]
+}

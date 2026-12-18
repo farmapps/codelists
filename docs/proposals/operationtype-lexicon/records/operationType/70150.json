@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "70150",
+    "name": "Side band application",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rijenbemesting"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "70150",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "600"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "601"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1084"
+  }
+}

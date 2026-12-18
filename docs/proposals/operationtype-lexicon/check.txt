@@ -1,0 +1,46 @@
+CL292: current records not in the concept, removed: 9999
+CL127 30000 "Voorbehandelen uitgangsmateriaal" (Te beoordelen): Welke voorbehandelingen (voorkiemen, opwarmen)? Graag voorbeelden
+CL127 40400 "Cultivateren en verkruimelen" (Dubbel / bijna dubbel): Vrijwel gelijk aan 50301
+CL127 40501 "Ploegen met cultivateren" (Te beoordelen): Onduidelijke combinatie (opmerking DG)
+CL127 40810 "Ploegen met ondergronders" (Dubbel / bijna dubbel): Dubbel met 40502
+CL127 41400 "Onderwerken groenbemester" (Te beoordelen): Doel, geen techniek
+CL127 41612 "Opbouw bedden" (Dubbel / bijna dubbel): Dubbel met 41610
+CL127 41617 "Koppensneller/koppenvlakker" (Te beoordelen): Hoort dit bij zaaibedbereiding of hoofdgrondbewerking?
+CL127 50200 "Ploegen en vorenpakker" (Dubbel / bijna dubbel): Dubbel met 40503
+CL127 50301 "Cultivateren triltand en verkruimelen" (Dubbel / bijna dubbel): Vrijwel gelijk aan 40400
+CL127 50700 "Rollen of slepen" (Te beoordelen): 'Rollen of slepen': of-of, niet beide
+CL127 70910 "Druppelen meststof" (Dubbel / bijna dubbel): Vrijwel gelijk aan 70912
+CL127 70912 "Bemesten via fertigatie" (Dubbel / bijna dubbel): Vrijwel gelijk aan 70910
+CL127 80050 "Plantgatbehandeling" (Te beoordelen): Waartegen?
+CL127 80080 "Nevelen" (Dubbel / bijna dubbel): Vrijwel gelijk aan 82070
+CL127 80125 "Bloemen verwijderen, koppen" (Dubbel / bijna dubbel): Vrijwel gelijk aan 110960
+CL127 80207 "Wingspraying" (Te beoordelen): Hoort Wingssprayer bij luchtondersteuning (1154)?
+CL127 80261 "Volvelds driftarme en kantdop" (Te beoordelen): NL ('volvelds driftarme en kantdop') en ENG ('shielded bed sprayer') verschillen
+CL127 80278 "Volvelds met 50% driftreductiedop" (Te beoordelen): NL zegt volvelds, ENG zegt afgeschermd
+CL127 80279 "Volvelds met 75% driftreductiedop" (Te beoordelen): NL zegt volvelds, ENG zegt afgeschermd
+CL127 80280 "Volvelds met 90% driftreductiedop" (Te beoordelen): NL zegt volvelds, ENG zegt afgeschermd
+CL127 80281 "Volvelds met driftreductiedop" (Te beoordelen): NL zegt volvelds, ENG zegt afgeschermd
+CL127 80510 "Strokenspuiten" (Dubbel / bijna dubbel): Dubbel met 80300
+CL127 80700 "Chemische hak" (Te beoordelen): Wat is een chemische hak?
+CL127 80900 "Biologisch bestrijden" (Te beoordelen): Biologisch = natuurlijke vijanden of biologisch middel?
+CL127 81000 "Mechanische bestrijden" (Te beoordelen): Te algemeen
+CL127 82070 "Foggen" (Dubbel / bijna dubbel): Vrijwel gelijk aan 80080
+CL127 82110 "Stuiven" (Dubbel / bijna dubbel): Vrijwel gelijk aan 80060
+CL127 90310 "Aanregenen op rij" (Te beoordelen): Graag een voorbeeld
+CL127 103900 "Spreiden gras" (Dubbel / bijna dubbel): Dubbel met 103800
+CL127 110800 "Selecteren" (Te beoordelen): Selecteren in het veld of na de oogst?
+CL127 110900 "Bladspreiden" (Te beoordelen): Onbekend wat bladspreiden is
+CL127 110950 "Maaien DN Kubota" (Te beoordelen): Aanname: DN = dagneutrale (aardbei)planten
+CL127 110952 "Maaien DN Keulmac" (Te beoordelen): Aanname: DN = dagneutrale (aardbei)planten
+CL127 110954 "Moederplanten frezen" (Te beoordelen): Doel van het frezen?
+CL127 110960 "Bloemen verwijderen" (Dubbel / bijna dubbel): Vrijwel gelijk aan 80125
+CL127 110974 "Bladblazen" (Te beoordelen): Op het erf of in het gewas?
+CL127 110975 "Maaien" (Te beoordelen): Op het erf of in het gewas?
+CL127 120510 "Snijden" (Te beoordelen): Snijden van wat?
+CL127 151000 "Opfrezen" (Te beoordelen): Nog profielverbetering?
+CL127 151100 "Kultivateren" (Te beoordelen): Nog profielverbetering?
+CL127 161200 "Dammen" (Te beoordelen): Graag een voorbeeld
+CL127 250100 "Mest transporteren" (Dubbel / bijna dubbel): Overlapt met 75000 en 290300
+CL127 290300 "Transport mest" (Dubbel / bijna dubbel): Overlapt met 75000
+CL127 400620 "Crop stage scouting": not in the mapping (added in v2026p04, the concept is based on v2026p03)
+CL127 82300: in the mapping, not in CL127 v2026p04 (CL127 heeft geen omschrijving voor deze code)

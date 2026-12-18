@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "30400",
+    "name": "Packaging",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Opzakken of in fust doen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "30400",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "900"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "908"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1048"
+  }
+}

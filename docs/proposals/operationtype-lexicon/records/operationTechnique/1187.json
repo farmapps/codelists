@@ -1,0 +1,30 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1187",
+    "name": "Electrical treatment",
+    "added": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Elektrisch behandelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1187",
+        "schemeId": "cl292"
+      }
+    ]
+  },
+  "culturalPracticeDetails": [
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "409"
+    },
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "504"
+    }
+  ]
+}

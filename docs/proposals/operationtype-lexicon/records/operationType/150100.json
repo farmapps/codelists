@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "150100",
+    "name": "Deep ploughing",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Diepploegen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "150100",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "100"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "101"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1022"
+  }
+}

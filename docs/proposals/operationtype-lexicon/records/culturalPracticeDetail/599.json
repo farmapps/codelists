@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "599",
+    "name": "Crop conditioning, not specified",
+    "added": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Overige teeltmaatregelen, niet gespecificeerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "599",
+        "schemeId": "cl293"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "500"
+  }
+}

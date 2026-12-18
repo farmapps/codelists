@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "400600",
+    "name": "Disease and pest scouting",
+    "added": "2014-08-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Waarnemen ziekten en plagen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "400600",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "1200"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "1206"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1050"
+  }
+}

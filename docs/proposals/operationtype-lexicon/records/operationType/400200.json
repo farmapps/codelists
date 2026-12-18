@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "400200",
+    "name": "Plant counting",
+    "added": "2014-08-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Planten tellen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "400200",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "1200"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "1202"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1049"
+  }
+}

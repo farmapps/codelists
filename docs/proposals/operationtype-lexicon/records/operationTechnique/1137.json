@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1137",
+    "name": "Levelling board or harrow",
+    "added": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Egaliseren met egalisatiebord of -eg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1137",
+        "schemeId": "cl292"
+      }
+    ]
+  },
+  "culturalPracticeDetails": [
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "204"
+    }
+  ]
+}

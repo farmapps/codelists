@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "30210",
+    "name": "Screen grading",
+    "added": "2014-08-06T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Sorteren door screening"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "30210",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "900"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "909"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1081"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "407",
+    "name": "Treatment of propagation material",
+    "added": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Behandelen uitgangsmateriaal"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "407",
+        "schemeId": "cl293"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "400"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "41616",
+    "name": "Eco plough",
+    "added": "2024-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eco-ploeg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "41616",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "200"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "202"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1133"
+  }
+}

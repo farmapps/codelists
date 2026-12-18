@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1132",
+    "name": "Bed removal",
+    "added": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bedden afbouwen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1132",
+        "schemeId": "cl292"
+      }
+    ]
+  },
+  "culturalPracticeDetails": [
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "208"
+    }
+  ]
+}

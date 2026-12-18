@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1144",
+    "name": "Shallow (sod) injection",
+    "added": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zodebemesten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1144",
+        "schemeId": "cl292"
+      }
+    ]
+  },
+  "culturalPracticeDetails": [
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "602"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "103700",
+    "name": "Distribute and compact",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Verdelen en vastrijden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "103700",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "900"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "905"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1094"
+  },
+  "additionalOperations": [
+    {
+      "culturalPracticeDetail": {
+        "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+        "content": "906"
+      },
+      "operationTechnique": {
+        "listId": "nl.agroconnect.codelist.operationTechnique",
+        "content": "1027"
+      }
+    }
+  ]
+}

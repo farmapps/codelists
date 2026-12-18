@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "102",
+    "name": "Grubbing",
+    "added": "2016-01-01T00:00:00Z",
+    "modified": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Woelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "102",
+        "schemeId": "cl293"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "100"
+  }
+}

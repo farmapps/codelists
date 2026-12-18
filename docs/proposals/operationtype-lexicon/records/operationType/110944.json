@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110944",
+    "name": "Cuttings harvesting",
+    "added": "2018-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Stek plukken (wiedbed)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110944",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "800"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "813"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1141"
+  }
+}

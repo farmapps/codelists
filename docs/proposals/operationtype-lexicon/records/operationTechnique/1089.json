@@ -1,0 +1,34 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1089",
+    "name": "Soil sampler",
+    "added": "2020-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Grond bemonsteren met bodemmonster apparaat"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1089",
+        "schemeId": "cl292"
+      }
+    ]
+  },
+  "culturalPracticeDetails": [
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "1006"
+    },
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "1007"
+    },
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "1199"
+    }
+  ]
+}

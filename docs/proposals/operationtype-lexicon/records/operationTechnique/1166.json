@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1166",
+    "name": "Inter-row rotary cultivating",
+    "added": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Strokenfrezen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1166",
+        "schemeId": "cl292"
+      }
+    ]
+  },
+  "culturalPracticeDetails": [
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "401"
+    }
+  ]
+}

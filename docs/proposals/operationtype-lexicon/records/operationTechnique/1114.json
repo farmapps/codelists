@@ -1,0 +1,31 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1114",
+    "name": "Flooding",
+    "added": "2020-01-01T00:00:00Z",
+    "modified": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Inunderen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1114",
+        "schemeId": "cl292"
+      }
+    ]
+  },
+  "culturalPracticeDetails": [
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "403"
+    },
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "406"
+    }
+  ]
+}

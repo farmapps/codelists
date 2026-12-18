@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80207",
+    "name": "Full field wing spraying",
+    "added": "2014-11-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wingspraying"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80207",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "400"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "499"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1034"
+  }
+}

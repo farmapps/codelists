@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "704",
+    "name": "Irrigation system installation",
+    "added": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Irrigatiesysteem aanleggen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "704",
+        "schemeId": "cl293"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "700"
+  }
+}

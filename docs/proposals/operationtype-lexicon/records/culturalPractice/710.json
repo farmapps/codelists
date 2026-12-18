@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPractice",
+  "listEntry": {
+    "entryId": "710",
+    "name": "Pollinate",
+    "added": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bestuiven"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "710",
+        "schemeId": "cl291"
+      }
+    ]
+  }
+}

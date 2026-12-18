@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80112",
+    "name": "Ecoridger",
+    "added": "2026-04-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Ecoridger"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80112",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "500"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "502"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1152"
+  }
+}

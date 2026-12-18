@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "120820",
+    "name": "Washing",
+    "added": "2019-03-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spoelen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "120820",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "900"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "914"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1204"
+  }
+}

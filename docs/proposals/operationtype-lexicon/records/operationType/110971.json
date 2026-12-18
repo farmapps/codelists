@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110971",
+    "name": "Pruning",
+    "added": "2019-02-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Snoeien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110971",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "500"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "506"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1141"
+  }
+}

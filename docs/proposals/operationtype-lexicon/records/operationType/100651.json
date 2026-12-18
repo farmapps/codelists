@@ -1,0 +1,40 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "100651",
+    "name": "Combined foliage flailing and digging",
+    "added": "2012-03-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Loofklappen en rooien in 1 werkgang"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "100651",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "800"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "809"
+  },
+  "additionalOperations": [
+    {
+      "culturalPracticeDetail": {
+        "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+        "content": "808"
+      },
+      "operationTechnique": {
+        "listId": "nl.agroconnect.codelist.operationTechnique",
+        "content": "1066"
+      }
+    }
+  ]
+}

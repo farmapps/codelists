@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82147",
+    "name": "Electric weed treatment",
+    "added": "2024-01-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Electrisch onkruid wieden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82147",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "400"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "409"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1187"
+  }
+}

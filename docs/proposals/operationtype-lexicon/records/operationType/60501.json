@@ -1,0 +1,44 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "60501",
+    "name": "Power driven rotary harrowing and planting",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rotorkopeggen en poten"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60501",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "300"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "301"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1069"
+  },
+  "additionalOperations": [
+    {
+      "culturalPracticeDetail": {
+        "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+        "content": "204"
+      },
+      "operationTechnique": {
+        "listId": "nl.agroconnect.codelist.operationTechnique",
+        "content": "1076"
+      }
+    }
+  ]
+}

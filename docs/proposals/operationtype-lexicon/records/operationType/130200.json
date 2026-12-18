@@ -1,0 +1,44 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "130200",
+    "name": "Soil fumigation during rotary tilling",
+    "added": "2026-01-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Spitinjecteren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "130200",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "400"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "406"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1207"
+  },
+  "additionalOperations": [
+    {
+      "culturalPracticeDetail": {
+        "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+        "content": "202"
+      },
+      "operationTechnique": {
+        "listId": "nl.agroconnect.codelist.operationTechnique",
+        "content": "1077"
+      }
+    }
+  ]
+}

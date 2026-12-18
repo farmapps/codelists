@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1163",
+    "name": "Tuber treatment with disc nebuliser",
+    "added": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Knolbehandeling met nevelschijf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1163",
+        "schemeId": "cl292"
+      }
+    ]
+  },
+  "culturalPracticeDetails": [
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "407"
+    }
+  ]
+}

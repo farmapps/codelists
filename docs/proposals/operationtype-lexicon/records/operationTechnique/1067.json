@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1067",
+    "name": "Lifting with unloading onto trailer",
+    "added": "2020-01-01T00:00:00Z",
+    "modified": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rooien op wagen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1067",
+        "schemeId": "cl292"
+      }
+    ]
+  },
+  "culturalPracticeDetails": [
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "809"
+    }
+  ]
+}

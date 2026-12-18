@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "40710",
+    "name": "Disc harrowing",
+    "added": "2020-09-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Schijveneggen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "40710",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "200"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "201"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1023"
+  }
+}

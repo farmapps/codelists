@@ -1,0 +1,24 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "listEntry": {
+    "entryId": "499",
+    "name": "Crop protection, target not specified",
+    "added": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gewasbeschermen, doel niet gespecificeerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "499",
+        "schemeId": "cl293"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "400"
+  }
+}

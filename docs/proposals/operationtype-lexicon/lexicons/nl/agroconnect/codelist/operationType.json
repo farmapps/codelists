@@ -1,0 +1,65 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.operationType",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Operation type (AgroConnect code list CL127). The code as farm management systems use it; it maps onto the cultural practice hierarchy (CL291, CL293, CL292). Several codes can map to the same practice and technique: the code then adds a characteristic, such as drift reduction or timing, that is in its name.",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          },
+          "culturalPractice": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#codeType",
+            "description": "Level 1 of the operation (nl.agroconnect.codelist.culturalPractice, CL291)."
+          },
+          "culturalPracticeDetail": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#codeType",
+            "description": "Level 2 of the operation (nl.agroconnect.codelist.culturalPracticeDetail, CL293). Missing when the code only gives the main group."
+          },
+          "operationTechnique": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#codeType",
+            "description": "Technique of the operation (nl.agroconnect.codelist.operationTechnique, CL292). Missing when the code leaves the technique open. The combination with culturalPracticeDetail is one of the combinations the technique allows."
+          },
+          "additionalOperations": {
+            "type": "array",
+            "items": {
+              "type": "ref",
+              "ref": "#operation"
+            },
+            "description": "The other operations of a code that combines more than one in a single pass, e.g. 50200 Ploughing with furrow press: the press is an additional operation of ploughing."
+          }
+        }
+      }
+    },
+    "operation": {
+      "type": "object",
+      "description": "A cultural practice with an optional technique.",
+      "required": [
+        "culturalPracticeDetail"
+      ],
+      "properties": {
+        "culturalPracticeDetail": {
+          "type": "ref",
+          "ref": "nl.agroconnect.codelist.defs#codeType",
+          "description": "Level-2 practice (nl.agroconnect.codelist.culturalPracticeDetail, CL293)."
+        },
+        "operationTechnique": {
+          "type": "ref",
+          "ref": "nl.agroconnect.codelist.defs#codeType",
+          "description": "Technique (nl.agroconnect.codelist.operationTechnique, CL292); missing when not specified."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110974",
+    "name": "Leaf blowing",
+    "added": "2019-02-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bladblazen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110974",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "500"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "507"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1200"
+  }
+}

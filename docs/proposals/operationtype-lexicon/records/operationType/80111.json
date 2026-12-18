@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "80111",
+    "name": "Ridging",
+    "added": "2013-03-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aanaarden"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "80111",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "500"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "502"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1071"
+  }
+}

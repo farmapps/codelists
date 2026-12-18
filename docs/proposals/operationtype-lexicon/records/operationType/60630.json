@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "60630",
+    "name": "Planting in waiting bed",
+    "added": "2018-04-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Planten wachtbed"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60630",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "300"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "301"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1141"
+  }
+}

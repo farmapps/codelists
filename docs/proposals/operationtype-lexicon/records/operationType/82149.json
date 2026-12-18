@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "82149",
+    "name": "Shouwer",
+    "added": "2026-03-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Douchen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "82149",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "400"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "405"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1124"
+  }
+}

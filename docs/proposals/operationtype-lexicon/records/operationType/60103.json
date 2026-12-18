@@ -1,0 +1,40 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "60103",
+    "name": "Seed bed preparation and drilling",
+    "added": "2013-03-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zaaibedbereiding en zaaien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "60103",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "300"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "301"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1026"
+  },
+  "additionalOperations": [
+    {
+      "culturalPracticeDetail": {
+        "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+        "content": "204"
+      }
+    }
+  ]
+}

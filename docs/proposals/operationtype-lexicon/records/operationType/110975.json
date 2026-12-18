@@ -1,0 +1,32 @@
+{
+  "$type": "nl.agroconnect.codelist.operationType",
+  "listEntry": {
+    "entryId": "110975",
+    "name": "Mowing",
+    "added": "2019-02-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maaien"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "110975",
+        "schemeId": "cl127"
+      }
+    ]
+  },
+  "culturalPractice": {
+    "listId": "nl.agroconnect.codelist.culturalPractice",
+    "content": "500"
+  },
+  "culturalPracticeDetail": {
+    "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+    "content": "599"
+  },
+  "operationTechnique": {
+    "listId": "nl.agroconnect.codelist.operationTechnique",
+    "content": "1055"
+  }
+}

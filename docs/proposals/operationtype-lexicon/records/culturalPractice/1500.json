@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPractice",
+  "listEntry": {
+    "entryId": "1500",
+    "name": "Administration",
+    "added": "2014-07-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Administratie"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1500",
+        "schemeId": "cl291"
+      }
+    ]
+  }
+}

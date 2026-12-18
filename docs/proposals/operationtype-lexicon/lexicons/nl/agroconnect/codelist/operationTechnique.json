@@ -1,0 +1,33 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.operationTechnique",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Operation technique (AgroConnect code list CL292): how an operation is done, e.g. 1054 Moldboard ploughing.",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          },
+          "culturalPracticeDetails": {
+            "type": "array",
+            "minLength": 1,
+            "items": {
+              "type": "ref",
+              "ref": "nl.agroconnect.codelist.defs#codeType",
+              "description": "Level-2 cultural practice (nl.agroconnect.codelist.culturalPracticeDetail, CL293)."
+            },
+            "description": "The level-2 cultural practices this technique can be used for: the allowed combinations of practice and technique. A technique can belong to more than one practice, e.g. 1055 Mowing."
+          }
+        }
+      }
+    }
+  }
+}

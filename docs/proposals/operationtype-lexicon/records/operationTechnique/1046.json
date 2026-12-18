@@ -1,0 +1,27 @@
+{
+  "$type": "nl.agroconnect.codelist.operationTechnique",
+  "listEntry": {
+    "entryId": "1046",
+    "name": "Intra-row weeding",
+    "added": "2020-01-01T00:00:00Z",
+    "modified": "2026-12-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wieden in de rij"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1046",
+        "schemeId": "cl292"
+      }
+    ]
+  },
+  "culturalPracticeDetails": [
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "401"
+    }
+  ]
+}

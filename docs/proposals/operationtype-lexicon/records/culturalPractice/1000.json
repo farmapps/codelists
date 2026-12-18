@@ -1,0 +1,20 @@
+{
+  "$type": "nl.agroconnect.codelist.culturalPractice",
+  "listEntry": {
+    "entryId": "1000",
+    "name": "Storage",
+    "added": "2014-07-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Product bewaren"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "1000",
+        "schemeId": "cl291"
+      }
+    ]
+  }
+}

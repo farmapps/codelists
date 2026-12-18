@@ -1,0 +1,28 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.culturalPracticeDetail",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Cultural practice, level 2 (AgroConnect code list CL293): what is done, e.g. 202 Primary soil tillage. Belongs to one level 1 practice; the techniques (operationTechnique, CL292) say how it is done.",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          },
+          "culturalPractice": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#codeType",
+            "description": "Level 1 this practice belongs to (nl.agroconnect.codelist.culturalPractice, CL291). Every entry has one."
+          }
+        }
+      }
+    }
+  }
+}
