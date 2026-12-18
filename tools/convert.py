@@ -15,6 +15,8 @@ Configuration per list (tools/codelists.json, "lists" -> "CLnnn"):
   file         spreadsheet file name inside the zip (.xlsx or .xls)
   sheet        sheet name (default: first sheet in which the code column is found)
   header_row   0-based header row (default: first row containing the code column)
+  data_row     0-based first data row (default: the row after header_row), for sheets with
+               a second header row below the header
   columns      role -> column spec. Roles: code, en, nl, de, fr, added, modified,
                deleted, notes. A column spec is a header text (matched case- and
                whitespace-insensitive), a 0-based column index, a list of specs
@@ -332,7 +334,7 @@ def convert(cl, cfg, zf, units, overview, tmp):
         f"{re.search(r'v(\d{4})', cfg['file']).group(1)}-01-01T00:00:00Z"
     accepted_ids = {cl} | set(cfg.get('listid_also', []))
     rows = []
-    for r in sheet.rows[sheet.header_row + 1:]:
+    for r in sheet.rows[cfg.get('data_row', sheet.header_row + 1):]:
         if not any(r):
             continue
         if listid_col is not None:
