@@ -20,7 +20,7 @@
   "fertilizerType": "organic",
   "unitOfMeasurement": {
     "listId": "nl.agroconnect.codelist.unit",
-    "content": "KGMTNE"
+    "content": "kg-per-t"
   },
   "scaleFactor": -1,
   "composition": [

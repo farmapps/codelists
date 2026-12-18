@@ -37,7 +37,7 @@
           "unitOfMeasurement": {
             "type": "ref",
             "ref": "nl.agroconnect.codelist.defs#codeType",
-            "description": "Unit of all composition values of this fertilizer (nl.agroconnect.codelist.unit), e.g. P1 (%), KGMTNE (kg/ton), GL (g/l), KGM100LTR (kg/100 l). One unit per fertilizer; required when composition is present."
+            "description": "Unit of all composition values of this fertilizer (nl.agroconnect.codelist.unit), e.g. percent, kg-per-t, g-per-L, kg-per-100L. One unit per fertilizer; required when composition is present."
           },
           "scaleFactor": {
             "type": "ref",
@@ -51,7 +51,7 @@
           "amountUnit": {
             "type": "ref",
             "ref": "nl.agroconnect.codelist.defs#codeType",
-            "description": "Unit in which applied amounts of this fertilizer are expressed, e.g. LTR for liquids, KGM for solids."
+            "description": "Unit in which applied amounts of this fertilizer are expressed, e.g. L for liquids, kg for solids."
           },
           "compositionText": {
             "type": "string",

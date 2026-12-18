@@ -98,7 +98,7 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         wb = workbook(src, tmp)
         config = json.load(open(C.CONFIG))
-        units = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(ROOT, 'records/unit/*.json'))}
+        units = C.load_units()
         with zipfile.ZipFile(C.ZIP) as zf:
             overview = C.read_overview(zf, config['overview'])
             cl127, _ = C.convert('CL127', config['lists']['CL127'], zf, units, overview, tmp)

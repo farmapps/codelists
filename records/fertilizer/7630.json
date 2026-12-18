@@ -21,7 +21,7 @@
   "fertilizerType": "inorganic",
   "unitOfMeasurement": {
     "listId": "nl.agroconnect.codelist.unit",
-    "content": "P1"
+    "content": "percent"
   },
   "scaleFactor": -1,
   "composition": [
@@ -45,7 +45,7 @@
   },
   "amountUnit": {
     "listId": "nl.agroconnect.codelist.unit",
-    "content": "LTR"
+    "content": "L"
   },
   "compositionText": "11,7% Mn en 17,5% SO3"
 }

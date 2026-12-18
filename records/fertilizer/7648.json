@@ -22,7 +22,7 @@
   "fertilizerType": "inorganic",
   "unitOfMeasurement": {
     "listId": "nl.agroconnect.codelist.unit",
-    "content": "P1"
+    "content": "percent"
   },
   "scaleFactor": -1,
   "composition": [
@@ -46,7 +46,7 @@
   },
   "amountUnit": {
     "listId": "nl.agroconnect.codelist.unit",
-    "content": "LTR"
+    "content": "L"
   },
   "compositionText": "19% K2O; 4,7% B"
 }

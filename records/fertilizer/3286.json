@@ -21,7 +21,7 @@
   "fertilizerType": "inorganic",
   "unitOfMeasurement": {
     "listId": "nl.agroconnect.codelist.unit",
-    "content": "GL"
+    "content": "g-per-L"
   },
   "composition": [
     {

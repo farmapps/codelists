@@ -91,7 +91,7 @@ def gpc_codes(cell):
 
 def main():
     config = json.load(open(C.CONFIG))
-    units = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(ROOT, 'records/unit/*.json'))}
+    units = C.load_units()
     out = os.path.join(HERE, 'records')
     shutil.rmtree(out, ignore_errors=True)
     with zipfile.ZipFile(C.ZIP) as zf, tempfile.TemporaryDirectory() as tmp:

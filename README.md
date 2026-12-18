@@ -6,9 +6,11 @@ prefix `nl.agroconnect.codelist`.
 
 Each code list is one record lexicon, and each code in that list is one record. The code
 is the record key, so a code is addressed by its collection and code, e.g.
-`nl.agroconnect.codelist.unit/KGM`. The nutrient list uses readable keys instead of its
-numbers, e.g. `nl.agroconnect.codelist.nutrient/N-total` (see
-[Readable keys for nutrients](#readable-keys-for-nutrients-cl363)).
+`nl.agroconnect.codelist.fertilizer/2501`. The nutrient and unit lists use readable keys
+instead of their codes, e.g. `nl.agroconnect.codelist.nutrient/N-total` and
+`nl.agroconnect.codelist.unit/kg-per-ha` (see
+[Readable keys for nutrients](#readable-keys-for-nutrients-cl363) and
+[Readable keys for units](#readable-keys-for-units-cl020)).
 
 The records are published to an atproto space (see [Publishing](#publishing)).
 
@@ -18,7 +20,7 @@ The records are published to an atproto space (see [Publishing](#publishing)).
 |---|---|
 | `docs/codelists/Code_lists_AgroConnect_master.zip` | The source spreadsheets (one per code list) and the overview of all lists |
 | `lexicons/nl/agroconnect/codelist/` | `defs.json` (shared types), one record lexicon per code list, `space.json` and `authManage.json` |
-| `records/<list>/<code>.json` | One record per code, e.g. `records/unit/KGM.json`, `records/nutrient/N-total.json` |
+| `records/<list>/<code>.json` | One record per code, e.g. `records/fertilizer/2501.json`, `records/unit/kg.json` |
 | `tools/convert.py` | Converts the spreadsheets to records and lexicons |
 | `tools/codelists.json` | Conversion settings for each code list |
 | `tools/spacepub/` | Publishes selected code lists to an atproto space (Go) |
@@ -40,7 +42,7 @@ for some lists. This is code 1 of the nutrient list (CL363), N-total:
     "localized": [{ "lang": "nl", "name": "N-totaal" }],
     "thirdPartyIds": [{ "content": "1", "schemeId": "cl363" }]
   },
-  "unit": { "listId": "nl.agroconnect.codelist.unit", "content": "P1" },
+  "unit": { "listId": "nl.agroconnect.codelist.unit", "content": "percent" },
   "parentChild": "parent"
 }
 ```
@@ -52,7 +54,9 @@ for some lists. This is code 1 of the nutrient list (CL363), N-total:
 - `thirdPartyIds` holds the original AgroConnect code. Its `schemeId` is the list id in
   lowercase (`cl363`). The original code differs from `entryId` when it is not a valid record key:
   `VBBZ%0` becomes `VBBZpct0`, `I&RMLD` becomes `IandRMLD`, and spaces become `_`. In the
-  nutrient list, `entryId` is the readable key and `thirdPartyIds` the CL363 number.
+  nutrient and unit lists, `entryId` is the readable key and `thirdPartyIds` the CL363 or
+  CL020 code. A unit whose code is a UN/ECE Recommendation 20 common code has it a second
+  time, with schemeId `unece-rec20`.
 - References to other code lists use `nl.agroconnect.codelist.defs#codeType`
   (`listId` + `content`), e.g. the `unit` field refers to the units list (CL020).
 
@@ -64,7 +68,7 @@ ton (`listEntry` left out):
 
 ```json
 "fertilizerType": "inorganic",
-"unitOfMeasurement": { "listId": "nl.agroconnect.codelist.unit", "content": "KGMTNE" },
+"unitOfMeasurement": { "listId": "nl.agroconnect.codelist.unit", "content": "kg-per-t" },
 "scaleFactor": -1,
 "composition": [
   { "nutrient": { "listId": "nl.agroconnect.codelist.nutrient", "content": "N-total" },    "value": 85 },
@@ -103,7 +107,7 @@ spreadsheets. The new nutrients have no CL363 number yet, so they have no `cl363
 | CL363 nutrient | `Mg` | Mg / Mg, parent | column Mg |
 | CL363 nutrient | `Si` | Si / Si, parent | column Si (`SiO2` is a different quantity) |
 | CL363 nutrient | `S-ws` (22) | S-ws, **restored**: deleted in 2015 but still used | column S-water oplosbaar |
-| CL020 unit | `KGM100LTR` | kilogram per 100 litre / kilogram per 100 liter, `kg/100 l` | UoM kg/100L |
+| CL020 unit | `kg-per-100L` (KGM100LTR) | kilogram per 100 litre / kilogram per 100 liter, `kg/100 l` | UoM kg/100L |
 
 ### Known gaps in the source
 
@@ -149,6 +153,43 @@ differ:
 - `Mn-total`, `B-total`, `Zn-total`, `Co-total`: the English names leave out "total".
 - `organic-matter` (80): the only key without a formula; its English name in the source is
   Dutch ("Organische stof").
+
+## Readable keys for units (CL020)
+
+The unit records have readable keys instead of their CL020 codes, so a record says
+`kg-per-t` rather than `KGMTNE`. The keys are set in `keys` of CL020 in
+`tools/codelists.json`. The CL020 code stays in `listEntry.thirdPartyIds` (schemeId
+`cl020`), and the 55 UN/ECE Recommendation 20 common codes are there a second time (schemeId
+`unece-rec20`), so a system that receives `KGM` in a UN/CEFACT message finds `kg`.
+
+In `tools/codelists.json`, references to units are still written as CL020 codes (`P1`,
+`KGMTNE`); the converter writes them as keys.
+
+Rules for a key:
+
+| Rule | Examples |
+|---|---|
+| SI symbols, with their case | `kg`, `g`, `mg`, `L`, `mL`, `m2`, `m3`, `MJ`, `kWh`, `mbar` |
+| micro is `u`, degree is `deg`, powers are digits | `ug`, `umol`, `um`, `degC`, `degF`, `deg`, `cm2` |
+| a division is `-per-` | `kg-per-ha`, `mg-per-L`, `g-per-100g`, `MJ-per-kg` |
+| a qualifier follows with `-` | `mg-per-kg-fat`, `mEq-per-kg-DM`, `percent-FAME`, `mS-per-cm-25degC` |
+| `%`, ‰, ppm are written out | `percent`, `ppth`, `ppm`, `ppb` |
+| time units are words | `minute`, `hour`, `day`, `week`, `month`, `year`, `km-per-hour` |
+| imperial units and units without a symbol: an English word | `acre`, `pound`, `inch`, `gallon-UK`, `bale`, `pallet`, `piece`, `cask`, `shrink-pack`, `none` |
+| Dutch feed units keep their abbreviation | `FE`, `kVEM`, `VEM-per-kg`, `cfu-per-g` (kve) |
+
+Keys don't differ only in case (files on Windows and macOS ignore case), so millijoule is
+`millijoule`, next to `MJ`. The converter stops when two keys do. 11 deleted entries
+duplicate an active one (GRMLTR, MGMLTR, MINUTE, MINUTEKGM, NBRHAR and six LOR codes). They
+keep their code as key, because the readable key belongs to the active entry; MINUTE is
+`MINUTE-deleted`, because `minute` is taken.
+
+Questions for AgroConnect:
+
+- KGMLTR is "kilogram per kilogram" in English, but per liter in Dutch and in its symbol: the
+  key is `kg-per-L`. GRM16GN has `?` as English name; MTQHUR has a Dutch English name.
+- Active entries that look the same: PH `pH` and MINLOG `minus-log-H`; NMRHAR
+  `number-per-ha` and STHAR `pieces-per-ha`; NBR `number` and H87 `piece`.
 
 ## Converting the code lists
 
@@ -224,7 +265,8 @@ goat lex publish --username ecrop.agroconnect.nl lexicons # publish new lexicons
 `--update`, but check the differences with `goat lex status` first. Published lexicons
 that differ from this repository:
 
-- `nutrient` and `fertilizer`: only descriptions differ (the readable nutrient keys).
+- `unit`: the readable keys, and `uneceCommonCode` replaced by the `unece-rec20` id.
+- `fertilizer`: only descriptions differ (the readable unit keys).
 
 To publish a subset, such as the lexicons of one space, copy those files into a separate
 `lexicons/` directory and publish that. Include `defs.json`.

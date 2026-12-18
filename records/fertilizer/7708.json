@@ -22,7 +22,7 @@
   "fertilizerType": "inorganic",
   "unitOfMeasurement": {
     "listId": "nl.agroconnect.codelist.unit",
-    "content": "P1"
+    "content": "percent"
   },
   "scaleFactor": -2,
   "composition": [
@@ -74,7 +74,7 @@
   },
   "amountUnit": {
     "listId": "nl.agroconnect.codelist.unit",
-    "content": "LTR"
+    "content": "L"
   },
   "compositionText": "10% P2O5; 0,34% MgO; 0,86% Fe; 1,66% Mn; 0,14% Zn; 14% CaO"
 }

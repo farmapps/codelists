@@ -20,7 +20,7 @@
   "fertilizerType": "inorganic",
   "unitOfMeasurement": {
     "listId": "nl.agroconnect.codelist.unit",
-    "content": "KGM100LTR"
+    "content": "kg-per-100L"
   },
   "composition": [
     {

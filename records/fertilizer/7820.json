@@ -21,7 +21,7 @@
   "fertilizerType": "inorganic",
   "unitOfMeasurement": {
     "listId": "nl.agroconnect.codelist.unit",
-    "content": "P1"
+    "content": "percent"
   },
   "composition": [
     {
@@ -55,6 +55,6 @@
   ],
   "amountUnit": {
     "listId": "nl.agroconnect.codelist.unit",
-    "content": "KGM"
+    "content": "kg"
   }
 }

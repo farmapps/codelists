@@ -30,10 +30,13 @@ Configuration per list (tools/codelists.json, "lists" -> "CLnnn"):
                when their list id matches the list)
   listid_also  extra list ids accepted in the list id column (typos in the source)
   extra        record property -> {"col": spec, "map": {...}, "ref": list nsid,
-               "type": "string"|"boolean"|"integer"}; see lexicon generation below
+               "type": "string"|"boolean"|"integer"}; see lexicon generation below. With
+               "scheme": a mapped value true adds the code to thirdPartyIds with that
+               schemeId instead of setting the property (CL020: unece-rec20)
   fixup        name of a Python fixup function in FIXUPS
-  keys         code -> record key: readable record keys instead of the codes (CL363). Every
-               code needs one, or the conversion stops. The code stays in thirdPartyIds.
+  keys         code -> record key: readable record keys instead of the codes (CL363, CL020).
+               Every code needs one, or the conversion stops. The code stays in thirdPartyIds.
+               References to units are given as CL020 codes and written as their keys.
   add          code -> {en, nl, added (yyyy-mm-dd), extra: {property: raw cell value}}: codes
                that are not in the spreadsheet (yet), converted like a row. With keys, the
                dict key is the record key, and an optional "code" is the code in the source
@@ -88,7 +91,8 @@ def cl020_fixup(f):
     if f['notes'] == f['nl']:
         f['notes'] = ''  # notes only repeat the Dutch name
     if f['code'] == 'GRMLTR':
-        f['description'] = 'Replaced by GL'
+        f['description'] = 'Replaced by g-per-L'
+        f['notes'] = f['notes'].replace('GL', 'g-per-L')
     return f
 
 
@@ -272,7 +276,7 @@ def add_composition(record, sheet, r, c, units, report):
         else:
             parsed = [(n, *scaled(v)) for n, v in values]
             sf = min(e for _, _, e in parsed)
-            record['unitOfMeasurement'] = nsid('unit', unit)  # one unit for all values
+            record['unitOfMeasurement'] = nsid('unit', units[unit])  # one unit for all values
             if sf:
                 record['scaleFactor'] = sf
             record['composition'] = [{'nutrient': nsid('nutrient', n), 'value': int(d.scaleb(-sf))}
@@ -287,7 +291,7 @@ def add_composition(record, sheet, r, c, units, report):
     note = sheet.value(r, c['amount_unit']['col']).lower()
     for text, unit in c['amount_unit']['match'].items():
         if text in note:
-            record['amountUnit'] = nsid('unit', unit)
+            record['amountUnit'] = nsid('unit', units[unit])
             stats['with amount unit'] += 1
             break
     text = sheet.value(r, c['text'])
@@ -448,12 +452,16 @@ def convert(cl, cfg, zf, units, overview, tmp):
                 if value is None:
                     continue
                 if isinstance(value, list):
-                    value = {'listId': value[0], 'content': value[1]}
+                    value = {'listId': value[0], 'content': units[value[1]] if value[0] == UNIT else value[1]}
+                if x.get('scheme'):  # an identifier in another scheme, not a property
+                    if value is True:
+                        entry.setdefault('thirdPartyIds', []).append({'content': code, 'schemeId': x['scheme']})
+                    continue
             elif x.get('ref'):
                 if x['ref'] == UNIT and raw not in units:
                     report['unknown_units'].add(raw)
                     continue
-                value = {'listId': x['ref'], 'content': raw}
+                value = {'listId': x['ref'], 'content': units[raw] if x['ref'] == UNIT else raw}
             elif x.get('type') == 'boolean':
                 value = raw.lower() in ('1', 'ja', 'yes', 'x', 'true', 'wel')
             elif x.get('type') == 'integer':
@@ -470,6 +478,11 @@ def convert(cl, cfg, zf, units, overview, tmp):
             entry['modified'] = iso_date(cfg['restore'][rkey])
         records[rkey] = record
 
+    if cfg.get('keys'):  # files on Windows and macOS ignore case
+        clash = [k for k, n in collections.Counter(k.lower() for k in records).items() if n > 1]
+        if clash:
+            raise ValueError(f'{cl}: record keys that differ only in case: {", ".join(clash)}')
+
     used = set()
     for role in ROLES:
         used.update(sheet.used(cols.get(role)) if role != 'code' else sheet.used(code_spec))
@@ -485,6 +498,21 @@ def convert(cl, cfg, zf, units, overview, tmp):
     report['unused'] = unused
     report['sheet'] = sheet
     return records, report
+
+
+def unit_keys(records):
+    """CL020 code -> record key of the unit records."""
+    return {i['content']: rkey for rkey, rec in records.items()
+            for i in rec['listEntry'].get('thirdPartyIds', []) if i['schemeId'] == 'cl020'}
+
+
+def load_units():
+    """CL020 code -> record key, from the unit records in records/unit."""
+    records = {}
+    for p in glob.glob(os.path.join(ROOT, 'records/unit/*.json')):
+        with open(p, encoding='utf-8') as fh:
+            records[os.path.basename(p)[:-5]] = json.load(fh)
+    return unit_keys(records)
 
 
 def write_records(lexicon, records):
@@ -593,9 +621,7 @@ def main(argv):
         overview = read_overview(zf, config['overview'])
         # units first: other lists reference CL020 codes
         order = sorted(wanted, key=lambda c: c != 'CL020')
-        units = set()
-        if 'CL020' not in order:
-            units = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(ROOT, 'records/unit/*.json'))}
+        units = {} if 'CL020' in order else load_units()
         for cl in order:
             cfg = lists[cl]
             try:
@@ -605,7 +631,7 @@ def main(argv):
                 print(f'{cl}: FAILED {e}')
                 continue
             if cl == 'CL020':
-                units = set(records)
+                units = unit_keys(records)
             write_records(cfg['lexicon'], records)
             if not cfg.get('manual_lexicon'):
                 write_lexicon(cl, cfg)

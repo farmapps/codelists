@@ -1,7 +1,7 @@
 {
   "defs": {
     "main": {
-      "description": "Unit of measurement (AgroConnect code list CL020). Where possible based on the UN/ECE Recommendation 20 common codes.",
+      "description": "Unit of measurement (AgroConnect code list CL020). The record key is a readable key based on the unit symbol, e.g. kg, kg-per-ha, mg-per-L, percent: SI symbols in ASCII (u for micro, degC, m2), '-per-' for a division and words for units without a symbol (bale, pallet). The CL020 code is in thirdPartyIds (schemeId cl020), and a UN/ECE Recommendation 20 common code also with schemeId unece-rec20, e.g. KGM for kg.",
       "key": "any",
       "record": {
         "description": "",
@@ -23,10 +23,6 @@
               "composed"
             ],
             "type": "string"
-          },
-          "uneceCommonCode": {
-            "description": "True when the code is a UN/ECE Recommendation 20 common code, false when it is an AgroConnect specific code",
-            "type": "boolean"
           }
         },
         "required": [
