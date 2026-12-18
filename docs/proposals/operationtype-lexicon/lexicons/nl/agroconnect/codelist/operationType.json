@@ -4,7 +4,7 @@
   "defs": {
     "main": {
       "type": "record",
-      "description": "Operation type (AgroConnect code list CL127). The code as farm management systems use it; it maps onto the cultural practice hierarchy (CL291, CL293, CL292). Several codes can map to the same practice and technique: the code then adds a characteristic, such as drift reduction or timing, that is in its name.",
+      "description": "Operation type (legacy) (AgroConnect code list CL127). Deprecated: only for backward compatibility with legacy interfaces. New interfaces use the cultural practice (culturalPractice CL291, culturalPracticeDetail CL293) and the operation technique (operationTechnique CL292). Each code gives its place in that hierarchy, as the translation between the two. Several codes can map to the same practice and technique: they differ in a characteristic, such as drift reduction or timing, that is only in their name.",
       "key": "any",
       "record": {
         "type": "object",

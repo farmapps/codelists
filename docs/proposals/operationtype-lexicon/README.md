@@ -29,6 +29,10 @@ The mail asks AgroConnect three questions:
 Those questions are about content. This proposal is about the format: how the concept fits
 our lexicons once it is adopted.
 
+**The plan for CL127:** it is deprecated. New interfaces exchange the practice and the
+technique (CL291, CL293, CL292). CL127 is kept only for backward compatibility with legacy
+interfaces, and its records become the translation between the two.
+
 What we have now:
 
 - **No relations at all.** The four lexicons are published, but their records only have a
@@ -45,7 +49,8 @@ What we have now:
 ## Proposal
 
 The same pattern as the crop type proposal: every record points to its parent with a
-`codeType`, and the code list the system uses (CL127, like CL263) carries all the levels.
+`codeType`. The hierarchy (CL291, CL293, CL292) becomes the model that new interfaces use.
+CL127 becomes a legacy list, and each of its codes says where it sits in the hierarchy.
 
 ### Level 2: its level 1
 
@@ -75,7 +80,7 @@ becomes this list, so the allowed combinations are in the records and need no se
 table such as CL290. The link points from the child to the parent, as everywhere else. A new
 technique is one new record, and no existing practice record has to change.
 
-### Operation type (CL127): where it sits in the hierarchy
+### Operation type (CL127, legacy): where it sits in the hierarchy
 
 ```json
 { "$type": "nl.agroconnect.codelist.operationType",
@@ -88,7 +93,8 @@ technique is one new record, and no existing practice record has to change.
       "operationTechnique": { "listId": "nl.agroconnect.codelist.operationTechnique", "content": "1035" } } ] }
 ```
 
-CL127 stays the code that systems exchange. The hierarchy is an addition, not a replacement:
+The CL127 records are the translation table for legacy interfaces (see
+[Legacy use of CL127](#legacy-use-of-cl127)):
 
 - **All three levels**, as on the crop type: an app can group the 403 codes by level 1
   without loading the level-2 list.
@@ -96,13 +102,36 @@ CL127 stays the code that systems exchange. The hierarchy is an addition, not a 
   one pass (35 codes). In the example, ploughing is the main
   operation and the furrow press is an additional one. Each extra operation is a level-2
   practice, with a technique if it is known.
-- **The "kenmerk" is not stored.** 112 codes add a characteristic to a combination: drift
-  reduction 50 %, frigo or fresh plants, in boxes, and so on. That is why CL127 has 403 codes
-  for about 300 combinations. The characteristic is free text in the concept, and it is
-  already in the CL127 name. See open question 2.
+- **The "kenmerk" is not stored yet.** 112 codes add a characteristic to a combination:
+  drift reduction 50 %, frigo or fresh plants, in boxes, and so on. That is why CL127 has
+  403 codes for about 300 combinations. The characteristic is free text in the concept, so
+  it can't be a field yet. Now that CL127 is deprecated, it has to get a place in the new
+  model; see open question 1.
 - **The mapping type is not stored** ("one to one", "collection code", "duplicate", …). It
   describes the quality of the mapping, not the code. The duplicates are listed in
   `check.txt`, for AgroConnect to decide on.
+
+### Legacy use of CL127
+
+A legacy interface sends or expects a CL127 code. Translating between the two:
+
+- **CL127 → hierarchy** works for every mapped code (401 of 403): the record gives the level
+  1, level 2, technique and additional operations. But it can lose information. 157 codes
+  share their combination with at least one other code, in 55 combinations. For example, 11
+  spraying codes all become 499 (crop protection, purpose not specified) with 1034
+  (full-field spraying): 80200 Full field spraying, 80271/80272/80273/80282 with 50, 75, 90
+  and 95 % drift reduction, 80250 with an off-centre end nozzle, and so on. The difference
+  is only in the CL127 name. Drift reduction matters for the rules on spraying, so it must
+  not be lost.
+- **Hierarchy → CL127** is a lookup in the other direction. For the 244 combinations with
+  one code, the code follows. For the other 55, the interface needs the characteristic to
+  choose, or a default code per combination. 59 of the 280 allowed combinations have no
+  CL127 code at all, so there is nothing to send. A collection code for the same level 2,
+  with the technique left open, is one possible fallback.
+
+So deprecating CL127 works once the characteristics that CL127 codes carry can be
+expressed in the new model. Until then, a legacy code can be translated into the new model
+only by dropping the characteristic.
 
 ### "Unknown" and "not specified"
 
@@ -114,7 +143,7 @@ As with the fertilizer composition and the crop groups, a missing field means un
 - **The xx99 codes of level 2 are kept** ("Crop protection, target not specified", 499;
   one per level 1). Unlike 9999, they say something: the level 1 is known and the technique
   can be (499 + 1156 Shielded spraying). 83 CL127 codes use one. Techniques also use them
-  as parents, for combinations whose purpose is open. See open question 1.
+  as parents, for combinations whose purpose is open. See open question 2.
 
 ### Names, dates and deletions
 
@@ -139,7 +168,7 @@ own code, and so it is new here.
 | `culturalPractice` | description only |
 | `culturalPracticeDetail` | new **required** `culturalPractice` (`codeType`) |
 | `operationTechnique` | new **required** `culturalPracticeDetails` (array of `codeType`, at least 1) |
-| `operationType` | new `culturalPractice`, `culturalPracticeDetail`, `operationTechnique` (`codeType`) and `additionalOperations` (array of the new `#operation`: a level 2 with an optional technique) |
+| `operationType` | marked as legacy in its description; new `culturalPractice`, `culturalPracticeDetail`, `operationTechnique` (`codeType`) and `additionalOperations` (array of the new `#operation`: a level 2 with an optional technique) |
 
 The four lexicons are published, but they are still drafts, so breaking changes are allowed.
 `goat lex breaking` reports the two new required fields. The fields of `operationType` are
@@ -192,24 +221,33 @@ Once AgroConnect publishes the new spreadsheets of CL291, CL292 and CL293 and ad
 mapping to CL127, the converter does what this script does now:
 
 - parents and combinations come from the new sheets;
-- the CL127 mapping columns are read as codes instead of as text.
+- the CL127 mapping columns are read as codes instead of as text;
+- CL127 gets the title "Operation type (legacy)", as the other legacy lists (CL163
+  `legacyCropType`, CL612, CL707). The NSID stays `operationType`.
 
 The proposal folder is then removed, as with the fertilizer and nutrient proposals.
 
 ## Open questions
 
-1. **Keep the xx99 level-2 codes?** The proposal keeps them, because CL127 needs "level 1
+1. **Where do the characteristics go?** CL127 is deprecated, so what only its codes say
+   (drift reduction, timing, frigo or fresh plants, in boxes) needs a place in the new model,
+   or it is lost when a legacy code is translated. A few may already be in a code list: drift
+   reduction perhaps in `nozzle` (CL131) or `nozzleType` (CL130), timing in
+   `operationTiming` (CL046). The others need a list first. An interface could then send
+   them next to the practice and technique, and the CL127 records could give them for each
+   code, which also settles the translation back to CL127. That is a question for
+   AgroConnect and WUR, and goes beyond the three lists of the concept.
+2. **Keep the xx99 level-2 codes?** The proposal keeps them, because CL127 needs "level 1
    known, purpose open" with a technique. Without them, a CL127 code like 80278 could only
    point to level 1 400 and technique 1156, and the technique would need a level-1 parent
    as well.
-2. **Make the "kenmerk" a field?** It could become a `characteristics` list once the values
-   are a code list. Some may already be in one: drift reduction perhaps in `nozzle`
-   (CL131) or `nozzleType` (CL130), timing in `operationTiming` (CL046). As free text it
-   adds nothing that the name doesn't have.
 3. **Which way does the technique link point?** The proposal puts the practices on the
    technique (child → parent, like everywhere else). The other way, a list of techniques on
    each practice, is easier for an app that picks the practice first. Either way, the app
    can build the other direction from the records.
-4. **CL018 Operation main category** (`operationMainCategory`, 14 codes, v2015p01) looks
+4. **A default CL127 code per combination?** For the translation back to legacy interfaces,
+   the CL127 records could mark one code as the default for its combination. Or each
+   interface chooses for itself.
+5. **CL018 Operation main category** (`operationMainCategory`, 14 codes, v2015p01) looks
    like an older version of level 1: Hoofdgrondbewerking, Zaaibedbereiding, … Should it be
    linked to CL291, or deprecated?
