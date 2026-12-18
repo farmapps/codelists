@@ -1,0 +1,45 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7934",
+    "name": "Basfoliar ReSist SL",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Basfoliar ReSist SL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7934",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "percent"
+  },
+  "scaleFactor": -1,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "N-total"
+      },
+      "value": 15
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "K2O-total"
+      },
+      "value": 6
+    }
+  ],
+  "density": {
+    "value": 1060
+  }
+}

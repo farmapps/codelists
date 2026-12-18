@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "degC",
+    "name": "degree Celsius",
+    "added": "2013-12-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "graden Celcius"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CEL",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "CEL",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "°C",
+  "unitType": "basic"
+}

@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "mutually-defined",
+    "name": "mutually defined",
+    "added": "2016-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "mutually defined"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ZZ",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "ZZ",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

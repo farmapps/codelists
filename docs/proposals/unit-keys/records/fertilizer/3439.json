@@ -1,0 +1,48 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "3439",
+    "name": "Asparagus Mix",
+    "added": "2016-10-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Aspergemix"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "3439",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "percent"
+  },
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "N-total"
+      },
+      "value": 26
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "P2O5-total"
+      },
+      "value": 0
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "K2O-total"
+      },
+      "value": 0
+    }
+  ]
+}

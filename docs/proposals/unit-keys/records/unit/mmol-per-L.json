@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "mmol-per-L",
+    "name": "millimole per litre",
+    "added": "2021-02-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "mmol/l"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "M33",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "M33",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "mmol/l",
+  "unitType": "composed"
+}

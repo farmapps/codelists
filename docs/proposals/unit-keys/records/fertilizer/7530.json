@@ -1,0 +1,41 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7530",
+    "name": "StarterMax NP 10-45, microgranules",
+    "added": "2020-11-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Microgranulaat StarterMax NP 10-45"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7530",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "percent"
+  },
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "N-total"
+      },
+      "value": 10
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "P2O5-total"
+      },
+      "value": 45
+    }
+  ]
+}

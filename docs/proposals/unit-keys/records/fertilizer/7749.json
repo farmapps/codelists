@@ -1,0 +1,58 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7749",
+    "name": "N-Balancer",
+    "added": "2024-12-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "N-Balancer",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7749",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "percent"
+  },
+  "scaleFactor": -2,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "N-total"
+      },
+      "value": 370
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "B-total"
+      },
+      "value": 900
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "Mo-ws"
+      },
+      "value": 3
+    }
+  ],
+  "density": {
+    "value": 1320
+  },
+  "amountUnit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "L"
+  },
+  "compositionText": "3,7N; 9B; 0,03Mo"
+}

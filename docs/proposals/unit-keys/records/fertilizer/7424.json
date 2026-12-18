@@ -1,0 +1,48 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7424",
+    "name": "Maismaster 26-5 + 0.2 B, liquid",
+    "added": "2019-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Maismaster vlb 26-5 +0.2 B"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7424",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "kg-per-100L"
+  },
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "N-total"
+      },
+      "value": 33
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "P2O5-total"
+      },
+      "value": 6
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "K2O-total"
+      },
+      "value": 0
+    }
+  ]
+}

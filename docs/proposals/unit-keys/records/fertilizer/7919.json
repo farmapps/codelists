@@ -1,0 +1,73 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7919",
+    "name": "Easy Starter TE-Max",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Easy Starter TE-Max"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7919",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "percent"
+  },
+  "scaleFactor": -1,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "N-total"
+      },
+      "value": 110
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "N-NH4"
+      },
+      "value": 110
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "P2O5-total"
+      },
+      "value": 480
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "Fe-ws"
+      },
+      "value": 6
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "Mn-total"
+      },
+      "value": 1
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "Zn-total"
+      },
+      "value": 10
+    }
+  ],
+  "density": {
+    "value": 950
+  }
+}

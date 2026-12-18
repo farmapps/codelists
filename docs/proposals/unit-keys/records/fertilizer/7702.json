@@ -1,0 +1,65 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7702",
+    "name": "QuadroMaxS SC",
+    "added": "2022-07-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "QuadroMax SC",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7702",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "percent"
+  },
+  "scaleFactor": -1,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "SO3-total"
+      },
+      "value": 484
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "Cu-total"
+      },
+      "value": 51
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "MgO-total"
+      },
+      "value": 80
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "Zn-total"
+      },
+      "value": 64
+    }
+  ],
+  "density": {
+    "value": 1570
+  },
+  "amountUnit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "L"
+  },
+  "compositionText": "5,1Cu;8Mn;6,4Zn; 48,4SO3"
+}

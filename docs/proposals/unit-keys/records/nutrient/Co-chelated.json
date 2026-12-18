@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.nutrient",
+  "listEntry": {
+    "entryId": "Co-chelated",
+    "name": "Co-totaal gecheleerd",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Co-totaal gecheleerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "64",
+        "schemeId": "cl363"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "percent"
+  },
+  "parentChild": "child"
+}

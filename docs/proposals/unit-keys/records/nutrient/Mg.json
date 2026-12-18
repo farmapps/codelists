@@ -1,0 +1,19 @@
+{
+  "$type": "nl.agroconnect.codelist.nutrient",
+  "listEntry": {
+    "entryId": "Mg",
+    "name": "Mg",
+    "added": "2026-12-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Mg"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "percent"
+  },
+  "parentChild": "parent"
+}

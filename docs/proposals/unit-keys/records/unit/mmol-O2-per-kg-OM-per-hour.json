@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "mmol-O2-per-kg-OM-per-hour",
+    "name": "mmol O2 per kilogram organic matter per hour",
+    "added": "2023-09-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "mmol O2/kg org.stof/uur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "B82HUR",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "composed"
+}

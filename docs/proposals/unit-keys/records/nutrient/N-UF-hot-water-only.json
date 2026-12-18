@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.nutrient",
+  "listEntry": {
+    "entryId": "N-UF-hot-water-only",
+    "name": "N-ureumformaldehyde uitsluitend in warm water oplosbaar",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "N-ureumformaldehyde uitsluitend in warm water oplosbaar"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "34",
+        "schemeId": "cl363"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "percent"
+  },
+  "parentChild": "child"
+}

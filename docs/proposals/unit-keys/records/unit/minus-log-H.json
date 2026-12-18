@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "minus-log-H",
+    "name": "-log(H+)",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "-log(H+) (bij pH)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MINLOG",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "pieces-per-ha",
+    "name": "number per hectare",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "stuks per ha"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "STHAR",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "composed"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "percent-NDF",
+    "name": "percent in NDF (USA)",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "procent in NDF (USA)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "P1NDF",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

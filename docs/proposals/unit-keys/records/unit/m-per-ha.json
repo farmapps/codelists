@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "m-per-ha",
+    "name": "metre per hectare",
+    "added": "2025-05-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "meter per hectare"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MTRHAR",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "symbol": "m/ha",
+  "unitType": "composed"
+}

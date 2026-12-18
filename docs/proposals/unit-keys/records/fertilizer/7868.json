@@ -1,0 +1,63 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7868",
+    "name": "Haspagras",
+    "added": "2026-04-20T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Haspagras"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7868",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "percent"
+  },
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "N-total"
+      },
+      "value": 4
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "K2O-total"
+      },
+      "value": 16
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "SO3-total"
+      },
+      "value": 3
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "Na2O"
+      },
+      "value": 6
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "CaO-total"
+      },
+      "value": 8
+    }
+  ],
+  "compositionText": "4% N; 16% K2O; 3% SO3; 6% NaO; 8% CaO"
+}

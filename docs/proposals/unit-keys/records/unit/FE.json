@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "FE",
+    "name": "FE (Denmark)",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "FE (Denemarken)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "FE",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

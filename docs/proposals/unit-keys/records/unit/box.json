@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "box",
+    "name": "box",
+    "added": "2016-11-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "box"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BX",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

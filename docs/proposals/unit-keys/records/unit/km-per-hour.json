@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "km-per-hour",
+    "name": "kilometre per hour",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kilometer per uur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KMH",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "KMH",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "km/h",
+  "unitType": "basic"
+}

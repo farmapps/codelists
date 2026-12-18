@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "basin",
+    "name": "basin",
+    "added": "2016-11-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "basin"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BM",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

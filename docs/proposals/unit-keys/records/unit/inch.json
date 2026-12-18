@@ -1,0 +1,18 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "inch",
+    "name": "inch",
+    "added": "2020-08-24T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "INH",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "INH",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  }
+}

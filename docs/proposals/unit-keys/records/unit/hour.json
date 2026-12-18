@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "hour",
+    "name": "hour",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "uur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HUR",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "HUR",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "uur",
+  "unitType": "basic"
+}

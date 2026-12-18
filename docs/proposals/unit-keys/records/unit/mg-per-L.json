@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "mg-per-L",
+    "name": "milligram per liter",
+    "added": "2015-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "milligram per liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "M1",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "M1",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "mg/l",
+  "unitType": "composed"
+}

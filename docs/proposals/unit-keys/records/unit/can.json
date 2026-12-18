@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "can",
+    "name": "can",
+    "added": "2018-03-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "can"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CAN",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

@@ -1,0 +1,65 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7798",
+    "name": "Optima Leaf-Trace",
+    "added": "2025-07-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Optima Leaf-Trace",
+        "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7798",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "percent"
+  },
+  "scaleFactor": -2,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "Fe-ws"
+      },
+      "value": 310
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "Mn-total"
+      },
+      "value": 150
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "Zn-total"
+      },
+      "value": 24
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "B-total"
+      },
+      "value": 30
+    }
+  ],
+  "density": {
+    "value": 1280
+  },
+  "amountUnit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "L"
+  },
+  "compositionText": "3,1%Fe; 1,5%Mn; 0,24%Zn; 0,3%B"
+}

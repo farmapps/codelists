@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "mg",
+    "name": "milligram",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "milligram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MGM",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "MGM",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "mg",
+  "unitType": "basic"
+}

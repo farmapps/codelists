@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "pH",
+    "name": "acidity",
+    "added": "2022-02-25T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "zuurgraad"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PH",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "symbol": "Ph",
+  "unitType": "basic"
+}

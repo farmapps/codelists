@@ -1,0 +1,18 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "foot",
+    "name": "foot",
+    "added": "2020-08-24T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "FOT",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "FOT",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  }
+}

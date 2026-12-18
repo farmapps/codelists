@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "are",
+    "name": "are",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "are"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ARE",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "ARE",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "a",
+  "unitType": "basic"
+}

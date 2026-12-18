@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "coil",
+    "name": "coil",
+    "added": "2016-11-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "coil"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CL",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

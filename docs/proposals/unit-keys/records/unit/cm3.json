@@ -1,0 +1,18 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "cm3",
+    "name": "cubic centimetre",
+    "added": "2020-08-24T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "CMQ",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "CMQ",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  }
+}

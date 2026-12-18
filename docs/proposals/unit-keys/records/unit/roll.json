@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "roll",
+    "name": "rol",
+    "added": "2020-02-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "rol"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ROL",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "pallet",
+    "name": "pallet",
+    "added": "2020-02-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "pallet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PALLET",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "cup",
+    "name": "cup",
+    "added": "2016-11-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "cup"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CP",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

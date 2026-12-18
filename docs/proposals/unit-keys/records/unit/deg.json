@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "deg",
+    "name": "degree [unit of angle]",
+    "added": "2016-08-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "graden (hoekverdraaing)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "DD",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "DD",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "°",
+  "unitType": "basic"
+}

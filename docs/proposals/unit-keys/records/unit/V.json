@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "V",
+    "name": "volt",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "volt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VLT",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "VLT",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "V",
+  "unitType": "basic"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "blank-per-kg",
+    "name": "blanco per kilogram",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "blancoper kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BLNCKG",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "composed"
+}

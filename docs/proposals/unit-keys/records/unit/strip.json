@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "strip",
+    "name": "reep",
+    "added": "2016-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "reep"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "RE",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

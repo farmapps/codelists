@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "ha",
+    "name": "hectare",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "hectare"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "HAR",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "HAR",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "ha",
+  "unitType": "basic"
+}

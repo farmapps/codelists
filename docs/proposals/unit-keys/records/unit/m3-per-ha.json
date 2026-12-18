@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "m3-per-ha",
+    "name": "cubic metre per hectare",
+    "added": "2020-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kubieke meter per hectare"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MTQHAR",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "composed"
+}

@@ -1,0 +1,45 @@
+{
+  "$type": "nl.agroconnect.codelist.fertilizer",
+  "listEntry": {
+    "entryId": "7887",
+    "name": "Profi Koper Plus",
+    "added": "2026-06-15T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Profi Koper Plus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "7887",
+        "schemeId": "cl022"
+      }
+    ]
+  },
+  "fertilizerType": "inorganic",
+  "unitOfMeasurement": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "percent"
+  },
+  "scaleFactor": -1,
+  "composition": [
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "SO3-total"
+      },
+      "value": 21
+    },
+    {
+      "nutrient": {
+        "listId": "nl.agroconnect.codelist.nutrient",
+        "content": "Cu-total"
+      },
+      "value": 41
+    }
+  ],
+  "density": {
+    "value": 1120
+  }
+}

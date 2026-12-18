@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "kg-per-acre",
+    "name": "kilogram per acre",
+    "added": "2020-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kilogram per acre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KGMACR",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "symbol": "kg/acre",
+  "unitType": "composed"
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "number-per-500mL",
+    "name": "Number/ 500mL",
+    "added": "2015-09-14T00:00:00Z",
+    "modified": "2015-10-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "aantal per 500mL"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LOR004",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "composed"
+}

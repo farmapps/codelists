@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "minute",
+    "name": "minute",
+    "added": "2015-08-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "minuut"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MIN",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "MIN",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "min",
+  "unitType": "basic"
+}

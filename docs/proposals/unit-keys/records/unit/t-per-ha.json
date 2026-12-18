@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "t-per-ha",
+    "name": "tonne per hectare",
+    "added": "2012-10-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ton per ha"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TNEHAR",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "symbol": "ton/ha",
+  "unitType": "composed"
+}

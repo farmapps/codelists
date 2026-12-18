@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "percent-RE",
+    "name": "percent in RE (USA)",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "procent in RE (USA)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "P1RE",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

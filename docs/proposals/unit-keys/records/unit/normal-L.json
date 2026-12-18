@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "normal-L",
+    "name": "norm litre",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "NormLiter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NRMLTR",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "symbol": "n-l ?",
+  "unitType": "basic"
+}

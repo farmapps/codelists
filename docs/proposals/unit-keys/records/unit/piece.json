@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "piece",
+    "name": "pieces",
+    "added": "2020-11-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "pieces"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "H87",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "H87",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

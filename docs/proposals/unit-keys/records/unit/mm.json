@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "mm",
+    "name": "millimetre",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "millimeter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MMT",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "MMT",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "mm",
+  "unitType": "basic"
+}

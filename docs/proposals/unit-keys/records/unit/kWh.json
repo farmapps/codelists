@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "kWh",
+    "name": "kilowatt hour",
+    "added": "2013-10-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kilowattuur"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KWH",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "KWH",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "kWh",
+  "unitType": "basic"
+}

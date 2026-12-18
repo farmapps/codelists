@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "mg-per-m3",
+    "name": "miligram per cubic metre",
+    "added": "2025-12-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "miligram per kubieke meter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MGMMTQ",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "symbol": "mg/m3",
+  "unitType": "composed"
+}

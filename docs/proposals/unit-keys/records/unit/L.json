@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "L",
+    "name": "litre",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "liter"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LTR",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "LTR",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "l",
+  "unitType": "basic"
+}

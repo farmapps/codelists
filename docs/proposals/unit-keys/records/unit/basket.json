@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "basket",
+    "name": "basket",
+    "added": "2016-11-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "mand"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BK",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "BK",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

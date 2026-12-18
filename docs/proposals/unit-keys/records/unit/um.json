@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "um",
+    "name": "micrometre (micron)",
+    "added": "2020-10-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "micrometer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "4H",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "4H",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "µm",
+  "unitType": "basic"
+}

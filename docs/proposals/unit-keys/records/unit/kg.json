@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "kg",
+    "name": "kilogram",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KGM",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "KGM",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "kg",
+  "unitType": "basic"
+}

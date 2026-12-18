@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "L-per-ha",
+    "name": "litre per hectare",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "liter per hectare"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LTRHAR",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "symbol": "l/ha",
+  "unitType": "composed"
+}

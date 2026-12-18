@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "ppth",
+    "name": "part per thousand",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "aantal per duizend"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NX",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "NX",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "ppt",
+  "unitType": "composed"
+}

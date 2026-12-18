@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "kg-per-FE",
+    "name": "kilogram per FE",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kilogram per FE"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KGMFE",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "composed"
+}

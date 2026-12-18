@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "km",
+    "name": "kilometre",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kilometer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KMT",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "KMT",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "km",
+  "unitType": "basic"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "vacuum-pack",
+    "name": "vacuum verpakt",
+    "added": "2016-11-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "vacuum verpakt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "VV",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

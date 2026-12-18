@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "ug-per-kg",
+    "name": "microgram per kilogram",
+    "added": "2014-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "microgram per kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MCKG",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "symbol": "µg/kg of mcg/kg",
+  "unitType": "composed"
+}

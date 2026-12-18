@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "t",
+    "name": "tonne",
+    "added": "2013-09-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ton"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TNE",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "TNE",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "ton",
+  "unitType": "basic"
+}

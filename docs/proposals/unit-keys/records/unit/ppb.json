@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "ppb",
+    "name": "ppb/µg (mycotoxinen)",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "ppb/µg (mycotoxinen)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "PPBMC",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "symbol": "ppb/µg",
+  "unitType": "composed"
+}

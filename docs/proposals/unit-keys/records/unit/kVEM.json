@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "kVEM",
+    "name": "kilo VEM",
+    "added": "2015-09-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "kVEM"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "KVEM",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "symbol": "kVEM",
+  "unitType": "basic"
+}

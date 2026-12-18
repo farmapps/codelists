@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "L-per-kg",
+    "name": "liter per kilogram",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "liter per kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "H83",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "symbol": "l/kg",
+  "unitType": "composed"
+}

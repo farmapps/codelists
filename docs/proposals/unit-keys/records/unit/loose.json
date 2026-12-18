@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "loose",
+    "name": "losverpakt",
+    "added": "2016-11-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "losverpakt"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "LV",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

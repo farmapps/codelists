@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.nutrient",
+  "listEntry": {
+    "entryId": "Cu-chelated",
+    "name": "Cu-totaal gecheleerd",
+    "added": "2015-08-31T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cu-totaal gecheleerd"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "44",
+        "schemeId": "cl363"
+      }
+    ]
+  },
+  "unit": {
+    "listId": "nl.agroconnect.codelist.unit",
+    "content": "percent"
+  },
+  "parentChild": "child"
+}

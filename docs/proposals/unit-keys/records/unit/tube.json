@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "tube",
+    "name": "tube",
+    "added": "2016-11-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "tube"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "TB",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

@@ -1,0 +1,25 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "acre",
+    "name": "acre",
+    "added": "2020-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "acre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "ACR",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "ACR",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "acre"
+}

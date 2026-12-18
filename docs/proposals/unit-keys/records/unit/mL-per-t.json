@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "mL-per-t",
+    "name": "millilitre per tonne",
+    "added": "2016-03-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "milliliter per 1000 kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "MLTTNE",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "symbol": "ml/1000 kg",
+  "unitType": "composed"
+}

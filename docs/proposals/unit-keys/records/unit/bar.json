@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "bar",
+    "name": "bar",
+    "added": "2014-10-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "druk in atmosfeer"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "BAR",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "BAR",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "bar",
+  "unitType": "basic"
+}

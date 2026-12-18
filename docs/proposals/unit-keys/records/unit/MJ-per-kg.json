@@ -1,0 +1,26 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "MJ-per-kg",
+    "name": "megajoule per kilogram",
+    "added": "2015-07-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "megajoule per kilogram"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "JK",
+        "schemeId": "cl020"
+      },
+      {
+        "content": "JK",
+        "schemeId": "unece-rec20"
+      }
+    ]
+  },
+  "symbol": "MJ/kg",
+  "unitType": "composed"
+}

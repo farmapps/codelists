@@ -1,0 +1,22 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "none",
+    "name": "no unit or dimension specified",
+    "added": "2020-02-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "geen eenheid"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "NONE",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "symbol": "geen",
+  "unitType": "composed"
+}

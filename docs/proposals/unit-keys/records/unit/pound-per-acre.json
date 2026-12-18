@@ -1,0 +1,15 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "pound-per-acre",
+    "name": "pound per acre",
+    "added": "2020-08-24T00:00:00Z",
+    "thirdPartyIds": [
+      {
+        "content": "LBRACR",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "composed"
+}

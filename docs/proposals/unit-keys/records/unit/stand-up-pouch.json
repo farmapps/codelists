@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "stand-up-pouch",
+    "name": "stazak, zakje-buidel",
+    "added": "2016-11-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "stazak, zakje-buidel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "SZ",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "basic"
+}

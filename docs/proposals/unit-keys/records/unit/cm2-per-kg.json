@@ -1,0 +1,21 @@
+{
+  "$type": "nl.agroconnect.codelist.unit",
+  "listEntry": {
+    "entryId": "cm2-per-kg",
+    "name": "square centimeter per kilogram",
+    "added": "2023-09-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "cm2/kg"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "CMKKGM",
+        "schemeId": "cl020"
+      }
+    ]
+  },
+  "unitType": "composed"
+}
