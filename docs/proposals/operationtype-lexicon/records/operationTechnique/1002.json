@@ -17,5 +17,11 @@
         "schemeId": "cl292"
       }
     ]
-  }
+  },
+  "culturalPracticeDetails": [
+    {
+      "listId": "nl.agroconnect.codelist.culturalPracticeDetail",
+      "content": "1402"
+    }
+  ]
 }

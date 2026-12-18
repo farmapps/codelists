@@ -125,8 +125,10 @@ As with the fertilizer composition and the crop groups, a missing field means un
 | nieuw (new) | `added` 2026-12-14, the date of the concept |
 | vervalt (voorstel) (to be deleted) | `deleted` 2026-12-14: techniques 1002, 1096 and 1097; no CL127 code refers to them |
 
-The 5 combinations the concept proposes to drop (401/1107, 1402/1002, 809/1096, 809/1097,
-910/1088) are left out of the technique's list. Level 1 710 Pollinate is in the source
+The concept proposes to drop 5 combinations (401/1107, 1402/1002, 809/1096, 809/1097,
+910/1088). Two of them belong to techniques that stay, and those are left out of the
+technique's list. The other three belong to the deleted techniques, and those keep them: a
+technique must have at least one practice. Level 1 710 Pollinate is in the source
 v2015p01 under code 700, so the converter kept only one of the two. The concept gives it its
 own code, and so it is new here.
 
@@ -135,13 +137,14 @@ own code, and so it is new here.
 | Lexicon | Change |
 |---|---|
 | `culturalPractice` | description only |
-| `culturalPracticeDetail` | new `culturalPractice` (`codeType`) |
-| `operationTechnique` | new `culturalPracticeDetails` (array of `codeType`, at least 1) |
+| `culturalPracticeDetail` | new **required** `culturalPractice` (`codeType`) |
+| `operationTechnique` | new **required** `culturalPracticeDetails` (array of `codeType`, at least 1) |
 | `operationType` | new `culturalPractice`, `culturalPracticeDetail`, `operationTechnique` (`codeType`) and `additionalOperations` (array of the new `#operation`: a level 2 with an optional technique) |
 
-The four lexicons are published, so the new fields are optional: `goat lex breaking` reports
-no breaking change. The generated records always have the parent of a level-2 practice and
-at least one practice for each technique. See open question 4.
+The four lexicons are published, but they are still drafts, so breaking changes are allowed.
+`goat lex breaking` reports the two new required fields. The fields of `operationType` are
+optional, because a code can leave the practice or technique open (999999 Unknown,
+400620 without a mapping, 84 codes without a technique).
 
 The drafts are in [`lexicons/`](lexicons/nl/agroconnect/codelist/). The records are generated
 by [`convert_cl127.py`](convert_cl127.py) into [`records/`](records/):
@@ -207,10 +210,6 @@ The proposal folder is then removed, as with the fertilizer and nutrient proposa
    technique (child → parent, like everywhere else). The other way, a list of techniques on
    each practice, is easier for an app that picks the practice first. Either way, the app
    can build the other direction from the records.
-4. **Required or optional?** The new fields are optional to stay compatible. Making
-   `culturalPracticeDetail.culturalPractice` and `operationTechnique.culturalPracticeDetails`
-   required is a breaking change of a published lexicon. That is acceptable only if no one
-   else writes records of these types yet.
-5. **CL018 Operation main category** (`operationMainCategory`, 14 codes, v2015p01) looks
+4. **CL018 Operation main category** (`operationMainCategory`, 14 codes, v2015p01) looks
    like an older version of level 1: Hoofdgrondbewerking, Zaaibedbereiding, … Should it be
    linked to CL291, or deprecated?

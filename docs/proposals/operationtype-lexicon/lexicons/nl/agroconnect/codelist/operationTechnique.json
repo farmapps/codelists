@@ -9,7 +9,8 @@
       "record": {
         "type": "object",
         "required": [
-          "listEntry"
+          "listEntry",
+          "culturalPracticeDetails"
         ],
         "properties": {
           "listEntry": {
@@ -24,7 +25,7 @@
               "ref": "nl.agroconnect.codelist.defs#codeType",
               "description": "Level-2 cultural practice (nl.agroconnect.codelist.culturalPracticeDetail, CL293)."
             },
-            "description": "The level-2 cultural practices this technique can be used for: the allowed combinations of practice and technique. A technique can belong to more than one practice, e.g. 1055 Mowing."
+            "description": "The level-2 cultural practices this technique can be used for: the allowed combinations of practice and technique. A technique can belong to more than one practice, e.g. 1055 Mowing. A deleted technique keeps the combinations it had."
           }
         }
       }

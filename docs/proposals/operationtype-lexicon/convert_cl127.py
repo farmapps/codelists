@@ -125,7 +125,7 @@ def main():
             check.append(f'{cl}: current records not in the concept, removed: {", ".join(gone)}')
 
     # Hierarchy: the level-2 practices a technique may be used for.
-    allowed = collections.defaultdict(list)
+    allowed, dropped = collections.defaultdict(list), collections.defaultdict(list)
     for r in wb['Hiërarchie'][1:]:
         l1, l2, ot, status = r[0], r[3], r[6], r[9]
         if l2 == UNKNOWN:
@@ -134,6 +134,7 @@ def main():
             check.append(f'hierarchy {l1}/{l2}/{ot}: {l2} is not in {l1}')
         if status.startswith('vervalt'):
             stats['hierarchy: combinations dropped (proposed by the concept)'] += 1
+            dropped[ot].append(l2)
             continue
         if ot == UNKNOWN:
             stats[f'hierarchy: combinations with technique {UNKNOWN} left out'] += 1
@@ -142,11 +143,13 @@ def main():
             allowed[ot].append(l2)
             stats['hierarchy: combinations'] += 1
     for ot, rec in recs['CL292'].items():
+        if not allowed.get(ot) and 'deleted' in rec['listEntry']:
+            allowed[ot] = dropped[ot]  # a deleted technique keeps the combination it had
         if allowed.get(ot):
             rec['culturalPracticeDetails'] = [code('culturalPracticeDetail', x) for x in allowed[ot]]
             if len(allowed[ot]) > 1:
                 stats['CL292: techniques for more than one level 2'] += 1
-        elif 'deleted' not in rec['listEntry']:
+        else:
             check.append(f'CL292 {ot}: in no combination of the hierarchy')
 
     # CL127: the mapping.

@@ -9,7 +9,8 @@
       "record": {
         "type": "object",
         "required": [
-          "listEntry"
+          "listEntry",
+          "culturalPractice"
         ],
         "properties": {
           "listEntry": {
