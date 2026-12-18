@@ -55,12 +55,20 @@ are those of kohlrabi, which is worth reporting to AgroConnect.)
 - **All three levels are on the crop type**, as in the spreadsheet. An app can filter the
   2,657 crops by any level without loading and joining the group lists, and a crop whose
   subgroup is not specified still has its crop group.
+- **The cultivation group and crop group are required.** Every crop has both. The sheet
+  leaves them out for 7 crops:
+  - 8888888 Crop mixture has crop group 90, so it gets cultivation group 9 from that group;
+  - 0000000 Unknown, 8000026 Sugarcane and the 4 provisional crops get crop group 91
+    "niet gespecificeerd", which CL260 already has, in cultivation group 9.
+
+  9 means "Uncultivated", which is wrong for sugarcane and the provisional crops, but it is
+  where CL260 puts "not specified". They move when AgroConnect places them.
 - **"niet gespecificeerd" (not specified) is left out.** 247 crops have a subgroup named
   "niet gespecificeerd", with a code per group (136, 141, 351, …) that CL261 doesn't have.
   As with the fertilizer composition, a missing value means unknown: these crops get no
   `cropSubgroup`, rather than 16 codes that all mean "unknown".
 - **`provisional: true`** for the 4 crops with a provisional code ("Voorlopige code"). They
-  have no groups yet. "Onbeteeld" (1 crop, temporarily uncultivated land) needs no field:
+  are not placed in the groups yet, so they are in 91. "Onbeteeld" (1 crop, temporarily uncultivated land) needs no field:
   it is cultivation group 9.
 - **GPC brick codes go in `listEntry.thirdPartyIds`** with schemeId `gs1-gpc`. That is what
   `thirdPartyIds` is for: identifiers in an external scheme. No new field is needed, and a
@@ -84,7 +92,7 @@ are those of kohlrabi, which is worth reporting to AgroConnect.)
 
 | Lexicon | Change |
 |---|---|
-| `cropType` | new optional `cultivationGroup`, `cropGroup`, `cropSubgroup` (`codeType`) and `provisional` (boolean). Compatible: `cropType` is published, but only adds optional fields. |
+| `cropType` | new required `cultivationGroup` and `cropGroup`, new optional `cropSubgroup` (`codeType`) and `provisional` (boolean). This is a breaking change of the published `cropType`, which is allowed because the code list lexicons are still drafts. |
 | `cropGroup` | new required `cultivationGroup` |
 | `cropSubgroup` | new required `cropGroup` |
 
@@ -104,8 +112,8 @@ python3 docs/proposals/croptype-lexicon/convert_cl263.py   # from the repository
 All 2,752 records validate against the draft lexicons with `goat lex validate`, and every
 group they refer to exists and is not deleted:
 
-- 2,650 crop types get a cultivation group, 2,651 a crop group and 2,402 a subgroup
-  (247 subgroups are "not specified");
+- all 2,657 crop types get a cultivation group and a crop group (6 of them 91 "niet
+  gespecificeerd"), and 2,402 a subgroup (247 subgroups are "not specified");
 - 373 get GPC brick codes (379 codes);
 - 4 are provisional.
 
@@ -125,8 +133,8 @@ Examples:
 | 3010218 Siberian iris | subgroup not specified: only the cultivation and crop group |
 | 3010357 Bird's-nest fern | subgroup 335 Kamerplanten (new) |
 | 3040147 Flaming Katy | subgroup 342 Vetplanten (new, split from 341) |
-| 8888888 Crop mixture | group 90 and subgroup 901 Mengteelt (new); the sheet gives no cultivation group |
-| 9110103 Little Gem | provisional, no groups |
+| 8888888 Crop mixture | group 90 and subgroup 901 Mengteelt (new); cultivation group 9 from group 90 |
+| 9110103 Little Gem | provisional, in crop group 91 "niet gespecificeerd" |
 
 ## New and changed codes
 
@@ -149,7 +157,7 @@ because the subgroup lists are not published yet.
 
 ## What doesn't fit yet
 
-`convert_cl263.py` writes the rows to check to `check.txt` (12 rows):
+`convert_cl263.py` writes the rows to check to `check.txt` (19 rows):
 
 - **Group mismatches.** 3040147 and 3040174 (Vetplanten) are in crop group 32 but subgroup 341,
   which is in group 34. They keep group 32 and get subgroup 342.
@@ -160,8 +168,9 @@ because the subgroup lists are not published yet.
   crops) and `99999999` (Unknown) are left out. Where the cell also has an attribute value
   (`30000557 bij 10006102`, 5 crops) only the brick is kept. Notes like "(snijbloem)" are
   dropped.
-- **No groups.** 0000000 Unknown and 8000026 Sugarcane have no groups in the sheet. 8 is not
-  a cultivation group.
+- **No groups.** 0000000 Unknown, 8000026 Sugarcane and the 4 provisional crops have no
+  groups in the sheet, and 8888888 has no cultivation group. They are filled in as described
+  above. 8 (the first digit of sugarcane) is not a cultivation group.
 - **Typos in the group names**, e.g. "Akkerbouwgewasssen", "Wortel en knolgewasssen",
   "Vezelgewasssen". They come from the source lists and are not corrected here.
 

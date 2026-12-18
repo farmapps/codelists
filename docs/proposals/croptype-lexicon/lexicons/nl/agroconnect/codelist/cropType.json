@@ -9,7 +9,9 @@
       "record": {
         "type": "object",
         "required": [
-          "listEntry"
+          "listEntry",
+          "cultivationGroup",
+          "cropGroup"
         ],
         "properties": {
           "listEntry": {
@@ -24,7 +26,7 @@
           "cropGroup": {
             "type": "ref",
             "ref": "nl.agroconnect.codelist.defs#codeType",
-            "description": "Crop group (nl.agroconnect.codelist.cropGroup, CL260), e.g. 11 for root and tuber crops."
+            "description": "Crop group (nl.agroconnect.codelist.cropGroup, CL260), e.g. 11 for root and tuber crops. 91 (niet gespecificeerd) when the crop is not placed in a group."
           },
           "cropSubgroup": {
             "type": "ref",
@@ -43,7 +45,7 @@
           },
           "provisional": {
             "type": "boolean",
-            "description": "True for a provisional code (Voorlopige code), which is not yet placed in a crop group. Default false."
+            "description": "True for a provisional code (Voorlopige code), which is not yet placed in the groups: until it is, its crop group is 91 (niet gespecificeerd). Default false."
           }
         }
       }

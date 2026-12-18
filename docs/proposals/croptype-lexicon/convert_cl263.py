@@ -30,6 +30,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 NSID = 'nl.agroconnect.codelist'
 ADDED = '2026-12-09T00:00:00Z'
 UNSPECIFIED = 'niet gespecificeerd'
+UNSPECIFIED_GROUP = ('9', '91')  # cultivation group, crop group for crops without groups
 
 # Codes this proposal adds: (English, Dutch, parent). CL260 and CL261 have no English names,
 # so `name` is the Dutch name, as for the other entries; the English name is a suggestion.
@@ -134,12 +135,15 @@ def main():
         v = lambda h: sheet.value(r, h)  # noqa: E731
         out_rec = {'$type': rec['$type'], 'listEntry': rec['listEntry']}
         t, g, s, sname = v('Code teeltgroep'), v('Code gewasgroep'), v('Code sub-gewasgroep'), v('Naam sub-gewasgroep')
-        if t:
-            out_rec['cultivationGroup'] = code('cultivationGroup', t)
-            stats['with cultivation group'] += 1
-        if g:
-            out_rec['cropGroup'] = code('cropGroup', g)
-            stats['with crop group'] += 1
+        if not g:  # no groups in the sheet: crop group 91 "niet gespecificeerd" (in 9)
+            t, g = UNSPECIFIED_GROUP
+            check.append(f'{rkey}: no groups in the sheet, crop group {g} and cultivation group {t}')
+            stats['without groups: 9 / 91'] += 1
+        elif not t:  # the cultivation group of the crop group
+            t = groups[g]['cultivationGroup']['content']
+            check.append(f'{rkey}: no cultivation group in the sheet, {t} from crop group {g}')
+        out_rec['cultivationGroup'] = code('cultivationGroup', t)
+        out_rec['cropGroup'] = code('cropGroup', g)
         if s and sname.lower() != UNSPECIFIED:
             s = SUBGROUP_BY_NAME.get((s, sname), s)
             target = subgroups.get(s)
@@ -153,7 +157,7 @@ def main():
                                  f'{target["cropGroup"]["content"]}, the crop to {g}')
         elif s:
             stats['subgroup not specified'] += 1
-        if g and t and not g.startswith(t):
+        if not g.startswith(t):
             check.append(f'{rkey}: crop group {g} is not in cultivation group {t}')
         for k in ('botanicalName', 'eppoCode'):
             if k in rec:
