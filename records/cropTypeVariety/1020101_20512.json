@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020101_20512",
+    "name": "Insitor SY",
+    "added": "2021-08-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Insitor SY"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20512",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20512"
+  }
+}

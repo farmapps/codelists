@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "3010105_12548",
+    "name": "Discoball",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Discoball"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12548",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "3010105"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "12548"
+  }
+}

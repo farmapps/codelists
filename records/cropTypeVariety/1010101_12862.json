@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010101_12862",
+    "name": "Elisabeth",
+    "added": "2012-12-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Elisabeth"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12862",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "12862"
+  }
+}

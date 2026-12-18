@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020103_17170",
+    "name": "Recrut",
+    "added": "2013-10-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Recrut"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17170",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020103"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "17170"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010101_20588",
+    "name": "Lady Rose",
+    "added": "2022-06-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lady Rose"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20588",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20588"
+  }
+}

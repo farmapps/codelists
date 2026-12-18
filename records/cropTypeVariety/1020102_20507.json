@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020102_20507",
+    "name": "Wallace",
+    "added": "2021-08-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Wallace"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20507",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020102"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20507"
+  }
+}

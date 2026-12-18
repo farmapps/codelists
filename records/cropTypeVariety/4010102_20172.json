@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "4010102_20172",
+    "name": "Saint Rémy",
+    "added": "2019-05-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Saint Rémy"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20172",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "4010102"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20172"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020203_21027",
+    "name": "Bojko",
+    "added": "2026-03-10T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bojko"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21027",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020203"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "21027"
+  }
+}

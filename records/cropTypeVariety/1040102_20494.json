@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1040102_20494",
+    "name": "Adventure",
+    "added": "2021-07-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Adventure"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20494",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1040102"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20494"
+  }
+}

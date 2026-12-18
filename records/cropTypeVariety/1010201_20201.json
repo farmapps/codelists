@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010201_20201",
+    "name": "SX Marathon RR",
+    "added": "2019-06-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SX Marathon RR"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20201",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010201"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20201"
+  }
+}

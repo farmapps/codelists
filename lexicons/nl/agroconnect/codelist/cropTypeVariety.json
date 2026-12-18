@@ -1,0 +1,33 @@
+{
+  "lexicon": 1,
+  "id": "nl.agroconnect.codelist.cropTypeVariety",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "Crop type and variety (AgroConnect code list CL264)",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": [
+          "listEntry"
+        ],
+        "properties": {
+          "listEntry": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#listEntry"
+          },
+          "cropType": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#codeType",
+            "description": "The crop type (CL263) the variety belongs to"
+          },
+          "cropVariety": {
+            "type": "ref",
+            "ref": "nl.agroconnect.codelist.defs#codeType",
+            "description": "The variety (CL232)"
+          }
+        }
+      }
+    }
+  }
+}

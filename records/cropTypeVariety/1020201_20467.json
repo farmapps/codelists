@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020201_20467",
+    "name": "Servus",
+    "added": "2021-03-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Servus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20467",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020201"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20467"
+  }
+}

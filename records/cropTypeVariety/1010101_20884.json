@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010101_20884",
+    "name": "Peter Pan",
+    "added": "2025-03-11T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Peter Pan"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20884",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20884"
+  }
+}

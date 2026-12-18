@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010101_19865",
+    "name": "Innovator Russet",
+    "added": "2017-03-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Innovator Russet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19865",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "19865"
+  }
+}

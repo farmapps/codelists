@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "3030106_14694",
+    "name": "Korwonder",
+    "added": "2013-10-09T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Korwonder"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14694",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "3030106"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "14694"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010101_20987",
+    "name": "Noblesse",
+    "added": "2025-09-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Noblesse"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20987",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20987"
+  }
+}

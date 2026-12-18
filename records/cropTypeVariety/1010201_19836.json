@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010201_19836",
+    "name": "BTS 2345 N",
+    "added": "2017-01-13T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS 2345 N"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19836",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010201"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "19836"
+  }
+}

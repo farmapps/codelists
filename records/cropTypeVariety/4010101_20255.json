@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "4010101_20255",
+    "name": "Kizuri",
+    "added": "2020-01-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kizuri"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20255",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "4010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20255"
+  }
+}

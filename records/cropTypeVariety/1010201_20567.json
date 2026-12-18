@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010201_20567",
+    "name": "SV 375",
+    "added": "2022-06-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "SV 375"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20567",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010201"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20567"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010101_20466",
+    "name": "Loreley",
+    "added": "2021-02-17T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Loreley"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20466",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20466"
+  }
+}

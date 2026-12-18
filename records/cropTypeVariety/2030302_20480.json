@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "2030302_20480",
+    "name": "KGM134",
+    "added": "2021-06-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "KGM134"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20480",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "2030302"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20480"
+  }
+}

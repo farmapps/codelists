@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010101_21002",
+    "name": "Eurotonda",
+    "added": "2025-11-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Eurotonda"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21002",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "21002"
+  }
+}

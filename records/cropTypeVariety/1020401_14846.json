@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020401_14846",
+    "name": "Lapriora",
+    "added": "2013-10-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lapriora"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14846",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020401"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "14846"
+  }
+}

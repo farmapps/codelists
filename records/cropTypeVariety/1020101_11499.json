@@ -1,0 +1,29 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020101_11499",
+    "name": "Calgary",
+    "added": "2020-01-28T00:00:00Z",
+    "modified": "2020-09-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Calgary"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "11499",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "11499"
+  }
+}

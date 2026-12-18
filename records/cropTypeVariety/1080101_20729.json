@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1080101_20729",
+    "name": "Festive",
+    "added": "2023-07-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Festive"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20729",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1080101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20729"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1080102_21049",
+    "name": "Kalani (Sut)",
+    "added": "2026-10-12T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kalani (Sut)"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21049",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1080102"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "21049"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1040104_20298",
+    "name": "Conceptone",
+    "added": "2020-06-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Conceptone"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20298",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1040104"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20298"
+  }
+}

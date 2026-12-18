@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1040106_20504",
+    "name": "Excited",
+    "added": "2021-08-29T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Excited"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20504",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1040106"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20504"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010201_19798",
+    "name": "BTS 7105 RHC",
+    "added": "2016-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "BTS 7105 RHC"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19798",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010201"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "19798"
+  }
+}

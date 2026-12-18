@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010101_19882",
+    "name": "Alverstone Russet",
+    "added": "2017-04-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Alverstone Russet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19882",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "19882"
+  }
+}

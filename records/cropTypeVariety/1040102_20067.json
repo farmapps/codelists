@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1040102_20067",
+    "name": "Angus",
+    "added": "2020-09-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Angus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20067",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1040102"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20067"
+  }
+}

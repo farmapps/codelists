@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "2080101_13273",
+    "name": "Flavor Queen",
+    "added": "2013-10-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Flavor Queen"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "13273",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "2080101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "13273"
+  }
+}

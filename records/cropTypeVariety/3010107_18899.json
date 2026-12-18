@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "3010107_18899",
+    "name": "Toon Hermans",
+    "added": "2016-01-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Toon Hermans"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "18899",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "3010107"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "18899"
+  }
+}

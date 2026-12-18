@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020102_20002",
+    "name": "Tonic",
+    "added": "2020-09-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tonic"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20002",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020102"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20002"
+  }
+}

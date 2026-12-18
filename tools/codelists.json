@@ -1300,6 +1300,31 @@
     "notes": "Opmerking"
    }
   },
+  "CL264": {
+   "lexicon": "cropTypeVariety",
+   "title": "Crop type and variety",
+   "file": "CL264.GewassenRassen.v2026p14.xlsx",
+   "key": "{Code gewas (EDI-Teelt), CL263}_{Code ras (EDI-Teelt), CL232}",
+   "extra": {
+    "cropType": {
+     "col": "Code gewas (EDI-Teelt), CL263",
+     "ref": "nl.agroconnect.codelist.cropType",
+     "description": "The crop type (CL263) the variety belongs to"
+    },
+    "cropVariety": {
+     "col": "Code ras (EDI-Teelt), CL232",
+     "ref": "nl.agroconnect.codelist.cropVariety",
+     "description": "The variety (CL232)"
+    }
+   },
+   "columns": {
+    "code": "Code ras (EDI-Teelt), CL232",
+    "nl": "Naam ras",
+    "added": "Datum opvoer",
+    "modified": "Datum aangepast",
+    "deleted": "Datum afvoer"
+   }
+  },
   "CL265": {
    "lexicon": "cropFieldCharacteristic",
    "title": "Crop field, operation and allocation characteristic",
@@ -3152,12 +3177,6 @@
     "CL032.Plantenrassen.v2015p01.xlsx"
    ],
    "reason": "crop/variety combination (two codes per row), superseded by CL264"
-  },
-  "CL264": {
-   "files": [
-    "CL264.GewassenRassen.v2026p14.xlsx"
-   ],
-   "reason": "mapping table crop (CL263) x variety (CL232)"
   },
   "CL273": {
    "files": [

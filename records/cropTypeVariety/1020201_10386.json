@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020201_10386",
+    "name": "Anemos",
+    "added": "2013-10-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Anemos"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "10386",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020201"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "10386"
+  }
+}

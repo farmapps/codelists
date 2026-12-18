@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020101_20818",
+    "name": "Olaf",
+    "added": "2024-10-08T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Olaf"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20818",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20818"
+  }
+}

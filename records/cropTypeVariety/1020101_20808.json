@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020101_20808",
+    "name": "Erruptium",
+    "added": "2024-09-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Erruptium"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20808",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20808"
+  }
+}

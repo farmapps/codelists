@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010101_20764",
+    "name": "Lady Forte",
+    "added": "2024-03-21T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lady Forte"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20764",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20764"
+  }
+}

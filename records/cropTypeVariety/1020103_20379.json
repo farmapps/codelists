@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020103_20379",
+    "name": "Tayo",
+    "added": "2020-11-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Tayo"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20379",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020103"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20379"
+  }
+}

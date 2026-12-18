@@ -1,0 +1,29 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "2030201_17610",
+    "name": "Rouge trés hâtif d'Etampes",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2020-09-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Rouge trés hâtif d'Etampes"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "17610",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "2030201"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "17610"
+  }
+}

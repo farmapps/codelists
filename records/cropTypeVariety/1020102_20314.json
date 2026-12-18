@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020102_20314",
+    "name": "Coccinel",
+    "added": "2020-08-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Coccinel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20314",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020102"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20314"
+  }
+}

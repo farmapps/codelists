@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010101_20220",
+    "name": "Gaiane",
+    "added": "2019-07-14T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gaiane"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20220",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20220"
+  }
+}

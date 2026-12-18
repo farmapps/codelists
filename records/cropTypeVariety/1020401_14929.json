@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020401_14929",
+    "name": "Levanta",
+    "added": "2013-10-07T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Levanta"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14929",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020401"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "14929"
+  }
+}

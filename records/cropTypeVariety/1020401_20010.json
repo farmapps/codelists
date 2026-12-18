@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020401_20010",
+    "name": "LG 31.235",
+    "added": "2026-11-18T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "LG 31.235"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20010",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020401"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20010"
+  }
+}

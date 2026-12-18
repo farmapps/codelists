@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1080101_20730",
+    "name": "Nacre",
+    "added": "2023-07-05T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Nacre"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20730",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1080101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20730"
+  }
+}

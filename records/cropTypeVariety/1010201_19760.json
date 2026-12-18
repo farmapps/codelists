@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010201_19760",
+    "name": "Cyrena",
+    "added": "2013-12-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Cyrena"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19760",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010201"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "19760"
+  }
+}

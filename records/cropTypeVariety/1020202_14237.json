@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020202_14237",
+    "name": "Irina",
+    "added": "2020-09-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Irina"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14237",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020202"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "14237"
+  }
+}

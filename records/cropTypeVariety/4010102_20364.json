@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "4010102_20364",
+    "name": "Pollinya 1",
+    "added": "2020-08-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Pollinya 1"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20364",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "4010102"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20364"
+  }
+}

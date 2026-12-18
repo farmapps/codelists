@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020101_20810",
+    "name": "Gambit",
+    "added": "2024-09-30T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Gambit"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20810",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20810"
+  }
+}

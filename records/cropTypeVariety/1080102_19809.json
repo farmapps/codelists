@@ -1,0 +1,29 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1080102_19809",
+    "name": "Lorigot",
+    "added": "2016-02-02T00:00:00Z",
+    "deleted": "2017-04-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Lorigot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19809",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1080102"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "19809"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010101_20782",
+    "name": "Invictus",
+    "added": "2024-07-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Invictus"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20782",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20782"
+  }
+}

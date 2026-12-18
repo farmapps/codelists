@@ -1,0 +1,29 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "2060101_19849",
+    "name": "Progression",
+    "added": "2017-02-06T00:00:00Z",
+    "modified": "2020-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Progression"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19849",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "2060101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "19849"
+  }
+}

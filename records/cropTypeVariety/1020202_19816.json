@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020202_19816",
+    "name": "Planet",
+    "added": "2016-07-01T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Planet"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "19816",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020202"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "19816"
+  }
+}

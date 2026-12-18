@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020101_20806",
+    "name": "Dawsum",
+    "added": "2024-09-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Dawsum"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20806",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20806"
+  }
+}

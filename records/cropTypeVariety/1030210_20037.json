@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1030210_20037",
+    "name": "Montcalm",
+    "added": "2018-04-23T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Montcalm"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20037",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1030210"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20037"
+  }
+}

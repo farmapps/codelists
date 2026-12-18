@@ -242,8 +242,9 @@ The tests run `spacepub` against an in-memory fake PDS, with both publish method
   repository.
 
 For now both are limited to the collections of the code lists in `docs/min clset.txt`.
-That list also names mapping tables (CL264, CL290, CL296, CL421, CL510, CL889). They are
-not converted, so they have no collection. When a list is added to the set, add its
+That list also names mapping tables (CL290, CL296, CL421, CL510, CL889). They are not
+converted, so they have no collection. CL264 (crop type × variety) is converted, as
+`cropTypeVariety`: one record per pair, keyed `<crop type>_<variety>`, with references to both. When a list is added to the set, add its
 collection to both files.
 
 ## Publishing
@@ -313,6 +314,6 @@ all 26,000 records that way takes several days.
 
 ## Lists that are not converted
 
-Mapping tables (e.g. CL264, CL296, CL421), drafts, files that do not contain one code list,
+Mapping tables (e.g. CL296, CL421; CL264 is converted), drafts, files that do not contain one code list,
 and the `.xls` lists are not converted. See the last section of `docs/conversion-report.md`
 for the full list and reasons.

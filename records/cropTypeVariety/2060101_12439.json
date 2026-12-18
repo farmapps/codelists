@@ -1,0 +1,29 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "2060101_12439",
+    "name": "Delta Parel",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2020-11-26T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Delta Parel"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "12439",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "2060101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "12439"
+  }
+}

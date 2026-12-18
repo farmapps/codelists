@@ -1,0 +1,29 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010101_14512",
+    "name": "Kelly",
+    "added": "2019-07-14T00:00:00Z",
+    "modified": "2025-05-22T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Kelly"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "14512",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "14512"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1010101_20781",
+    "name": "Karelia",
+    "added": "2024-07-03T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Karelia"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20781",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20781"
+  }
+}

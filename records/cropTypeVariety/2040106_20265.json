@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "2040106_20265",
+    "name": "Zacapa",
+    "added": "2020-05-19T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Zacapa"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20265",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "2040106"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20265"
+  }
+}

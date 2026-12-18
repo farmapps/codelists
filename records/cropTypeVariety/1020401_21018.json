@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020401_21018",
+    "name": "Exelon",
+    "added": "2026-01-28T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Exelon"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "21018",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020401"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "21018"
+  }
+}

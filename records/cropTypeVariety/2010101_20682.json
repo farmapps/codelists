@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "2010101_20682",
+    "name": "EXP 36-217",
+    "added": "2024-01-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "EXP 36-217"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20682",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "2010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20682"
+  }
+}

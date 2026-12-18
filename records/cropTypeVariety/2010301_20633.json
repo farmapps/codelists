@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "2010301_20633",
+    "name": "Bylot",
+    "added": "2022-09-02T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "Bylot"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20633",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "2010301"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20633"
+  }
+}

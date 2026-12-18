@@ -1,0 +1,28 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "1020103_20018",
+    "name": "N-saver",
+    "added": "2018-03-16T00:00:00Z",
+    "localized": [
+      {
+        "lang": "nl",
+        "name": "N-saver"
+      }
+    ],
+    "thirdPartyIds": [
+      {
+        "content": "20018",
+        "schemeId": "cl264"
+      }
+    ]
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020103"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20018"
+  }
+}
