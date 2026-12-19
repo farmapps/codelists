@@ -18,9 +18,12 @@
       {
         "content": "3041539",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARFTO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arctium tomentosum",
-  "eppoCode": "ARFTO"
+  "botanicalName": "Arctium tomentosum"
 }

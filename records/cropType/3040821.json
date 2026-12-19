@@ -18,9 +18,12 @@
       {
         "content": "3040821",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DSNCE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Disanthus cercidifolius",
-  "eppoCode": "DSNCE"
+  "botanicalName": "Disanthus cercidifolius"
 }

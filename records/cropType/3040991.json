@@ -18,9 +18,12 @@
       {
         "content": "3040991",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SWTMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stewartia monadelpha",
-  "eppoCode": "SWTMO"
+  "botanicalName": "Stewartia monadelpha"
 }

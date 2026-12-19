@@ -18,9 +18,12 @@
       {
         "content": "3042039",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLLNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phyllostachys nigra",
-  "eppoCode": "PLLNI"
+  "botanicalName": "Phyllostachys nigra"
 }

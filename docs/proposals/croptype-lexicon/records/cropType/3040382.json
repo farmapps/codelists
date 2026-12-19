@@ -19,6 +19,10 @@
       {
         "content": "3040382",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AACAN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Orchis anthropophora",
-  "eppoCode": "AACAN"
+  "botanicalName": "Orchis anthropophora"
 }

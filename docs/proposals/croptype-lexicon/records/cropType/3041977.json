@@ -18,6 +18,10 @@
       {
         "content": "3041977",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ADIPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Adiantum pedatum",
-  "eppoCode": "ADIPE"
+  "botanicalName": "Adiantum pedatum"
 }

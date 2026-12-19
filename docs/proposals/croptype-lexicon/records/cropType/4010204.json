@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "PRNDO",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10005917",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "412"
   },
-  "botanicalName": "Prunus domestica",
-  "eppoCode": "PRNDO"
+  "botanicalName": "Prunus domestica"
 }

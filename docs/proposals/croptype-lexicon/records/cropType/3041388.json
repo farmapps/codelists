@@ -18,6 +18,10 @@
       {
         "content": "3041388",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLZBU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Clerodendrum bungei",
-  "eppoCode": "CLZBU"
+  "botanicalName": "Clerodendrum bungei"
 }

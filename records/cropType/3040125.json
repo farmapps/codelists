@@ -18,9 +18,12 @@
       {
         "content": "3040125",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CDLSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cordyline sp",
-  "eppoCode": "CDLSS"
+  "botanicalName": "Cordyline sp"
 }

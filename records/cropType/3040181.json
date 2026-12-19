@@ -18,9 +18,12 @@
       {
         "content": "3040181",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYTSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lythrum salicaria",
-  "eppoCode": "LYTSA"
+  "botanicalName": "Lythrum salicaria"
 }

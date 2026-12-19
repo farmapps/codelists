@@ -18,6 +18,10 @@
       {
         "content": "3041465",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PJHPI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Pycnanthemum pilosum",
-  "eppoCode": "PJHPI"
+  "botanicalName": "Pycnanthemum pilosum"
 }

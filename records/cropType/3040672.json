@@ -18,9 +18,12 @@
       {
         "content": "3040672",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLVAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Clematis alpina",
-  "eppoCode": "CLVAL"
+  "botanicalName": "Clematis alpina"
 }

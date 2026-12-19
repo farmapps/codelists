@@ -18,9 +18,12 @@
       {
         "content": "3041229",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorbus vilmorinii",
-  "eppoCode": "SOUVI"
+  "botanicalName": "Sorbus vilmorinii"
 }

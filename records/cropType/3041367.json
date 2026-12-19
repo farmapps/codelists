@@ -18,9 +18,12 @@
       {
         "content": "3041367",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CAHSQ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Camellia sasanqua",
-  "eppoCode": "CAHSQ"
+  "botanicalName": "Camellia sasanqua"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3030119",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUESS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus sp",
-  "eppoCode": "QUESS"
+  "botanicalName": "Quercus sp"
 }

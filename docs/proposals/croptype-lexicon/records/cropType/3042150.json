@@ -18,6 +18,10 @@
       {
         "content": "3042150",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLTHE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Callitriche hermaphroditica",
-  "eppoCode": "CLTHE"
+  "botanicalName": "Callitriche hermaphroditica"
 }

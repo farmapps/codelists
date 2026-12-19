@@ -18,9 +18,12 @@
       {
         "content": "3040849",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BGMSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brugmansia sp",
-  "eppoCode": "BGMSS"
+  "botanicalName": "Brugmansia sp"
 }

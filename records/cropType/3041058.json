@@ -18,9 +18,12 @@
       {
         "content": "3041058",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUECE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus cerris",
-  "eppoCode": "QUECE"
+  "botanicalName": "Quercus cerris"
 }

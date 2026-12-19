@@ -18,9 +18,12 @@
       {
         "content": "3041722",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VESBM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Verbascum bombyciferum",
-  "eppoCode": "VESBM"
+  "botanicalName": "Verbascum bombyciferum"
 }

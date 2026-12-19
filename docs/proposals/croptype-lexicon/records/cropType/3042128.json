@@ -18,6 +18,10 @@
       {
         "content": "3042128",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SUACE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Saururus cernuus",
-  "eppoCode": "SUACE"
+  "botanicalName": "Saururus cernuus"
 }

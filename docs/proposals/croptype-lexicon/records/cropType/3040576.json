@@ -18,6 +18,10 @@
       {
         "content": "3040576",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LOUMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Lobularia maritima",
-  "eppoCode": "LOUMA"
+  "botanicalName": "Lobularia maritima"
 }

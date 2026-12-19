@@ -18,6 +18,10 @@
       {
         "content": "3041081",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DAPME",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Daphne mezereum",
-  "eppoCode": "DAPME"
+  "botanicalName": "Daphne mezereum"
 }

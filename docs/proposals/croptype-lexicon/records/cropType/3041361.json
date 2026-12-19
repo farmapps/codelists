@@ -18,6 +18,10 @@
       {
         "content": "3041361",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TAXCU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Taxus cuspidata",
-  "eppoCode": "TAXCU"
+  "botanicalName": "Taxus cuspidata"
 }

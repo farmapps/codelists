@@ -18,9 +18,12 @@
       {
         "content": "3041418",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUSF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus strobiformis",
-  "eppoCode": "PIUSF"
+  "botanicalName": "Pinus strobiformis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040243",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBCS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viburnum cassinoides",
-  "eppoCode": "VIBCS"
+  "botanicalName": "Viburnum cassinoides"
 }

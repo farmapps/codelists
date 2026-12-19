@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "HEESS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006636",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Hedera sp",
-  "eppoCode": "HEESS"
+  "botanicalName": "Hedera sp"
 }

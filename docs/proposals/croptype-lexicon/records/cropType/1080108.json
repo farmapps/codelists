@@ -19,6 +19,10 @@
       {
         "content": "1080108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPRAR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "18"
   },
-  "botanicalName": "Spergula arvensis",
-  "eppoCode": "SPRAR"
+  "botanicalName": "Spergula arvensis"
 }

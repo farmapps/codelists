@@ -18,9 +18,12 @@
       {
         "content": "3041108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYLMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Corylus maxima",
-  "eppoCode": "CYLMA"
+  "botanicalName": "Corylus maxima"
 }

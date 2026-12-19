@@ -18,6 +18,10 @@
       {
         "content": "3040669",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRXXA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Fraxinus xanthoxyloides",
-  "eppoCode": "FRXXA"
+  "botanicalName": "Fraxinus xanthoxyloides"
 }

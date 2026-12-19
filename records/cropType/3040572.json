@@ -18,9 +18,12 @@
       {
         "content": "3040572",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NICPH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nicandra physalodes",
-  "eppoCode": "NICPH"
+  "botanicalName": "Nicandra physalodes"
 }

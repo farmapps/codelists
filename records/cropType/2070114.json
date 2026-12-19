@@ -19,9 +19,12 @@
       {
         "content": "2070114",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASPOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Asparagus officinalis",
-  "eppoCode": "ASPOF"
+  "botanicalName": "Asparagus officinalis"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041493",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUMSN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Rumex sanguineus",
-  "eppoCode": "RUMSN"
+  "botanicalName": "Rumex sanguineus"
 }

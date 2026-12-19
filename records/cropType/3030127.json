@@ -18,9 +18,12 @@
       {
         "content": "3030127",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POPSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Populus sp",
-  "eppoCode": "POPSS"
+  "botanicalName": "Populus sp"
 }

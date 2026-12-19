@@ -18,9 +18,12 @@
       {
         "content": "3042130",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALAPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alliaria petiolata",
-  "eppoCode": "ALAPE"
+  "botanicalName": "Alliaria petiolata"
 }

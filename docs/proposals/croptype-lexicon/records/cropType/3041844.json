@@ -18,6 +18,10 @@
       {
         "content": "3041844",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRISS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Primula sp",
-  "eppoCode": "PRISS"
+  "botanicalName": "Primula sp"
 }

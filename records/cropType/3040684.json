@@ -18,9 +18,12 @@
       {
         "content": "3040684",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus pensylvanica",
-  "eppoCode": "PRNPE"
+  "botanicalName": "Prunus pensylvanica"
 }

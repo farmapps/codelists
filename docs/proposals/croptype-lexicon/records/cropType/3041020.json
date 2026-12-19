@@ -18,6 +18,10 @@
       {
         "content": "3041020",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BACHA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Baccharis halimifolia",
-  "eppoCode": "BACHA"
+  "botanicalName": "Baccharis halimifolia"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042191",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYPAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cyperus alternifolius",
-  "eppoCode": "CYPAL"
+  "botanicalName": "Cyperus alternifolius"
 }

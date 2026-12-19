@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "SACOF",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006371",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "91"
   },
-  "botanicalName": "Saccharum officinarum",
-  "eppoCode": "SACOF"
+  "botanicalName": "Saccharum officinarum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3010238",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LEJVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Leucojum vernum",
-  "eppoCode": "LEJVE"
+  "botanicalName": "Leucojum vernum"
 }

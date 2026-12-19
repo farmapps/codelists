@@ -19,9 +19,12 @@
       {
         "content": "1020306",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRZDI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Triticum dicoccon",
-  "eppoCode": "TRZDI"
+  "botanicalName": "Triticum dicoccon"
 }

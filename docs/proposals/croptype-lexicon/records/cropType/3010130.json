@@ -18,6 +18,10 @@
       {
         "content": "3010130",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMJA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Anemone x hybrida",
-  "eppoCode": "ANMJA"
+  "botanicalName": "Anemone x hybrida"
 }

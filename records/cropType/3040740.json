@@ -18,9 +18,12 @@
       {
         "content": "3040740",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa moyesii",
-  "eppoCode": "ROSMO"
+  "botanicalName": "Rosa moyesii"
 }

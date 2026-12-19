@@ -18,9 +18,12 @@
       {
         "content": "3041731",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AIURE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ajuga reptans",
-  "eppoCode": "AIURE"
+  "botanicalName": "Ajuga reptans"
 }

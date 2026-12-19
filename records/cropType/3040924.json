@@ -18,9 +18,12 @@
       {
         "content": "3040924",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MTDEX",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Metrosideros excelsa",
-  "eppoCode": "MTDEX"
+  "botanicalName": "Metrosideros excelsa"
 }

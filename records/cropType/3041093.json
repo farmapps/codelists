@@ -18,9 +18,12 @@
       {
         "content": "3041093",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNLU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus lusitanica",
-  "eppoCode": "PRNLU"
+  "botanicalName": "Prunus lusitanica"
 }

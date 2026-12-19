@@ -19,9 +19,12 @@
       {
         "content": "4020406",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUBLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rubus x loganobaccus",
-  "eppoCode": "RUBLO"
+  "botanicalName": "Rubus x loganobaccus"
 }

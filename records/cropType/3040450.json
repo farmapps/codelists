@@ -18,9 +18,12 @@
       {
         "content": "3040450",
         "schemeId": "cl263"
+      },
+      {
+        "content": "APHAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aphanes arvensis",
-  "eppoCode": "APHAR"
+  "botanicalName": "Aphanes arvensis"
 }

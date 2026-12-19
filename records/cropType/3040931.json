@@ -18,9 +18,12 @@
       {
         "content": "3040931",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLVVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Clematis viticella",
-  "eppoCode": "CLVVI"
+  "botanicalName": "Clematis viticella"
 }

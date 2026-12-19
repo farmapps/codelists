@@ -18,9 +18,12 @@
       {
         "content": "3040525",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MADEL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Madia elegans",
-  "eppoCode": "MADEL"
+  "botanicalName": "Madia elegans"
 }

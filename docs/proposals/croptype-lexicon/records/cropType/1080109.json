@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "TAGER",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006714",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "18"
   },
-  "botanicalName": "Tagetes erecta",
-  "eppoCode": "TAGER"
+  "botanicalName": "Tagetes erecta"
 }

@@ -19,9 +19,12 @@
       {
         "content": "5010112",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CORSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Coriandrum sativum",
-  "eppoCode": "CORSA"
+  "botanicalName": "Coriandrum sativum"
 }

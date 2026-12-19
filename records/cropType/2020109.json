@@ -19,9 +19,12 @@
       {
         "content": "2020109",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIGSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vigna unguiculata",
-  "eppoCode": "VIGSI"
+  "botanicalName": "Vigna unguiculata"
 }

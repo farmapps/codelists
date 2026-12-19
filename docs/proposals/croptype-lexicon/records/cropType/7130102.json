@@ -19,6 +19,10 @@
       {
         "content": "7130102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BOLTED",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "713"
   },
-  "botanicalName": "Boletus edulis",
-  "eppoCode": "BOLTED"
+  "botanicalName": "Boletus edulis"
 }

@@ -19,9 +19,12 @@
       {
         "content": "1050413",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRXFL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trisetum flavescens",
-  "eppoCode": "TRXFL"
+  "botanicalName": "Trisetum flavescens"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041121",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BETPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Betula pendula",
-  "eppoCode": "BETPE"
+  "botanicalName": "Betula pendula"
 }

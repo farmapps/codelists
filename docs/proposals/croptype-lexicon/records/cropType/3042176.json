@@ -18,6 +18,10 @@
       {
         "content": "3042176",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MENAQ",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Mentha aquatica",
-  "eppoCode": "MENAQ"
+  "botanicalName": "Mentha aquatica"
 }

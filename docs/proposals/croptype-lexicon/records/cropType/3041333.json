@@ -18,6 +18,10 @@
       {
         "content": "3041333",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECNE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Aesculus x neglecta",
-  "eppoCode": "AECNE"
+  "botanicalName": "Aesculus x neglecta"
 }

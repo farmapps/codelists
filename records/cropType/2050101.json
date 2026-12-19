@@ -19,9 +19,12 @@
       {
         "content": "2050101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RAPSR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Raphanus sativus",
-  "eppoCode": "RAPSR"
+  "botanicalName": "Raphanus sativus"
 }

@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "GAXNI",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10003290",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Galanthus nivalis",
-  "eppoCode": "GAXNI"
+  "botanicalName": "Galanthus nivalis"
 }

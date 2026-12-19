@@ -18,9 +18,12 @@
       {
         "content": "3042094",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MENCE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mentha cervina",
-  "eppoCode": "MENCE"
+  "botanicalName": "Mentha cervina"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041115",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RIBSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ribes sanguineum",
-  "eppoCode": "RIBSA"
+  "botanicalName": "Ribes sanguineum"
 }

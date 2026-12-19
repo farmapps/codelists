@@ -18,6 +18,10 @@
       {
         "content": "3040788",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONNT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Lonicera nitida",
-  "eppoCode": "LONNT"
+  "botanicalName": "Lonicera nitida"
 }

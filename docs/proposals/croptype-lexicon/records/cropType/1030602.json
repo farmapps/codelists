@@ -23,6 +23,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ONBVI",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006591",
         "schemeId": "gs1-gpc"
       }
@@ -36,6 +40,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "13"
   },
-  "botanicalName": "Onobrychis sativa",
-  "eppoCode": "ONBVI"
+  "botanicalName": "Onobrychis sativa"
 }

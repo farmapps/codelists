@@ -18,9 +18,12 @@
       {
         "content": "3041191",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYPIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hypericum inodorum",
-  "eppoCode": "HYPIN"
+  "botanicalName": "Hypericum inodorum"
 }

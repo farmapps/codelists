@@ -18,9 +18,12 @@
       {
         "content": "3042014",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MENRO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mentha rotundifolia",
-  "eppoCode": "MENRO"
+  "botanicalName": "Mentha rotundifolia"
 }

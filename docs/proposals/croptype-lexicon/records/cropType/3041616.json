@@ -18,6 +18,10 @@
       {
         "content": "3041616",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCDIN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Scutellaria incana",
-  "eppoCode": "SCDIN"
+  "botanicalName": "Scutellaria incana"
 }

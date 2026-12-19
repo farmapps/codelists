@@ -18,6 +18,10 @@
       {
         "content": "3041729",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GYPRE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Gypsophila repens",
-  "eppoCode": "GYPRE"
+  "botanicalName": "Gypsophila repens"
 }

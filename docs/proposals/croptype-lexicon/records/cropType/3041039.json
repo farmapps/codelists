@@ -18,6 +18,10 @@
       {
         "content": "3041039",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOISO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Sorbaria sorbifolia",
-  "eppoCode": "SOISO"
+  "botanicalName": "Sorbaria sorbifolia"
 }

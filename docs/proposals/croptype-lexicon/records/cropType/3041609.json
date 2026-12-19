@@ -18,6 +18,10 @@
       {
         "content": "3041609",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PGTMU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Polygonatum multiflorum",
-  "eppoCode": "PGTMU"
+  "botanicalName": "Polygonatum multiflorum"
 }

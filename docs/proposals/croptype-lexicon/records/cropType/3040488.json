@@ -18,6 +18,10 @@
       {
         "content": "3040488",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZIIHA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Zinnia haageana",
-  "eppoCode": "ZIIHA"
+  "botanicalName": "Zinnia haageana"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041551",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SABMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sabal minor",
-  "eppoCode": "SABMI"
+  "botanicalName": "Sabal minor"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041468",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STAOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stachys officinalis",
-  "eppoCode": "STAOF"
+  "botanicalName": "Stachys officinalis"
 }

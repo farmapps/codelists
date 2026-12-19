@@ -18,6 +18,10 @@
       {
         "content": "3041017",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MIMPU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Mimosa pudica",
-  "eppoCode": "MIMPU"
+  "botanicalName": "Mimosa pudica"
 }

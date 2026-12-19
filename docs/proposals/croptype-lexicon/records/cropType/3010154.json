@@ -18,6 +18,10 @@
       {
         "content": "3010154",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLAT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Allium atropurpureum",
-  "eppoCode": "ALLAT"
+  "botanicalName": "Allium atropurpureum"
 }

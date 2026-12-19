@@ -18,9 +18,12 @@
       {
         "content": "3010191",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TIGPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tigridia pavonia",
-  "eppoCode": "TIGPA"
+  "botanicalName": "Tigridia pavonia"
 }

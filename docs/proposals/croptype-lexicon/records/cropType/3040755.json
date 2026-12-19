@@ -18,6 +18,10 @@
       {
         "content": "3040755",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLVMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Clematis macropetala",
-  "eppoCode": "CLVMA"
+  "botanicalName": "Clematis macropetala"
 }

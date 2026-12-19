@@ -18,9 +18,12 @@
       {
         "content": "3041904",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIUPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Linum perenne",
-  "eppoCode": "LIUPE"
+  "botanicalName": "Linum perenne"
 }

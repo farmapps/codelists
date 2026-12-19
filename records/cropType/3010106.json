@@ -18,9 +18,12 @@
       {
         "content": "3010106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NARSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Narcissus sp",
-  "eppoCode": "NARSS"
+  "botanicalName": "Narcissus sp"
 }

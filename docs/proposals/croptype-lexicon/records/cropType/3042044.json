@@ -18,6 +18,10 @@
       {
         "content": "3042044",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CENDB",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Centaurea dealbata",
-  "eppoCode": "CENDB"
+  "botanicalName": "Centaurea dealbata"
 }

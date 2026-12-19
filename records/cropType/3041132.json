@@ -18,9 +18,12 @@
       {
         "content": "3041132",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NOFPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nothofagus alpina",
-  "eppoCode": "NOFPR"
+  "botanicalName": "Nothofagus alpina"
 }

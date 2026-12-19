@@ -18,9 +18,12 @@
       {
         "content": "3041004",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUBUL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rubus ulmifolius",
-  "eppoCode": "RUBUL"
+  "botanicalName": "Rubus ulmifolius"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3030123",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TILSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tilia sp",
-  "eppoCode": "TILSS"
+  "botanicalName": "Tilia sp"
 }

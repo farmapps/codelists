@@ -18,9 +18,12 @@
       {
         "content": "3042071",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SEPAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sempervivum arachnoideum",
-  "eppoCode": "SEPAR"
+  "botanicalName": "Sempervivum arachnoideum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041758",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MIUSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mimulus sp",
-  "eppoCode": "MIUSS"
+  "botanicalName": "Mimulus sp"
 }

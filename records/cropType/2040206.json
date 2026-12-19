@@ -19,9 +19,12 @@
       {
         "content": "2040206",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSOK",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica oleracea var. italica",
-  "eppoCode": "BRSOK"
+  "botanicalName": "Brassica oleracea var. italica"
 }

@@ -19,9 +19,12 @@
       {
         "content": "2040303",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica chinensis var. parachinensis",
-  "eppoCode": "BRSCH"
+  "botanicalName": "Brassica chinensis var. parachinensis"
 }

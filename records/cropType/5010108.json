@@ -19,9 +19,12 @@
       {
         "content": "5010108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARTDR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Artemisia dracunculoides",
-  "eppoCode": "ARTDR"
+  "botanicalName": "Artemisia dracunculoides"
 }

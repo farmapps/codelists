@@ -18,6 +18,10 @@
       {
         "content": "3040979",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEECO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Hedera colchica",
-  "eppoCode": "HEECO"
+  "botanicalName": "Hedera colchica"
 }

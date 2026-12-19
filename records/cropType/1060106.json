@@ -19,9 +19,12 @@
       {
         "content": "1060106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SEGIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sesamum indicum",
-  "eppoCode": "SEGIN"
+  "botanicalName": "Sesamum indicum"
 }

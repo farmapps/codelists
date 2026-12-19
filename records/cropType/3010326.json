@@ -18,9 +18,12 @@
       {
         "content": "3010326",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALFVA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aloe variegata",
-  "eppoCode": "ALFVA"
+  "botanicalName": "Aloe variegata"
 }

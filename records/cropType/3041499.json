@@ -18,9 +18,12 @@
       {
         "content": "3041499",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HOLMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Holcus mollis",
-  "eppoCode": "HOLMO"
+  "botanicalName": "Holcus mollis"
 }

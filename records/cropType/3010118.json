@@ -18,9 +18,12 @@
       {
         "content": "3010118",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRIIM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fritillaria imperialis",
-  "eppoCode": "FRIIM"
+  "botanicalName": "Fritillaria imperialis"
 }

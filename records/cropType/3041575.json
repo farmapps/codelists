@@ -18,9 +18,12 @@
       {
         "content": "3041575",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SLDMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Soldanella montana",
-  "eppoCode": "SLDMO"
+  "botanicalName": "Soldanella montana"
 }

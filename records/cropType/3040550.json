@@ -18,9 +18,12 @@
       {
         "content": "3040550",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEOAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Heliotropium arborescens",
-  "eppoCode": "HEOAR"
+  "botanicalName": "Heliotropium arborescens"
 }

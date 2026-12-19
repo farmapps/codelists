@@ -18,9 +18,12 @@
       {
         "content": "3041844",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRISS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Primula sp",
-  "eppoCode": "PRISS"
+  "botanicalName": "Primula sp"
 }

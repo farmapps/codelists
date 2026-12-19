@@ -18,9 +18,12 @@
       {
         "content": "3041006",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYALA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carya laciniosa",
-  "eppoCode": "CYALA"
+  "botanicalName": "Carya laciniosa"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3010245",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DAHPI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dahlia pinnata",
-  "eppoCode": "DAHPI"
+  "botanicalName": "Dahlia pinnata"
 }

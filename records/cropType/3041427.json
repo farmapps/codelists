@@ -18,9 +18,12 @@
       {
         "content": "3041427",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PESMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pennisetum macrourum",
-  "eppoCode": "PESMA"
+  "botanicalName": "Pennisetum macrourum"
 }

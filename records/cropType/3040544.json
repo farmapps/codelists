@@ -18,9 +18,12 @@
       {
         "content": "3040544",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KCHSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Kochia scoparia",
-  "eppoCode": "KCHSC"
+  "botanicalName": "Kochia scoparia"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040944",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEDN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus dentata",
-  "eppoCode": "QUEDN"
+  "botanicalName": "Quercus dentata"
 }

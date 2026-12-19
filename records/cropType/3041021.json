@@ -18,9 +18,12 @@
       {
         "content": "3041021",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAVST",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lavandula stoechas",
-  "eppoCode": "LAVST"
+  "botanicalName": "Lavandula stoechas"
 }

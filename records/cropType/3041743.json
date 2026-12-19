@@ -18,9 +18,12 @@
       {
         "content": "3041743",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAVIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lavandula intermedia",
-  "eppoCode": "LAVIN"
+  "botanicalName": "Lavandula intermedia"
 }

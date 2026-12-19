@@ -19,9 +19,12 @@
       {
         "content": "4030117",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANHCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ananas comosus",
-  "eppoCode": "ANHCO"
+  "botanicalName": "Ananas comosus"
 }

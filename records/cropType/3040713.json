@@ -18,9 +18,12 @@
       {
         "content": "3040713",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSOB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa obtusifolia",
-  "eppoCode": "ROSOB"
+  "botanicalName": "Rosa obtusifolia"
 }

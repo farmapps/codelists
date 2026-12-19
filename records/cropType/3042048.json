@@ -18,9 +18,12 @@
       {
         "content": "3042048",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HSTSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hosta sieboldiana",
-  "eppoCode": "HSTSI"
+  "botanicalName": "Hosta sieboldiana"
 }

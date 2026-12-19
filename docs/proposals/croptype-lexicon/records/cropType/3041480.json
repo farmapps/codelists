@@ -18,6 +18,10 @@
       {
         "content": "3041480",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SUCPR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Succisa pratensis",
-  "eppoCode": "SUCPR"
+  "botanicalName": "Succisa pratensis"
 }

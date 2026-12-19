@@ -20,6 +20,10 @@
       {
         "content": "2020402",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MEDSA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -35,6 +39,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "224"
   },
-  "botanicalName": "Medicago sativa",
-  "eppoCode": "MEDSA"
+  "botanicalName": "Medicago sativa"
 }

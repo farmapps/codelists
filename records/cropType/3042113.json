@@ -18,9 +18,12 @@
       {
         "content": "3042113",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TYHLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Typha latifolia",
-  "eppoCode": "TYHLA"
+  "botanicalName": "Typha latifolia"
 }

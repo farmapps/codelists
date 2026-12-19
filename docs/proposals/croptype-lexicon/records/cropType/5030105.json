@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "RUDPU",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006619",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Echinacea purpurea",
-  "eppoCode": "RUDPU"
+  "botanicalName": "Echinacea purpurea"
 }

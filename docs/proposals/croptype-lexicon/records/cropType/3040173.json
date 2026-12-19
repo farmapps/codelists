@@ -18,6 +18,10 @@
       {
         "content": "3040173",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IBESE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Iberis sempervirens",
-  "eppoCode": "IBESE"
+  "botanicalName": "Iberis sempervirens"
 }

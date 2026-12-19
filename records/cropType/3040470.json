@@ -18,9 +18,12 @@
       {
         "content": "3040470",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMACA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amaranthus caudatus",
-  "eppoCode": "AMACA"
+  "botanicalName": "Amaranthus caudatus"
 }

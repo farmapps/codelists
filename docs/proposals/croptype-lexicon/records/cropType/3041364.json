@@ -18,6 +18,10 @@
       {
         "content": "3041364",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUPCO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Juniperus communis",
-  "eppoCode": "IUPCO"
+  "botanicalName": "Juniperus communis"
 }

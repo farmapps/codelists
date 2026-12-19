@@ -18,9 +18,12 @@
       {
         "content": "3030114",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FAUSY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fagus sylvatica",
-  "eppoCode": "FAUSY"
+  "botanicalName": "Fagus sylvatica"
 }

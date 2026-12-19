@@ -18,9 +18,12 @@
       {
         "content": "3041922",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRIVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Primula vulgaris",
-  "eppoCode": "PRIVU"
+  "botanicalName": "Primula vulgaris"
 }

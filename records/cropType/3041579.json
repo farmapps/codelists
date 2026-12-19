@@ -18,9 +18,12 @@
       {
         "content": "3041579",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GMNDR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Currania dryopteris",
-  "eppoCode": "GMNDR"
+  "botanicalName": "Currania dryopteris"
 }

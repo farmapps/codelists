@@ -18,9 +18,12 @@
       {
         "content": "3040678",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUERU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus rubra",
-  "eppoCode": "QUERU"
+  "botanicalName": "Quercus rubra"
 }

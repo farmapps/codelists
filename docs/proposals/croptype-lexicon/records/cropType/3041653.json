@@ -18,6 +18,10 @@
       {
         "content": "3041653",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASTDU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Symphyotrichum dumosum",
-  "eppoCode": "ASTDU"
+  "botanicalName": "Symphyotrichum dumosum"
 }

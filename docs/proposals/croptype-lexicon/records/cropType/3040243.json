@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "VIBCS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006518",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Viburnum cassinoides",
-  "eppoCode": "VIBCS"
+  "botanicalName": "Viburnum cassinoides"
 }

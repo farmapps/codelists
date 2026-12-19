@@ -18,9 +18,12 @@
       {
         "content": "3010157",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLUN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium unifolium",
-  "eppoCode": "ALLUN"
+  "botanicalName": "Allium unifolium"
 }

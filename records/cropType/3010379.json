@@ -19,8 +19,11 @@
       {
         "content": "3010379",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MUSCO",
+        "schemeId": "eppo"
       }
     ]
-  },
-  "eppoCode": "MUSCO"
+  }
 }

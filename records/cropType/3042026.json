@@ -18,9 +18,12 @@
       {
         "content": "3042026",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIIAC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carlina acaulis",
-  "eppoCode": "CIIAC"
+  "botanicalName": "Carlina acaulis"
 }

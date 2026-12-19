@@ -18,9 +18,12 @@
       {
         "content": "3040111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLVVT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Clematis vitalba",
-  "eppoCode": "CLVVT"
+  "botanicalName": "Clematis vitalba"
 }

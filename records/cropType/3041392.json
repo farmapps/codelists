@@ -18,9 +18,12 @@
       {
         "content": "3041392",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABIGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Abies grandis",
-  "eppoCode": "ABIGR"
+  "botanicalName": "Abies grandis"
 }

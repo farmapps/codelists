@@ -18,9 +18,12 @@
       {
         "content": "3041143",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUESH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus shumardii",
-  "eppoCode": "QUESH"
+  "botanicalName": "Quercus shumardii"
 }

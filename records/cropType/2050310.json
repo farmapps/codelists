@@ -19,9 +19,12 @@
       {
         "content": "2050310",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARWLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Armoracia rusticana",
-  "eppoCode": "ARWLA"
+  "botanicalName": "Armoracia rusticana"
 }

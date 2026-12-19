@@ -18,9 +18,12 @@
       {
         "content": "3040988",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTTMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cotoneaster microphyllus",
-  "eppoCode": "CTTMI"
+  "botanicalName": "Cotoneaster microphyllus"
 }

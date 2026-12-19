@@ -18,9 +18,12 @@
       {
         "content": "3041685",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carex morrowii",
-  "eppoCode": "CRXMO"
+  "botanicalName": "Carex morrowii"
 }

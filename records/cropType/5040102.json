@@ -19,9 +19,12 @@
       {
         "content": "5040102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PNXGI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Panax ginseng",
-  "eppoCode": "PNXGI"
+  "botanicalName": "Panax ginseng"
 }

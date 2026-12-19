@@ -18,9 +18,12 @@
       {
         "content": "3040765",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLISS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Callicarpa sp",
-  "eppoCode": "CLISS"
+  "botanicalName": "Callicarpa sp"
 }

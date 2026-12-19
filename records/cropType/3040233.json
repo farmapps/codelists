@@ -18,9 +18,12 @@
       {
         "content": "3040233",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DELGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Delphinium grandiflorum",
-  "eppoCode": "DELGR"
+  "botanicalName": "Delphinium grandiflorum"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041637",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Leucanthemum maximum",
-  "eppoCode": "CHYMA"
+  "botanicalName": "Leucanthemum maximum"
 }

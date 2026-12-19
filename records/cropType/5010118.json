@@ -19,9 +19,12 @@
       {
         "content": "5010118",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAJHO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Origanum majorana",
-  "eppoCode": "MAJHO"
+  "botanicalName": "Origanum majorana"
 }

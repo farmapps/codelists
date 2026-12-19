@@ -18,9 +18,12 @@
       {
         "content": "3041385",
         "schemeId": "cl263"
+      },
+      {
+        "content": "COATE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Choisya ternata",
-  "eppoCode": "COATE"
+  "botanicalName": "Choisya ternata"
 }

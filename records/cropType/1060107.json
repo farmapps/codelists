@@ -19,9 +19,12 @@
       {
         "content": "1060107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OEOSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Oenothera",
-  "eppoCode": "OEOSS"
+  "botanicalName": "Oenothera"
 }

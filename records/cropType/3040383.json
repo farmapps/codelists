@@ -18,9 +18,12 @@
       {
         "content": "3040383",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HACFL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hackelia floribunda",
-  "eppoCode": "HACFL"
+  "botanicalName": "Hackelia floribunda"
 }

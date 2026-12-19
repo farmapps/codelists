@@ -18,9 +18,12 @@
       {
         "content": "3042124",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SIUER",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Berula erecta",
-  "eppoCode": "SIUER"
+  "botanicalName": "Berula erecta"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041285",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BETPB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Betula pubescens",
-  "eppoCode": "BETPB"
+  "botanicalName": "Betula pubescens"
 }

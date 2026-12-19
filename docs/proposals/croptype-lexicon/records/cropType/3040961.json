@@ -18,6 +18,10 @@
       {
         "content": "3040961",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VITCO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Vitis coignetiae",
-  "eppoCode": "VITCO"
+  "botanicalName": "Vitis coignetiae"
 }

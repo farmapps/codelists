@@ -18,9 +18,12 @@
       {
         "content": "3010332",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OPUEX",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Austrocylindropuntia subulata",
-  "eppoCode": "OPUEX"
+  "botanicalName": "Austrocylindropuntia subulata"
 }

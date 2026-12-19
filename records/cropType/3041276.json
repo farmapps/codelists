@@ -18,9 +18,12 @@
       {
         "content": "3041276",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus alba",
-  "eppoCode": "QUEAL"
+  "botanicalName": "Quercus alba"
 }

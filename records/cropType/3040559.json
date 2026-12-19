@@ -18,9 +18,12 @@
       {
         "content": "3040559",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SALSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salvia splendens",
-  "eppoCode": "SALSP"
+  "botanicalName": "Salvia splendens"
 }

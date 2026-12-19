@@ -19,9 +19,12 @@
       {
         "content": "5040111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYMOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Symphytum officinale",
-  "eppoCode": "SYMOF"
+  "botanicalName": "Symphytum officinale"
 }

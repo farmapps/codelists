@@ -18,6 +18,10 @@
       {
         "content": "3040625",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASLAQ",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Asplenium antiquum",
-  "eppoCode": "ASLAQ"
+  "botanicalName": "Asplenium antiquum"
 }

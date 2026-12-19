@@ -18,9 +18,12 @@
       {
         "content": "3041194",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PTLFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Potentilla fruticosa",
-  "eppoCode": "PTLFR"
+  "botanicalName": "Potentilla fruticosa"
 }

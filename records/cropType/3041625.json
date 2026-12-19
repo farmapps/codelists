@@ -18,9 +18,12 @@
       {
         "content": "3041625",
         "schemeId": "cl263"
+      },
+      {
+        "content": "INUHE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Inula helenium",
-  "eppoCode": "INUHE"
+  "botanicalName": "Inula helenium"
 }

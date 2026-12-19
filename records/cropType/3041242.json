@@ -18,9 +18,12 @@
       {
         "content": "3041242",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NYSAQ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nyssa aquatica",
-  "eppoCode": "NYSAQ"
+  "botanicalName": "Nyssa aquatica"
 }

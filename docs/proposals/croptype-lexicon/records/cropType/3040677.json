@@ -18,6 +18,10 @@
       {
         "content": "3040677",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FAUGR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Fagus grandifolia",
-  "eppoCode": "FAUGR"
+  "botanicalName": "Fagus grandifolia"
 }

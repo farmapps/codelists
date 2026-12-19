@@ -18,9 +18,12 @@
       {
         "content": "3010226",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGPAF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Agapanthus africanus",
-  "eppoCode": "AGPAF"
+  "botanicalName": "Agapanthus africanus"
 }

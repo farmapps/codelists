@@ -18,9 +18,12 @@
       {
         "content": "3041176",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYPAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Symphoricarpos albus",
-  "eppoCode": "SYPAL"
+  "botanicalName": "Symphoricarpos albus"
 }

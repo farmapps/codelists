@@ -19,9 +19,12 @@
       {
         "content": "7130105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "COPNCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Coprinus comatus",
-  "eppoCode": "COPNCO"
+  "botanicalName": "Coprinus comatus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041934",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARCGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arabis glabra",
-  "eppoCode": "ARCGL"
+  "botanicalName": "Arabis glabra"
 }

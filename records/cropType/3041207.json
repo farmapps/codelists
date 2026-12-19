@@ -18,9 +18,12 @@
       {
         "content": "3041207",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TCHJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trachelospermum jasminoides",
-  "eppoCode": "TCHJA"
+  "botanicalName": "Trachelospermum jasminoides"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042156",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DYOCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dryopteris carthusiana",
-  "eppoCode": "DYOCA"
+  "botanicalName": "Dryopteris carthusiana"
 }

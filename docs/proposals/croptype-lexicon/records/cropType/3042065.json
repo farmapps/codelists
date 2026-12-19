@@ -18,6 +18,10 @@
       {
         "content": "3042065",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AEJHA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "342"
   },
-  "botanicalName": "Aeonium haworthii",
-  "eppoCode": "AEJHA"
+  "botanicalName": "Aeonium haworthii"
 }

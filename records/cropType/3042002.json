@@ -18,9 +18,12 @@
       {
         "content": "3042002",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEDAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Petasites albus",
-  "eppoCode": "PEDAL"
+  "botanicalName": "Petasites albus"
 }

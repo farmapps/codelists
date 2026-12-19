@@ -18,6 +18,10 @@
       {
         "content": "3041510",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPLT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Campanula latifolia",
-  "eppoCode": "CMPLT"
+  "botanicalName": "Campanula latifolia"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041190",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAGST",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Magnolia stellata",
-  "eppoCode": "MAGST"
+  "botanicalName": "Magnolia stellata"
 }

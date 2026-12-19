@@ -18,6 +18,10 @@
       {
         "content": "3010138",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EYRTU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Erythronium tuolumnense",
-  "eppoCode": "EYRTU"
+  "botanicalName": "Erythronium tuolumnense"
 }

@@ -19,9 +19,12 @@
       {
         "content": "4030118",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MUBAC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Musa acuminata",
-  "eppoCode": "MUBAC"
+  "botanicalName": "Musa acuminata"
 }

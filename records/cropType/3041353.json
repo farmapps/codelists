@@ -18,9 +18,12 @@
       {
         "content": "3041353",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CVBSE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cupressus sempervirens",
-  "eppoCode": "CVBSE"
+  "botanicalName": "Cupressus sempervirens"
 }

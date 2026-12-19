@@ -21,9 +21,12 @@
       {
         "content": "1030602",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ONBVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Onobrychis sativa",
-  "eppoCode": "ONBVI"
+  "botanicalName": "Onobrychis sativa"
 }

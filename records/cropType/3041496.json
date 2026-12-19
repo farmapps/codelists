@@ -18,9 +18,12 @@
       {
         "content": "3041496",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ONCSE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Onoclea sensibilis",
-  "eppoCode": "ONCSE"
+  "botanicalName": "Onoclea sensibilis"
 }

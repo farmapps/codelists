@@ -18,9 +18,12 @@
       {
         "content": "3040445",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMAVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amaranthus viridis",
-  "eppoCode": "AMAVI"
+  "botanicalName": "Amaranthus viridis"
 }

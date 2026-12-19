@@ -18,9 +18,12 @@
       {
         "content": "3042027",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AATRA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Actaea racemosa",
-  "eppoCode": "AATRA"
+  "botanicalName": "Actaea racemosa"
 }

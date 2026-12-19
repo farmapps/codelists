@@ -18,9 +18,12 @@
       {
         "content": "3041512",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXCM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carex comans",
-  "eppoCode": "CRXCM"
+  "botanicalName": "Carex comans"
 }

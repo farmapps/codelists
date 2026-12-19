@@ -18,9 +18,12 @@
       {
         "content": "3040905",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSCCG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crataegus crus-galli",
-  "eppoCode": "CSCCG"
+  "botanicalName": "Crataegus crus-galli"
 }

@@ -19,9 +19,12 @@
       {
         "content": "5010120",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ORIVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Origanum vulgare",
-  "eppoCode": "ORIVU"
+  "botanicalName": "Origanum vulgare"
 }

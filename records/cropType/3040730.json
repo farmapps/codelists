@@ -18,9 +18,12 @@
       {
         "content": "3040730",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRBCL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Caryopteris x clandonensis",
-  "eppoCode": "CRBCL"
+  "botanicalName": "Caryopteris x clandonensis"
 }

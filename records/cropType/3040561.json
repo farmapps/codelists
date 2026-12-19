@@ -18,9 +18,12 @@
       {
         "content": "3040561",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NIOSU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nicotiana suaveolens",
-  "eppoCode": "NIOSU"
+  "botanicalName": "Nicotiana suaveolens"
 }

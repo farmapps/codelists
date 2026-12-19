@@ -18,6 +18,10 @@
       {
         "content": "3040898",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BETMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Betula maximowicziana",
-  "eppoCode": "BETMA"
+  "botanicalName": "Betula maximowicziana"
 }

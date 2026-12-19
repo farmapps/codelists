@@ -18,9 +18,12 @@
       {
         "content": "3041348",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BUXSE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Buxus sempervirens",
-  "eppoCode": "BUXSE"
+  "botanicalName": "Buxus sempervirens"
 }

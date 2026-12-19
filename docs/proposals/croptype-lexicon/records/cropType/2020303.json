@@ -22,6 +22,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "PIBSZ",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006270",
         "schemeId": "gs1-gpc"
       }
@@ -39,6 +43,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "223"
   },
-  "botanicalName": "Pisum sativum subsp. sativum convar. axiphium",
-  "eppoCode": "PIBSZ"
+  "botanicalName": "Pisum sativum subsp. sativum convar. axiphium"
 }

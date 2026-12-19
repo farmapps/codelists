@@ -18,9 +18,12 @@
       {
         "content": "3040217",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRIVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Primula vialii",
-  "eppoCode": "PRIVI"
+  "botanicalName": "Primula vialii"
 }

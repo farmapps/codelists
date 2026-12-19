@@ -18,9 +18,12 @@
       {
         "content": "3040524",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAQEL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Layia elegans",
-  "eppoCode": "LAQEL"
+  "botanicalName": "Layia elegans"
 }

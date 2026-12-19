@@ -18,9 +18,12 @@
       {
         "content": "3040801",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KOTPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Koelreuteria paniculata",
-  "eppoCode": "KOTPA"
+  "botanicalName": "Koelreuteria paniculata"
 }

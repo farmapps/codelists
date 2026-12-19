@@ -18,9 +18,12 @@
       {
         "content": "3041046",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAHAQ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mahonia aquifolium",
-  "eppoCode": "MAHAQ"
+  "botanicalName": "Mahonia aquifolium"
 }

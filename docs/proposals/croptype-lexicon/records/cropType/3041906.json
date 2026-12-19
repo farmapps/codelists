@@ -18,6 +18,10 @@
       {
         "content": "3041906",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEEGL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Penstemon glaber",
-  "eppoCode": "PEEGL"
+  "botanicalName": "Penstemon glaber"
 }

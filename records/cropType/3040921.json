@@ -18,9 +18,12 @@
       {
         "content": "3040921",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNSH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus x schmittii",
-  "eppoCode": "PRNSH"
+  "botanicalName": "Prunus x schmittii"
 }

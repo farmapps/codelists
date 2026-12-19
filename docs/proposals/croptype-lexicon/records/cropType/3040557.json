@@ -18,6 +18,10 @@
       {
         "content": "3040557",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VEBHY",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Verbena hybrids",
-  "eppoCode": "VEBHY"
+  "botanicalName": "Verbena hybrids"
 }

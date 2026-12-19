@@ -18,9 +18,12 @@
       {
         "content": "3040915",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOBJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sophora japonica",
-  "eppoCode": "SOBJA"
+  "botanicalName": "Sophora japonica"
 }

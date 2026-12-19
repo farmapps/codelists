@@ -19,9 +19,12 @@
       {
         "content": "4010106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MSPGE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mespilus germanica",
-  "eppoCode": "MSPGE"
+  "botanicalName": "Mespilus germanica"
 }

@@ -19,9 +19,12 @@
       {
         "content": "2030303",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CPSAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Capsicum annuum",
-  "eppoCode": "CPSAN"
+  "botanicalName": "Capsicum annuum"
 }

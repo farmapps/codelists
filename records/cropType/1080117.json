@@ -20,9 +20,12 @@
       {
         "content": "1080117",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIBSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pisum sativum",
-  "eppoCode": "PIBSA"
+  "botanicalName": "Pisum sativum"
 }

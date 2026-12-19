@@ -18,6 +18,10 @@
       {
         "content": "3041566",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARVPS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Armeria pseudarmeria",
-  "eppoCode": "ARVPS"
+  "botanicalName": "Armeria pseudarmeria"
 }

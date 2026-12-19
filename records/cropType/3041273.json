@@ -18,9 +18,12 @@
       {
         "content": "3041273",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNGO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus x gondouinii",
-  "eppoCode": "PRNGO"
+  "botanicalName": "Prunus x gondouinii"
 }

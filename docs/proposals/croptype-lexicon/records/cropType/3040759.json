@@ -18,6 +18,10 @@
       {
         "content": "3040759",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CZSPR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cytisus x praecox",
-  "eppoCode": "CZSPR"
+  "botanicalName": "Cytisus x praecox"
 }

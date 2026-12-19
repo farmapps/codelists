@@ -18,6 +18,10 @@
       {
         "content": "3041381",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIURA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Pinus radiata",
-  "eppoCode": "PIURA"
+  "botanicalName": "Pinus radiata"
 }

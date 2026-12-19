@@ -18,9 +18,12 @@
       {
         "content": "3040220",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEYMU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gaultheria mucronata",
-  "eppoCode": "PEYMU"
+  "botanicalName": "Gaultheria mucronata"
 }

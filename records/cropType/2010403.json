@@ -19,9 +19,12 @@
       {
         "content": "2010403",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NAAOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nasturtium officinale",
-  "eppoCode": "NAAOF"
+  "botanicalName": "Nasturtium officinale"
 }

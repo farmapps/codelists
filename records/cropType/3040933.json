@@ -18,9 +18,12 @@
       {
         "content": "3040933",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNMM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus mume",
-  "eppoCode": "PRNMM"
+  "botanicalName": "Prunus mume"
 }

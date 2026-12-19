@@ -19,9 +19,12 @@
       {
         "content": "1040111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSJU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica juncea",
-  "eppoCode": "BRSJU"
+  "botanicalName": "Brassica juncea"
 }

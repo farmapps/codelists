@@ -18,6 +18,10 @@
       {
         "content": "3040974",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUOPH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Euonymus phellomanus",
-  "eppoCode": "EUOPH"
+  "botanicalName": "Euonymus phellomanus"
 }

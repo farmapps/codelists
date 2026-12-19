@@ -18,9 +18,12 @@
       {
         "content": "3041875",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SEDSU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sedum spurium",
-  "eppoCode": "SEDSU"
+  "botanicalName": "Sedum spurium"
 }

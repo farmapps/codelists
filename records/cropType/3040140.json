@@ -18,9 +18,12 @@
       {
         "content": "3040140",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ESASS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Escallonia sp",
-  "eppoCode": "ESASS"
+  "botanicalName": "Escallonia sp"
 }

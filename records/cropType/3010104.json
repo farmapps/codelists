@@ -18,9 +18,12 @@
       {
         "content": "3010104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYAOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hyacinthus orientalis",
-  "eppoCode": "HYAOR"
+  "botanicalName": "Hyacinthus orientalis"
 }

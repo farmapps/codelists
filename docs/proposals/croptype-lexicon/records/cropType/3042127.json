@@ -18,6 +18,10 @@
       {
         "content": "3042127",
         "schemeId": "cl263"
+      },
+      {
+        "content": "APURE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Apium repens",
-  "eppoCode": "APURE"
+  "botanicalName": "Apium repens"
 }

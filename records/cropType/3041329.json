@@ -18,9 +18,12 @@
       {
         "content": "3041329",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AUCJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aucuba japonica",
-  "eppoCode": "AUCJA"
+  "botanicalName": "Aucuba japonica"
 }

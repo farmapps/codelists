@@ -18,9 +18,12 @@
       {
         "content": "3042141",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXLR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carex lurida",
-  "eppoCode": "CRXLR"
+  "botanicalName": "Carex lurida"
 }

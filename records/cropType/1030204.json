@@ -19,9 +19,12 @@
       {
         "content": "1030204",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GLXMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Glycine max",
-  "eppoCode": "GLXMA"
+  "botanicalName": "Glycine max"
 }

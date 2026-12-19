@@ -18,9 +18,12 @@
       {
         "content": "3040802",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PTFST",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pterocarya stenoptera",
-  "eppoCode": "PTFST"
+  "botanicalName": "Pterocarya stenoptera"
 }

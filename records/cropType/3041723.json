@@ -18,9 +18,12 @@
       {
         "content": "3041723",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OSMJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Osmunda japonica",
-  "eppoCode": "OSMJA"
+  "botanicalName": "Osmunda japonica"
 }

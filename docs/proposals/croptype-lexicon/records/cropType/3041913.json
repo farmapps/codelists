@@ -18,6 +18,10 @@
       {
         "content": "3041913",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FICVE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Ranunculus ficaria",
-  "eppoCode": "FICVE"
+  "botanicalName": "Ranunculus ficaria"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040717",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARYUU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Arctostaphylos uva-ursi",
-  "eppoCode": "ARYUU"
+  "botanicalName": "Arctostaphylos uva-ursi"
 }

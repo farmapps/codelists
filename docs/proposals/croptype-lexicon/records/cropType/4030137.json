@@ -19,6 +19,10 @@
       {
         "content": "4030137",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNDU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "431"
   },
-  "botanicalName": "Prunus dulcis",
-  "eppoCode": "PRNDU"
+  "botanicalName": "Prunus dulcis"
 }

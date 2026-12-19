@@ -18,9 +18,12 @@
       {
         "content": "3040701",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABOPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aronia prunifolia",
-  "eppoCode": "ABOPR"
+  "botanicalName": "Aronia prunifolia"
 }

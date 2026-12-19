@@ -18,9 +18,12 @@
       {
         "content": "3041639",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CENSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Centaurea scabiosa",
-  "eppoCode": "CENSC"
+  "botanicalName": "Centaurea scabiosa"
 }

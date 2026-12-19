@@ -18,6 +18,10 @@
       {
         "content": "3041763",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SXFSA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Saxifraga stolonifera",
-  "eppoCode": "SXFSA"
+  "botanicalName": "Saxifraga stolonifera"
 }

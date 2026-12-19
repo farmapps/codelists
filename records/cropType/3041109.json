@@ -18,9 +18,12 @@
       {
         "content": "3041109",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONXY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lonicera xylosteum",
-  "eppoCode": "LONXY"
+  "botanicalName": "Lonicera xylosteum"
 }

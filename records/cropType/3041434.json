@@ -18,9 +18,12 @@
       {
         "content": "3041434",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AQIAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aquilegia alpina",
-  "eppoCode": "AQIAL"
+  "botanicalName": "Aquilegia alpina"
 }

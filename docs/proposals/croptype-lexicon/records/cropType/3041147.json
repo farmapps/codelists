@@ -18,6 +18,10 @@
       {
         "content": "3041147",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATIKO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Actinidia kolomikta",
-  "eppoCode": "ATIKO"
+  "botanicalName": "Actinidia kolomikta"
 }

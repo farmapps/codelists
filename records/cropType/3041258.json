@@ -18,9 +18,12 @@
       {
         "content": "3041258",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorbus aucuparia",
-  "eppoCode": "SOUAU"
+  "botanicalName": "Sorbus aucuparia"
 }

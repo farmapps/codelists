@@ -18,9 +18,12 @@
       {
         "content": "3041357",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer japonicum",
-  "eppoCode": "ACRJA"
+  "botanicalName": "Acer japonicum"
 }

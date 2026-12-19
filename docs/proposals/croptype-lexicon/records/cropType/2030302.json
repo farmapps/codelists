@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "LYPES",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006166",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "233"
   },
-  "botanicalName": "Solanum lycopersicum",
-  "eppoCode": "LYPES"
+  "botanicalName": "Solanum lycopersicum"
 }

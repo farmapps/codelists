@@ -18,9 +18,12 @@
       {
         "content": "3040204",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRLVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Coreopsis verticillata",
-  "eppoCode": "CRLVE"
+  "botanicalName": "Coreopsis verticillata"
 }

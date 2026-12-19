@@ -19,9 +19,12 @@
       {
         "content": "7130104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FLMUVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Flammulina velutipes",
-  "eppoCode": "FLMUVE"
+  "botanicalName": "Flammulina velutipes"
 }

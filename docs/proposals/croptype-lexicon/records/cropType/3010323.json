@@ -18,6 +18,10 @@
       {
         "content": "3010323",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AURAN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Anthurium andraeanum",
-  "eppoCode": "AURAN"
+  "botanicalName": "Anthurium andraeanum"
 }

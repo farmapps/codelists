@@ -18,9 +18,12 @@
       {
         "content": "3041052",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUAI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorbus aria",
-  "eppoCode": "SOUAI"
+  "botanicalName": "Sorbus aria"
 }

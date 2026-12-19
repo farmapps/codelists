@@ -18,9 +18,12 @@
       {
         "content": "3040115",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRMSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bromelia sp",
-  "eppoCode": "BRMSS"
+  "botanicalName": "Bromelia sp"
 }

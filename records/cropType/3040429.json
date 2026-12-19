@@ -18,9 +18,12 @@
       {
         "content": "3040429",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANGMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anagallis minima",
-  "eppoCode": "ANGMI"
+  "botanicalName": "Anagallis minima"
 }

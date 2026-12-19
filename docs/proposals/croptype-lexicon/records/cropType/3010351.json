@@ -18,6 +18,10 @@
       {
         "content": "3010351",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KANBL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Kalanchoe blossfeldiana",
-  "eppoCode": "KANBL"
+  "botanicalName": "Kalanchoe blossfeldiana"
 }

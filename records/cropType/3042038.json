@@ -18,9 +18,12 @@
       {
         "content": "3042038",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ECPRI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Echinops ritro",
-  "eppoCode": "ECPRI"
+  "botanicalName": "Echinops ritro"
 }

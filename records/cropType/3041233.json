@@ -18,9 +18,12 @@
       {
         "content": "3041233",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNVG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus virginiana",
-  "eppoCode": "PRNVG"
+  "botanicalName": "Prunus virginiana"
 }

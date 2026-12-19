@@ -18,6 +18,10 @@
       {
         "content": "3041888",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MEPCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Meconopsis cambrica",
-  "eppoCode": "MEPCA"
+  "botanicalName": "Meconopsis cambrica"
 }

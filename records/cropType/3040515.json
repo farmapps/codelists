@@ -18,9 +18,12 @@
       {
         "content": "3040515",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HIBSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hibiscus sabdariffa",
-  "eppoCode": "HIBSA"
+  "botanicalName": "Hibiscus sabdariffa"
 }

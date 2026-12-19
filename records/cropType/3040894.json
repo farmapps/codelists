@@ -18,9 +18,12 @@
       {
         "content": "3040894",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXCI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix cinerea",
-  "eppoCode": "SAXCI"
+  "botanicalName": "Salix cinerea"
 }

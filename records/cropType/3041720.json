@@ -18,9 +18,12 @@
       {
         "content": "3041720",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUPCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eupatorium cannabinum",
-  "eppoCode": "EUPCA"
+  "botanicalName": "Eupatorium cannabinum"
 }

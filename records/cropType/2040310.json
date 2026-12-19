@@ -19,9 +19,12 @@
       {
         "content": "2040310",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSOC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica oleracea var. sabellica",
-  "eppoCode": "BRSOC"
+  "botanicalName": "Brassica oleracea var. sabellica"
 }

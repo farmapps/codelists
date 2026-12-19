@@ -19,9 +19,12 @@
       {
         "content": "4030105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EIOJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eriobotrya japonica",
-  "eppoCode": "EIOJA"
+  "botanicalName": "Eriobotrya japonica"
 }

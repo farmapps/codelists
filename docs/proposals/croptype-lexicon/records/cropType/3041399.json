@@ -18,6 +18,10 @@
       {
         "content": "3041399",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CXKTA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Chitalpa tashkentensis",
-  "eppoCode": "CXKTA"
+  "botanicalName": "Chitalpa tashkentensis"
 }

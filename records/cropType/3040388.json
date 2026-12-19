@@ -18,9 +18,12 @@
       {
         "content": "3040388",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMBEL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ambrosia artemisiifolia",
-  "eppoCode": "AMBEL"
+  "botanicalName": "Ambrosia artemisiifolia"
 }

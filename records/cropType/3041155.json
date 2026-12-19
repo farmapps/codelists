@@ -18,9 +18,12 @@
       {
         "content": "3041155",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYURE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pyrus regelii",
-  "eppoCode": "PYURE"
+  "botanicalName": "Pyrus regelii"
 }

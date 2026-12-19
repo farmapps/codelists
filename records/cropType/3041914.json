@@ -18,9 +18,12 @@
       {
         "content": "3041914",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VESDE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Verbascum densiflorum",
-  "eppoCode": "VESDE"
+  "botanicalName": "Verbascum densiflorum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040814",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GYMDI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gymnocladus dioica",
-  "eppoCode": "GYMDI"
+  "botanicalName": "Gymnocladus dioica"
 }

@@ -19,6 +19,10 @@
       {
         "content": "4020209",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "422"
   },
-  "botanicalName": "Rosa sp",
-  "eppoCode": "ROSSS"
+  "botanicalName": "Rosa sp"
 }

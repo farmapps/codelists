@@ -18,9 +18,12 @@
       {
         "content": "3010122",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPJSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sparaxis sp",
-  "eppoCode": "SPJSS"
+  "botanicalName": "Sparaxis sp"
 }

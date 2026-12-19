@@ -18,6 +18,10 @@
       {
         "content": "3040221",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRTTR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Parthenocissus tricuspidata",
-  "eppoCode": "PRTTR"
+  "botanicalName": "Parthenocissus tricuspidata"
 }

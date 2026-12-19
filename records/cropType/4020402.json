@@ -19,9 +19,12 @@
       {
         "content": "4020402",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUBID",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rubus idaeus",
-  "eppoCode": "RUBID"
+  "botanicalName": "Rubus idaeus"
 }

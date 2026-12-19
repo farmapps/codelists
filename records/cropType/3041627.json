@@ -18,9 +18,12 @@
       {
         "content": "3041627",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PMNRE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Polemonium reptans",
-  "eppoCode": "PMNRE"
+  "botanicalName": "Polemonium reptans"
 }

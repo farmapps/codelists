@@ -19,9 +19,12 @@
       {
         "content": "1030308",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MEUAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Melilotus albus",
-  "eppoCode": "MEUAL"
+  "botanicalName": "Melilotus albus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040817",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRTF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer triflorum",
-  "eppoCode": "ACRTF"
+  "botanicalName": "Acer triflorum"
 }

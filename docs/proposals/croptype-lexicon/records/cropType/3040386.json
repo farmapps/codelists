@@ -18,6 +18,10 @@
       {
         "content": "3040386",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIOAR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Viola arvensis",
-  "eppoCode": "VIOAR"
+  "botanicalName": "Viola arvensis"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3010211",
         "schemeId": "cl263"
+      },
+      {
+        "content": "COYSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Corydalis sp",
-  "eppoCode": "COYSS"
+  "botanicalName": "Corydalis sp"
 }

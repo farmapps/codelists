@@ -18,6 +18,10 @@
       {
         "content": "3010330",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EHNGR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Echinocactus grusonii",
-  "eppoCode": "EHNGR"
+  "botanicalName": "Echinocactus grusonii"
 }

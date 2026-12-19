@@ -18,9 +18,12 @@
       {
         "content": "3041464",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CENMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cyanus montanus",
-  "eppoCode": "CENMO"
+  "botanicalName": "Cyanus montanus"
 }

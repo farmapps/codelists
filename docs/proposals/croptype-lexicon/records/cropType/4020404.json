@@ -21,6 +21,10 @@
       {
         "content": "4020404",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUBPH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -36,6 +40,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "424"
   },
-  "botanicalName": "Rubus phoenicolasius",
-  "eppoCode": "RUBPH"
+  "botanicalName": "Rubus phoenicolasius"
 }

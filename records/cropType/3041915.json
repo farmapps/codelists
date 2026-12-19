@@ -18,9 +18,12 @@
       {
         "content": "3041915",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DINDE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dianthus deltoides",
-  "eppoCode": "DINDE"
+  "botanicalName": "Dianthus deltoides"
 }

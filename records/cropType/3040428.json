@@ -18,9 +18,12 @@
       {
         "content": "3040428",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAOTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Malope trifida",
-  "eppoCode": "MAOTR"
+  "botanicalName": "Malope trifida"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041377",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SQUGI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Sequoiadendron giganteum",
-  "eppoCode": "SQUGI"
+  "botanicalName": "Sequoiadendron giganteum"
 }

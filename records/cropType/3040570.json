@@ -18,9 +18,12 @@
       {
         "content": "3040570",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARBTH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arabidopsis thaliana",
-  "eppoCode": "ARBTH"
+  "botanicalName": "Arabidopsis thaliana"
 }

@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "IPOBA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006111",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "253"
   },
-  "botanicalName": "Ipomoea batatas",
-  "eppoCode": "IPOBA"
+  "botanicalName": "Ipomoea batatas"
 }

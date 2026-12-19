@@ -18,9 +18,12 @@
       {
         "content": "3010325",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CBARP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Calathea roseapicta",
-  "eppoCode": "CBARP"
+  "botanicalName": "Calathea roseapicta"
 }

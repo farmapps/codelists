@@ -19,9 +19,12 @@
       {
         "content": "4030119",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANUCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Annona cherimola",
-  "eppoCode": "ANUCH"
+  "botanicalName": "Annona cherimola"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041042",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEGWL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ceratostigma willmottianum",
-  "eppoCode": "CEGWL"
+  "botanicalName": "Ceratostigma willmottianum"
 }

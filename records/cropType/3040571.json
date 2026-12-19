@@ -18,9 +18,12 @@
       {
         "content": "3040571",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRDAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cardaminopsis arenosa",
-  "eppoCode": "CRDAR"
+  "botanicalName": "Cardaminopsis arenosa"
 }

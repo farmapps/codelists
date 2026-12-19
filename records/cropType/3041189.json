@@ -18,9 +18,12 @@
       {
         "content": "3041189",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ELGPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Elaeagnus pungens",
-  "eppoCode": "ELGPU"
+  "botanicalName": "Elaeagnus pungens"
 }

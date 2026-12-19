@@ -18,9 +18,12 @@
       {
         "content": "3041896",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCBCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Scabiosa columbaria",
-  "eppoCode": "SCBCO"
+  "botanicalName": "Scabiosa columbaria"
 }

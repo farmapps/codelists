@@ -19,9 +19,12 @@
       {
         "content": "1060103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMASA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Camelina sativa",
-  "eppoCode": "CMASA"
+  "botanicalName": "Camelina sativa"
 }

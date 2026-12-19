@@ -18,6 +18,10 @@
       {
         "content": "3040837",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IASOF",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Jasminum officinale",
-  "eppoCode": "IASOF"
+  "botanicalName": "Jasminum officinale"
 }

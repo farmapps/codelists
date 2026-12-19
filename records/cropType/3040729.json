@@ -18,9 +18,12 @@
       {
         "content": "3040729",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRIHA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cardiospermum halicacabum",
-  "eppoCode": "CRIHA"
+  "botanicalName": "Cardiospermum halicacabum"
 }

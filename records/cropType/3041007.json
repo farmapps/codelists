@@ -18,9 +18,12 @@
       {
         "content": "3041007",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer pensylvanicum",
-  "eppoCode": "ACRPE"
+  "botanicalName": "Acer pensylvanicum"
 }

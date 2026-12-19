@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "TTGPU",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006455",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "223"
   },
-  "botanicalName": "Tetragonolobus purpureus",
-  "eppoCode": "TTGPU"
+  "botanicalName": "Tetragonolobus purpureus"
 }

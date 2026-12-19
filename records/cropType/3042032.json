@@ -18,9 +18,12 @@
       {
         "content": "3042032",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GYCGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Glycyrrhiza glabra",
-  "eppoCode": "GYCGL"
+  "botanicalName": "Glycyrrhiza glabra"
 }

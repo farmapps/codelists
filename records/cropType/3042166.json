@@ -18,9 +18,12 @@
       {
         "content": "3042166",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POLAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Persicaria amphibia",
-  "eppoCode": "POLAM"
+  "botanicalName": "Persicaria amphibia"
 }

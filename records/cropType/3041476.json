@@ -18,9 +18,12 @@
       {
         "content": "3041476",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NEPGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nepeta grandiflora",
-  "eppoCode": "NEPGR"
+  "botanicalName": "Nepeta grandiflora"
 }

@@ -19,9 +19,12 @@
       {
         "content": "2010405",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ERUVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eruca vesicaria subsp. sativa",
-  "eppoCode": "ERUVE"
+  "botanicalName": "Eruca vesicaria subsp. sativa"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040853",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OSTCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ostrya carpinifolia",
-  "eppoCode": "OSTCA"
+  "botanicalName": "Ostrya carpinifolia"
 }

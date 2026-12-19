@@ -18,9 +18,12 @@
       {
         "content": "3041411",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THUOC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Thuja occidentalis",
-  "eppoCode": "THUOC"
+  "botanicalName": "Thuja occidentalis"
 }

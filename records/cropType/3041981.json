@@ -18,9 +18,12 @@
       {
         "content": "3041981",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DCMAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dictamnus albus",
-  "eppoCode": "DCMAL"
+  "botanicalName": "Dictamnus albus"
 }

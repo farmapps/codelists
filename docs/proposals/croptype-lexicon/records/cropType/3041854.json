@@ -18,6 +18,10 @@
       {
         "content": "3041854",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAMOR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Lamium orvala",
-  "eppoCode": "LAMOR"
+  "botanicalName": "Lamium orvala"
 }

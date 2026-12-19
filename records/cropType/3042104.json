@@ -18,9 +18,12 @@
       {
         "content": "3042104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLTST",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Callitriche stagnalis",
-  "eppoCode": "CLTST"
+  "botanicalName": "Callitriche stagnalis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042159",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXEL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carex elata",
-  "eppoCode": "CRXEL"
+  "botanicalName": "Carex elata"
 }

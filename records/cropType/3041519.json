@@ -18,9 +18,12 @@
       {
         "content": "3041519",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THCDE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Thalictrum delavayi",
-  "eppoCode": "THCDE"
+  "botanicalName": "Thalictrum delavayi"
 }

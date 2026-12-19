@@ -18,9 +18,12 @@
       {
         "content": "3040386",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIOAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viola arvensis",
-  "eppoCode": "VIOAR"
+  "botanicalName": "Viola arvensis"
 }

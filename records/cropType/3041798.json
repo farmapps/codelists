@@ -18,9 +18,12 @@
       {
         "content": "3041798",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HIEAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pilosella aurantiaca",
-  "eppoCode": "HIEAU"
+  "botanicalName": "Pilosella aurantiaca"
 }

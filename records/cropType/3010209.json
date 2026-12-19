@@ -18,9 +18,12 @@
       {
         "content": "3010209",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZNTRE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Zantedeschia rehmannii",
-  "eppoCode": "ZNTRE"
+  "botanicalName": "Zantedeschia rehmannii"
 }

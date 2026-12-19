@@ -18,9 +18,12 @@
       {
         "content": "3040575",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DIOSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dichondra sp",
-  "eppoCode": "DIOSS"
+  "botanicalName": "Dichondra sp"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041478",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FESGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Festuca glauca",
-  "eppoCode": "FESGL"
+  "botanicalName": "Festuca glauca"
 }

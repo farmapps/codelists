@@ -19,9 +19,12 @@
       {
         "content": "4010202",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNAV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus avium",
-  "eppoCode": "PRNAV"
+  "botanicalName": "Prunus avium"
 }

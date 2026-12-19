@@ -19,9 +19,12 @@
       {
         "content": "4020202",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RIBUC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ribes uva-crispa",
-  "eppoCode": "RIBUC"
+  "botanicalName": "Ribes uva-crispa"
 }

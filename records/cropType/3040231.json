@@ -18,9 +18,12 @@
       {
         "content": "3040231",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RHOSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rhododendron sp",
-  "eppoCode": "RHOSS"
+  "botanicalName": "Rhododendron sp"
 }

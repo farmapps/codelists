@@ -18,9 +18,12 @@
       {
         "content": "3010302",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KANPI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Kalanchoe pinnata",
-  "eppoCode": "KANPI"
+  "botanicalName": "Kalanchoe pinnata"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3030109",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSVL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa villosa",
-  "eppoCode": "ROSVL"
+  "botanicalName": "Rosa villosa"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3010178",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SQTSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Spiranthes spiralis",
-  "eppoCode": "SQTSP"
+  "botanicalName": "Spiranthes spiralis"
 }

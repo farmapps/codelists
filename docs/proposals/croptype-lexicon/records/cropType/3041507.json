@@ -18,6 +18,10 @@
       {
         "content": "3041507",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYHCH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Lychnis chalcedonica",
-  "eppoCode": "LYHCH"
+  "botanicalName": "Lychnis chalcedonica"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041804",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GERMG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geranium x magnificum",
-  "eppoCode": "GERMG"
+  "botanicalName": "Geranium x magnificum"
 }

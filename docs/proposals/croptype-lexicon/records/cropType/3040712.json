@@ -18,6 +18,10 @@
       {
         "content": "3040712",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSCS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Rosa caesia",
-  "eppoCode": "ROSCS"
+  "botanicalName": "Rosa caesia"
 }

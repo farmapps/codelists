@@ -18,6 +18,10 @@
       {
         "content": "3041403",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUWA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Pinus wallichiana",
-  "eppoCode": "PIUWA"
+  "botanicalName": "Pinus wallichiana"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041987",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHTAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phytolacca americana",
-  "eppoCode": "PHTAM"
+  "botanicalName": "Phytolacca americana"
 }

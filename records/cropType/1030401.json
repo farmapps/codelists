@@ -20,9 +20,12 @@
       {
         "content": "1030401",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUPAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lupinus angustifolius",
-  "eppoCode": "LUPAN"
+  "botanicalName": "Lupinus angustifolius"
 }

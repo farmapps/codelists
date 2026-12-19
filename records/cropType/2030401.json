@@ -19,9 +19,12 @@
       {
         "content": "2030401",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABMES",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Abelmoschus esculentus",
-  "eppoCode": "ABMES"
+  "botanicalName": "Abelmoschus esculentus"
 }

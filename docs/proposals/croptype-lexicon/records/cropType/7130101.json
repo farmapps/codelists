@@ -19,6 +19,10 @@
       {
         "content": "7130101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STPRRU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "713"
   },
-  "botanicalName": "Stropharia rugosoannulata",
-  "eppoCode": "STPRRU"
+  "botanicalName": "Stropharia rugosoannulata"
 }

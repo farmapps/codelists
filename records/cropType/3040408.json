@@ -18,9 +18,12 @@
       {
         "content": "3040408",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TAGTE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tagetes tenuifolia",
-  "eppoCode": "TAGTE"
+  "botanicalName": "Tagetes tenuifolia"
 }

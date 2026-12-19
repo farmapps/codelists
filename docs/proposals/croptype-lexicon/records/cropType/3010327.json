@@ -18,6 +18,10 @@
       {
         "content": "3010327",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CBAOR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Calathea ornata",
-  "eppoCode": "CBAOR"
+  "botanicalName": "Calathea ornata"
 }

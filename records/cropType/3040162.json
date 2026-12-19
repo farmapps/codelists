@@ -18,9 +18,12 @@
       {
         "content": "3040162",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GZMSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Guzmania sp",
-  "eppoCode": "GZMSS"
+  "botanicalName": "Guzmania sp"
 }

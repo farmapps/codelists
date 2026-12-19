@@ -18,9 +18,12 @@
       {
         "content": "3040130",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DMPSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dimorphotheca sinuata",
-  "eppoCode": "DMPSI"
+  "botanicalName": "Dimorphotheca sinuata"
 }

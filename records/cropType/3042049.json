@@ -18,9 +18,12 @@
       {
         "content": "3042049",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HSTUN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hosta undulata",
-  "eppoCode": "HSTUN"
+  "botanicalName": "Hosta undulata"
 }

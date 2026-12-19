@@ -18,9 +18,12 @@
       {
         "content": "3040942",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lonicera japonica",
-  "eppoCode": "LONJA"
+  "botanicalName": "Lonicera japonica"
 }

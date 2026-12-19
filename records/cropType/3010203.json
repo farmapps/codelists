@@ -18,9 +18,12 @@
       {
         "content": "3010203",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZNTSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Zantedeschia sp",
-  "eppoCode": "ZNTSS"
+  "botanicalName": "Zantedeschia sp"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040187",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CPLOC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cephalanthus occidentalis",
-  "eppoCode": "CPLOC"
+  "botanicalName": "Cephalanthus occidentalis"
 }

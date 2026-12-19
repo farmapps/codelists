@@ -19,9 +19,12 @@
       {
         "content": "1070103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIUUT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Linum usitatissimum",
-  "eppoCode": "LIUUT"
+  "botanicalName": "Linum usitatissimum"
 }

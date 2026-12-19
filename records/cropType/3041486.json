@@ -18,9 +18,12 @@
       {
         "content": "3041486",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SESAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sesleria argentea",
-  "eppoCode": "SESAR"
+  "botanicalName": "Sesleria argentea"
 }

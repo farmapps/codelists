@@ -18,9 +18,12 @@
       {
         "content": "3040753",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAGAC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Magnolia acuminata",
-  "eppoCode": "MAGAC"
+  "botanicalName": "Magnolia acuminata"
 }

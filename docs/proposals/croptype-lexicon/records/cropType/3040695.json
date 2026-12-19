@@ -18,6 +18,10 @@
       {
         "content": "3040695",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HAMVE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Hamamelis vernalis",
-  "eppoCode": "HAMVE"
+  "botanicalName": "Hamamelis vernalis"
 }

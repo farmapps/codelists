@@ -18,9 +18,12 @@
       {
         "content": "3041613",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BARVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Barbarea vulgaris",
-  "eppoCode": "BARVU"
+  "botanicalName": "Barbarea vulgaris"
 }

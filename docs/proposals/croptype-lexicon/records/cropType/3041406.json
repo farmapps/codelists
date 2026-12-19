@@ -18,6 +18,10 @@
       {
         "content": "3041406",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TAXME",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Taxus x media",
-  "eppoCode": "TAXME"
+  "botanicalName": "Taxus x media"
 }

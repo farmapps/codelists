@@ -18,6 +18,10 @@
       {
         "content": "3010313",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PBDAU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Phlebodium aureum",
-  "eppoCode": "PBDAU"
+  "botanicalName": "Phlebodium aureum"
 }

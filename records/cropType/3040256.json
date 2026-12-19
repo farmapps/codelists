@@ -18,9 +18,12 @@
       {
         "content": "3040256",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIOPP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viola sororia",
-  "eppoCode": "VIOPP"
+  "botanicalName": "Viola sororia"
 }

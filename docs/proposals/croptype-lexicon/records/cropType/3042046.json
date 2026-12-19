@@ -18,6 +18,10 @@
       {
         "content": "3042046",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VERGE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Veronica gentianoides",
-  "eppoCode": "VERGE"
+  "botanicalName": "Veronica gentianoides"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040418",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DINCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dianthus chinensis",
-  "eppoCode": "DINCH"
+  "botanicalName": "Dianthus chinensis"
 }

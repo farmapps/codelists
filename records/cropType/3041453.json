@@ -18,9 +18,12 @@
       {
         "content": "3041453",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLXGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Platycodon grandiflorus",
-  "eppoCode": "PLXGR"
+  "botanicalName": "Platycodon grandiflorus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041608",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CARPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cardamine pratensis",
-  "eppoCode": "CARPR"
+  "botanicalName": "Cardamine pratensis"
 }

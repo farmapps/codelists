@@ -18,9 +18,12 @@
       {
         "content": "3041126",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUECO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus coccinea",
-  "eppoCode": "QUECO"
+  "botanicalName": "Quercus coccinea"
 }

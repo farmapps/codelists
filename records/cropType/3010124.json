@@ -18,9 +18,12 @@
       {
         "content": "3010124",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZEPSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Zephyranthes sp",
-  "eppoCode": "ZEPSS"
+  "botanicalName": "Zephyranthes sp"
 }

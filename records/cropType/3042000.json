@@ -18,9 +18,12 @@
       {
         "content": "3042000",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MECCI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Melica ciliata",
-  "eppoCode": "MECCI"
+  "botanicalName": "Melica ciliata"
 }

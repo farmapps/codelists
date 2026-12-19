@@ -19,9 +19,12 @@
       {
         "content": "7130101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STPRRU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stropharia rugosoannulata",
-  "eppoCode": "STPRRU"
+  "botanicalName": "Stropharia rugosoannulata"
 }

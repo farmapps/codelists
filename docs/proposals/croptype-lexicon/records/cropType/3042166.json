@@ -18,6 +18,10 @@
       {
         "content": "3042166",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POLAM",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Persicaria amphibia",
-  "eppoCode": "POLAM"
+  "botanicalName": "Persicaria amphibia"
 }

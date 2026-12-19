@@ -18,6 +18,10 @@
       {
         "content": "3041898",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOGSI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Spodiopogon sibiricus",
-  "eppoCode": "SOGSI"
+  "botanicalName": "Spodiopogon sibiricus"
 }

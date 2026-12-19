@@ -18,9 +18,12 @@
       {
         "content": "3041313",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUCE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus cembra",
-  "eppoCode": "PIUCE"
+  "botanicalName": "Pinus cembra"
 }

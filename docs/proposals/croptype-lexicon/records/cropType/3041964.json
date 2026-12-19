@@ -18,6 +18,10 @@
       {
         "content": "3041964",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAISU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Sagina subulata",
-  "eppoCode": "SAISU"
+  "botanicalName": "Sagina subulata"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATXPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Halimione pedunculata",
-  "eppoCode": "ATXPE"
+  "botanicalName": "Halimione pedunculata"
 }

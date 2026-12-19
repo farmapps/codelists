@@ -18,9 +18,12 @@
       {
         "content": "3042153",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALSLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alisma lanceolatum",
-  "eppoCode": "ALSLA"
+  "botanicalName": "Alisma lanceolatum"
 }

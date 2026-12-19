@@ -18,9 +18,12 @@
       {
         "content": "3010168",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CURLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Curcuma longa",
-  "eppoCode": "CURLO"
+  "botanicalName": "Curcuma longa"
 }

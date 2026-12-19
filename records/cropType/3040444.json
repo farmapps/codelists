@@ -18,9 +18,12 @@
       {
         "content": "3040444",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMACH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amaranthus hybridus",
-  "eppoCode": "AMACH"
+  "botanicalName": "Amaranthus hybridus"
 }

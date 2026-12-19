@@ -18,9 +18,12 @@
       {
         "content": "3040483",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula medium",
-  "eppoCode": "CMPME"
+  "botanicalName": "Campanula medium"
 }

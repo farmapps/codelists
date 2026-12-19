@@ -18,9 +18,12 @@
       {
         "content": "3040750",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYLCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Corylus colurna",
-  "eppoCode": "CYLCO"
+  "botanicalName": "Corylus colurna"
 }

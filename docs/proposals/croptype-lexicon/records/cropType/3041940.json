@@ -18,6 +18,10 @@
       {
         "content": "3041940",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HIBSY",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Hibiscus syriacus",
-  "eppoCode": "HIBSY"
+  "botanicalName": "Hibiscus syriacus"
 }

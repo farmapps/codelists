@@ -18,9 +18,12 @@
       {
         "content": "3040882",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAGSO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Magnolia x soulangeana",
-  "eppoCode": "MAGSO"
+  "botanicalName": "Magnolia x soulangeana"
 }

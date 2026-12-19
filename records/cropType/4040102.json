@@ -18,9 +18,12 @@
       {
         "content": "4040102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATIDE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Actinidia deliciosa",
-  "eppoCode": "ATIDE"
+  "botanicalName": "Actinidia deliciosa"
 }

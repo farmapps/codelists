@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "BRSON",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006197",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "241"
   },
-  "botanicalName": "Brassica oleracea var. capitata f. conica",
-  "eppoCode": "BRSON"
+  "botanicalName": "Brassica oleracea var. capitata f. conica"
 }

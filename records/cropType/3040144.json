@@ -18,9 +18,12 @@
       {
         "content": "3040144",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EVMGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eustoma grandiflorum",
-  "eppoCode": "EVMGR"
+  "botanicalName": "Eustoma grandiflorum"
 }

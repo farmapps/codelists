@@ -18,9 +18,12 @@
       {
         "content": "3041549",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POLVG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Persicaria virginiana",
-  "eppoCode": "POLVG"
+  "botanicalName": "Persicaria virginiana"
 }

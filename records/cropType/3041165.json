@@ -18,9 +18,12 @@
       {
         "content": "3041165",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEBST",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Berberis x stenophylla",
-  "eppoCode": "BEBST"
+  "botanicalName": "Berberis x stenophylla"
 }

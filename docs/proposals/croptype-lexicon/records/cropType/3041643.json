@@ -18,6 +18,10 @@
       {
         "content": "3041643",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARFLA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Arctium lappa",
-  "eppoCode": "ARFLA"
+  "botanicalName": "Arctium lappa"
 }

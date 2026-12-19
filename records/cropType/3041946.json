@@ -18,9 +18,12 @@
       {
         "content": "3041946",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BAPAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Baptisia alba var. macrophylla",
-  "eppoCode": "BAPAM"
+  "botanicalName": "Baptisia alba var. macrophylla"
 }

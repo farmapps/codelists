@@ -18,9 +18,12 @@
       {
         "content": "3041029",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAVSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lavandula sp",
-  "eppoCode": "LAVSS"
+  "botanicalName": "Lavandula sp"
 }

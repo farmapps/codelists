@@ -18,9 +18,12 @@
       {
         "content": "3040693",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIRTU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Liriodendron tulipifera",
-  "eppoCode": "LIRTU"
+  "botanicalName": "Liriodendron tulipifera"
 }

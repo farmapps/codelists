@@ -18,9 +18,12 @@
       {
         "content": "3040482",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IONAC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ionopsidium acaule",
-  "eppoCode": "IONAC"
+  "botanicalName": "Ionopsidium acaule"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041897",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SSEEO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Seseli elatum subsp. osseum",
-  "eppoCode": "SSEEO"
+  "botanicalName": "Seseli elatum subsp. osseum"
 }

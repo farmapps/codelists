@@ -18,9 +18,12 @@
       {
         "content": "3040980",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STFCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Staphylea colchica",
-  "eppoCode": "STFCO"
+  "botanicalName": "Staphylea colchica"
 }

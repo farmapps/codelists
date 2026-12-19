@@ -18,9 +18,12 @@
       {
         "content": "3040873",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix aurita",
-  "eppoCode": "SAXAU"
+  "botanicalName": "Salix aurita"
 }

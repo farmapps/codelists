@@ -18,9 +18,12 @@
       {
         "content": "3040531",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GYPEL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gypsophila elegans",
-  "eppoCode": "GYPEL"
+  "botanicalName": "Gypsophila elegans"
 }

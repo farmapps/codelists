@@ -18,9 +18,12 @@
       {
         "content": "3010223",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HPSSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hippeastrum sp",
-  "eppoCode": "HPSSS"
+  "botanicalName": "Hippeastrum sp"
 }

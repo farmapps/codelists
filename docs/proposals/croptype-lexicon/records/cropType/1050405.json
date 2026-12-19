@@ -19,6 +19,10 @@
       {
         "content": "1050405",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PESPU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "154"
   },
-  "botanicalName": "Pennisetum purpureum",
-  "eppoCode": "PESPU"
+  "botanicalName": "Pennisetum purpureum"
 }

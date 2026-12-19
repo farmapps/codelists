@@ -18,6 +18,10 @@
       {
         "content": "3010210",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CXSES",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Colocasia esculenta",
-  "eppoCode": "CXSES"
+  "botanicalName": "Colocasia esculenta"
 }

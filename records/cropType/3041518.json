@@ -18,9 +18,12 @@
       {
         "content": "3041518",
         "schemeId": "cl263"
+      },
+      {
+        "content": "REMGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rehmannia glutinosa",
-  "eppoCode": "REMGL"
+  "botanicalName": "Rehmannia glutinosa"
 }

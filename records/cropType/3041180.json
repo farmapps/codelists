@@ -18,9 +18,12 @@
       {
         "content": "3041180",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer campestre",
-  "eppoCode": "ACRCA"
+  "botanicalName": "Acer campestre"
 }

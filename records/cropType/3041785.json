@@ -18,9 +18,12 @@
       {
         "content": "3041785",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGSNE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Agrostis nebulosa",
-  "eppoCode": "AGSNE"
+  "botanicalName": "Agrostis nebulosa"
 }

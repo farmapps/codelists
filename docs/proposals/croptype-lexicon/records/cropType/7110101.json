@@ -19,6 +19,10 @@
       {
         "content": "7110101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGARAR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "711"
   },
-  "botanicalName": "Agaricus arvensis",
-  "eppoCode": "AGARAR"
+  "botanicalName": "Agaricus arvensis"
 }

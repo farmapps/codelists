@@ -18,9 +18,12 @@
       {
         "content": "3040240",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SKMSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Skimmia sp",
-  "eppoCode": "SKMSS"
+  "botanicalName": "Skimmia sp"
 }

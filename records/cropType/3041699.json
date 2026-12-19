@@ -18,9 +18,12 @@
       {
         "content": "3041699",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANOSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Schizachyrium scoparium",
-  "eppoCode": "ANOSC"
+  "botanicalName": "Schizachyrium scoparium"
 }

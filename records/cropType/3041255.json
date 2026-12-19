@@ -18,9 +18,12 @@
       {
         "content": "3041255",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lonicera periclymenum",
-  "eppoCode": "LONPE"
+  "botanicalName": "Lonicera periclymenum"
 }

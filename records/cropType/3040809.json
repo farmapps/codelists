@@ -18,9 +18,12 @@
       {
         "content": "3040809",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLVSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Clematis sp",
-  "eppoCode": "CLVSS"
+  "botanicalName": "Clematis sp"
 }

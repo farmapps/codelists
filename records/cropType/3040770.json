@@ -18,9 +18,12 @@
       {
         "content": "3040770",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHXCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phoenix canariensis",
-  "eppoCode": "PHXCA"
+  "botanicalName": "Phoenix canariensis"
 }

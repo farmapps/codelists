@@ -18,9 +18,12 @@
       {
         "content": "3040904",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIGOV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ligustrum ovalifolium",
-  "eppoCode": "LIGOV"
+  "botanicalName": "Ligustrum ovalifolium"
 }

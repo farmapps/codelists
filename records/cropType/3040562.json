@@ -18,9 +18,12 @@
       {
         "content": "3040562",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DAUCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Daucus carota",
-  "eppoCode": "DAUCA"
+  "botanicalName": "Daucus carota"
 }

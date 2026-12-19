@@ -18,9 +18,12 @@
       {
         "content": "3040558",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VEBSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Verbena sp",
-  "eppoCode": "VEBSS"
+  "botanicalName": "Verbena sp"
 }

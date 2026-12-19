@@ -18,9 +18,12 @@
       {
         "content": "3041871",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GERMR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geranium macrorrhizum",
-  "eppoCode": "GERMR"
+  "botanicalName": "Geranium macrorrhizum"
 }

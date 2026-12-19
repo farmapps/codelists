@@ -18,9 +18,12 @@
       {
         "content": "3041862",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DELND",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Delphinium nudicaule",
-  "eppoCode": "DELND"
+  "botanicalName": "Delphinium nudicaule"
 }

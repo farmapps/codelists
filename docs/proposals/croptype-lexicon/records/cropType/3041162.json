@@ -18,6 +18,10 @@
       {
         "content": "3041162",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYPKA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Hypericum kalmianum",
-  "eppoCode": "HYPKA"
+  "botanicalName": "Hypericum kalmianum"
 }

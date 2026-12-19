@@ -18,6 +18,10 @@
       {
         "content": "3042014",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MENRO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Mentha rotundifolia",
-  "eppoCode": "MENRO"
+  "botanicalName": "Mentha rotundifolia"
 }

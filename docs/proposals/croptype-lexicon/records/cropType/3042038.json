@@ -18,6 +18,10 @@
       {
         "content": "3042038",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ECPRI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Echinops ritro",
-  "eppoCode": "ECPRI"
+  "botanicalName": "Echinops ritro"
 }

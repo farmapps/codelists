@@ -18,9 +18,12 @@
       {
         "content": "3041599",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GERMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geranium maculatum",
-  "eppoCode": "GERMA"
+  "botanicalName": "Geranium maculatum"
 }

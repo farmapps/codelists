@@ -18,9 +18,12 @@
       {
         "content": "3041885",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BMOMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anemonopsis macrophylla",
-  "eppoCode": "BMOMA"
+  "botanicalName": "Anemonopsis macrophylla"
 }

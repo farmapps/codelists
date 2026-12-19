@@ -18,9 +18,12 @@
       {
         "content": "3040354",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IRISI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Xiphion sibiricum",
-  "eppoCode": "IRISI"
+  "botanicalName": "Xiphion sibiricum"
 }

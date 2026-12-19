@@ -18,6 +18,10 @@
       {
         "content": "3041664",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DRBMU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Draba muralis",
-  "eppoCode": "DRBMU"
+  "botanicalName": "Draba muralis"
 }

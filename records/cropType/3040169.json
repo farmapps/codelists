@@ -18,9 +18,12 @@
       {
         "content": "3040169",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYPCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hypericum calycinum",
-  "eppoCode": "HYPCA"
+  "botanicalName": "Hypericum calycinum"
 }

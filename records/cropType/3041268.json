@@ -18,9 +18,12 @@
       {
         "content": "3041268",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IASNU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Jasminum nudiflorum",
-  "eppoCode": "IASNU"
+  "botanicalName": "Jasminum nudiflorum"
 }

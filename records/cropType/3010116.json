@@ -18,9 +18,12 @@
       {
         "content": "3010116",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GLOSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gloriosa superba",
-  "eppoCode": "GLOSI"
+  "botanicalName": "Gloriosa superba"
 }

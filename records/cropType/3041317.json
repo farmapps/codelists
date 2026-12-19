@@ -18,9 +18,12 @@
       {
         "content": "3041317",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARUAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Araucaria araucana",
-  "eppoCode": "ARUAR"
+  "botanicalName": "Araucaria araucana"
 }

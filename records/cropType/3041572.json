@@ -18,9 +18,12 @@
       {
         "content": "3041572",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OEOSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Oenothera speciosa",
-  "eppoCode": "OEOSP"
+  "botanicalName": "Oenothera speciosa"
 }

@@ -19,9 +19,12 @@
       {
         "content": "1020205",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ERATF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eragrostis tef",
-  "eppoCode": "ERATF"
+  "botanicalName": "Eragrostis tef"
 }

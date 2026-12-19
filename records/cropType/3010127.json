@@ -18,9 +18,12 @@
       {
         "content": "3010127",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RANAS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ranunculus asiaticus",
-  "eppoCode": "RANAS"
+  "botanicalName": "Ranunculus asiaticus"
 }

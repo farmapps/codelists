@@ -18,9 +18,12 @@
       {
         "content": "3041413",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIEGA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Picea glauca",
-  "eppoCode": "PIEGA"
+  "botanicalName": "Picea glauca"
 }

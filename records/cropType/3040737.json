@@ -18,9 +18,12 @@
       {
         "content": "3040737",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHBPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ipomoea purpurea",
-  "eppoCode": "PHBPU"
+  "botanicalName": "Ipomoea purpurea"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040516",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTURO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Catharanthus roseus",
-  "eppoCode": "CTURO"
+  "botanicalName": "Catharanthus roseus"
 }

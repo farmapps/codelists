@@ -18,9 +18,12 @@
       {
         "content": "3042168",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LTHPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lathyrus pratensis",
-  "eppoCode": "LTHPR"
+  "botanicalName": "Lathyrus pratensis"
 }

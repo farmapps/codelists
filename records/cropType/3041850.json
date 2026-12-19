@@ -18,9 +18,12 @@
       {
         "content": "3041850",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUPPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eupatorium purpureum",
-  "eppoCode": "EUPPU"
+  "botanicalName": "Eupatorium purpureum"
 }

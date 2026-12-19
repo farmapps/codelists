@@ -18,9 +18,12 @@
       {
         "content": "3041498",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASUSL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Asarum splendens",
-  "eppoCode": "ASUSL"
+  "botanicalName": "Asarum splendens"
 }

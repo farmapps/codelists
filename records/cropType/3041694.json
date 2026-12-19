@@ -18,9 +18,12 @@
       {
         "content": "3041694",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RODAE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rodgersia aesculifolia",
-  "eppoCode": "RODAE"
+  "botanicalName": "Rodgersia aesculifolia"
 }

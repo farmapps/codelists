@@ -19,9 +19,12 @@
       {
         "content": "1020307",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRZDU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Triticum durum",
-  "eppoCode": "TRZDU"
+  "botanicalName": "Triticum durum"
 }

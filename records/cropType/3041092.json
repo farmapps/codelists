@@ -18,9 +18,12 @@
       {
         "content": "3041092",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEPT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus pontica",
-  "eppoCode": "QUEPT"
+  "botanicalName": "Quercus pontica"
 }

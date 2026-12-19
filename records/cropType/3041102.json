@@ -18,9 +18,12 @@
       {
         "content": "3041102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POPTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Populus tremula",
-  "eppoCode": "POPTR"
+  "botanicalName": "Populus tremula"
 }

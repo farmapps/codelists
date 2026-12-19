@@ -18,9 +18,12 @@
       {
         "content": "3010153",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TULTU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tulipa turkestanica",
-  "eppoCode": "TULTU"
+  "botanicalName": "Tulipa turkestanica"
 }

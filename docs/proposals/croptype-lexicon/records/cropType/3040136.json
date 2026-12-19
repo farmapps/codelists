@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "DINBA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006478",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Dianthus barbatus",
-  "eppoCode": "DINBA"
+  "botanicalName": "Dianthus barbatus"
 }

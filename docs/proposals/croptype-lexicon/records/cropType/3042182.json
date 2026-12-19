@@ -18,6 +18,10 @@
       {
         "content": "3042182",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYSCI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Lysimachia ciliata",
-  "eppoCode": "LYSCI"
+  "botanicalName": "Lysimachia ciliata"
 }

@@ -19,9 +19,12 @@
       {
         "content": "5020103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIMSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pimpinella saxifraga",
-  "eppoCode": "PIMSA"
+  "botanicalName": "Pimpinella saxifraga"
 }

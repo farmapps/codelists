@@ -18,9 +18,12 @@
       {
         "content": "3041516",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SANCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sanguisorba canadensis",
-  "eppoCode": "SANCA"
+  "botanicalName": "Sanguisorba canadensis"
 }

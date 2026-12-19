@@ -18,9 +18,12 @@
       {
         "content": "3041379",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TADDI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Taxodium distichum",
-  "eppoCode": "TADDI"
+  "botanicalName": "Taxodium distichum"
 }

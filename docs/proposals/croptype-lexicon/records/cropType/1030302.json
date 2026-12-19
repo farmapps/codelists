@@ -19,6 +19,10 @@
       {
         "content": "1030302",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRFHY",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "133"
   },
-  "botanicalName": "Trifolium hybridum",
-  "eppoCode": "TRFHY"
+  "botanicalName": "Trifolium hybridum"
 }

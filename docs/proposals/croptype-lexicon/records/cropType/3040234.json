@@ -18,6 +18,10 @@
       {
         "content": "3040234",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EIAGR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Erica gracilis",
-  "eppoCode": "EIAGR"
+  "botanicalName": "Erica gracilis"
 }

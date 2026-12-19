@@ -18,9 +18,12 @@
       {
         "content": "3041131",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NOFAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nothofagus antarctica",
-  "eppoCode": "NOFAN"
+  "botanicalName": "Nothofagus antarctica"
 }

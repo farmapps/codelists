@@ -18,6 +18,10 @@
       {
         "content": "3040400",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHCCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Phacelia campanularia",
-  "eppoCode": "PHCCA"
+  "botanicalName": "Phacelia campanularia"
 }

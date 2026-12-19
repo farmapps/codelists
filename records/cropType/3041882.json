@@ -18,9 +18,12 @@
       {
         "content": "3041882",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EQUHY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Equisetum hyemale",
-  "eppoCode": "EQUHY"
+  "botanicalName": "Equisetum hyemale"
 }

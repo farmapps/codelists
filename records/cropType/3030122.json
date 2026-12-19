@@ -18,9 +18,12 @@
       {
         "content": "3030122",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRPP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer pseudoplatanus",
-  "eppoCode": "ACRPP"
+  "botanicalName": "Acer pseudoplatanus"
 }

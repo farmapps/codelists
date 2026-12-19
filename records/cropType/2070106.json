@@ -19,9 +19,12 @@
       {
         "content": "2070106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RHERH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rheum rhabarbarum",
-  "eppoCode": "RHERH"
+  "botanicalName": "Rheum rhabarbarum"
 }

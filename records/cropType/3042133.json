@@ -18,9 +18,12 @@
       {
         "content": "3042133",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LOBSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lobelia siphilitica",
-  "eppoCode": "LOBSI"
+  "botanicalName": "Lobelia siphilitica"
 }

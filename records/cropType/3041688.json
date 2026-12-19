@@ -18,9 +18,12 @@
       {
         "content": "3041688",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHGCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phygelius capensis",
-  "eppoCode": "PHGCA"
+  "botanicalName": "Phygelius capensis"
 }

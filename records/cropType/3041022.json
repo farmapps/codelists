@@ -18,9 +18,12 @@
       {
         "content": "3041022",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUESU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus suber",
-  "eppoCode": "QUESU"
+  "botanicalName": "Quercus suber"
 }

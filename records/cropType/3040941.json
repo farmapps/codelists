@@ -18,9 +18,12 @@
       {
         "content": "3040941",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ILECR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ilex crenata",
-  "eppoCode": "ILECR"
+  "botanicalName": "Ilex crenata"
 }

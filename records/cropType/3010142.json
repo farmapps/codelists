@@ -18,9 +18,12 @@
       {
         "content": "3010142",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GAXEL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Galanthus elwesii",
-  "eppoCode": "GAXEL"
+  "botanicalName": "Galanthus elwesii"
 }

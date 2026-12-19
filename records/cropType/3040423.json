@@ -18,9 +18,12 @@
       {
         "content": "3040423",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMSSU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cosmos sulphureus",
-  "eppoCode": "CMSSU"
+  "botanicalName": "Cosmos sulphureus"
 }

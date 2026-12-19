@@ -18,9 +18,12 @@
       {
         "content": "3041611",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYISC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Asplenium scolopendrium",
-  "eppoCode": "PYISC"
+  "botanicalName": "Asplenium scolopendrium"
 }

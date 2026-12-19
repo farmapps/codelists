@@ -18,6 +18,10 @@
       {
         "content": "3041912",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SODLU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Solidaster luteus",
-  "eppoCode": "SODLU"
+  "botanicalName": "Solidaster luteus"
 }

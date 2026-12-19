@@ -18,9 +18,12 @@
       {
         "content": "3010239",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROACA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Roscoea cautleoides",
-  "eppoCode": "ROACA"
+  "botanicalName": "Roscoea cautleoides"
 }

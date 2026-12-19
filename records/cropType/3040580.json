@@ -18,9 +18,12 @@
       {
         "content": "3040580",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HELSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Helianthus sp",
-  "eppoCode": "HELSS"
+  "botanicalName": "Helianthus sp"
 }

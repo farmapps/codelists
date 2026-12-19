@@ -18,6 +18,10 @@
       {
         "content": "3010125",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Anemone sp",
-  "eppoCode": "ANMSS"
+  "botanicalName": "Anemone sp"
 }

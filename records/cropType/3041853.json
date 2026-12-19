@@ -18,9 +18,12 @@
       {
         "content": "3041853",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EROVA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Erodium x variabile",
-  "eppoCode": "EROVA"
+  "botanicalName": "Erodium x variabile"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042152",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CAFPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Calla palustris",
-  "eppoCode": "CAFPA"
+  "botanicalName": "Calla palustris"
 }

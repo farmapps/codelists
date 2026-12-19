@@ -18,9 +18,12 @@
       {
         "content": "3040265",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ERXPL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eryngium planum",
-  "eppoCode": "ERXPL"
+  "botanicalName": "Eryngium planum"
 }

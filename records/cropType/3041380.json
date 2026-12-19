@@ -18,9 +18,12 @@
       {
         "content": "3041380",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CVBMC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cupressus macrocarpa",
-  "eppoCode": "CVBMC"
+  "botanicalName": "Cupressus macrocarpa"
 }

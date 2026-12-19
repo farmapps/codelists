@@ -18,9 +18,12 @@
       {
         "content": "3042022",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LGTSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ligusticum scoticum",
-  "eppoCode": "LGTSC"
+  "botanicalName": "Ligusticum scoticum"
 }

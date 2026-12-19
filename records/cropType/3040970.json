@@ -18,9 +18,12 @@
       {
         "content": "3040970",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONTL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lonicera x tellmanniana",
-  "eppoCode": "LONTL"
+  "botanicalName": "Lonicera x tellmanniana"
 }

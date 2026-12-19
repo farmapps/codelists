@@ -18,9 +18,12 @@
       {
         "content": "3010318",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEGRE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Begonia rex",
-  "eppoCode": "BEGRE"
+  "botanicalName": "Begonia rex"
 }

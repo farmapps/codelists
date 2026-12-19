@@ -18,6 +18,10 @@
       {
         "content": "3041688",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHGCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Phygelius capensis",
-  "eppoCode": "PHGCA"
+  "botanicalName": "Phygelius capensis"
 }

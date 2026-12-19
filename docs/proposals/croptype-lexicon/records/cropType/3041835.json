@@ -18,6 +18,10 @@
       {
         "content": "3041835",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HOUCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Houstonia caerulea",
-  "eppoCode": "HOUCA"
+  "botanicalName": "Houstonia caerulea"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3010303",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DRNFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dracaena fragrans",
-  "eppoCode": "DRNFR"
+  "botanicalName": "Dracaena fragrans"
 }

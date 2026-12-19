@@ -18,9 +18,12 @@
       {
         "content": "3041274",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POPAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Populus alba",
-  "eppoCode": "POPAL"
+  "botanicalName": "Populus alba"
 }

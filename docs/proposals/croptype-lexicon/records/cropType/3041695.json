@@ -18,6 +18,10 @@
       {
         "content": "3041695",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCBCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Scabiosa caucasica",
-  "eppoCode": "SCBCA"
+  "botanicalName": "Scabiosa caucasica"
 }

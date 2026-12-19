@@ -18,9 +18,12 @@
       {
         "content": "3041214",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTLBI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Catalpa bignonioides",
-  "eppoCode": "CTLBI"
+  "botanicalName": "Catalpa bignonioides"
 }

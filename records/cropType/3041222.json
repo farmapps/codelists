@@ -18,9 +18,12 @@
       {
         "content": "3041222",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEBI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus bicolor",
-  "eppoCode": "QUEBI"
+  "botanicalName": "Quercus bicolor"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042120",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRIJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Primula japonica",
-  "eppoCode": "PRIJA"
+  "botanicalName": "Primula japonica"
 }

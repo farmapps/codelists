@@ -18,9 +18,12 @@
       {
         "content": "3041759",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAZRE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mazus reptans",
-  "eppoCode": "MAZRE"
+  "botanicalName": "Mazus reptans"
 }

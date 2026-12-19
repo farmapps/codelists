@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "UCCSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006723",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Yucca sp",
-  "eppoCode": "UCCSS"
+  "botanicalName": "Yucca sp"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3030110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TAXBA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Taxus baccata",
-  "eppoCode": "TAXBA"
+  "botanicalName": "Taxus baccata"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041034",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUTAX",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Leucothoe axillaris",
-  "eppoCode": "LUTAX"
+  "botanicalName": "Leucothoe axillaris"
 }

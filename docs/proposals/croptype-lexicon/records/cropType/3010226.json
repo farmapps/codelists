@@ -18,6 +18,10 @@
       {
         "content": "3010226",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGPAF",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Agapanthus africanus",
-  "eppoCode": "AGPAF"
+  "botanicalName": "Agapanthus africanus"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3010324",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TLDIO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Tillandsia ionantha",
-  "eppoCode": "TLDIO"
+  "botanicalName": "Tillandsia ionantha"
 }

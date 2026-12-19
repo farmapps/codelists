@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "DIFMA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006614",
         "schemeId": "gs1-gpc"
       }
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "34"
   },
-  "botanicalName": "Dieffenbachia maculata",
-  "eppoCode": "DIFMA"
+  "botanicalName": "Dieffenbachia maculata"
 }

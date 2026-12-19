@@ -18,9 +18,12 @@
       {
         "content": "3041563",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPMSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Epimedium sp",
-  "eppoCode": "EPMSS"
+  "botanicalName": "Epimedium sp"
 }

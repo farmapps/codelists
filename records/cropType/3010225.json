@@ -18,9 +18,12 @@
       {
         "content": "3010225",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OTGAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ornithogalum arabicum",
-  "eppoCode": "OTGAR"
+  "botanicalName": "Ornithogalum arabicum"
 }

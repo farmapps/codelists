@@ -18,6 +18,10 @@
       {
         "content": "3041997",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PUSVU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Pulsatilla vulgaris",
-  "eppoCode": "PUSVU"
+  "botanicalName": "Pulsatilla vulgaris"
 }

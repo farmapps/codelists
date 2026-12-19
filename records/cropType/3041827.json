@@ -18,9 +18,12 @@
       {
         "content": "3041827",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPPY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula pyramidalis",
-  "eppoCode": "CMPPY"
+  "botanicalName": "Campanula pyramidalis"
 }

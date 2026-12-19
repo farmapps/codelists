@@ -18,6 +18,10 @@
       {
         "content": "3010240",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZMAVE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Sauromatum venosum",
-  "eppoCode": "ZMAVE"
+  "botanicalName": "Sauromatum venosum"
 }

@@ -19,6 +19,10 @@
       {
         "content": "1080105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RBITI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "18"
   },
-  "botanicalName": "Rubia tinctorum",
-  "eppoCode": "RBITI"
+  "botanicalName": "Rubia tinctorum"
 }

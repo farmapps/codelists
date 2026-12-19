@@ -20,9 +20,12 @@
       {
         "content": "1020401",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZEAMX",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Zea mays",
-  "eppoCode": "ZEAMX"
+  "botanicalName": "Zea mays"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042182",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYSCI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lysimachia ciliata",
-  "eppoCode": "LYSCI"
+  "botanicalName": "Lysimachia ciliata"
 }

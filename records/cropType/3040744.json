@@ -19,9 +19,12 @@
       {
         "content": "3040744",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNEN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus eminens 'Umbraculifera'",
-  "eppoCode": "PRNEN"
+  "botanicalName": "Prunus eminens 'Umbraculifera'"
 }

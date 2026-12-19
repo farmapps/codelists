@@ -18,9 +18,12 @@
       {
         "content": "3040453",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TCJCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trachelium caeruleum",
-  "eppoCode": "TCJCA"
+  "botanicalName": "Trachelium caeruleum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041825",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MOICA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Molinia arundinacea",
-  "eppoCode": "MOICA"
+  "botanicalName": "Molinia arundinacea"
 }

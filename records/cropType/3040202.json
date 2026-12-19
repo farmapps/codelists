@@ -18,9 +18,12 @@
       {
         "content": "3040202",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LOBSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lobelia sp",
-  "eppoCode": "LOBSS"
+  "botanicalName": "Lobelia sp"
 }

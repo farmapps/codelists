@@ -18,9 +18,12 @@
       {
         "content": "3041057",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIXAC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vitex agnus-castus",
-  "eppoCode": "VIXAC"
+  "botanicalName": "Vitex agnus-castus"
 }

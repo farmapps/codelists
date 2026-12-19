@@ -18,9 +18,12 @@
       {
         "content": "3041331",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CAHJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Camellia japonica",
-  "eppoCode": "CAHJA"
+  "botanicalName": "Camellia japonica"
 }

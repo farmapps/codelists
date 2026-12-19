@@ -19,9 +19,12 @@
       {
         "content": "8000001",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEBAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Persea americana",
-  "eppoCode": "PEBAM"
+  "botanicalName": "Persea americana"
 }

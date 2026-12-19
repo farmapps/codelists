@@ -18,6 +18,10 @@
       {
         "content": "3041812",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PXELI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Paradisea liliastrum",
-  "eppoCode": "PXELI"
+  "botanicalName": "Paradisea liliastrum"
 }

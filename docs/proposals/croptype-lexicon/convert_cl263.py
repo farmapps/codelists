@@ -3,7 +3,7 @@
     python3 docs/proposals/croptype-lexicon/convert_cl263.py
 
 Run from the repository root. Converts CL263, CL260 and CL261 with tools/convert.py (list
-entries, botanical name, EPPO code) and adds what this proposal describes. Writes, all under
+entries, botanical name) and adds what this proposal describes. Writes, all under
 docs/proposals/croptype-lexicon/records/:
 
 - cropType/<code>.json       every crop type, with its groups, provisional flag and GPC codes
@@ -159,9 +159,8 @@ def main():
             stats['subgroup not specified'] += 1
         if not g.startswith(t):
             check.append(f'{rkey}: crop group {g} is not in cultivation group {t}')
-        for k in ('botanicalName', 'eppoCode'):
-            if k in rec:
-                out_rec[k] = rec[k]
+        if 'botanicalName' in rec:
+            out_rec['botanicalName'] = rec['botanicalName']
         status = v('Gegeven')
         if status == 'Voorlopige code':
             out_rec['provisional'] = True

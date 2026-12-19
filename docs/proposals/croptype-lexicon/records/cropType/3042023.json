@@ -18,6 +18,10 @@
       {
         "content": "3042023",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASNMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Astrantia major",
-  "eppoCode": "ASNMA"
+  "botanicalName": "Astrantia major"
 }

@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "SOOCS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006510",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Solidago caesia",
-  "eppoCode": "SOOCS"
+  "botanicalName": "Solidago caesia"
 }

@@ -56,7 +56,8 @@ for some lists. This is code 1 of the nutrient list (CL363), N-total:
   `VBBZ%0` becomes `VBBZpct0`, `I&RMLD` becomes `IandRMLD`, and spaces become `_`. In the
   nutrient and unit lists, `entryId` is the readable key and `thirdPartyIds` the CL363 or
   CL020 code. A unit whose code is a UN/ECE Recommendation 20 common code has it a second
-  time, with schemeId `unece-rec20`.
+  time, with schemeId `unece-rec20`. A crop type (CL263) with an EPPO code has it with
+  schemeId `eppo`.
 - References to other code lists use `nl.agroconnect.codelist.defs#codeType`
   (`listId` + `content`), e.g. the `unit` field refers to the units list (CL020).
 
@@ -263,11 +264,11 @@ goat lex publish --username ecrop.agroconnect.nl lexicons # publish new lexicons
 ```
 
 `goat lex publish` publishes only new lexicons. To replace a published lexicon, add
-`--update`, but check the differences with `goat lex status` first. Published lexicons
-that differ from this repository:
+`--update`, but check the differences with `goat lex status` first.
 
-- `unit`: the readable keys, and `uneceCommonCode` replaced by the `unece-rec20` id.
-- `fertilizer`: only descriptions differ (the readable unit keys).
+Published are `defs`, `space`, `authManage` and the lexicons of the 29 lists in the min
+set (`docs/min clset.txt`). They are the same as in this repository. The other code list
+lexicons are not published yet.
 
 To publish a subset, such as the lexicons of one space, copy those files into a separate
 `lexicons/` directory and publish that. Include `defs.json`.
@@ -288,8 +289,8 @@ go run ./tools/spacepub CL363 CL020 cropType                 # CL numbers or lex
 - **Two methods.**
   - `-method import` (the default) uploads the account's whole repo in the space as one
     STAR archive with `com.atproto.space.importRepo`. The per-record write limits (5,000
-    points per hour, 35,000 per day; a create costs 3) don't apply to it. The min set is a
-    5 MB archive.
+    points per hour, 35,000 per day; a create costs 3) don't apply to it. The min set (29
+    lists, about 31,700 records) is one archive.
   - `-method writes` sends only the changes with `com.atproto.space.applyWrites`, 200 per
     call, and is subject to those limits.
 - **An import replaces the account's whole repo in the space.** Records of collections that were not selected

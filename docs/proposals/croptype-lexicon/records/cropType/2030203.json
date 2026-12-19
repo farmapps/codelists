@@ -19,6 +19,10 @@
       {
         "content": "2030203",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CUUPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "232"
   },
-  "botanicalName": "Cucurbita pepo",
-  "eppoCode": "CUUPE"
+  "botanicalName": "Cucurbita pepo"
 }

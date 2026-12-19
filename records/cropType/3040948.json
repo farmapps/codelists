@@ -18,9 +18,12 @@
       {
         "content": "3040948",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAXLE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Larix kaempferi",
-  "eppoCode": "LAXLE"
+  "botanicalName": "Larix kaempferi"
 }

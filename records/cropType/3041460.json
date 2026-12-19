@@ -18,9 +18,12 @@
       {
         "content": "3041460",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ADPLI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Adenophora liliifolia",
-  "eppoCode": "ADPLI"
+  "botanicalName": "Adenophora liliifolia"
 }

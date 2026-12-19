@@ -18,9 +18,12 @@
       {
         "content": "3041281",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRWAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cornus alba",
-  "eppoCode": "CRWAL"
+  "botanicalName": "Cornus alba"
 }

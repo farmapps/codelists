@@ -18,9 +18,12 @@
       {
         "content": "3041842",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PAJAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pratia angulata",
-  "eppoCode": "PAJAN"
+  "botanicalName": "Pratia angulata"
 }

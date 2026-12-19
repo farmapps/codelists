@@ -18,9 +18,12 @@
       {
         "content": "3040210",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tanacetum parthenium",
-  "eppoCode": "CHYPA"
+  "botanicalName": "Tanacetum parthenium"
 }

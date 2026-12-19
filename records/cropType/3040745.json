@@ -18,9 +18,12 @@
       {
         "content": "3040745",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYEAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hydrangea arborescens",
-  "eppoCode": "HYEAR"
+  "botanicalName": "Hydrangea arborescens"
 }

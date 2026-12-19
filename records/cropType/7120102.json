@@ -19,9 +19,12 @@
       {
         "content": "7120102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLEUEY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pleurotus eryngii",
-  "eppoCode": "PLEUEY"
+  "botanicalName": "Pleurotus eryngii"
 }

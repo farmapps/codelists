@@ -19,9 +19,12 @@
       {
         "content": "4030127",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GANMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Garcinia mangostana",
-  "eppoCode": "GANMA"
+  "botanicalName": "Garcinia mangostana"
 }

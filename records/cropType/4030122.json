@@ -19,9 +19,12 @@
       {
         "content": "4030122",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PUNGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Punica granatum",
-  "eppoCode": "PUNGR"
+  "botanicalName": "Punica granatum"
 }

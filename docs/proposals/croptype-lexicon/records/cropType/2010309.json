@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "RUMPA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006090",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "213"
   },
-  "botanicalName": "Rumex patientia",
-  "eppoCode": "RUMPA"
+  "botanicalName": "Rumex patientia"
 }

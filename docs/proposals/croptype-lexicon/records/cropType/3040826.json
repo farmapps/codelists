@@ -18,6 +18,10 @@
       {
         "content": "3040826",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEIF",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Quercus ilicifolia",
-  "eppoCode": "QUEIF"
+  "botanicalName": "Quercus ilicifolia"
 }

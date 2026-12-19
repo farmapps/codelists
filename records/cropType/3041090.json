@@ -18,9 +18,12 @@
       {
         "content": "3041090",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SHZHY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Schizophragma hydrangeoides",
-  "eppoCode": "SHZHY"
+  "botanicalName": "Schizophragma hydrangeoides"
 }

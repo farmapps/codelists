@@ -18,9 +18,12 @@
       {
         "content": "3040812",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTTDI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cotoneaster dielsianus",
-  "eppoCode": "CTTDI"
+  "botanicalName": "Cotoneaster dielsianus"
 }

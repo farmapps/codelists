@@ -18,6 +18,10 @@
       {
         "content": "3041889",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DAQPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Darmera peltata",
-  "eppoCode": "DAQPE"
+  "botanicalName": "Darmera peltata"
 }

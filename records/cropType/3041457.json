@@ -18,9 +18,12 @@
       {
         "content": "3041457",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KNAAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Knautia arvensis",
-  "eppoCode": "KNAAR"
+  "botanicalName": "Knautia arvensis"
 }

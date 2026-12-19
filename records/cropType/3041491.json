@@ -18,9 +18,12 @@
       {
         "content": "3041491",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GERSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geranium sanguineum",
-  "eppoCode": "GERSA"
+  "botanicalName": "Geranium sanguineum"
 }

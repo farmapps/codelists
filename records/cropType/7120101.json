@@ -19,9 +19,12 @@
       {
         "content": "7120101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLEUCI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pleurotus citrinopileatus",
-  "eppoCode": "PLEUCI"
+  "botanicalName": "Pleurotus citrinopileatus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042170",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ELYVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Elymus virginicus",
-  "eppoCode": "ELYVI"
+  "botanicalName": "Elymus virginicus"
 }

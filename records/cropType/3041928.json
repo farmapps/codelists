@@ -18,9 +18,12 @@
       {
         "content": "3041928",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLMSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Calamagrostis sp",
-  "eppoCode": "CLMSS"
+  "botanicalName": "Calamagrostis sp"
 }

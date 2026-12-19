@@ -19,6 +19,10 @@
       {
         "content": "1050403",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHLPB",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "154"
   },
-  "botanicalName": "Phleum pratense subsp. serotinum",
-  "eppoCode": "PHLPB"
+  "botanicalName": "Phleum pratense subsp. serotinum"
 }

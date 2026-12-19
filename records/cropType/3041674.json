@@ -18,9 +18,12 @@
       {
         "content": "3041674",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OPPJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ophiopogon japonicus",
-  "eppoCode": "OPPJA"
+  "botanicalName": "Ophiopogon japonicus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040174",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MEKCR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mesembryanthemum crystallinum",
-  "eppoCode": "MEKCR"
+  "botanicalName": "Mesembryanthemum crystallinum"
 }

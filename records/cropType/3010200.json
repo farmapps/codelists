@@ -18,9 +18,12 @@
       {
         "content": "3010200",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DKLCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dichelostemma congestum",
-  "eppoCode": "DKLCO"
+  "botanicalName": "Dichelostemma congestum"
 }

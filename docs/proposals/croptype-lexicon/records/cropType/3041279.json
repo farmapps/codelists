@@ -18,6 +18,10 @@
       {
         "content": "3041279",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABLDI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Abeliophyllum distichum",
-  "eppoCode": "ABLDI"
+  "botanicalName": "Abeliophyllum distichum"
 }

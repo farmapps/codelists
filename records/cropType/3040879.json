@@ -18,9 +18,12 @@
       {
         "content": "3040879",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUTO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorbus torminalis",
-  "eppoCode": "SOUTO"
+  "botanicalName": "Sorbus torminalis"
 }

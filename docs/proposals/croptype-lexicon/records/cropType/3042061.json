@@ -18,6 +18,10 @@
       {
         "content": "3042061",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALFAR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "342"
   },
-  "botanicalName": "Aloe arborescens",
-  "eppoCode": "ALFAR"
+  "botanicalName": "Aloe arborescens"
 }

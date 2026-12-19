@@ -19,9 +19,12 @@
       {
         "content": "7130112",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYPZMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hypsizygus marmoreus",
-  "eppoCode": "HYPZMA"
+  "botanicalName": "Hypsizygus marmoreus"
 }

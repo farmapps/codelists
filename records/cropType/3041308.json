@@ -18,9 +18,12 @@
       {
         "content": "3041308",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CCSCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cercis chinensis",
-  "eppoCode": "CCSCH"
+  "botanicalName": "Cercis chinensis"
 }

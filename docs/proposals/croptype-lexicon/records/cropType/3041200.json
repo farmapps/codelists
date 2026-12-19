@@ -18,6 +18,10 @@
       {
         "content": "3041200",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYCSI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Sycopsis sinensis",
-  "eppoCode": "SYCSI"
+  "botanicalName": "Sycopsis sinensis"
 }

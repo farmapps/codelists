@@ -18,6 +18,10 @@
       {
         "content": "2040313",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSIA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "242"
   },
-  "botanicalName": "Brassica oleracea var. italica x Brassica oleracea var. Alboglabra",
-  "eppoCode": "BRSIA"
+  "botanicalName": "Brassica oleracea var. italica x Brassica oleracea var. Alboglabra"
 }

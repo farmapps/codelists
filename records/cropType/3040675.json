@@ -18,9 +18,12 @@
       {
         "content": "3040675",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIQST",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Liquidambar styraciflua",
-  "eppoCode": "LIQST"
+  "botanicalName": "Liquidambar styraciflua"
 }

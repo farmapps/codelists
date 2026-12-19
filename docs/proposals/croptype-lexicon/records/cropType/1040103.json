@@ -19,6 +19,10 @@
       {
         "content": "1040103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSJU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "14"
   },
-  "botanicalName": "Brassica juncea",
-  "eppoCode": "BRSJU"
+  "botanicalName": "Brassica juncea"
 }

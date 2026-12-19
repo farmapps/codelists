@@ -18,9 +18,12 @@
       {
         "content": "3041162",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYPKA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hypericum kalmianum",
-  "eppoCode": "HYPKA"
+  "botanicalName": "Hypericum kalmianum"
 }

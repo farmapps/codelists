@@ -18,9 +18,12 @@
       {
         "content": "3041833",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATLCI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Astilbe chinensis",
-  "eppoCode": "ATLCI"
+  "botanicalName": "Astilbe chinensis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040123",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIRJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cirsium japonicum",
-  "eppoCode": "CIRJA"
+  "botanicalName": "Cirsium japonicum"
 }

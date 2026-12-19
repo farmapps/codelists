@@ -19,9 +19,12 @@
       {
         "content": "1080108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPRAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Spergula arvensis",
-  "eppoCode": "SPRAR"
+  "botanicalName": "Spergula arvensis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041066",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OLVEU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Olea europaea",
-  "eppoCode": "OLVEU"
+  "botanicalName": "Olea europaea"
 }

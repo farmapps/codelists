@@ -18,9 +18,12 @@
       {
         "content": "3040896",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRRU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer rufinerve",
-  "eppoCode": "ACRRU"
+  "botanicalName": "Acer rufinerve"
 }

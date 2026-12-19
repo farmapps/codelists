@@ -18,9 +18,12 @@
       {
         "content": "3040212",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NMESS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nemesia sp",
-  "eppoCode": "NMESS"
+  "botanicalName": "Nemesia sp"
 }

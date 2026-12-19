@@ -18,9 +18,12 @@
       {
         "content": "3010232",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZEPCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Zephyranthes candida",
-  "eppoCode": "ZEPCA"
+  "botanicalName": "Zephyranthes candida"
 }

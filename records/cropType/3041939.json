@@ -18,9 +18,12 @@
       {
         "content": "3041939",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DINCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dianthus caryophyllus",
-  "eppoCode": "DINCA"
+  "botanicalName": "Dianthus caryophyllus"
 }

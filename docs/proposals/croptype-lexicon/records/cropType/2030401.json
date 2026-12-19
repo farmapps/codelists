@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ABMES",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006148",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "234"
   },
-  "botanicalName": "Abelmoschus esculentus",
-  "eppoCode": "ABMES"
+  "botanicalName": "Abelmoschus esculentus"
 }

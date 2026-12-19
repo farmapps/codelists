@@ -19,9 +19,12 @@
       {
         "content": "1050409",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHLPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phleum pratense",
-  "eppoCode": "PHLPR"
+  "botanicalName": "Phleum pratense"
 }

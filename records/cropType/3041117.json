@@ -18,9 +18,12 @@
       {
         "content": "3041117",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMESP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amelanchier spicata",
-  "eppoCode": "AMESP"
+  "botanicalName": "Amelanchier spicata"
 }

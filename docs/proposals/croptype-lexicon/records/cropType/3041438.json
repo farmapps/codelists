@@ -18,6 +18,10 @@
       {
         "content": "3041438",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPHAM",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Euphorbia amygdaloides",
-  "eppoCode": "EPHAM"
+  "botanicalName": "Euphorbia amygdaloides"
 }

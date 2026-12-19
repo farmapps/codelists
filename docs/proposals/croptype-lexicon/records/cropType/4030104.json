@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CYLAV",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006529",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "431"
   },
-  "botanicalName": "Corylus avellana",
-  "eppoCode": "CYLAV"
+  "botanicalName": "Corylus avellana"
 }

@@ -19,6 +19,10 @@
       {
         "content": "5030102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DIKLA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "53"
   },
-  "botanicalName": "Digitalis lanata",
-  "eppoCode": "DIKLA"
+  "botanicalName": "Digitalis lanata"
 }

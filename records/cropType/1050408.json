@@ -19,9 +19,12 @@
       {
         "content": "1050408",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SORSU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorghum x drummondii",
-  "eppoCode": "SORSU"
+  "botanicalName": "Sorghum x drummondii"
 }

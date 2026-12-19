@@ -19,9 +19,12 @@
       {
         "content": "3040216",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ORSSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Orchis sp",
-  "eppoCode": "ORSSS"
+  "botanicalName": "Orchis sp"
 }

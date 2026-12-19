@@ -18,9 +18,12 @@
       {
         "content": "3040837",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IASOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Jasminum officinale",
-  "eppoCode": "IASOF"
+  "botanicalName": "Jasminum officinale"
 }

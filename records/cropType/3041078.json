@@ -18,9 +18,12 @@
       {
         "content": "3041078",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EXOMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Exochorda x macrantha",
-  "eppoCode": "EXOMA"
+  "botanicalName": "Exochorda x macrantha"
 }

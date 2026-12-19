@@ -18,6 +18,10 @@
       {
         "content": "3041172",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBNU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Viburnum nudum",
-  "eppoCode": "VIBNU"
+  "botanicalName": "Viburnum nudum"
 }

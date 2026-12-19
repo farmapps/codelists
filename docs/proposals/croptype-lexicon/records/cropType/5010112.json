@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CORSA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006054",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "51"
   },
-  "botanicalName": "Coriandrum sativum",
-  "eppoCode": "CORSA"
+  "botanicalName": "Coriandrum sativum"
 }

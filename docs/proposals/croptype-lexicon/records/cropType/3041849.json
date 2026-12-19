@@ -18,6 +18,10 @@
       {
         "content": "3041849",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HCLTI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Heucherella tiarelloides",
-  "eppoCode": "HCLTI"
+  "botanicalName": "Heucherella tiarelloides"
 }

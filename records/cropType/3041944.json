@@ -18,9 +18,12 @@
       {
         "content": "3041944",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARXMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arnica montana",
-  "eppoCode": "ARXMO"
+  "botanicalName": "Arnica montana"
 }

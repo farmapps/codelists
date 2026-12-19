@@ -18,6 +18,10 @@
       {
         "content": "3041878",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUUPI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Luzula pilosa",
-  "eppoCode": "LUUPI"
+  "botanicalName": "Luzula pilosa"
 }

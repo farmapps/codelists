@@ -18,6 +18,10 @@
       {
         "content": "3042080",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUNIN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Juncus inflexus",
-  "eppoCode": "IUNIN"
+  "botanicalName": "Juncus inflexus"
 }

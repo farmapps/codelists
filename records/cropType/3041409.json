@@ -18,9 +18,12 @@
       {
         "content": "3041409",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BUDDA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Buddleja davidii",
-  "eppoCode": "BUDDA"
+  "botanicalName": "Buddleja davidii"
 }

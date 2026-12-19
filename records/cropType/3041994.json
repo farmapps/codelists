@@ -18,9 +18,12 @@
       {
         "content": "3041994",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CICIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cichorium intybus",
-  "eppoCode": "CICIN"
+  "botanicalName": "Cichorium intybus"
 }

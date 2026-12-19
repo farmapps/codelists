@@ -18,6 +18,10 @@
       {
         "content": "3040964",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CCSSI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cercis siliquastrum",
-  "eppoCode": "CCSSI"
+  "botanicalName": "Cercis siliquastrum"
 }

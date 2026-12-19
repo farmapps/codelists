@@ -18,9 +18,12 @@
       {
         "content": "3042008",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYSEP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lysimachia ephemerum",
-  "eppoCode": "LYSEP"
+  "botanicalName": "Lysimachia ephemerum"
 }

@@ -19,9 +19,12 @@
       {
         "content": "1050201",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FESRU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Festuca rubra",
-  "eppoCode": "FESRU"
+  "botanicalName": "Festuca rubra"
 }

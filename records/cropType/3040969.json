@@ -18,9 +18,12 @@
       {
         "content": "3040969",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONHC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lonicera x heckrottii",
-  "eppoCode": "LONHC"
+  "botanicalName": "Lonicera x heckrottii"
 }

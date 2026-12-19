@@ -18,9 +18,12 @@
       {
         "content": "3041171",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBFA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viburnum farreri",
-  "eppoCode": "VIBFA"
+  "botanicalName": "Viburnum farreri"
 }

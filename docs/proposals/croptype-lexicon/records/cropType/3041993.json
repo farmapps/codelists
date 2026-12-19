@@ -18,6 +18,10 @@
       {
         "content": "3041993",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACHPT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Achillea ptarmica",
-  "eppoCode": "ACHPT"
+  "botanicalName": "Achillea ptarmica"
 }

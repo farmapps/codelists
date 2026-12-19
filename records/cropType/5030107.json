@@ -19,9 +19,12 @@
       {
         "content": "5030107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BOROF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Borago officinalis",
-  "eppoCode": "BOROF"
+  "botanicalName": "Borago officinalis"
 }

@@ -19,9 +19,12 @@
       {
         "content": "1040112",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ERUVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eruca vesicaria",
-  "eppoCode": "ERUVE"
+  "botanicalName": "Eruca vesicaria"
 }

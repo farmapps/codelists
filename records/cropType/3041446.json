@@ -18,9 +18,12 @@
       {
         "content": "3041446",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MENSU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mentha suaveolens",
-  "eppoCode": "MENSU"
+  "botanicalName": "Mentha suaveolens"
 }

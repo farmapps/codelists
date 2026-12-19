@@ -18,6 +18,10 @@
       {
         "content": "3040791",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Sorbus cashmiriana",
-  "eppoCode": "SOUCA"
+  "botanicalName": "Sorbus cashmiriana"
 }

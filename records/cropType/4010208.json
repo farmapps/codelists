@@ -19,9 +19,12 @@
       {
         "content": "4010208",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MLPPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Malpighia punicifolia",
-  "eppoCode": "MLPPU"
+  "botanicalName": "Malpighia punicifolia"
 }

@@ -19,6 +19,10 @@
       {
         "content": "5010133",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRKFG",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "51"
   },
-  "botanicalName": "Trigonella foenum-graecum",
-  "eppoCode": "TRKFG"
+  "botanicalName": "Trigonella foenum-graecum"
 }

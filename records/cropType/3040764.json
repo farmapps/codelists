@@ -18,9 +18,12 @@
       {
         "content": "3040764",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BIKAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fallopia aubertii",
-  "eppoCode": "BIKAU"
+  "botanicalName": "Fallopia aubertii"
 }

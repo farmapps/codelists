@@ -19,9 +19,12 @@
       {
         "content": "2050202",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SIUSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sium sisarum",
-  "eppoCode": "SIUSI"
+  "botanicalName": "Sium sisarum"
 }

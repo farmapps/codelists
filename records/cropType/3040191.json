@@ -18,9 +18,12 @@
       {
         "content": "3040191",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRWSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cornus sp",
-  "eppoCode": "CRWSS"
+  "botanicalName": "Cornus sp"
 }

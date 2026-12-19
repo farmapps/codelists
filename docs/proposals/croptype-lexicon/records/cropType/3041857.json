@@ -18,6 +18,10 @@
       {
         "content": "3041857",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FERCO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Ferula communis",
-  "eppoCode": "FERCO"
+  "botanicalName": "Ferula communis"
 }

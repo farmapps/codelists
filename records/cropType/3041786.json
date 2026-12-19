@@ -18,9 +18,12 @@
       {
         "content": "3041786",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DYOCR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dryopteris crassirhizoma",
-  "eppoCode": "DYOCR"
+  "botanicalName": "Dryopteris crassirhizoma"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041614",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARREB",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Arrhenatherum elatius subsp. bulbosum",
-  "eppoCode": "ARREB"
+  "botanicalName": "Arrhenatherum elatius subsp. bulbosum"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3010361",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HIBRS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Hibiscus rosa-sinensis",
-  "eppoCode": "HIBRS"
+  "botanicalName": "Hibiscus rosa-sinensis"
 }

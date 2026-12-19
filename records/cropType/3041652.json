@@ -18,9 +18,12 @@
       {
         "content": "3041652",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASTLF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Symphyotrichum lateriflorum",
-  "eppoCode": "ASTLF"
+  "botanicalName": "Symphyotrichum lateriflorum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041322",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABIBA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Abies balsamea",
-  "eppoCode": "ABIBA"
+  "botanicalName": "Abies balsamea"
 }

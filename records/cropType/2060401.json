@@ -19,9 +19,12 @@
       {
         "content": "2060401",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium sativum",
-  "eppoCode": "ALLSA"
+  "botanicalName": "Allium sativum"
 }

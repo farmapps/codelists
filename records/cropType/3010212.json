@@ -18,9 +18,12 @@
       {
         "content": "3010212",
         "schemeId": "cl263"
+      },
+      {
+        "content": "COYFL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Corydalis flexuosa",
-  "eppoCode": "COYFL"
+  "botanicalName": "Corydalis flexuosa"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040958",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPVJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Spiraea japonica",
-  "eppoCode": "SPVJA"
+  "botanicalName": "Spiraea japonica"
 }

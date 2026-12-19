@@ -18,9 +18,12 @@
       {
         "content": "3041136",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OSABU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Osmanthus x burkwoodii",
-  "eppoCode": "OSABU"
+  "botanicalName": "Osmanthus x burkwoodii"
 }

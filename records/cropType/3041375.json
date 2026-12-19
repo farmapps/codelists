@@ -18,9 +18,12 @@
       {
         "content": "3041375",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SEQSE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sequoia sempervirens",
-  "eppoCode": "SEQSE"
+  "botanicalName": "Sequoia sempervirens"
 }

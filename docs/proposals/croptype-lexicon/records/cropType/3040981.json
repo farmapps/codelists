@@ -18,6 +18,10 @@
       {
         "content": "3040981",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PTFFR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Pterocarya fraxinifolia",
-  "eppoCode": "PTFFR"
+  "botanicalName": "Pterocarya fraxinifolia"
 }

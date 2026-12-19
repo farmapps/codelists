@@ -18,9 +18,12 @@
       {
         "content": "3010342",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RADSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Radermachera sinica",
-  "eppoCode": "RADSI"
+  "botanicalName": "Radermachera sinica"
 }

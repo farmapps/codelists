@@ -18,9 +18,12 @@
       {
         "content": "3041080",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PNWLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pentas lanceolata",
-  "eppoCode": "PNWLA"
+  "botanicalName": "Pentas lanceolata"
 }

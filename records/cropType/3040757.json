@@ -18,9 +18,12 @@
       {
         "content": "3040757",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOULF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorbus latifolia",
-  "eppoCode": "SOULF"
+  "botanicalName": "Sorbus latifolia"
 }

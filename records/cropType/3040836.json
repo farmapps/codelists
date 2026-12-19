@@ -18,9 +18,12 @@
       {
         "content": "3040836",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXHA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix hastata",
-  "eppoCode": "SAXHA"
+  "botanicalName": "Salix hastata"
 }

@@ -19,9 +19,12 @@
       {
         "content": "4020210",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATIAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Actinidia arguta",
-  "eppoCode": "ATIAR"
+  "botanicalName": "Actinidia arguta"
 }

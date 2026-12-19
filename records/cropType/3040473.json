@@ -18,9 +18,12 @@
       {
         "content": "3040473",
         "schemeId": "cl263"
+      },
+      {
+        "content": "APHAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aphanes australis",
-  "eppoCode": "APHAU"
+  "botanicalName": "Aphanes australis"
 }

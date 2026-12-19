@@ -18,9 +18,12 @@
       {
         "content": "3030133",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEQSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ceratonia siliqua",
-  "eppoCode": "CEQSI"
+  "botanicalName": "Ceratonia siliqua"
 }

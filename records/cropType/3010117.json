@@ -18,9 +18,12 @@
       {
         "content": "3010117",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CXHAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Colchicum autumnale",
-  "eppoCode": "CXHAU"
+  "botanicalName": "Colchicum autumnale"
 }

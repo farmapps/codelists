@@ -18,9 +18,12 @@
       {
         "content": "3040239",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CXUBL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Plectranthus scutellarioides",
-  "eppoCode": "CXUBL"
+  "botanicalName": "Plectranthus scutellarioides"
 }

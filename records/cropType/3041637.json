@@ -18,9 +18,12 @@
       {
         "content": "3041637",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Leucanthemum maximum",
-  "eppoCode": "CHYMA"
+  "botanicalName": "Leucanthemum maximum"
 }

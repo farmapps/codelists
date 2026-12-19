@@ -18,9 +18,12 @@
       {
         "content": "3040404",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRWAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Browallia americana",
-  "eppoCode": "BRWAM"
+  "botanicalName": "Browallia americana"
 }

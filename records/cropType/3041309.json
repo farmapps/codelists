@@ -18,9 +18,12 @@
       {
         "content": "3041309",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARDUN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arbutus unedo",
-  "eppoCode": "ARDUN"
+  "botanicalName": "Arbutus unedo"
 }

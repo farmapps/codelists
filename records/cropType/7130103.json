@@ -19,9 +19,12 @@
       {
         "content": "7130103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GRIFFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Grifola frondosa",
-  "eppoCode": "GRIFFR"
+  "botanicalName": "Grifola frondosa"
 }

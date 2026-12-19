@@ -18,9 +18,12 @@
       {
         "content": "3041325",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CVBCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cupressus cashmeriana",
-  "eppoCode": "CVBCA"
+  "botanicalName": "Cupressus cashmeriana"
 }

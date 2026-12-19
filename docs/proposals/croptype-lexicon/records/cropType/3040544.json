@@ -18,6 +18,10 @@
       {
         "content": "3040544",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KCHSC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Kochia scoparia",
-  "eppoCode": "KCHSC"
+  "botanicalName": "Kochia scoparia"
 }

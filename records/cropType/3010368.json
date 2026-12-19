@@ -18,9 +18,12 @@
       {
         "content": "3010368",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACCHI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acalypha hispida",
-  "eppoCode": "ACCHI"
+  "botanicalName": "Acalypha hispida"
 }

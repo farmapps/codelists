@@ -18,9 +18,12 @@
       {
         "content": "3010216",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GLACL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gladiolus x colvillei",
-  "eppoCode": "GLACL"
+  "botanicalName": "Gladiolus x colvillei"
 }

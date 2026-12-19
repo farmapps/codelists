@@ -18,9 +18,12 @@
       {
         "content": "3041632",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MENSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mentha spicata",
-  "eppoCode": "MENSP"
+  "botanicalName": "Mentha spicata"
 }

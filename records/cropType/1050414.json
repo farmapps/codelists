@@ -19,9 +19,12 @@
       {
         "content": "1050414",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KOLMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Koeleria macrantha",
-  "eppoCode": "KOLMA"
+  "botanicalName": "Koeleria macrantha"
 }

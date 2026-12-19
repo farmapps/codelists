@@ -18,6 +18,10 @@
       {
         "content": "3041445",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BNMLE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Anemanthele lessoniana",
-  "eppoCode": "BNMLE"
+  "botanicalName": "Anemanthele lessoniana"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040974",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUOPH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euonymus phellomanus",
-  "eppoCode": "EUOPH"
+  "botanicalName": "Euonymus phellomanus"
 }

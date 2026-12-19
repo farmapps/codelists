@@ -18,9 +18,12 @@
       {
         "content": "3010134",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMBL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anemone blanda",
-  "eppoCode": "ANMBL"
+  "botanicalName": "Anemone blanda"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041644",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VINMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vinca major",
-  "eppoCode": "VINMA"
+  "botanicalName": "Vinca major"
 }

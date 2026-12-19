@@ -18,9 +18,12 @@
       {
         "content": "3040686",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TILAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tilia americana",
-  "eppoCode": "TILAM"
+  "botanicalName": "Tilia americana"
 }

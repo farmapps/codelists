@@ -18,9 +18,12 @@
       {
         "content": "3010183",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium oreophilum",
-  "eppoCode": "ALLOR"
+  "botanicalName": "Allium oreophilum"
 }

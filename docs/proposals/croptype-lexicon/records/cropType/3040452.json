@@ -18,6 +18,10 @@
       {
         "content": "3040452",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANGMO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Anagallis monelli",
-  "eppoCode": "ANGMO"
+  "botanicalName": "Anagallis monelli"
 }

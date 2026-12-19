@@ -18,9 +18,12 @@
       {
         "content": "3041838",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HTTVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Heterotheca villosa",
-  "eppoCode": "HTTVI"
+  "botanicalName": "Heterotheca villosa"
 }

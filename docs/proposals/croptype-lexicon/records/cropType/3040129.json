@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CMFSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006607",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Cymbidium sp",
-  "eppoCode": "CMFSS"
+  "botanicalName": "Cymbidium sp"
 }

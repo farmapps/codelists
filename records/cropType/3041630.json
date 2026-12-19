@@ -18,9 +18,12 @@
       {
         "content": "3041630",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SNTRO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Santolina rosmarinifolia",
-  "eppoCode": "SNTRO"
+  "botanicalName": "Santolina rosmarinifolia"
 }

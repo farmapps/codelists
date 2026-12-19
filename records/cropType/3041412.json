@@ -18,9 +18,12 @@
       {
         "content": "3041412",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUST",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus strobus",
-  "eppoCode": "PIUST"
+  "botanicalName": "Pinus strobus"
 }

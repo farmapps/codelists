@@ -18,6 +18,10 @@
       {
         "content": "3041555",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMEHU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Chamaerops humilis",
-  "eppoCode": "CMEHU"
+  "botanicalName": "Chamaerops humilis"
 }

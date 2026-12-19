@@ -18,9 +18,12 @@
       {
         "content": "3030131",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix sp",
-  "eppoCode": "SAXSS"
+  "botanicalName": "Salix sp"
 }

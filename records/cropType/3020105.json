@@ -18,9 +18,12 @@
       {
         "content": "3020105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOOSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Solidago sp",
-  "eppoCode": "SOOSS"
+  "botanicalName": "Solidago sp"
 }

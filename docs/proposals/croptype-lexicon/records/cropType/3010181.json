@@ -18,6 +18,10 @@
       {
         "content": "3010181",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLMO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Allium moly",
-  "eppoCode": "ALLMO"
+  "botanicalName": "Allium moly"
 }

@@ -19,6 +19,10 @@
       {
         "content": "3010379",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MUSCO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
   "cropSubgroup": {
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
-  },
-  "eppoCode": "MUSCO"
+  }
 }

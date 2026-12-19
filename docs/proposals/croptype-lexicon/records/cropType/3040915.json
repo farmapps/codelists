@@ -18,6 +18,10 @@
       {
         "content": "3040915",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOBJA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Sophora japonica",
-  "eppoCode": "SOBJA"
+  "botanicalName": "Sophora japonica"
 }

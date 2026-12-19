@@ -18,6 +18,10 @@
       {
         "content": "3041324",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUUN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Pinus mugo subsp. uncinata",
-  "eppoCode": "PIUUN"
+  "botanicalName": "Pinus mugo subsp. uncinata"
 }

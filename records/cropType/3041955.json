@@ -18,9 +18,12 @@
       {
         "content": "3041955",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUPPO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lupinus polyphyllus",
-  "eppoCode": "LUPPO"
+  "botanicalName": "Lupinus polyphyllus"
 }

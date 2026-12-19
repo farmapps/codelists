@@ -18,9 +18,12 @@
       {
         "content": "3041967",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PANVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Panicum virgatum",
-  "eppoCode": "PANVI"
+  "botanicalName": "Panicum virgatum"
 }

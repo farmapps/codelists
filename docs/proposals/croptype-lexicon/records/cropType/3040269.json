@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "SEPTE",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006707",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "342"
   },
-  "botanicalName": "Sempervivum tectorum",
-  "eppoCode": "SEPTE"
+  "botanicalName": "Sempervivum tectorum"
 }

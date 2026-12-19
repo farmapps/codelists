@@ -19,6 +19,10 @@
       {
         "content": "1050304",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POACO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "153"
   },
-  "botanicalName": "Poa compressa",
-  "eppoCode": "POACO"
+  "botanicalName": "Poa compressa"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041654",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GETSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gentiana sino-ornata",
-  "eppoCode": "GETSI"
+  "botanicalName": "Gentiana sino-ornata"
 }

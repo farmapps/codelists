@@ -19,9 +19,12 @@
       {
         "content": "2050302",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSNA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica napus subsp. rapifera",
-  "eppoCode": "BRSNA"
+  "botanicalName": "Brassica napus subsp. rapifera"
 }

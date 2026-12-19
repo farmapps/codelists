@@ -18,9 +18,12 @@
       {
         "content": "3041926",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STDGI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stipa gigantea",
-  "eppoCode": "STDGI"
+  "botanicalName": "Stipa gigantea"
 }

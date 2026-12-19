@@ -18,6 +18,10 @@
       {
         "content": "3040529",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NIOSA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Nicotiana x sanderae",
-  "eppoCode": "NIOSA"
+  "botanicalName": "Nicotiana x sanderae"
 }

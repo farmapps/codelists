@@ -18,6 +18,10 @@
       {
         "content": "3040407",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SZTPI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Schizanthus pinnatus",
-  "eppoCode": "SZTPI"
+  "botanicalName": "Schizanthus pinnatus"
 }

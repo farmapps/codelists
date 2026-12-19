@@ -18,9 +18,12 @@
       {
         "content": "3040505",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SILAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Silene armeria",
-  "eppoCode": "SILAR"
+  "botanicalName": "Silene armeria"
 }

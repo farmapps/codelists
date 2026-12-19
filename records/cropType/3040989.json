@@ -18,9 +18,12 @@
       {
         "content": "3040989",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIPPO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carpinus polyneura",
-  "eppoCode": "CIPPO"
+  "botanicalName": "Carpinus polyneura"
 }

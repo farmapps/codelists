@@ -18,9 +18,12 @@
       {
         "content": "3041226",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GLITR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gleditsia triacanthos",
-  "eppoCode": "GLITR"
+  "botanicalName": "Gleditsia triacanthos"
 }

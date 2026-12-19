@@ -18,6 +18,10 @@
       {
         "content": "3040696",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DIVSE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Diervilla sessilifolia",
-  "eppoCode": "DIVSE"
+  "botanicalName": "Diervilla sessilifolia"
 }

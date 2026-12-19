@@ -18,9 +18,12 @@
       {
         "content": "3010237",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RDXBA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rhodohypoxis baurii",
-  "eppoCode": "RDXBA"
+  "botanicalName": "Rhodohypoxis baurii"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040751",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EIAAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Erica arborea",
-  "eppoCode": "EIAAR"
+  "botanicalName": "Erica arborea"
 }

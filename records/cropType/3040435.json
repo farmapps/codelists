@@ -18,9 +18,12 @@
       {
         "content": "3040435",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANCOC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anchusa ochroleuca",
-  "eppoCode": "ANCOC"
+  "botanicalName": "Anchusa ochroleuca"
 }

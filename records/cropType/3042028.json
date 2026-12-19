@@ -18,9 +18,12 @@
       {
         "content": "3042028",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DYAOC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dryas octopetala",
-  "eppoCode": "DYAOC"
+  "botanicalName": "Dryas octopetala"
 }

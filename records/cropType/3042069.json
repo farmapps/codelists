@@ -18,9 +18,12 @@
       {
         "content": "3042069",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SEPCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sempervivum calcareum",
-  "eppoCode": "SEPCA"
+  "botanicalName": "Sempervivum calcareum"
 }

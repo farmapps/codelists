@@ -18,6 +18,10 @@
       {
         "content": "3041410",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TSUHE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Tsuga heterophylla",
-  "eppoCode": "TSUHE"
+  "botanicalName": "Tsuga heterophylla"
 }

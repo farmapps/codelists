@@ -18,9 +18,12 @@
       {
         "content": "3042056",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AKAFI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alcea ficifolia",
-  "eppoCode": "AKAFI"
+  "botanicalName": "Alcea ficifolia"
 }

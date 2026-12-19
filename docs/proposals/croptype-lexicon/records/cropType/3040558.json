@@ -18,6 +18,10 @@
       {
         "content": "3040558",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VEBSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Verbena sp",
-  "eppoCode": "VEBSS"
+  "botanicalName": "Verbena sp"
 }

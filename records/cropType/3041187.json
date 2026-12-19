@@ -18,9 +18,12 @@
       {
         "content": "3041187",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIPTS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carpinus tschonoskii",
-  "eppoCode": "CIPTS"
+  "botanicalName": "Carpinus tschonoskii"
 }

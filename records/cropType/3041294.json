@@ -18,9 +18,12 @@
       {
         "content": "3041294",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FAULO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fagus longipetiolata",
-  "eppoCode": "FAULO"
+  "botanicalName": "Fagus longipetiolata"
 }

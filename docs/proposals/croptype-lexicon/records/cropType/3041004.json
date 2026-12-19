@@ -18,6 +18,10 @@
       {
         "content": "3041004",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUBUL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Rubus ulmifolius",
-  "eppoCode": "RUBUL"
+  "botanicalName": "Rubus ulmifolius"
 }

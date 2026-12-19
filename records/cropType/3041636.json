@@ -18,9 +18,12 @@
       {
         "content": "3041636",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MALSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Malva sylvestris",
-  "eppoCode": "MALSI"
+  "botanicalName": "Malva sylvestris"
 }

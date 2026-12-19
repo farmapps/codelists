@@ -18,9 +18,12 @@
       {
         "content": "3042055",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POXMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phlox maculata",
-  "eppoCode": "POXMA"
+  "botanicalName": "Phlox maculata"
 }

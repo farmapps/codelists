@@ -18,6 +18,10 @@
       {
         "content": "3041515",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RMNCO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Romneya coulteri",
-  "eppoCode": "RMNCO"
+  "botanicalName": "Romneya coulteri"
 }

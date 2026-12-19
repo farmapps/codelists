@@ -18,6 +18,10 @@
       {
         "content": "3042070",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGVPA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "342"
   },
-  "botanicalName": "Agave parryi",
-  "eppoCode": "AGVPA"
+  "botanicalName": "Agave parryi"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040853",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OSTCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Ostrya carpinifolia",
-  "eppoCode": "OSTCA"
+  "botanicalName": "Ostrya carpinifolia"
 }

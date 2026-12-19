@@ -18,6 +18,10 @@
       {
         "content": "3042171",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAIAR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Malvaviscus arboreus",
-  "eppoCode": "MAIAR"
+  "botanicalName": "Malvaviscus arboreus"
 }

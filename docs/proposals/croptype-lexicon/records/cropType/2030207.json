@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CUMMI",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006184",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "232"
   },
-  "botanicalName": "Cucumis melo",
-  "eppoCode": "CUMMI"
+  "botanicalName": "Cucumis melo"
 }

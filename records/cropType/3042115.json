@@ -18,9 +18,12 @@
       {
         "content": "3042115",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPIHI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Epilobium hirsutum",
-  "eppoCode": "EPIHI"
+  "botanicalName": "Epilobium hirsutum"
 }

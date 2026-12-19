@@ -19,6 +19,10 @@
       {
         "content": "2060304",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLTU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "263"
   },
-  "botanicalName": "Allium cepa",
-  "eppoCode": "ALLTU"
+  "botanicalName": "Allium cepa"
 }

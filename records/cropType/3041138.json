@@ -18,9 +18,12 @@
       {
         "content": "3041138",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AKEPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Akebia x pentaphylla",
-  "eppoCode": "AKEPE"
+  "botanicalName": "Akebia x pentaphylla"
 }

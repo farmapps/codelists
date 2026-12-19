@@ -18,9 +18,12 @@
       {
         "content": "3010340",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CBAZE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Calathea zebrina",
-  "eppoCode": "CBAZE"
+  "botanicalName": "Calathea zebrina"
 }

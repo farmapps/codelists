@@ -18,6 +18,10 @@
       {
         "content": "3040859",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYEAA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Hydrangea aspera",
-  "eppoCode": "HYEAA"
+  "botanicalName": "Hydrangea aspera"
 }

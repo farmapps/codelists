@@ -18,9 +18,12 @@
       {
         "content": "3041559",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAVAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lavandula angustifolia",
-  "eppoCode": "LAVAN"
+  "botanicalName": "Lavandula angustifolia"
 }

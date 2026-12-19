@@ -18,9 +18,12 @@
       {
         "content": "3040560",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TINER",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tinantia erecta",
-  "eppoCode": "TINER"
+  "botanicalName": "Tinantia erecta"
 }

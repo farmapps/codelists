@@ -18,9 +18,12 @@
       {
         "content": "3040903",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRCR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer carpinifolium",
-  "eppoCode": "ACRCR"
+  "botanicalName": "Acer carpinifolium"
 }

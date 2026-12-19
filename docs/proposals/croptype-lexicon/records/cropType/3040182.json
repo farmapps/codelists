@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "HLLNI",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006640",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Helleborus niger",
-  "eppoCode": "HLLNI"
+  "botanicalName": "Helleborus niger"
 }

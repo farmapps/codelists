@@ -18,9 +18,12 @@
       {
         "content": "3010101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMYSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amaryllis sp",
-  "eppoCode": "AMYSS"
+  "botanicalName": "Amaryllis sp"
 }

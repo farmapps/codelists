@@ -18,9 +18,12 @@
       {
         "content": "3010214",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CDSLE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Camassia leichtlinii",
-  "eppoCode": "CDSLE"
+  "botanicalName": "Camassia leichtlinii"
 }

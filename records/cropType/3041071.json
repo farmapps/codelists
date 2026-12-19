@@ -18,9 +18,12 @@
       {
         "content": "3041071",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CETAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Celtis australis",
-  "eppoCode": "CETAU"
+  "botanicalName": "Celtis australis"
 }

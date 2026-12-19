@@ -18,9 +18,12 @@
       {
         "content": "3041972",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PDLHE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Podophyllum hexandrum",
-  "eppoCode": "PDLHE"
+  "botanicalName": "Podophyllum hexandrum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042085",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANOGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Andropogon glomeratus",
-  "eppoCode": "ANOGL"
+  "botanicalName": "Andropogon glomeratus"
 }

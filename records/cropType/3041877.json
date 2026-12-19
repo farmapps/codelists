@@ -18,9 +18,12 @@
       {
         "content": "3041877",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula trachelium",
-  "eppoCode": "CMPTR"
+  "botanicalName": "Campanula trachelium"
 }

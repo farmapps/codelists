@@ -18,6 +18,10 @@
       {
         "content": "3040895",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARDAN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Arbutus andrachne",
-  "eppoCode": "ARDAN"
+  "botanicalName": "Arbutus andrachne"
 }

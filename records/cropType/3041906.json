@@ -18,9 +18,12 @@
       {
         "content": "3041906",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEEGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Penstemon glaber",
-  "eppoCode": "PEEGL"
+  "botanicalName": "Penstemon glaber"
 }

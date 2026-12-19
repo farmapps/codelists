@@ -19,9 +19,12 @@
       {
         "content": "1030106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LENCU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lens culinaris",
-  "eppoCode": "LENCU"
+  "botanicalName": "Lens culinaris"
 }

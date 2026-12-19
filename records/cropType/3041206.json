@@ -18,9 +18,12 @@
       {
         "content": "3041206",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSCMD",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crataegus x mordensis",
-  "eppoCode": "CSCMD"
+  "botanicalName": "Crataegus x mordensis"
 }

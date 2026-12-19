@@ -18,9 +18,12 @@
       {
         "content": "3041346",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BUJCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Butia capitata",
-  "eppoCode": "BUJCA"
+  "botanicalName": "Butia capitata"
 }

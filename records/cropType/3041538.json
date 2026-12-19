@@ -18,9 +18,12 @@
       {
         "content": "3041538",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GERPH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geranium phaeum",
-  "eppoCode": "GERPH"
+  "botanicalName": "Geranium phaeum"
 }

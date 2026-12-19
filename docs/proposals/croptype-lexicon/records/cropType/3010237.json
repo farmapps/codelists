@@ -18,6 +18,10 @@
       {
         "content": "3010237",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RDXBA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Rhodohypoxis baurii",
-  "eppoCode": "RDXBA"
+  "botanicalName": "Rhodohypoxis baurii"
 }

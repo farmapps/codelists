@@ -19,9 +19,12 @@
       {
         "content": "4020208",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MORSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Morus sp",
-  "eppoCode": "MORSS"
+  "botanicalName": "Morus sp"
 }

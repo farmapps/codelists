@@ -18,9 +18,12 @@
       {
         "content": "3041930",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASSTA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Astilboides tabularis",
-  "eppoCode": "ASSTA"
+  "botanicalName": "Astilboides tabularis"
 }

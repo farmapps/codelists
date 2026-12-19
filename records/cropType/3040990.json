@@ -18,9 +18,12 @@
       {
         "content": "3040990",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYRMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Syringa microphylla",
-  "eppoCode": "SYRMI"
+  "botanicalName": "Syringa microphylla"
 }

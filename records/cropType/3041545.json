@@ -18,9 +18,12 @@
       {
         "content": "3041545",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCBJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Scabiosa japonica",
-  "eppoCode": "SCBJA"
+  "botanicalName": "Scabiosa japonica"
 }

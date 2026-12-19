@@ -18,9 +18,12 @@
       {
         "content": "3040955",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNSG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus sargentii",
-  "eppoCode": "PRNSG"
+  "botanicalName": "Prunus sargentii"
 }

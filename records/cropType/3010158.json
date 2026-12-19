@@ -18,9 +18,12 @@
       {
         "content": "3010158",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CDSQU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Camassia quamash",
-  "eppoCode": "CDSQU"
+  "botanicalName": "Camassia quamash"
 }

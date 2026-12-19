@@ -18,9 +18,12 @@
       {
         "content": "3041101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KERJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Kerria japonica",
-  "eppoCode": "KERJA"
+  "botanicalName": "Kerria japonica"
 }

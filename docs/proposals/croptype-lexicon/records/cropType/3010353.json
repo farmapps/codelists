@@ -18,6 +18,10 @@
       {
         "content": "3010353",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEOOB",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Peperomia obtusifolia",
-  "eppoCode": "PEOOB"
+  "botanicalName": "Peperomia obtusifolia"
 }

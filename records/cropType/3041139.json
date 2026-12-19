@@ -18,9 +18,12 @@
       {
         "content": "3041139",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYRRE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Syringa reflexa",
-  "eppoCode": "SYRRE"
+  "botanicalName": "Syringa reflexa"
 }

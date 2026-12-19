@@ -18,6 +18,10 @@
       {
         "content": "3041579",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GMNDR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Currania dryopteris",
-  "eppoCode": "GMNDR"
+  "botanicalName": "Currania dryopteris"
 }

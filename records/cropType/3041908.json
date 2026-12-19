@@ -18,9 +18,12 @@
       {
         "content": "3041908",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASTER",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Symphyotrichum ericoides",
-  "eppoCode": "ASTER"
+  "botanicalName": "Symphyotrichum ericoides"
 }

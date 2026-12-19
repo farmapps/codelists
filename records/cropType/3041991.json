@@ -18,9 +18,12 @@
       {
         "content": "3041991",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AQIVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aquilegia vulgaris",
-  "eppoCode": "AQIVU"
+  "botanicalName": "Aquilegia vulgaris"
 }

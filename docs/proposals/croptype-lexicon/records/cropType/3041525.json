@@ -18,6 +18,10 @@
       {
         "content": "3041525",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPHCY",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Euphorbia cyparissias",
-  "eppoCode": "EPHCY"
+  "botanicalName": "Euphorbia cyparissias"
 }

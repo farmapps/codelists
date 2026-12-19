@@ -18,9 +18,12 @@
       {
         "content": "3040722",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXDA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix daphnoides",
-  "eppoCode": "SAXDA"
+  "botanicalName": "Salix daphnoides"
 }

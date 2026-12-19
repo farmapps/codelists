@@ -18,6 +18,10 @@
       {
         "content": "3041332",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TSUCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Tsuga canadensis",
-  "eppoCode": "TSUCA"
+  "botanicalName": "Tsuga canadensis"
 }

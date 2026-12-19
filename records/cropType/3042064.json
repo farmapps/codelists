@@ -18,9 +18,12 @@
       {
         "content": "3042064",
         "schemeId": "cl263"
+      },
+      {
+        "content": "WEWMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Welwitschia mirabilis",
-  "eppoCode": "WEWMI"
+  "botanicalName": "Welwitschia mirabilis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041695",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCBCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Scabiosa caucasica",
-  "eppoCode": "SCBCA"
+  "botanicalName": "Scabiosa caucasica"
 }

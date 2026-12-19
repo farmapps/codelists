@@ -18,6 +18,10 @@
       {
         "content": "3041109",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONXY",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Lonicera xylosteum",
-  "eppoCode": "LONXY"
+  "botanicalName": "Lonicera xylosteum"
 }

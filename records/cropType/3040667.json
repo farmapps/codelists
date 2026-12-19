@@ -18,9 +18,12 @@
       {
         "content": "3040667",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYVSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Corylopsis spicata",
-  "eppoCode": "CYVSP"
+  "botanicalName": "Corylopsis spicata"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041960",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYWOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cynoglossum officinale",
-  "eppoCode": "CYWOF"
+  "botanicalName": "Cynoglossum officinale"
 }

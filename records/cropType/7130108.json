@@ -19,9 +19,12 @@
       {
         "content": "7130108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHOLNA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pholiota nameko",
-  "eppoCode": "PHOLNA"
+  "botanicalName": "Pholiota nameko"
 }

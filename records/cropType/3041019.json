@@ -18,9 +18,12 @@
       {
         "content": "3041019",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXRP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix repens",
-  "eppoCode": "SAXRP"
+  "botanicalName": "Salix repens"
 }

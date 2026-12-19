@@ -19,9 +19,12 @@
       {
         "content": "2050311",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SIUSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sium sp",
-  "eppoCode": "SIUSS"
+  "botanicalName": "Sium sp"
 }

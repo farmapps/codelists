@@ -18,9 +18,12 @@
       {
         "content": "3041492",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SNGCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sanguinaria canadensis",
-  "eppoCode": "SNGCA"
+  "botanicalName": "Sanguinaria canadensis"
 }

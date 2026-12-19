@@ -19,9 +19,12 @@
       {
         "content": "5030108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SLYMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Silybum marianum",
-  "eppoCode": "SLYMA"
+  "botanicalName": "Silybum marianum"
 }

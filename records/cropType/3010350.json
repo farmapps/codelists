@@ -18,9 +18,12 @@
       {
         "content": "3010350",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NETGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nertera granadensis",
-  "eppoCode": "NETGR"
+  "botanicalName": "Nertera granadensis"
 }

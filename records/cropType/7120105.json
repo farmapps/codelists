@@ -19,9 +19,12 @@
       {
         "content": "7120105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLEUCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pleurotus cornucopiae",
-  "eppoCode": "PLEUCO"
+  "botanicalName": "Pleurotus cornucopiae"
 }

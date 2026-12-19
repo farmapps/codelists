@@ -18,9 +18,12 @@
       {
         "content": "3040472",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMSME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amsinckia menziesii",
-  "eppoCode": "AMSME"
+  "botanicalName": "Amsinckia menziesii"
 }

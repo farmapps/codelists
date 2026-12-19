@@ -19,9 +19,12 @@
       {
         "content": "4020207",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VACVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vaccinium vitis-idaea",
-  "eppoCode": "VACVI"
+  "botanicalName": "Vaccinium vitis-idaea"
 }

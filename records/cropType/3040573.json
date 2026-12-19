@@ -18,9 +18,12 @@
       {
         "content": "3040573",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HELAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Helianthus argophyllus",
-  "eppoCode": "HELAR"
+  "botanicalName": "Helianthus argophyllus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041698",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAVAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lavandula officinalis",
-  "eppoCode": "LAVAN"
+  "botanicalName": "Lavandula officinalis"
 }

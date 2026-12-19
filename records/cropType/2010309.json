@@ -19,9 +19,12 @@
       {
         "content": "2010309",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUMPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rumex patientia",
-  "eppoCode": "RUMPA"
+  "botanicalName": "Rumex patientia"
 }

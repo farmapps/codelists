@@ -18,6 +18,10 @@
       {
         "content": "3041686",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXHC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Carex hachijoensis",
-  "eppoCode": "CRXHC"
+  "botanicalName": "Carex hachijoensis"
 }

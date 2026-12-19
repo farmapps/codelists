@@ -18,9 +18,12 @@
       {
         "content": "3042119",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IRILV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Iris laevigata",
-  "eppoCode": "IRILV"
+  "botanicalName": "Iris laevigata"
 }

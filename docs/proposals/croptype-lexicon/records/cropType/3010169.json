@@ -18,6 +18,10 @@
       {
         "content": "3010169",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLSD",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Allium scorodoprasum",
-  "eppoCode": "ALLSD"
+  "botanicalName": "Allium scorodoprasum"
 }

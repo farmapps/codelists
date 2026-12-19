@@ -18,9 +18,12 @@
       {
         "content": "3041661",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGVAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Agave americana",
-  "eppoCode": "AGVAM"
+  "botanicalName": "Agave americana"
 }

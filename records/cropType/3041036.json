@@ -18,9 +18,12 @@
       {
         "content": "3041036",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUELB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus libani",
-  "eppoCode": "QUELB"
+  "botanicalName": "Quercus libani"
 }

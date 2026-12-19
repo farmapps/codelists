@@ -18,6 +18,10 @@
       {
         "content": "3041586",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYCO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Glebionis coronarium",
-  "eppoCode": "CHYCO"
+  "botanicalName": "Glebionis coronarium"
 }

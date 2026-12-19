@@ -18,9 +18,12 @@
       {
         "content": "3041813",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYPFL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cyperus involucratus",
-  "eppoCode": "CYPFL"
+  "botanicalName": "Cyperus involucratus"
 }

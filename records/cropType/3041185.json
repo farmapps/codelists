@@ -18,9 +18,12 @@
       {
         "content": "3041185",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPVAG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Spiraea x arguta",
-  "eppoCode": "SPVAG"
+  "botanicalName": "Spiraea x arguta"
 }

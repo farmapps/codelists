@@ -19,9 +19,12 @@
       {
         "content": "8000003",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARTVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Artemisia vulgaris",
-  "eppoCode": "ARTVU"
+  "botanicalName": "Artemisia vulgaris"
 }

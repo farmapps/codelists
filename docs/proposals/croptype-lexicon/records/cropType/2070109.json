@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CYUSC",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006130",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "271"
   },
-  "botanicalName": "Cynara scolymus",
-  "eppoCode": "CYUSC"
+  "botanicalName": "Cynara scolymus"
 }

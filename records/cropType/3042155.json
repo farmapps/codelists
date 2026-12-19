@@ -18,9 +18,12 @@
       {
         "content": "3042155",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPTPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Spartina patens",
-  "eppoCode": "SPTPA"
+  "botanicalName": "Spartina patens"
 }

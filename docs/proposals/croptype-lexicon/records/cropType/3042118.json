@@ -18,6 +18,10 @@
       {
         "content": "3042118",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AAETR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Arisaema triphyllum",
-  "eppoCode": "AAETR"
+  "botanicalName": "Arisaema triphyllum"
 }

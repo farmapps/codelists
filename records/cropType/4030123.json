@@ -19,9 +19,12 @@
       {
         "content": "4030123",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PSIGU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Psidium guajava",
-  "eppoCode": "PSIGU"
+  "botanicalName": "Psidium guajava"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041738",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHYAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Physalis alkekengi",
-  "eppoCode": "PHYAL"
+  "botanicalName": "Physalis alkekengi"
 }

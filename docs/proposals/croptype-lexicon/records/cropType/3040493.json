@@ -18,6 +18,10 @@
       {
         "content": "3040493",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SALSC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Salvia sclarea",
-  "eppoCode": "SALSC"
+  "botanicalName": "Salvia sclarea"
 }

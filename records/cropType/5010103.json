@@ -19,9 +19,12 @@
       {
         "content": "5010103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLTU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium tuberosum",
-  "eppoCode": "ALLTU"
+  "botanicalName": "Allium tuberosum"
 }

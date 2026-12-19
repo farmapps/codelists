@@ -19,6 +19,10 @@
       {
         "content": "5010122",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MENSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "51"
   },
-  "botanicalName": "Mentha sp",
-  "eppoCode": "MENSS"
+  "botanicalName": "Mentha sp"
 }

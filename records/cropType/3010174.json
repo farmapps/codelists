@@ -18,9 +18,12 @@
       {
         "content": "3010174",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BYODI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bryonia dioica",
-  "eppoCode": "BYODI"
+  "botanicalName": "Bryonia dioica"
 }

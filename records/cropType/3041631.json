@@ -18,9 +18,12 @@
       {
         "content": "3041631",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OSMRE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Osmunda regalis",
-  "eppoCode": "OSMRE"
+  "botanicalName": "Osmunda regalis"
 }

@@ -19,9 +19,12 @@
       {
         "content": "5030109",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SVARE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stevia rebaudiana",
-  "eppoCode": "SVARE"
+  "botanicalName": "Stevia rebaudiana"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042087",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DAKMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dactylorhiza majalis",
-  "eppoCode": "DAKMA"
+  "botanicalName": "Dactylorhiza majalis"
 }

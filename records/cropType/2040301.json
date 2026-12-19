@@ -19,9 +19,12 @@
       {
         "content": "2040301",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSPK",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica pekinensis",
-  "eppoCode": "BRSPK"
+  "botanicalName": "Brassica pekinensis"
 }

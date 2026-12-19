@@ -18,9 +18,12 @@
       {
         "content": "3042080",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUNIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Juncus inflexus",
-  "eppoCode": "IUNIN"
+  "botanicalName": "Juncus inflexus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041381",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIURA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus radiata",
-  "eppoCode": "PIURA"
+  "botanicalName": "Pinus radiata"
 }

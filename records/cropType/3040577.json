@@ -18,9 +18,12 @@
       {
         "content": "3040577",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ADOAE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Adonis aestivalis",
-  "eppoCode": "ADOAE"
+  "botanicalName": "Adonis aestivalis"
 }

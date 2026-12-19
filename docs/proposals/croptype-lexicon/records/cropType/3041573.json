@@ -18,6 +18,10 @@
       {
         "content": "3041573",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALCMO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Alchemilla mollis",
-  "eppoCode": "ALCMO"
+  "botanicalName": "Alchemilla mollis"
 }

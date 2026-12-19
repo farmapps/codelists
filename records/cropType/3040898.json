@@ -18,9 +18,12 @@
       {
         "content": "3040898",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BETMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Betula maximowicziana",
-  "eppoCode": "BETMA"
+  "botanicalName": "Betula maximowicziana"
 }

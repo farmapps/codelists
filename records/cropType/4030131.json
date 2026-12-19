@@ -19,9 +19,12 @@
       {
         "content": "4030131",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYJBE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cyphomandra betacea",
-  "eppoCode": "CYJBE"
+  "botanicalName": "Cyphomandra betacea"
 }

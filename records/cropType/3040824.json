@@ -18,9 +18,12 @@
       {
         "content": "3040824",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARPDU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aristolochia macrophylla",
-  "eppoCode": "ARPDU"
+  "botanicalName": "Aristolochia macrophylla"
 }

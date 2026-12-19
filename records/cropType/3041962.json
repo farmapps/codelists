@@ -18,9 +18,12 @@
       {
         "content": "3041962",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANTTI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anthemis tinctoria",
-  "eppoCode": "ANTTI"
+  "botanicalName": "Anthemis tinctoria"
 }

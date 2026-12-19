@@ -18,9 +18,12 @@
       {
         "content": "3010243",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SISCL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sisyrinchium californicum",
-  "eppoCode": "SISCL"
+  "botanicalName": "Sisyrinchium californicum"
 }

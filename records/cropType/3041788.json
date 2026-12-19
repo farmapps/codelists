@@ -18,9 +18,12 @@
       {
         "content": "3041788",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASTNB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Symphyotrichum novi-belgii",
-  "eppoCode": "ASTNB"
+  "botanicalName": "Symphyotrichum novi-belgii"
 }

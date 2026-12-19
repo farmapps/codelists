@@ -18,6 +18,10 @@
       {
         "content": "3040718",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLVMO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Clematis montana",
-  "eppoCode": "CLVMO"
+  "botanicalName": "Clematis montana"
 }

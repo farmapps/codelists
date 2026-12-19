@@ -18,9 +18,12 @@
       {
         "content": "3041524",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AATSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Actaea spicata",
-  "eppoCode": "AATSP"
+  "botanicalName": "Actaea spicata"
 }

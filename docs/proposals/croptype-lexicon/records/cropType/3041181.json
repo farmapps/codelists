@@ -18,6 +18,10 @@
       {
         "content": "3041181",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EIALU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Erica lusitanica",
-  "eppoCode": "EIALU"
+  "botanicalName": "Erica lusitanica"
 }

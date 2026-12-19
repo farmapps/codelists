@@ -18,9 +18,12 @@
       {
         "content": "3042099",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IRIVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Iris virginica",
-  "eppoCode": "IRIVI"
+  "botanicalName": "Iris virginica"
 }

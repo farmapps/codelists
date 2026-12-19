@@ -18,9 +18,12 @@
       {
         "content": "3040815",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PSTME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pseudotsuga menziesii",
-  "eppoCode": "PSTME"
+  "botanicalName": "Pseudotsuga menziesii"
 }

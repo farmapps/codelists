@@ -18,6 +18,10 @@
       {
         "content": "3010173",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMAP",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Anemone apennina",
-  "eppoCode": "ANMAP"
+  "botanicalName": "Anemone apennina"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041901",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DUCIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Duchesnea indica",
-  "eppoCode": "DUCIN"
+  "botanicalName": "Duchesnea indica"
 }

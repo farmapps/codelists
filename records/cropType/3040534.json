@@ -18,9 +18,12 @@
       {
         "content": "3040534",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OSPEK",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Osteospermum ecklonis",
-  "eppoCode": "OSPEK"
+  "botanicalName": "Osteospermum ecklonis"
 }

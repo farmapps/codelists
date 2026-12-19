@@ -18,9 +18,12 @@
       {
         "content": "3010317",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLIRU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Plumeria rubra",
-  "eppoCode": "PLIRU"
+  "botanicalName": "Plumeria rubra"
 }

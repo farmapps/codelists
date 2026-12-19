@@ -18,9 +18,12 @@
       {
         "content": "3041150",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MABRO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Malus x robusta",
-  "eppoCode": "MABRO"
+  "botanicalName": "Malus x robusta"
 }

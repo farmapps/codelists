@@ -18,9 +18,12 @@
       {
         "content": "3041238",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYESS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pyracantha sp",
-  "eppoCode": "PYESS"
+  "botanicalName": "Pyracantha sp"
 }

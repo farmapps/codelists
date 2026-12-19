@@ -18,9 +18,12 @@
       {
         "content": "3041009",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRWAT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cornus alternifolia",
-  "eppoCode": "CRWAT"
+  "botanicalName": "Cornus alternifolia"
 }

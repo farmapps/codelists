@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "VINSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10003714",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Vinca sp",
-  "eppoCode": "VINSS"
+  "botanicalName": "Vinca sp"
 }

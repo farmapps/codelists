@@ -18,9 +18,12 @@
       {
         "content": "3010306",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DJOMU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dionaea muscipula",
-  "eppoCode": "DJOMU"
+  "botanicalName": "Dionaea muscipula"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041352",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAXEU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Larix x marschlinsii",
-  "eppoCode": "LAXEU"
+  "botanicalName": "Larix x marschlinsii"
 }

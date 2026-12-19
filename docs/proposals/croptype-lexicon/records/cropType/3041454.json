@@ -18,6 +18,10 @@
       {
         "content": "3041454",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATADE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Cenolophium denudatum",
-  "eppoCode": "ATADE"
+  "botanicalName": "Cenolophium denudatum"
 }

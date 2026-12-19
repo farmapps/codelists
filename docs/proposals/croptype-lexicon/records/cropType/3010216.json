@@ -18,6 +18,10 @@
       {
         "content": "3010216",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GLACL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Gladiolus x colvillei",
-  "eppoCode": "GLACL"
+  "botanicalName": "Gladiolus x colvillei"
 }

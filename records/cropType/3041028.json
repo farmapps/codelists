@@ -18,9 +18,12 @@
       {
         "content": "3041028",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix pentandra",
-  "eppoCode": "SAXPE"
+  "botanicalName": "Salix pentandra"
 }

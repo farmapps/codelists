@@ -18,9 +18,12 @@
       {
         "content": "3040158",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RIBSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ribes sp",
-  "eppoCode": "RIBSS"
+  "botanicalName": "Ribes sp"
 }

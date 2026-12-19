@@ -18,6 +18,10 @@
       {
         "content": "3010137",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EMUHY",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Eremurus hybrids",
-  "eppoCode": "EMUHY"
+  "botanicalName": "Eremurus hybrids"
 }

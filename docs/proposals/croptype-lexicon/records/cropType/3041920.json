@@ -18,6 +18,10 @@
       {
         "content": "3041920",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACEBU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Acaena buchananii",
-  "eppoCode": "ACEBU"
+  "botanicalName": "Acaena buchananii"
 }

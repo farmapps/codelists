@@ -18,9 +18,12 @@
       {
         "content": "3040138",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EHISS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Echium sp",
-  "eppoCode": "EHISS"
+  "botanicalName": "Echium sp"
 }

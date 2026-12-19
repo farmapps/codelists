@@ -18,6 +18,10 @@
       {
         "content": "3010218",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IRISI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Iris sibirica",
-  "eppoCode": "IRISI"
+  "botanicalName": "Iris sibirica"
 }

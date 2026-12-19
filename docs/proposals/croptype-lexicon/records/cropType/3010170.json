@@ -18,6 +18,10 @@
       {
         "content": "3010170",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLCN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Allium carinatum",
-  "eppoCode": "ALLCN"
+  "botanicalName": "Allium carinatum"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040732",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EYHAR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Brahea armata",
-  "eppoCode": "EYHAR"
+  "botanicalName": "Brahea armata"
 }

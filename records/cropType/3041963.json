@@ -18,9 +18,12 @@
       {
         "content": "3041963",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSBCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crassula coccinea",
-  "eppoCode": "CSBCO"
+  "botanicalName": "Crassula coccinea"
 }

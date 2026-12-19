@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "PYUCO",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10005903",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "411"
   },
-  "botanicalName": "Pyrus communis",
-  "eppoCode": "PYUCO"
+  "botanicalName": "Pyrus communis"
 }

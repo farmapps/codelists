@@ -18,9 +18,12 @@
       {
         "content": "3040447",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LEGSV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Legousia speculum-veneris",
-  "eppoCode": "LEGSV"
+  "botanicalName": "Legousia speculum-veneris"
 }

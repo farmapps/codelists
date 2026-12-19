@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "TAROF",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006089",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "53"
   },
-  "botanicalName": "Taraxacum officinale",
-  "eppoCode": "TAROF"
+  "botanicalName": "Taraxacum officinale"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040789",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PDCSI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Chaenomeles sinensis",
-  "eppoCode": "PDCSI"
+  "botanicalName": "Chaenomeles sinensis"
 }

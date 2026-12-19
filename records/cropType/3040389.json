@@ -18,9 +18,12 @@
       {
         "content": "3040389",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CNWMU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amberboa muricata",
-  "eppoCode": "CNWMU"
+  "botanicalName": "Amberboa muricata"
 }

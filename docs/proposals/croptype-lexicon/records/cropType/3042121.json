@@ -18,6 +18,10 @@
       {
         "content": "3042121",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DYOCT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Dryopteris cristata",
-  "eppoCode": "DYOCT"
+  "botanicalName": "Dryopteris cristata"
 }

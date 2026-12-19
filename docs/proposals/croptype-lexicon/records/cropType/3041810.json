@@ -18,6 +18,10 @@
       {
         "content": "3041810",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CDTSE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Cortaderia selloana",
-  "eppoCode": "CDTSE"
+  "botanicalName": "Cortaderia selloana"
 }

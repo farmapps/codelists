@@ -18,9 +18,12 @@
       {
         "content": "3042096",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LSYAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lysichiton americanus",
-  "eppoCode": "LSYAM"
+  "botanicalName": "Lysichiton americanus"
 }

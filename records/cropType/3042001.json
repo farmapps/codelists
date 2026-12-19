@@ -18,9 +18,12 @@
       {
         "content": "3042001",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SESAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sesleria autumnalis",
-  "eppoCode": "SESAU"
+  "botanicalName": "Sesleria autumnalis"
 }

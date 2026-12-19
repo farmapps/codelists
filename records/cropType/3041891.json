@@ -18,9 +18,12 @@
       {
         "content": "3041891",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BENCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bergenia cordifolia",
-  "eppoCode": "BENCO"
+  "botanicalName": "Bergenia cordifolia"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041603",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MOADI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Monarda didyma",
-  "eppoCode": "MOADI"
+  "botanicalName": "Monarda didyma"
 }

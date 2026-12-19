@@ -18,9 +18,12 @@
       {
         "content": "3010102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DAHSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dahlia sp",
-  "eppoCode": "DAHSS"
+  "botanicalName": "Dahlia sp"
 }

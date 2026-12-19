@@ -18,6 +18,10 @@
       {
         "content": "3040866",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ULEEU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Ulex europaeus",
-  "eppoCode": "ULEEU"
+  "botanicalName": "Ulex europaeus"
 }

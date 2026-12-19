@@ -18,9 +18,12 @@
       {
         "content": "3040206",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VINSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vinca sp",
-  "eppoCode": "VINSS"
+  "botanicalName": "Vinca sp"
 }

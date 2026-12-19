@@ -18,9 +18,12 @@
       {
         "content": "3042149",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LOBCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lobelia cardinalis",
-  "eppoCode": "LOBCA"
+  "botanicalName": "Lobelia cardinalis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042068",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SEPWU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sempervivum wulfenii",
-  "eppoCode": "SEPWU"
+  "botanicalName": "Sempervivum wulfenii"
 }

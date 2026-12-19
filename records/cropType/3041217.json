@@ -18,9 +18,12 @@
       {
         "content": "3041217",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NEISI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Neillia sinensis",
-  "eppoCode": "NEISI"
+  "botanicalName": "Neillia sinensis"
 }

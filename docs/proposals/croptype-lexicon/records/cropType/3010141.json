@@ -18,6 +18,10 @@
       {
         "content": "3010141",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRIPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Fritillaria persica",
-  "eppoCode": "FRIPE"
+  "botanicalName": "Fritillaria persica"
 }

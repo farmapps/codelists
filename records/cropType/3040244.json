@@ -18,9 +18,12 @@
       {
         "content": "3040244",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula sp",
-  "eppoCode": "CMPSS"
+  "botanicalName": "Campanula sp"
 }

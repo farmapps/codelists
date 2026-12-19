@@ -18,9 +18,12 @@
       {
         "content": "3042017",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POISE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Polystichum setiferum",
-  "eppoCode": "POISE"
+  "botanicalName": "Polystichum setiferum"
 }

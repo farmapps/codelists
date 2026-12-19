@@ -18,9 +18,12 @@
       {
         "content": "3041977",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ADIPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Adiantum pedatum",
-  "eppoCode": "ADIPE"
+  "botanicalName": "Adiantum pedatum"
 }

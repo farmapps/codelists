@@ -18,9 +18,12 @@
       {
         "content": "3041948",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TEUSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Teucrium scorodonia",
-  "eppoCode": "TEUSC"
+  "botanicalName": "Teucrium scorodonia"
 }

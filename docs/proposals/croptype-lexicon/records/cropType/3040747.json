@@ -18,6 +18,10 @@
       {
         "content": "3040747",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNEN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Prunus x eminens",
-  "eppoCode": "PRNEN"
+  "botanicalName": "Prunus x eminens"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041469",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MLTME",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Melittis melissophyllum",
-  "eppoCode": "MLTME"
+  "botanicalName": "Melittis melissophyllum"
 }

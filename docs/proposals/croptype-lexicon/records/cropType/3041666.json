@@ -18,6 +18,10 @@
       {
         "content": "3041666",
         "schemeId": "cl263"
+      },
+      {
+        "content": "UVLGR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Uvularia grandiflora",
-  "eppoCode": "UVLGR"
+  "botanicalName": "Uvularia grandiflora"
 }

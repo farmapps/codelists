@@ -18,9 +18,12 @@
       {
         "content": "3042100",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RORAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rorippa amphibia",
-  "eppoCode": "RORAM"
+  "botanicalName": "Rorippa amphibia"
 }

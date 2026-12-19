@@ -18,9 +18,12 @@
       {
         "content": "3041753",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANTNO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chamaemelum nobile",
-  "eppoCode": "ANTNO"
+  "botanicalName": "Chamaemelum nobile"
 }

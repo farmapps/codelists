@@ -18,9 +18,12 @@
       {
         "content": "3041253",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MABSY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Malus sylvestris",
-  "eppoCode": "MABSY"
+  "botanicalName": "Malus sylvestris"
 }

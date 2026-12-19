@@ -18,9 +18,12 @@
       {
         "content": "3041859",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TYPAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phalaris arundinacea",
-  "eppoCode": "TYPAR"
+  "botanicalName": "Phalaris arundinacea"
 }

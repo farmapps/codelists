@@ -18,9 +18,12 @@
       {
         "content": "3040966",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DOSKA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Diospyros kaki",
-  "eppoCode": "DOSKA"
+  "botanicalName": "Diospyros kaki"
 }

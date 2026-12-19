@@ -18,9 +18,12 @@
       {
         "content": "3041188",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEIL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus ilex",
-  "eppoCode": "QUEIL"
+  "botanicalName": "Quercus ilex"
 }

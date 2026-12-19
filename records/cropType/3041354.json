@@ -18,9 +18,12 @@
       {
         "content": "3041354",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RHOJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Azalea japonica",
-  "eppoCode": "RHOJA"
+  "botanicalName": "Azalea japonica"
 }

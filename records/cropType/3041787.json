@@ -18,9 +18,12 @@
       {
         "content": "3041787",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHMTE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phormium tenax",
-  "eppoCode": "PHMTE"
+  "botanicalName": "Phormium tenax"
 }

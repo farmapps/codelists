@@ -18,9 +18,12 @@
       {
         "content": "3040551",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUNAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lunaria annua",
-  "eppoCode": "LUNAN"
+  "botanicalName": "Lunaria annua"
 }

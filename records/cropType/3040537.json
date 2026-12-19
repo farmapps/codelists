@@ -18,9 +18,12 @@
       {
         "content": "3040537",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIISU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Psylliostachys suworowii",
-  "eppoCode": "LIISU"
+  "botanicalName": "Psylliostachys suworowii"
 }

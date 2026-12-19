@@ -19,9 +19,12 @@
       {
         "content": "1060104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRYCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carum carvi",
-  "eppoCode": "CRYCA"
+  "botanicalName": "Carum carvi"
 }

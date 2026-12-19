@@ -18,9 +18,12 @@
       {
         "content": "3040465",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NIGDA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nigella damascena",
-  "eppoCode": "NIGDA"
+  "botanicalName": "Nigella damascena"
 }

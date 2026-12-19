@@ -19,9 +19,12 @@
       {
         "content": "1080109",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TAGER",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tagetes erecta",
-  "eppoCode": "TAGER"
+  "botanicalName": "Tagetes erecta"
 }

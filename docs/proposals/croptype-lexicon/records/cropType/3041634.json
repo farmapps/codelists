@@ -18,6 +18,10 @@
       {
         "content": "3041634",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABHVA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Pleioblastus variegatus",
-  "eppoCode": "ABHVA"
+  "botanicalName": "Pleioblastus variegatus"
 }

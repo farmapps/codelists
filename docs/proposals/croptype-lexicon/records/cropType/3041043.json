@@ -18,6 +18,10 @@
       {
         "content": "3041043",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DOSLO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Diospyros lotus",
-  "eppoCode": "DOSLO"
+  "botanicalName": "Diospyros lotus"
 }

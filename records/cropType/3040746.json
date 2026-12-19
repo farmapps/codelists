@@ -18,9 +18,12 @@
       {
         "content": "3040746",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLTHY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Platanus x hispanica",
-  "eppoCode": "PLTHY"
+  "botanicalName": "Platanus x hispanica"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040804",
         "schemeId": "cl263"
+      },
+      {
+        "content": "WEGFL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Weigela florida",
-  "eppoCode": "WEGFL"
+  "botanicalName": "Weigela florida"
 }

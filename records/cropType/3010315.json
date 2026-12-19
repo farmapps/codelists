@@ -18,9 +18,12 @@
       {
         "content": "3010315",
         "schemeId": "cl263"
+      },
+      {
+        "content": "UCCEP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Yucca gigantea",
-  "eppoCode": "UCCEP"
+  "botanicalName": "Yucca gigantea"
 }

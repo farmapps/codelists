@@ -18,6 +18,10 @@
       {
         "content": "3041550",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POLAF",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Persicaria affinis",
-  "eppoCode": "POLAF"
+  "botanicalName": "Persicaria affinis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040710",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POPTC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Populus trichocarpa",
-  "eppoCode": "POPTC"
+  "botanicalName": "Populus trichocarpa"
 }

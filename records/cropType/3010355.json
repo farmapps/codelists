@@ -18,9 +18,12 @@
       {
         "content": "3010355",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIOBI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Philodendron bipinnatifidum",
-  "eppoCode": "PIOBI"
+  "botanicalName": "Philodendron bipinnatifidum"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041655",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYSR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Leucanthemella serotina",
-  "eppoCode": "CHYSR"
+  "botanicalName": "Leucanthemella serotina"
 }

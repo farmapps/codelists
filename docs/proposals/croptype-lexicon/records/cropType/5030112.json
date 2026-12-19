@@ -19,6 +19,10 @@
       {
         "content": "5030112",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLASS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "53"
   },
-  "botanicalName": "Plantago sp",
-  "eppoCode": "PLASS"
+  "botanicalName": "Plantago sp"
 }

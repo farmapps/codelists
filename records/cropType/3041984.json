@@ -18,9 +18,12 @@
       {
         "content": "3041984",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANRSY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anthriscus sylvestris",
-  "eppoCode": "ANRSY"
+  "botanicalName": "Anthriscus sylvestris"
 }

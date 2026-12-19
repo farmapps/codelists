@@ -18,9 +18,12 @@
       {
         "content": "3041339",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus sp",
-  "eppoCode": "PIUSS"
+  "botanicalName": "Pinus sp"
 }

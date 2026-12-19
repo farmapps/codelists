@@ -18,9 +18,12 @@
       {
         "content": "3010227",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DRMPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dierama pulcherrimum",
-  "eppoCode": "DRMPU"
+  "botanicalName": "Dierama pulcherrimum"
 }

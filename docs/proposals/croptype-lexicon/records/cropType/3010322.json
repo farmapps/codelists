@@ -18,6 +18,10 @@
       {
         "content": "3010322",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FIUBE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Ficus benjamina",
-  "eppoCode": "FIUBE"
+  "botanicalName": "Ficus benjamina"
 }

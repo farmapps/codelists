@@ -18,9 +18,12 @@
       {
         "content": "3041520",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CJOSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chionochloa sp",
-  "eppoCode": "CJOSS"
+  "botanicalName": "Chionochloa sp"
 }

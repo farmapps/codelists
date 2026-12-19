@@ -18,9 +18,12 @@
       {
         "content": "3041197",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPVCI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Spiraea cinerea",
-  "eppoCode": "SPVCI"
+  "botanicalName": "Spiraea cinerea"
 }

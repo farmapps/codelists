@@ -18,9 +18,12 @@
       {
         "content": "3040589",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula patula",
-  "eppoCode": "CMPPA"
+  "botanicalName": "Campanula patula"
 }

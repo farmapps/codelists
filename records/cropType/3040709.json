@@ -18,9 +18,12 @@
       {
         "content": "3040709",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RHUTY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rhus typhina",
-  "eppoCode": "RHUTY"
+  "botanicalName": "Rhus typhina"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041706",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SLJCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Scopolia carniolica",
-  "eppoCode": "SLJCA"
+  "botanicalName": "Scopolia carniolica"
 }

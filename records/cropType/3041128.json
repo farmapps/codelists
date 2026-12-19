@@ -18,9 +18,12 @@
       {
         "content": "3041128",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix alba",
-  "eppoCode": "SAXAL"
+  "botanicalName": "Salix alba"
 }

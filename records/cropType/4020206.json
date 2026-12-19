@@ -19,9 +19,12 @@
       {
         "content": "4020206",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VACMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vaccinium macrocarpon",
-  "eppoCode": "VACMA"
+  "botanicalName": "Vaccinium macrocarpon"
 }

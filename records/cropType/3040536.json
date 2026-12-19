@@ -18,9 +18,12 @@
       {
         "content": "3040536",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PELZN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pelargonium zonale",
-  "eppoCode": "PELZN"
+  "botanicalName": "Pelargonium zonale"
 }

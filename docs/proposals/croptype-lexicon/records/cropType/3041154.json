@@ -18,6 +18,10 @@
       {
         "content": "3041154",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYUCN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Pyrus x canescens",
-  "eppoCode": "PYUCN"
+  "botanicalName": "Pyrus x canescens"
 }

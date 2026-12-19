@@ -18,6 +18,10 @@
       {
         "content": "3010235",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PINPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Pinellia pedatisecta",
-  "eppoCode": "PINPE"
+  "botanicalName": "Pinellia pedatisecta"
 }

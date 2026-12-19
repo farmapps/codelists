@@ -18,9 +18,12 @@
       {
         "content": "3042082",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACSGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acorus gramineus",
-  "eppoCode": "ACSGR"
+  "botanicalName": "Acorus gramineus"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041824",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PSSJA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Pseudosasa japonica",
-  "eppoCode": "PSSJA"
+  "botanicalName": "Pseudosasa japonica"
 }

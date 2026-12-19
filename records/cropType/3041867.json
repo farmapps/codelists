@@ -18,9 +18,12 @@
       {
         "content": "3041867",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYTVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lythrum virgatum",
-  "eppoCode": "LYTVI"
+  "botanicalName": "Lythrum virgatum"
 }

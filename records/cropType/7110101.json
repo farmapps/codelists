@@ -19,9 +19,12 @@
       {
         "content": "7110101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGARAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Agaricus arvensis",
-  "eppoCode": "AGARAR"
+  "botanicalName": "Agaricus arvensis"
 }

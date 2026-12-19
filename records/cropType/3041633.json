@@ -18,9 +18,12 @@
       {
         "content": "3041633",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arctanthemum arcticum",
-  "eppoCode": "CHYAR"
+  "botanicalName": "Arctanthemum arcticum"
 }

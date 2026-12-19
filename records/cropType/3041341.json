@@ -18,9 +18,12 @@
       {
         "content": "3041341",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNTE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus tenella",
-  "eppoCode": "PRNTE"
+  "botanicalName": "Prunus tenella"
 }

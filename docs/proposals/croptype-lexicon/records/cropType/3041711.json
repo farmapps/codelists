@@ -18,6 +18,10 @@
       {
         "content": "3041711",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FIIVU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Filipendula vulgaris",
-  "eppoCode": "FIIVU"
+  "botanicalName": "Filipendula vulgaris"
 }

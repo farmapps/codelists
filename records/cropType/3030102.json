@@ -18,9 +18,12 @@
       {
         "content": "3030102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSCN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa canina",
-  "eppoCode": "ROSCN"
+  "botanicalName": "Rosa canina"
 }

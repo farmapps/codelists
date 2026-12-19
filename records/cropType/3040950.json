@@ -18,9 +18,12 @@
       {
         "content": "3040950",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MSPGE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Morus bombycis",
-  "eppoCode": "MSPGE"
+  "botanicalName": "Morus bombycis"
 }

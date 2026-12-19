@@ -18,9 +18,12 @@
       {
         "content": "3041373",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUPHO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Juniperus horizontalis",
-  "eppoCode": "IUPHO"
+  "botanicalName": "Juniperus horizontalis"
 }

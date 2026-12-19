@@ -18,9 +18,12 @@
       {
         "content": "3040920",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAGBR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Magnolia x brooklynensis",
-  "eppoCode": "MAGBR"
+  "botanicalName": "Magnolia x brooklynensis"
 }

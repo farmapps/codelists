@@ -18,6 +18,10 @@
       {
         "content": "3010212",
         "schemeId": "cl263"
+      },
+      {
+        "content": "COYFL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Corydalis flexuosa",
-  "eppoCode": "COYFL"
+  "botanicalName": "Corydalis flexuosa"
 }

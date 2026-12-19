@@ -18,6 +18,10 @@
       {
         "content": "3041563",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPMSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Epimedium sp",
-  "eppoCode": "EPMSS"
+  "botanicalName": "Epimedium sp"
 }

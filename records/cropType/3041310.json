@@ -18,9 +18,12 @@
       {
         "content": "3041310",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABUSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Abutilon sp",
-  "eppoCode": "ABUSS"
+  "botanicalName": "Abutilon sp"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041714",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BPTSA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Buphthalmum salicifolium",
-  "eppoCode": "BPTSA"
+  "botanicalName": "Buphthalmum salicifolium"
 }

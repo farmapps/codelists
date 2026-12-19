@@ -18,9 +18,12 @@
       {
         "content": "3040897",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXEL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix eleagnos",
-  "eppoCode": "SAXEL"
+  "botanicalName": "Salix eleagnos"
 }

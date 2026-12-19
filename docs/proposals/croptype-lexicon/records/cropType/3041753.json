@@ -18,6 +18,10 @@
       {
         "content": "3041753",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANTNO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Chamaemelum nobile",
-  "eppoCode": "ANTNO"
+  "botanicalName": "Chamaemelum nobile"
 }

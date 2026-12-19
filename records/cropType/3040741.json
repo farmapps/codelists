@@ -18,9 +18,12 @@
       {
         "content": "3040741",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ITEVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Itea virginica",
-  "eppoCode": "ITEVI"
+  "botanicalName": "Itea virginica"
 }

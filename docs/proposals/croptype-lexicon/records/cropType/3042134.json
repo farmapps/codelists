@@ -18,6 +18,10 @@
       {
         "content": "3042134",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SONPA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Sonchus palustris",
-  "eppoCode": "SONPA"
+  "botanicalName": "Sonchus palustris"
 }

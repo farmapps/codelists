@@ -19,9 +19,12 @@
       {
         "content": "4030129",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NEELA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nephelium lappaceum",
-  "eppoCode": "NEELA"
+  "botanicalName": "Nephelium lappaceum"
 }

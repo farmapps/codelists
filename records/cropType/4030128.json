@@ -19,9 +19,12 @@
       {
         "content": "4030128",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIAPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carica papaya",
-  "eppoCode": "CIAPA"
+  "botanicalName": "Carica papaya"
 }

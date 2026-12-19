@@ -18,9 +18,12 @@
       {
         "content": "3041744",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LRIMU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Liriope muscari",
-  "eppoCode": "LRIMU"
+  "botanicalName": "Liriope muscari"
 }

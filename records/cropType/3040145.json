@@ -18,9 +18,12 @@
       {
         "content": "3040145",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FIUSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ficus sp",
-  "eppoCode": "FIUSS"
+  "botanicalName": "Ficus sp"
 }

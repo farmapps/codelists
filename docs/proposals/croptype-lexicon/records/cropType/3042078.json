@@ -18,6 +18,10 @@
       {
         "content": "3042078",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VERBE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Veronica beccabunga",
-  "eppoCode": "VERBE"
+  "botanicalName": "Veronica beccabunga"
 }

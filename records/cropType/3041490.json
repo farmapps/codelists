@@ -18,9 +18,12 @@
       {
         "content": "3041490",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IMPCY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Imperata cylindrica",
-  "eppoCode": "IMPCY"
+  "botanicalName": "Imperata cylindrica"
 }

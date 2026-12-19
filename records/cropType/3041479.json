@@ -18,9 +18,12 @@
       {
         "content": "3041479",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MEPBE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Meconopsis betonicifolia",
-  "eppoCode": "MEPBE"
+  "botanicalName": "Meconopsis betonicifolia"
 }

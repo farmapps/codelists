@@ -18,9 +18,12 @@
       {
         "content": "3040591",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IBEAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Iberis amara",
-  "eppoCode": "IBEAM"
+  "botanicalName": "Iberis amara"
 }

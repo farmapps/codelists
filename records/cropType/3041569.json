@@ -18,9 +18,12 @@
       {
         "content": "3041569",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STABY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stachys byzantina",
-  "eppoCode": "STABY"
+  "botanicalName": "Stachys byzantina"
 }

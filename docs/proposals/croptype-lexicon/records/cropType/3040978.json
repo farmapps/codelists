@@ -18,6 +18,10 @@
       {
         "content": "3040978",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXVI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Salix viminalis",
-  "eppoCode": "SAXVI"
+  "botanicalName": "Salix viminalis"
 }

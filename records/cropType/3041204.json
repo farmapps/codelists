@@ -18,9 +18,12 @@
       {
         "content": "3041204",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRTA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer tataricum",
-  "eppoCode": "ACRTA"
+  "botanicalName": "Acer tataricum"
 }

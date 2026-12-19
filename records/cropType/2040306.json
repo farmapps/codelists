@@ -19,9 +19,12 @@
       {
         "content": "2040306",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSNR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica narinosa",
-  "eppoCode": "BRSNR"
+  "botanicalName": "Brassica narinosa"
 }

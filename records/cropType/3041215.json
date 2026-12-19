@@ -18,9 +18,12 @@
       {
         "content": "3041215",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMITA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campsis x tagliabuana",
-  "eppoCode": "CMITA"
+  "botanicalName": "Campsis x tagliabuana"
 }

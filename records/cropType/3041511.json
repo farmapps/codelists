@@ -18,9 +18,12 @@
       {
         "content": "3041511",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLLHU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phyllostachys humilis",
-  "eppoCode": "PLLHU"
+  "botanicalName": "Phyllostachys humilis"
 }

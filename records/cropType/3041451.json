@@ -18,9 +18,12 @@
       {
         "content": "3041451",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POHMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Polypogon monspeliensis",
-  "eppoCode": "POHMO"
+  "botanicalName": "Polypogon monspeliensis"
 }

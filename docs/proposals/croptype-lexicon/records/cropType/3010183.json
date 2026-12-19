@@ -18,6 +18,10 @@
       {
         "content": "3010183",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLOR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Allium oreophilum",
-  "eppoCode": "ALLOR"
+  "botanicalName": "Allium oreophilum"
 }

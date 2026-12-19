@@ -18,9 +18,12 @@
       {
         "content": "3010307",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ADFOB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Adenium obesum",
-  "eppoCode": "ADFOB"
+  "botanicalName": "Adenium obesum"
 }

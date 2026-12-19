@@ -18,9 +18,12 @@
       {
         "content": "3041396",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CALCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Calycanthus chinensis",
-  "eppoCode": "CALCH"
+  "botanicalName": "Calycanthus chinensis"
 }

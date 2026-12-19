@@ -19,9 +19,12 @@
       {
         "content": "4030103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUGRE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Juglans regia",
-  "eppoCode": "IUGRE"
+  "botanicalName": "Juglans regia"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040146",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ERISS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Erigeron sp",
-  "eppoCode": "ERISS"
+  "botanicalName": "Erigeron sp"
 }

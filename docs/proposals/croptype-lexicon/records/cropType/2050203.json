@@ -20,6 +20,10 @@
       {
         "content": "2050203",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PARCT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -35,6 +39,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "252"
   },
-  "botanicalName": "Petroselinum crispum var. tuberosum",
-  "eppoCode": "PARCT"
+  "botanicalName": "Petroselinum crispum var. tuberosum"
 }

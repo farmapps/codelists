@@ -18,9 +18,12 @@
       {
         "content": "3042035",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HENSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Helenium sp",
-  "eppoCode": "HENSS"
+  "botanicalName": "Helenium sp"
 }

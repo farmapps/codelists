@@ -18,6 +18,10 @@
       {
         "content": "3041927",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLMAC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Calamagrostis acutiflora",
-  "eppoCode": "CLMAC"
+  "botanicalName": "Calamagrostis acutiflora"
 }

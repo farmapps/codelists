@@ -18,9 +18,12 @@
       {
         "content": "3041702",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PERSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Petrorhagia saxifraga",
-  "eppoCode": "PERSA"
+  "botanicalName": "Petrorhagia saxifraga"
 }

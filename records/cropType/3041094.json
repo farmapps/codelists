@@ -18,9 +18,12 @@
       {
         "content": "3041094",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MABFB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Malus floribunda",
-  "eppoCode": "MABFB"
+  "botanicalName": "Malus floribunda"
 }

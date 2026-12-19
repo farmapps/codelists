@@ -18,9 +18,12 @@
       {
         "content": "3041271",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBBO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viburnum x bodnantense",
-  "eppoCode": "VIBBO"
+  "botanicalName": "Viburnum x bodnantense"
 }

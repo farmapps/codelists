@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "BRMSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006584",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Bromelia sp",
-  "eppoCode": "BRMSS"
+  "botanicalName": "Bromelia sp"
 }

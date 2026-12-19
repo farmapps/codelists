@@ -18,9 +18,12 @@
       {
         "content": "3040909",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NANDO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nandina domestica",
-  "eppoCode": "NANDO"
+  "botanicalName": "Nandina domestica"
 }

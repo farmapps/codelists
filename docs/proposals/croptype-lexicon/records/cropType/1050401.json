@@ -19,6 +19,10 @@
       {
         "content": "1050401",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KOLSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "154"
   },
-  "botanicalName": "Koeleria glauca",
-  "eppoCode": "KOLSS"
+  "botanicalName": "Koeleria glauca"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041439",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OMPVE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Omphalodes verna",
-  "eppoCode": "OMPVE"
+  "botanicalName": "Omphalodes verna"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3010321",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZEBPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Zebrina pendula",
-  "eppoCode": "ZEBPE"
+  "botanicalName": "Zebrina pendula"
 }

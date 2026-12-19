@@ -18,9 +18,12 @@
       {
         "content": "3010312",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NEHEX",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nephrolepis exaltata",
-  "eppoCode": "NEHEX"
+  "botanicalName": "Nephrolepis exaltata"
 }

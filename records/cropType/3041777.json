@@ -18,9 +18,12 @@
       {
         "content": "3041777",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ADXMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Adoxa moschatellina",
-  "eppoCode": "ADXMO"
+  "botanicalName": "Adoxa moschatellina"
 }

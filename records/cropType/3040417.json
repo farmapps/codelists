@@ -18,9 +18,12 @@
       {
         "content": "3040417",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPLOL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Spilanthes oleracea",
-  "eppoCode": "SPLOL"
+  "botanicalName": "Spilanthes oleracea"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3010319",
         "schemeId": "cl263"
+      },
+      {
+        "content": "COFAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Coffea arabica",
-  "eppoCode": "COFAR"
+  "botanicalName": "Coffea arabica"
 }

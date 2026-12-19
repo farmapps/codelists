@@ -18,9 +18,12 @@
       {
         "content": "3040676",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMELM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amelanchier lamarckii",
-  "eppoCode": "AMELM"
+  "botanicalName": "Amelanchier lamarckii"
 }

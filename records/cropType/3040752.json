@@ -18,9 +18,12 @@
       {
         "content": "3040752",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PAOSU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Paeonia suffruticosa",
-  "eppoCode": "PAOSU"
+  "botanicalName": "Paeonia suffruticosa"
 }

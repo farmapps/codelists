@@ -18,9 +18,12 @@
       {
         "content": "3041382",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHCNO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Xanthocyparis nootkatensis",
-  "eppoCode": "CHCNO"
+  "botanicalName": "Xanthocyparis nootkatensis"
 }

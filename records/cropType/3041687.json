@@ -18,9 +18,12 @@
       {
         "content": "3041687",
         "schemeId": "cl263"
+      },
+      {
+        "content": "APNLU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Asphodeline lutea",
-  "eppoCode": "APNLU"
+  "botanicalName": "Asphodeline lutea"
 }

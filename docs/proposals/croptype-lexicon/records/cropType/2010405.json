@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ERUVE",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006088",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "214"
   },
-  "botanicalName": "Eruca vesicaria subsp. sativa",
-  "eppoCode": "ERUVE"
+  "botanicalName": "Eruca vesicaria subsp. sativa"
 }

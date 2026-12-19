@@ -18,6 +18,10 @@
       {
         "content": "3042160",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYLFO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Symplocarpus foetidus",
-  "eppoCode": "SYLFO"
+  "botanicalName": "Symplocarpus foetidus"
 }

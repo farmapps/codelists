@@ -18,9 +18,12 @@
       {
         "content": "3041181",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EIALU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Erica lusitanica",
-  "eppoCode": "EIALU"
+  "botanicalName": "Erica lusitanica"
 }

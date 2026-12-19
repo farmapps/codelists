@@ -18,9 +18,12 @@
       {
         "content": "3040878",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EIATT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Erica tetralix",
-  "eppoCode": "EIATT"
+  "botanicalName": "Erica tetralix"
 }

@@ -19,9 +19,12 @@
       {
         "content": "2070104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "APUGD",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Apium graveolens var. dulce",
-  "eppoCode": "APUGD"
+  "botanicalName": "Apium graveolens var. dulce"
 }

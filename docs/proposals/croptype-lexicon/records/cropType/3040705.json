@@ -18,6 +18,10 @@
       {
         "content": "3040705",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DEAFA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Decaisnea fargesii",
-  "eppoCode": "DEAFA"
+  "botanicalName": "Decaisnea fargesii"
 }

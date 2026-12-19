@@ -18,9 +18,12 @@
       {
         "content": "3040739",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CXIAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Colutea arborescens",
-  "eppoCode": "CXIAR"
+  "botanicalName": "Colutea arborescens"
 }

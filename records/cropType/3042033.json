@@ -18,9 +18,12 @@
       {
         "content": "3042033",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KASIC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Kalimeris incisa",
-  "eppoCode": "KASIC"
+  "botanicalName": "Kalimeris incisa"
 }

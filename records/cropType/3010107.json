@@ -18,9 +18,12 @@
       {
         "content": "3010107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TULSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tulipa sp",
-  "eppoCode": "TULSS"
+  "botanicalName": "Tulipa sp"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041011",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EMPHI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Empetrum nigrum",
-  "eppoCode": "EMPHI"
+  "botanicalName": "Empetrum nigrum"
 }

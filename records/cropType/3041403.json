@@ -18,9 +18,12 @@
       {
         "content": "3041403",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUWA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus wallichiana",
-  "eppoCode": "PIUWA"
+  "botanicalName": "Pinus wallichiana"
 }

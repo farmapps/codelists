@@ -18,9 +18,12 @@
       {
         "content": "3040892",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LABWA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Laburnum x watereri",
-  "eppoCode": "LABWA"
+  "botanicalName": "Laburnum x watereri"
 }

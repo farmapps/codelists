@@ -18,9 +18,12 @@
       {
         "content": "3041144",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POPBE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Populus x berolinensis",
-  "eppoCode": "POPBE"
+  "botanicalName": "Populus x berolinensis"
 }

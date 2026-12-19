@@ -19,9 +19,12 @@
       {
         "content": "2010304",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEAVV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Beta vulgaris",
-  "eppoCode": "BEAVV"
+  "botanicalName": "Beta vulgaris"
 }

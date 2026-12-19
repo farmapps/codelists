@@ -18,9 +18,12 @@
       {
         "content": "3040218",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CAZSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Calceolaria sp",
-  "eppoCode": "CAZSS"
+  "botanicalName": "Calceolaria sp"
 }

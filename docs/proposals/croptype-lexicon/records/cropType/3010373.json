@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "DRNSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006616",
         "schemeId": "gs1-gpc"
       }
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "34"
   },
-  "botanicalName": "Dracaena sp",
-  "eppoCode": "DRNSS"
+  "botanicalName": "Dracaena sp"
 }

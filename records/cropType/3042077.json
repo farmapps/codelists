@@ -18,9 +18,12 @@
       {
         "content": "3042077",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IRIVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Iris versicolor",
-  "eppoCode": "IRIVE"
+  "botanicalName": "Iris versicolor"
 }

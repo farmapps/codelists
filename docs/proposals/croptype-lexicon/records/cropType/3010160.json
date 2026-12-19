@@ -18,6 +18,10 @@
       {
         "content": "3010160",
         "schemeId": "cl263"
+      },
+      {
+        "content": "COYCV",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Corydalis cava",
-  "eppoCode": "COYCV"
+  "botanicalName": "Corydalis cava"
 }

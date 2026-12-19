@@ -18,9 +18,12 @@
       {
         "content": "3041389",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus sp",
-  "eppoCode": "PRNSS"
+  "botanicalName": "Prunus sp"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040908",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AILAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ailanthus altissima",
-  "eppoCode": "AILAL"
+  "botanicalName": "Ailanthus altissima"
 }

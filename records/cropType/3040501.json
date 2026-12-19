@@ -18,9 +18,12 @@
       {
         "content": "3040501",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANCCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anchusa capensis",
-  "eppoCode": "ANCCA"
+  "botanicalName": "Anchusa capensis"
 }

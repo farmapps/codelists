@@ -18,9 +18,12 @@
       {
         "content": "3041650",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SNTCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Santolina chamaecyparissus",
-  "eppoCode": "SNTCH"
+  "botanicalName": "Santolina chamaecyparissus"
 }

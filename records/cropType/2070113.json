@@ -19,9 +19,12 @@
       {
         "content": "2070113",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYGCI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cymbopogon citratus",
-  "eppoCode": "CYGCI"
+  "botanicalName": "Cymbopogon citratus"
 }

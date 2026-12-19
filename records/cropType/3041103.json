@@ -18,9 +18,12 @@
       {
         "content": "3041103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRWCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cornus controversa",
-  "eppoCode": "CRWCO"
+  "botanicalName": "Cornus controversa"
 }

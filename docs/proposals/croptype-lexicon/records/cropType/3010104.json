@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "HYAOR",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006647",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Hyacinthus orientalis",
-  "eppoCode": "HYAOR"
+  "botanicalName": "Hyacinthus orientalis"
 }

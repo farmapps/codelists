@@ -21,9 +21,12 @@
       {
         "content": "1030109",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIBSZ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pisum sativum subsp. sativum convar. axiphium",
-  "eppoCode": "PIBSZ"
+  "botanicalName": "Pisum sativum subsp. sativum convar. axiphium"
 }

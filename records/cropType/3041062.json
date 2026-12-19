@@ -18,9 +18,12 @@
       {
         "content": "3041062",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUPSQ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Juniperus squamata",
-  "eppoCode": "IUPSQ"
+  "botanicalName": "Juniperus squamata"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042165",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LOBSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lobelia splendens",
-  "eppoCode": "LOBSP"
+  "botanicalName": "Lobelia splendens"
 }

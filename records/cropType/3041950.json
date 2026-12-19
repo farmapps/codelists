@@ -18,9 +18,12 @@
       {
         "content": "3041950",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BLLPS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ballota pseudodictamnus",
-  "eppoCode": "BLLPS"
+  "botanicalName": "Ballota pseudodictamnus"
 }

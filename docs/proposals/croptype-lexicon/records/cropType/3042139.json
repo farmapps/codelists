@@ -18,6 +18,10 @@
       {
         "content": "3042139",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXAF",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Carex acutiformis",
-  "eppoCode": "CRXAF"
+  "botanicalName": "Carex acutiformis"
 }

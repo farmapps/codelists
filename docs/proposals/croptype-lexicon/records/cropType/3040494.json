@@ -18,6 +18,10 @@
       {
         "content": "3040494",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ERIKA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Erigeron karvinskianus",
-  "eppoCode": "ERIKA"
+  "botanicalName": "Erigeron karvinskianus"
 }

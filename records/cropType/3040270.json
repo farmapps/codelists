@@ -18,9 +18,12 @@
       {
         "content": "3040270",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHNFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Photinia x fraseri",
-  "eppoCode": "PHNFR"
+  "botanicalName": "Photinia x fraseri"
 }

@@ -19,9 +19,12 @@
       {
         "content": "4010206",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNPS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus persica",
-  "eppoCode": "PRNPS"
+  "botanicalName": "Prunus persica"
 }

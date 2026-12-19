@@ -19,9 +19,12 @@
       {
         "content": "7130107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GANOLU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ganoderma lucidum",
-  "eppoCode": "GANOLU"
+  "botanicalName": "Ganoderma lucidum"
 }

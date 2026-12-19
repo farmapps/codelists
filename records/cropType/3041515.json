@@ -18,9 +18,12 @@
       {
         "content": "3041515",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RMNCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Romneya coulteri",
-  "eppoCode": "RMNCO"
+  "botanicalName": "Romneya coulteri"
 }

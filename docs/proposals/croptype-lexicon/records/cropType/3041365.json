@@ -18,6 +18,10 @@
       {
         "content": "3041365",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LEQSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Leucadendron sp",
-  "eppoCode": "LEQSS"
+  "botanicalName": "Leucadendron sp"
 }

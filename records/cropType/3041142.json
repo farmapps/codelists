@@ -18,9 +18,12 @@
       {
         "content": "3041142",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIEOM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Picea omorika",
-  "eppoCode": "PIEOM"
+  "botanicalName": "Picea omorika"
 }

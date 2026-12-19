@@ -19,9 +19,12 @@
       {
         "content": "4030136",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYAIL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carya illinoinensis",
-  "eppoCode": "CYAIL"
+  "botanicalName": "Carya illinoinensis"
 }

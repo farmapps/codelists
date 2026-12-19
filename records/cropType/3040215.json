@@ -18,9 +18,12 @@
       {
         "content": "3040215",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TOPMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tropaeolum majus",
-  "eppoCode": "TOPMA"
+  "botanicalName": "Tropaeolum majus"
 }

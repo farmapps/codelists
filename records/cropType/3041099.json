@@ -18,9 +18,12 @@
       {
         "content": "3041099",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTLER",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Catalpa x erubescens",
-  "eppoCode": "CTLER"
+  "botanicalName": "Catalpa x erubescens"
 }

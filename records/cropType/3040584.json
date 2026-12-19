@@ -18,9 +18,12 @@
       {
         "content": "3040584",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCBAT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sixalix atropurpurea",
-  "eppoCode": "SCBAT"
+  "botanicalName": "Sixalix atropurpurea"
 }

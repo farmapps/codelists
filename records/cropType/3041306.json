@@ -18,9 +18,12 @@
       {
         "content": "3041306",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUIT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorbus intermedia",
-  "eppoCode": "SOUIT"
+  "botanicalName": "Sorbus intermedia"
 }

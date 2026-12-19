@@ -18,9 +18,12 @@
       {
         "content": "3010348",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TLDXE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tillandsia xerographica",
-  "eppoCode": "TLDXE"
+  "botanicalName": "Tillandsia xerographica"
 }

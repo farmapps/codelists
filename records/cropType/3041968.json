@@ -18,9 +18,12 @@
       {
         "content": "3041968",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MTSVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mertensia virginica",
-  "eppoCode": "MTSVI"
+  "botanicalName": "Mertensia virginica"
 }

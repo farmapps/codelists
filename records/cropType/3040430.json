@@ -18,9 +18,12 @@
       {
         "content": "3040430",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POXDR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phlox drummondii",
-  "eppoCode": "POXDR"
+  "botanicalName": "Phlox drummondii"
 }

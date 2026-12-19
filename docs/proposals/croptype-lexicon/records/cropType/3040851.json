@@ -18,6 +18,10 @@
       {
         "content": "3040851",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRAAR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Caragana arborescens",
-  "eppoCode": "CRAAR"
+  "botanicalName": "Caragana arborescens"
 }

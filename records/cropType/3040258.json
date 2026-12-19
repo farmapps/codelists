@@ -18,9 +18,12 @@
       {
         "content": "3040258",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VRISS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vriesea sp",
-  "eppoCode": "VRISS"
+  "botanicalName": "Vriesea sp"
 }

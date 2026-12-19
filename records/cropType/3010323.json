@@ -18,9 +18,12 @@
       {
         "content": "3010323",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AURAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anthurium andraeanum",
-  "eppoCode": "AURAN"
+  "botanicalName": "Anthurium andraeanum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041495",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BOHSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Boehmeria sp",
-  "eppoCode": "BOHSS"
+  "botanicalName": "Boehmeria sp"
 }

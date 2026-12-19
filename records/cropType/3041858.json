@@ -18,9 +18,12 @@
       {
         "content": "3041858",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHRCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phragmites australis",
-  "eppoCode": "PHRCO"
+  "botanicalName": "Phragmites australis"
 }

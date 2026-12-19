@@ -18,6 +18,10 @@
       {
         "content": "3041300",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MORNI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Morus nigra",
-  "eppoCode": "MORNI"
+  "botanicalName": "Morus nigra"
 }

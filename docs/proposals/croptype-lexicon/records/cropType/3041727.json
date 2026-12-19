@@ -18,6 +18,10 @@
       {
         "content": "3041727",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MRJLO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Morina longifolia",
-  "eppoCode": "MRJLO"
+  "botanicalName": "Morina longifolia"
 }

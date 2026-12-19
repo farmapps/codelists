@@ -18,6 +18,10 @@
       {
         "content": "3041615",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POIPB",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Polystichum polyblepharum",
-  "eppoCode": "POIPB"
+  "botanicalName": "Polystichum polyblepharum"
 }

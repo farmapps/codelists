@@ -18,9 +18,12 @@
       {
         "content": "3041462",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACUMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acanthus mollis",
-  "eppoCode": "ACUMO"
+  "botanicalName": "Acanthus mollis"
 }

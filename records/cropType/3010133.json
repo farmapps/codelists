@@ -18,9 +18,12 @@
       {
         "content": "3010133",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anemone vitifolia",
-  "eppoCode": "ANMVI"
+  "botanicalName": "Anemone vitifolia"
 }

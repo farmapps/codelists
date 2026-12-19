@@ -18,9 +18,12 @@
       {
         "content": "3040803",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRRFO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trachycarpus fortunei",
-  "eppoCode": "TRRFO"
+  "botanicalName": "Trachycarpus fortunei"
 }

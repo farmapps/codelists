@@ -18,9 +18,12 @@
       {
         "content": "3041556",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STDCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stipa capillata",
-  "eppoCode": "STDCA"
+  "botanicalName": "Stipa capillata"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040170",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYEMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hydrangea macrophylla",
-  "eppoCode": "HYEMA"
+  "botanicalName": "Hydrangea macrophylla"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040777",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ECCSC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Eccremocarpus scaber",
-  "eppoCode": "ECCSC"
+  "botanicalName": "Eccremocarpus scaber"
 }

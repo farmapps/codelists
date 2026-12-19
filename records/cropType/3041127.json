@@ -18,9 +18,12 @@
       {
         "content": "3041127",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSCPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crataegus pedicellata",
-  "eppoCode": "CSCPE"
+  "botanicalName": "Crataegus pedicellata"
 }

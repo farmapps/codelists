@@ -18,9 +18,12 @@
       {
         "content": "3041830",
         "schemeId": "cl263"
+      },
+      {
+        "content": "UNILA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chasmanthium latifolium",
-  "eppoCode": "UNILA"
+  "botanicalName": "Chasmanthium latifolium"
 }

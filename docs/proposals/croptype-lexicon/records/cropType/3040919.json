@@ -18,6 +18,10 @@
       {
         "content": "3040919",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TILFL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Tilia flavescens",
-  "eppoCode": "TILFL"
+  "botanicalName": "Tilia flavescens"
 }

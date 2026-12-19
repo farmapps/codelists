@@ -18,9 +18,12 @@
       {
         "content": "3010180",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLGI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium giganteum",
-  "eppoCode": "ALLGI"
+  "botanicalName": "Allium giganteum"
 }

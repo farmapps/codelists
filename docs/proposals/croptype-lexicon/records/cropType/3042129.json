@@ -18,6 +18,10 @@
       {
         "content": "3042129",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TYHAN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Typha angustifolia",
-  "eppoCode": "TYHAN"
+  "botanicalName": "Typha angustifolia"
 }

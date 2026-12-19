@@ -18,9 +18,12 @@
       {
         "content": "3010218",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IRISI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Iris sibirica",
-  "eppoCode": "IRISI"
+  "botanicalName": "Iris sibirica"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3010110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRESS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Freesia sp",
-  "eppoCode": "FRESS"
+  "botanicalName": "Freesia sp"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042127",
         "schemeId": "cl263"
+      },
+      {
+        "content": "APURE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Apium repens",
-  "eppoCode": "APURE"
+  "botanicalName": "Apium repens"
 }

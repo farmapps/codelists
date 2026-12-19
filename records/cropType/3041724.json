@@ -18,9 +18,12 @@
       {
         "content": "3041724",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CULME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cotula mexicana",
-  "eppoCode": "CULME"
+  "botanicalName": "Cotula mexicana"
 }

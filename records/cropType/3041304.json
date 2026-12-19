@@ -18,9 +18,12 @@
       {
         "content": "3041304",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix nigra",
-  "eppoCode": "SAXNI"
+  "botanicalName": "Salix nigra"
 }

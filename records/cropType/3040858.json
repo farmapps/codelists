@@ -18,9 +18,12 @@
       {
         "content": "3040858",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRMCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fremontodendron californicum",
-  "eppoCode": "FRMCA"
+  "botanicalName": "Fremontodendron californicum"
 }

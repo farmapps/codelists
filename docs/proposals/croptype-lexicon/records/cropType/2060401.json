@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ALLSA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006003",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "264"
   },
-  "botanicalName": "Allium sativum",
-  "eppoCode": "ALLSA"
+  "botanicalName": "Allium sativum"
 }

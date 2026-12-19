@@ -18,6 +18,10 @@
       {
         "content": "3010303",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DRNFR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Dracaena fragrans",
-  "eppoCode": "DRNFR"
+  "botanicalName": "Dracaena fragrans"
 }

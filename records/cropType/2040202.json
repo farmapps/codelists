@@ -19,9 +19,12 @@
       {
         "content": "2040202",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSOB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica oleracea var. botrytis",
-  "eppoCode": "BRSOB"
+  "botanicalName": "Brassica oleracea var. botrytis"
 }

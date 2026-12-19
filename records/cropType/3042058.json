@@ -18,9 +18,12 @@
       {
         "content": "3042058",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AEJAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aeonium arboreum",
-  "eppoCode": "AEJAR"
+  "botanicalName": "Aeonium arboreum"
 }

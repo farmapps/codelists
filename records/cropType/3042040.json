@@ -18,9 +18,12 @@
       {
         "content": "3042040",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VEKSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Veronicastrum sibiricum",
-  "eppoCode": "VEKSI"
+  "botanicalName": "Veronicastrum sibiricum"
 }

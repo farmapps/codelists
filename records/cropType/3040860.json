@@ -18,9 +18,12 @@
       {
         "content": "3040860",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FOSSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Forsythia sp",
-  "eppoCode": "FOSSS"
+  "botanicalName": "Forsythia sp"
 }

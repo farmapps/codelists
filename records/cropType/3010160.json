@@ -18,9 +18,12 @@
       {
         "content": "3010160",
         "schemeId": "cl263"
+      },
+      {
+        "content": "COYCV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Corydalis cava",
-  "eppoCode": "COYCV"
+  "botanicalName": "Corydalis cava"
 }

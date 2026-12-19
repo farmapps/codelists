@@ -18,9 +18,12 @@
       {
         "content": "3041952",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PCDVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Peucedanum verticillare",
-  "eppoCode": "PCDVE"
+  "botanicalName": "Peucedanum verticillare"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3010227",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DRMPU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Dierama pulcherrimum",
-  "eppoCode": "DRMPU"
+  "botanicalName": "Dierama pulcherrimum"
 }

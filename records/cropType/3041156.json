@@ -18,9 +18,12 @@
       {
         "content": "3041156",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYUCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pyrus calleryana",
-  "eppoCode": "PYUCA"
+  "botanicalName": "Pyrus calleryana"
 }

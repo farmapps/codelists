@@ -18,9 +18,12 @@
       {
         "content": "3040835",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYRPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Syringa patula",
-  "eppoCode": "SYRPA"
+  "botanicalName": "Syringa patula"
 }

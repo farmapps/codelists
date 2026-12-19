@@ -19,6 +19,10 @@
       {
         "content": "1020204",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AVESA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "122"
   },
-  "botanicalName": "Avena sativa",
-  "eppoCode": "AVESA"
+  "botanicalName": "Avena sativa"
 }

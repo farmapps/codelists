@@ -18,9 +18,12 @@
       {
         "content": "3041435",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASTAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aster alpinus",
-  "eppoCode": "ASTAL"
+  "botanicalName": "Aster alpinus"
 }

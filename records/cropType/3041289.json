@@ -18,9 +18,12 @@
       {
         "content": "3041289",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CONCN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Convolvulus cneorum",
-  "eppoCode": "CONCN"
+  "botanicalName": "Convolvulus cneorum"
 }

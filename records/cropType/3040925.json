@@ -18,9 +18,12 @@
       {
         "content": "3040925",
         "schemeId": "cl263"
+      },
+      {
+        "content": "INDTI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Indigofera tinctoria",
-  "eppoCode": "INDTI"
+  "botanicalName": "Indigofera tinctoria"
 }

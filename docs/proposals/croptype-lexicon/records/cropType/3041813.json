@@ -18,6 +18,10 @@
       {
         "content": "3041813",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYPFL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Cyperus involucratus",
-  "eppoCode": "CYPFL"
+  "botanicalName": "Cyperus involucratus"
 }

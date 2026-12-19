@@ -18,9 +18,12 @@
       {
         "content": "3010181",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium moly",
-  "eppoCode": "ALLMO"
+  "botanicalName": "Allium moly"
 }

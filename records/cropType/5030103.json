@@ -19,9 +19,12 @@
       {
         "content": "5030103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIOTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viola tricolor",
-  "eppoCode": "VIOTR"
+  "botanicalName": "Viola tricolor"
 }

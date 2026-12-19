@@ -18,9 +18,12 @@
       {
         "content": "3041157",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYPPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hypericum perforatum",
-  "eppoCode": "HYPPE"
+  "botanicalName": "Hypericum perforatum"
 }

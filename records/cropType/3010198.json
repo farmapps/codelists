@@ -18,9 +18,12 @@
       {
         "content": "3010198",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EVCCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eucomis comosa",
-  "eppoCode": "EVCCO"
+  "botanicalName": "Eucomis comosa"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041995",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASAGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Astragalus glycyphyllos",
-  "eppoCode": "ASAGL"
+  "botanicalName": "Astragalus glycyphyllos"
 }

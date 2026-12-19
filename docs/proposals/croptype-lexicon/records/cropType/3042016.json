@@ -18,6 +18,10 @@
       {
         "content": "3042016",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SRRTI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Serratula tinctoria",
-  "eppoCode": "SRRTI"
+  "botanicalName": "Serratula tinctoria"
 }

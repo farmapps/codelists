@@ -18,9 +18,12 @@
       {
         "content": "3040965",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AODCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anisodontea capensis",
-  "eppoCode": "AODCA"
+  "botanicalName": "Anisodontea capensis"
 }

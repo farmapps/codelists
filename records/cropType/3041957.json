@@ -18,9 +18,12 @@
       {
         "content": "3041957",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STDTI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stipa tirsa",
-  "eppoCode": "STDTI"
+  "botanicalName": "Stipa tirsa"
 }

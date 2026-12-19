@@ -19,9 +19,12 @@
       {
         "content": "5010126",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THYVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Thymus vulgaris",
-  "eppoCode": "THYVU"
+  "botanicalName": "Thymus vulgaris"
 }

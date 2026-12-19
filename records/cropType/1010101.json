@@ -19,9 +19,12 @@
       {
         "content": "1010101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOLTU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Solanum tuberosum",
-  "eppoCode": "SOLTU"
+  "botanicalName": "Solanum tuberosum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041419",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CCDDE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Calocedrus decurrens",
-  "eppoCode": "CCDDE"
+  "botanicalName": "Calocedrus decurrens"
 }

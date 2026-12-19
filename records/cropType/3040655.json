@@ -18,9 +18,12 @@
       {
         "content": "3040655",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCHAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Schefflera arboricola",
-  "eppoCode": "SCHAR"
+  "botanicalName": "Schefflera arboricola"
 }

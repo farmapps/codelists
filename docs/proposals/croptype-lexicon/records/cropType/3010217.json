@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "TTRCR",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006530",
         "schemeId": "gs1-gpc"
       }
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "34"
   },
-  "botanicalName": "Crocosmia x crocosmiiflora",
-  "eppoCode": "TTRCR"
+  "botanicalName": "Crocosmia x crocosmiiflora"
 }

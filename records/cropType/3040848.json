@@ -18,9 +18,12 @@
       {
         "content": "3040848",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DATME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Datura metel",
-  "eppoCode": "DATME"
+  "botanicalName": "Datura metel"
 }

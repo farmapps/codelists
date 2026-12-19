@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CDLSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006598",
         "schemeId": "gs1-gpc"
       }
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "34"
   },
-  "botanicalName": "Cordyline sp",
-  "eppoCode": "CDLSS"
+  "botanicalName": "Cordyline sp"
 }

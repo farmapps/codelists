@@ -18,9 +18,12 @@
       {
         "content": "3040481",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LNNAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Linanthus androsaceus",
-  "eppoCode": "LNNAN"
+  "botanicalName": "Linanthus androsaceus"
 }

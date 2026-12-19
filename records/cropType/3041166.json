@@ -18,9 +18,12 @@
       {
         "content": "3041166",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEBLN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Berberis linearifolia",
-  "eppoCode": "BEBLN"
+  "botanicalName": "Berberis linearifolia"
 }

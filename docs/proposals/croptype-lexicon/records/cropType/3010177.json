@@ -18,6 +18,10 @@
       {
         "content": "3010177",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEGCH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Begonia cucullata var. hookeri",
-  "eppoCode": "BEGCH"
+  "botanicalName": "Begonia cucullata var. hookeri"
 }

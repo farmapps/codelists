@@ -18,9 +18,12 @@
       {
         "content": "3010146",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NARPS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Narcissus pseudonarcissus",
-  "eppoCode": "NARPS"
+  "botanicalName": "Narcissus pseudonarcissus"
 }

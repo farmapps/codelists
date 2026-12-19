@@ -18,9 +18,12 @@
       {
         "content": "3041250",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CETOC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Celtis occidentalis",
-  "eppoCode": "CETOC"
+  "botanicalName": "Celtis occidentalis"
 }

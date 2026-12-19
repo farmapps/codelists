@@ -18,9 +18,12 @@
       {
         "content": "3040420",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TOLBA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tolpis barbata",
-  "eppoCode": "TOLBA"
+  "botanicalName": "Tolpis barbata"
 }

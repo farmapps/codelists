@@ -18,9 +18,12 @@
       {
         "content": "3010242",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SISAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sisyrinchium angustifolium",
-  "eppoCode": "SISAN"
+  "botanicalName": "Sisyrinchium angustifolium"
 }

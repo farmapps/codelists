@@ -18,9 +18,12 @@
       {
         "content": "3041032",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAGLI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Magnolia liliiflora",
-  "eppoCode": "MAGLI"
+  "botanicalName": "Magnolia liliiflora"
 }

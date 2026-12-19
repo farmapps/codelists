@@ -19,9 +19,12 @@
       {
         "content": "4030113",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIDRE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Citrus reticulata",
-  "eppoCode": "CIDRE"
+  "botanicalName": "Citrus reticulata"
 }

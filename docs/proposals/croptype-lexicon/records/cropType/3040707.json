@@ -18,6 +18,10 @@
       {
         "content": "3040707",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BETPL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Betula platyphylla",
-  "eppoCode": "BETPL"
+  "botanicalName": "Betula platyphylla"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041326",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYJCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cyphomandra corymbiflora",
-  "eppoCode": "CYJCO"
+  "botanicalName": "Cyphomandra corymbiflora"
 }

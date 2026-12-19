@@ -18,6 +18,10 @@
       {
         "content": "3042060",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGVVR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "342"
   },
-  "botanicalName": "Agave victoriae-reginae",
-  "eppoCode": "AGVVR"
+  "botanicalName": "Agave victoriae-reginae"
 }

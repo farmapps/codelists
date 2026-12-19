@@ -19,9 +19,12 @@
       {
         "content": "5010129",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUMAC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rumex acetosa",
-  "eppoCode": "RUMAC"
+  "botanicalName": "Rumex acetosa"
 }

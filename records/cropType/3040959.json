@@ -18,9 +18,12 @@
       {
         "content": "3040959",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STXJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Styrax japonicus",
-  "eppoCode": "STXJA"
+  "botanicalName": "Styrax japonicus"
 }

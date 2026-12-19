@@ -18,9 +18,12 @@
       {
         "content": "3041033",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUTKE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Leucothoe keiskei",
-  "eppoCode": "LUTKE"
+  "botanicalName": "Leucothoe keiskei"
 }

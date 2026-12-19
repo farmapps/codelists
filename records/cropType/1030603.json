@@ -19,9 +19,12 @@
       {
         "content": "1030603",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OROSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ornithopus sativus",
-  "eppoCode": "OROSA"
+  "botanicalName": "Ornithopus sativus"
 }

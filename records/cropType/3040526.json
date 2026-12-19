@@ -18,9 +18,12 @@
       {
         "content": "3040526",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PTVMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ptilotus manglesii",
-  "eppoCode": "PTVMA"
+  "botanicalName": "Ptilotus manglesii"
 }

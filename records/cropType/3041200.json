@@ -18,9 +18,12 @@
       {
         "content": "3041200",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYCSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sycopsis sinensis",
-  "eppoCode": "SYCSI"
+  "botanicalName": "Sycopsis sinensis"
 }

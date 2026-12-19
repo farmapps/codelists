@@ -18,9 +18,12 @@
       {
         "content": "3041398",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIULD",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus leucodermis",
-  "eppoCode": "PIULD"
+  "botanicalName": "Pinus leucodermis"
 }

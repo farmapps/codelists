@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "BRSOB",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10005987",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "242"
   },
-  "botanicalName": "Brassica oleracea var. botrytis",
-  "eppoCode": "BRSOB"
+  "botanicalName": "Brassica oleracea var. botrytis"
 }

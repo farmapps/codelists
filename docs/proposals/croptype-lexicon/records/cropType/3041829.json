@@ -18,6 +18,10 @@
       {
         "content": "3041829",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUNEF",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Juncus effusus",
-  "eppoCode": "IUNEF"
+  "botanicalName": "Juncus effusus"
 }

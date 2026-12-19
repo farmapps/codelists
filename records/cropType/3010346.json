@@ -18,9 +18,12 @@
       {
         "content": "3010346",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BLEGI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Blechnum gibbum",
-  "eppoCode": "BLEGI"
+  "botanicalName": "Blechnum gibbum"
 }

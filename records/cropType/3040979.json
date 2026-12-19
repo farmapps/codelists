@@ -18,9 +18,12 @@
       {
         "content": "3040979",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEECO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hedera colchica",
-  "eppoCode": "HEECO"
+  "botanicalName": "Hedera colchica"
 }

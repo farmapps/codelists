@@ -18,9 +18,12 @@
       {
         "content": "3041647",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carex pendula",
-  "eppoCode": "CRXPE"
+  "botanicalName": "Carex pendula"
 }

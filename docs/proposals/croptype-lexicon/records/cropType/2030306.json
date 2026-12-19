@@ -19,6 +19,10 @@
       {
         "content": "2030306",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOLME",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "233"
   },
-  "botanicalName": "Solanum melongena",
-  "eppoCode": "SOLME"
+  "botanicalName": "Solanum melongena"
 }

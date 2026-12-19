@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "POROS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006092",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "213"
   },
-  "botanicalName": "Portulaca oleracea subsp. sativa",
-  "eppoCode": "POROS"
+  "botanicalName": "Portulaca oleracea subsp. sativa"
 }

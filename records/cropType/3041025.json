@@ -18,9 +18,12 @@
       {
         "content": "3041025",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FOHMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fothergilla major",
-  "eppoCode": "FOHMA"
+  "botanicalName": "Fothergilla major"
 }

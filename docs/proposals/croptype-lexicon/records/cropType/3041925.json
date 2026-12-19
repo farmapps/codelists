@@ -18,6 +18,10 @@
       {
         "content": "3041925",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THELI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Oreopteris limbosperma",
-  "eppoCode": "THELI"
+  "botanicalName": "Oreopteris limbosperma"
 }

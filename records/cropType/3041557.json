@@ -18,9 +18,12 @@
       {
         "content": "3041557",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TEUCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Teucrium chamaedrys",
-  "eppoCode": "TEUCH"
+  "botanicalName": "Teucrium chamaedrys"
 }

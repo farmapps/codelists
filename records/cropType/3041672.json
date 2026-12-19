@@ -18,9 +18,12 @@
       {
         "content": "3041672",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PMNCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Polemonium caeruleum",
-  "eppoCode": "PMNCO"
+  "botanicalName": "Polemonium caeruleum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040895",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARDAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arbutus andrachne",
-  "eppoCode": "ARDAN"
+  "botanicalName": "Arbutus andrachne"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040403",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FELAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Felicia amelloides",
-  "eppoCode": "FELAM"
+  "botanicalName": "Felicia amelloides"
 }

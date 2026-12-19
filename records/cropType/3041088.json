@@ -18,9 +18,12 @@
       {
         "content": "3041088",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRXOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fraxinus ornus",
-  "eppoCode": "FRXOR"
+  "botanicalName": "Fraxinus ornus"
 }

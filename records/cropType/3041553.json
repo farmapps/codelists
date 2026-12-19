@@ -18,9 +18,12 @@
       {
         "content": "3041553",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLEAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pleioblastus argenteostriatus",
-  "eppoCode": "PLEAR"
+  "botanicalName": "Pleioblastus argenteostriatus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040574",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SENBI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Jacobaea maritima",
-  "eppoCode": "SENBI"
+  "botanicalName": "Jacobaea maritima"
 }

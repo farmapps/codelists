@@ -19,9 +19,12 @@
       {
         "content": "2020107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHSCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phaseolus coccineus",
-  "eppoCode": "PHSCO"
+  "botanicalName": "Phaseolus coccineus"
 }

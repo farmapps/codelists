@@ -18,9 +18,12 @@
       {
         "content": "3010230",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMSSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cosmos sp",
-  "eppoCode": "CMSSS"
+  "botanicalName": "Cosmos sp"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041073",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MACPO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Maclura pomifera",
-  "eppoCode": "MACPO"
+  "botanicalName": "Maclura pomifera"
 }

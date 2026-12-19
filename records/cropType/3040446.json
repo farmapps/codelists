@@ -18,9 +18,12 @@
       {
         "content": "3040446",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMIMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ammi majus",
-  "eppoCode": "AMIMA"
+  "botanicalName": "Ammi majus"
 }

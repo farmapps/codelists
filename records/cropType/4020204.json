@@ -19,9 +19,12 @@
       {
         "content": "4020204",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VACMY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vaccinium myrtillus",
-  "eppoCode": "VACMY"
+  "botanicalName": "Vaccinium myrtillus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040625",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASLAQ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Asplenium antiquum",
-  "eppoCode": "ASLAQ"
+  "botanicalName": "Asplenium antiquum"
 }

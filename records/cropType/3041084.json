@@ -18,9 +18,12 @@
       {
         "content": "3041084",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYRPS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Syringa persica",
-  "eppoCode": "SYRPS"
+  "botanicalName": "Syringa persica"
 }

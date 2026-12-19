@@ -18,9 +18,12 @@
       {
         "content": "3041764",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HOTCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Houttuynia cordata",
-  "eppoCode": "HOTCO"
+  "botanicalName": "Houttuynia cordata"
 }

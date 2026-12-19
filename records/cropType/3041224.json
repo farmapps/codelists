@@ -18,9 +18,12 @@
       {
         "content": "3041224",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSCOX",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crataegus laevigata",
-  "eppoCode": "CSCOX"
+  "botanicalName": "Crataegus laevigata"
 }

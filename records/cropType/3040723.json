@@ -18,9 +18,12 @@
       {
         "content": "3040723",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAGKO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Magnolia kobus",
-  "eppoCode": "MAGKO"
+  "botanicalName": "Magnolia kobus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041481",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AAONA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aconitum napellus",
-  "eppoCode": "AAONA"
+  "botanicalName": "Aconitum napellus"
 }

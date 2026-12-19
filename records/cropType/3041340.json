@@ -18,9 +18,12 @@
       {
         "content": "3041340",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PMITR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Poncirus trifoliata",
-  "eppoCode": "PMITR"
+  "botanicalName": "Poncirus trifoliata"
 }

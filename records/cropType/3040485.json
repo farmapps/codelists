@@ -18,9 +18,12 @@
       {
         "content": "3040485",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SALFA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salvia farinacea",
-  "eppoCode": "SALFA"
+  "botanicalName": "Salvia farinacea"
 }

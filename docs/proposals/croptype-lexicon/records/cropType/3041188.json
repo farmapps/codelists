@@ -18,6 +18,10 @@
       {
         "content": "3041188",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEIL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Quercus ilex",
-  "eppoCode": "QUEIL"
+  "botanicalName": "Quercus ilex"
 }

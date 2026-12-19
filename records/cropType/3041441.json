@@ -18,9 +18,12 @@
       {
         "content": "3041441",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASCTU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Asclepias tuberosa",
-  "eppoCode": "ASCTU"
+  "botanicalName": "Asclepias tuberosa"
 }

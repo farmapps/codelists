@@ -18,9 +18,12 @@
       {
         "content": "3040500",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TOPMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tropaeolum minus",
-  "eppoCode": "TOPMI"
+  "botanicalName": "Tropaeolum minus"
 }

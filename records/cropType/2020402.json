@@ -20,9 +20,12 @@
       {
         "content": "2020402",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MEDSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Medicago sativa",
-  "eppoCode": "MEDSA"
+  "botanicalName": "Medicago sativa"
 }

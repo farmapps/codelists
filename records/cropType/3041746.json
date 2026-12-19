@@ -18,9 +18,12 @@
       {
         "content": "3041746",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ERACU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eragrostis curvula",
-  "eppoCode": "ERACU"
+  "botanicalName": "Eragrostis curvula"
 }

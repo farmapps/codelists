@@ -18,9 +18,12 @@
       {
         "content": "3040685",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRWFL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cornus florida",
-  "eppoCode": "CRWFL"
+  "botanicalName": "Cornus florida"
 }

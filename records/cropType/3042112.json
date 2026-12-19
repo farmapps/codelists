@@ -18,9 +18,12 @@
       {
         "content": "3042112",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPGER",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sparganium erectum",
-  "eppoCode": "SPGER"
+  "botanicalName": "Sparganium erectum"
 }

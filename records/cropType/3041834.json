@@ -18,9 +18,12 @@
       {
         "content": "3041834",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THCFL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Thalictrum flavum",
-  "eppoCode": "THCFL"
+  "botanicalName": "Thalictrum flavum"
 }

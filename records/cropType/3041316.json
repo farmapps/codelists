@@ -18,9 +18,12 @@
       {
         "content": "3041316",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEAIM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ceanothus impressus",
-  "eppoCode": "CEAIM"
+  "botanicalName": "Ceanothus impressus"
 }

@@ -19,9 +19,12 @@
       {
         "content": "7110102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGARBZ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Agaricus blazei",
-  "eppoCode": "AGARBZ"
+  "botanicalName": "Agaricus blazei"
 }

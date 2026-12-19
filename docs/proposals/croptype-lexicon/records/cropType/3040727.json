@@ -18,6 +18,10 @@
       {
         "content": "3040727",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXPU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Salix purpurea",
-  "eppoCode": "SAXPU"
+  "botanicalName": "Salix purpurea"
 }

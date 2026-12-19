@@ -19,9 +19,12 @@
       {
         "content": "5040110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLUR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium ursinum",
-  "eppoCode": "ALLUR"
+  "botanicalName": "Allium ursinum"
 }

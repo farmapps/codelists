@@ -18,9 +18,12 @@
       {
         "content": "3040871",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRWMS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cornus mas",
-  "eppoCode": "CRWMS"
+  "botanicalName": "Cornus mas"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040757",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOULF",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Sorbus latifolia",
-  "eppoCode": "SOULF"
+  "botanicalName": "Sorbus latifolia"
 }

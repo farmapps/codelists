@@ -18,6 +18,10 @@
       {
         "content": "3042189",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BUTUM",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Butomus umbellatus",
-  "eppoCode": "BUTUM"
+  "botanicalName": "Butomus umbellatus"
 }

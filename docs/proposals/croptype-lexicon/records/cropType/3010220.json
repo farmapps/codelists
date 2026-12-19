@@ -18,6 +18,10 @@
       {
         "content": "3010220",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OXATG",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Oxalis triangularis",
-  "eppoCode": "OXATG"
+  "botanicalName": "Oxalis triangularis"
 }

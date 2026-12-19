@@ -18,9 +18,12 @@
       {
         "content": "3041406",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TAXME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Taxus x media",
-  "eppoCode": "TAXME"
+  "botanicalName": "Taxus x media"
 }

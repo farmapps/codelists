@@ -18,6 +18,10 @@
       {
         "content": "3041604",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLVVU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Polypodium vulgare",
-  "eppoCode": "PLVVU"
+  "botanicalName": "Polypodium vulgare"
 }

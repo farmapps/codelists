@@ -19,9 +19,12 @@
       {
         "content": "1040110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica carinata",
-  "eppoCode": "BRSCA"
+  "botanicalName": "Brassica carinata"
 }

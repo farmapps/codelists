@@ -18,9 +18,12 @@
       {
         "content": "3041969",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VEKVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Veronicastrum virginicum",
-  "eppoCode": "VEKVI"
+  "botanicalName": "Veronicastrum virginicum"
 }

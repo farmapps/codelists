@@ -18,9 +18,12 @@
       {
         "content": "3041221",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUETU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus x turneri",
-  "eppoCode": "QUETU"
+  "botanicalName": "Quercus x turneri"
 }

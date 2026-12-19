@@ -18,9 +18,12 @@
       {
         "content": "3042081",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OENFI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Oenanthe fistulosa",
-  "eppoCode": "OENFI"
+  "botanicalName": "Oenanthe fistulosa"
 }

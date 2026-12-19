@@ -18,6 +18,10 @@
       {
         "content": "3041865",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXBH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Carex buchananii",
-  "eppoCode": "CRXBH"
+  "botanicalName": "Carex buchananii"
 }

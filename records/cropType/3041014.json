@@ -18,9 +18,12 @@
       {
         "content": "3041014",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SHAIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stephanandra incisa",
-  "eppoCode": "SHAIN"
+  "botanicalName": "Stephanandra incisa"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040390",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABBMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amberboa moschata",
-  "eppoCode": "ABBMO"
+  "botanicalName": "Amberboa moschata"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041331",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CAHJA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Camellia japonica",
-  "eppoCode": "CAHJA"
+  "botanicalName": "Camellia japonica"
 }

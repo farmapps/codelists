@@ -18,9 +18,12 @@
       {
         "content": "3041707",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPGA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula garganica",
-  "eppoCode": "CMPGA"
+  "botanicalName": "Campanula garganica"
 }

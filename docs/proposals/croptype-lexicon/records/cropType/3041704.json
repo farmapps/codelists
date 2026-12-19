@@ -18,6 +18,10 @@
       {
         "content": "3041704",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPHPM",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Euphorbia epithymoides",
-  "eppoCode": "EPHPM"
+  "botanicalName": "Euphorbia epithymoides"
 }

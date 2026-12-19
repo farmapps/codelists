@@ -18,6 +18,10 @@
       {
         "content": "3041800",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TSNOR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Trachystemon orientalis",
-  "eppoCode": "TSNOR"
+  "botanicalName": "Trachystemon orientalis"
 }

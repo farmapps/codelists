@@ -18,6 +18,10 @@
       {
         "content": "3041965",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MALAL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Malva alcea",
-  "eppoCode": "MALAL"
+  "botanicalName": "Malva alcea"
 }

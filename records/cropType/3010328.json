@@ -18,9 +18,12 @@
       {
         "content": "3010328",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ECVAG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Echeveria agavoides",
-  "eppoCode": "ECVAG"
+  "botanicalName": "Echeveria agavoides"
 }

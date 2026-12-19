@@ -18,9 +18,12 @@
       {
         "content": "3041262",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POPWI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Populus wilsonii",
-  "eppoCode": "POPWI"
+  "botanicalName": "Populus wilsonii"
 }

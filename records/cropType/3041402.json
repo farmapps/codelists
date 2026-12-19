@@ -18,9 +18,12 @@
       {
         "content": "3041402",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABIPN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Abies pinsapo",
-  "eppoCode": "ABIPN"
+  "botanicalName": "Abies pinsapo"
 }

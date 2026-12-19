@@ -18,9 +18,12 @@
       {
         "content": "3040697",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXEC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix eriocephala",
-  "eppoCode": "SAXEC"
+  "botanicalName": "Salix eriocephala"
 }

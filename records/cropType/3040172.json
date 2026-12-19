@@ -18,9 +18,12 @@
       {
         "content": "3040172",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ILEAQ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ilex aquifolium",
-  "eppoCode": "ILEAQ"
+  "botanicalName": "Ilex aquifolium"
 }

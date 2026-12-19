@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "GETSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006631",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Gentiana sp",
-  "eppoCode": "GETSS"
+  "botanicalName": "Gentiana sp"
 }

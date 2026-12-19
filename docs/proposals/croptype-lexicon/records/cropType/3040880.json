@@ -18,6 +18,10 @@
       {
         "content": "3040880",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEEHE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Hedera helix",
-  "eppoCode": "HEEHE"
+  "botanicalName": "Hedera helix"
 }

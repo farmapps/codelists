@@ -18,9 +18,12 @@
       {
         "content": "3040225",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLMFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phlomis fruticosa",
-  "eppoCode": "PLMFR"
+  "botanicalName": "Phlomis fruticosa"
 }

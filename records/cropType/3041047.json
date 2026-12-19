@@ -18,9 +18,12 @@
       {
         "content": "3041047",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAHME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mahonia x media",
-  "eppoCode": "MAHME"
+  "botanicalName": "Mahonia x media"
 }

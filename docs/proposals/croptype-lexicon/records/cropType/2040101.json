@@ -20,6 +20,10 @@
       {
         "content": "2040101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSOL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -35,6 +39,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "241"
   },
-  "botanicalName": "Brassica oleracea capitata",
-  "eppoCode": "BRSOL"
+  "botanicalName": "Brassica oleracea capitata"
 }

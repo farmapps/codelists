@@ -18,6 +18,10 @@
       {
         "content": "3041832",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATLAH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Astilbe x arendsii",
-  "eppoCode": "ATLAH"
+  "botanicalName": "Astilbe x arendsii"
 }

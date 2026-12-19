@@ -18,9 +18,12 @@
       {
         "content": "3041781",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEEPI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Penstemon pinifolius",
-  "eppoCode": "PEEPI"
+  "botanicalName": "Penstemon pinifolius"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040400",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHCCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phacelia campanularia",
-  "eppoCode": "PHCCA"
+  "botanicalName": "Phacelia campanularia"
 }

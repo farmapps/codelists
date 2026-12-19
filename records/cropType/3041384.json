@@ -18,9 +18,12 @@
       {
         "content": "3041384",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAGDN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Magnolia denudata",
-  "eppoCode": "MAGDN"
+  "botanicalName": "Magnolia denudata"
 }

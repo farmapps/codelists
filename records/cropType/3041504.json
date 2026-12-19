@@ -18,9 +18,12 @@
       {
         "content": "3041504",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SALNE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salvia nemorosa",
-  "eppoCode": "SALNE"
+  "botanicalName": "Salvia nemorosa"
 }

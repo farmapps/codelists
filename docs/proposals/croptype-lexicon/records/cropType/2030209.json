@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "TTHCA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006037",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "232"
   },
-  "botanicalName": "Trichosanthes cucumerina var. anguina",
-  "eppoCode": "TTHCA"
+  "botanicalName": "Trichosanthes cucumerina var. anguina"
 }

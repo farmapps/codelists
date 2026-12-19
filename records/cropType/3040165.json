@@ -18,9 +18,12 @@
       {
         "content": "3040165",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HECIT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Helichrysum italicum",
-  "eppoCode": "HECIT"
+  "botanicalName": "Helichrysum italicum"
 }

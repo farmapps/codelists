@@ -19,9 +19,12 @@
       {
         "content": "2010303",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSRE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica rapa var. esculenta",
-  "eppoCode": "BRSRE"
+  "botanicalName": "Brassica rapa var. esculenta"
 }

@@ -20,9 +20,12 @@
       {
         "content": "1080118",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHSVX",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phaseolus vulgaris",
-  "eppoCode": "PHSVX"
+  "botanicalName": "Phaseolus vulgaris"
 }

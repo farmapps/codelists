@@ -19,6 +19,10 @@
       {
         "content": "4020208",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MORSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "422"
   },
-  "botanicalName": "Morus sp",
-  "eppoCode": "MORSS"
+  "botanicalName": "Morus sp"
 }

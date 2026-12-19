@@ -19,9 +19,12 @@
       {
         "content": "1060109",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HELAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Helanthium",
-  "eppoCode": "HELAN"
+  "botanicalName": "Helanthium"
 }

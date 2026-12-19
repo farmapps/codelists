@@ -18,6 +18,10 @@
       {
         "content": "3041972",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PDLHE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Podophyllum hexandrum",
-  "eppoCode": "PDLHE"
+  "botanicalName": "Podophyllum hexandrum"
 }

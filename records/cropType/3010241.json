@@ -18,9 +18,12 @@
       {
         "content": "3010241",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SLLSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Scilla siberica",
-  "eppoCode": "SLLSI"
+  "botanicalName": "Scilla siberica"
 }

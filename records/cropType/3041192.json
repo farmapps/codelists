@@ -18,9 +18,12 @@
       {
         "content": "3041192",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STLLI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stillingia lineata",
-  "eppoCode": "STLLI"
+  "botanicalName": "Stillingia lineata"
 }

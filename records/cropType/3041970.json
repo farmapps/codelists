@@ -18,9 +18,12 @@
       {
         "content": "3041970",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LINPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Linaria purpurea",
-  "eppoCode": "LINPU"
+  "botanicalName": "Linaria purpurea"
 }

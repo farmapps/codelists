@@ -18,9 +18,12 @@
       {
         "content": "3040694",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAMCN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sambucus canadensis",
-  "eppoCode": "SAMCN"
+  "botanicalName": "Sambucus canadensis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041978",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CPVCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cypripedium calceolus",
-  "eppoCode": "CPVCA"
+  "botanicalName": "Cypripedium calceolus"
 }

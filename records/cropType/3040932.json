@@ -18,9 +18,12 @@
       {
         "content": "3040932",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALUCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alnus cordata",
-  "eppoCode": "ALUCO"
+  "botanicalName": "Alnus cordata"
 }

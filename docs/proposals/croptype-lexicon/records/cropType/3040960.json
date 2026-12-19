@@ -18,6 +18,10 @@
       {
         "content": "3040960",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PTFRH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Pterocarya rhoifolia",
-  "eppoCode": "PTFRH"
+  "botanicalName": "Pterocarya rhoifolia"
 }

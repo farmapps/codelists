@@ -18,6 +18,10 @@
       {
         "content": "3040716",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEBCD",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Berberis candidula",
-  "eppoCode": "BEBCD"
+  "botanicalName": "Berberis candidula"
 }

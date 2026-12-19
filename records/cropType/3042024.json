@@ -18,9 +18,12 @@
       {
         "content": "3042024",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AEOPO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aegopodium podagraria",
-  "eppoCode": "AEOPO"
+  "botanicalName": "Aegopodium podagraria"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041387",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUBU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus bungeana",
-  "eppoCode": "PIUBU"
+  "botanicalName": "Pinus bungeana"
 }

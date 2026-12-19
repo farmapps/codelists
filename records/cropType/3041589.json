@@ -18,9 +18,12 @@
       {
         "content": "3041589",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LSTGA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lamiastrum galeobdolon",
-  "eppoCode": "LSTGA"
+  "botanicalName": "Lamiastrum galeobdolon"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041697",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARCCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Arabis caucasica",
-  "eppoCode": "ARCCA"
+  "botanicalName": "Arabis caucasica"
 }

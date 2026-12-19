@@ -18,6 +18,10 @@
       {
         "content": "3041074",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECHI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Aesculus hippocastanum",
-  "eppoCode": "AECHI"
+  "botanicalName": "Aesculus hippocastanum"
 }

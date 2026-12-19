@@ -18,9 +18,12 @@
       {
         "content": "3041487",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SESCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sesleria caerulea",
-  "eppoCode": "SESCA"
+  "botanicalName": "Sesleria caerulea"
 }

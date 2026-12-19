@@ -18,9 +18,12 @@
       {
         "content": "3040711",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix udensis",
-  "eppoCode": "SAXSA"
+  "botanicalName": "Salix udensis"
 }

@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "VIBOP",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006518",
         "schemeId": "gs1-gpc"
       },
@@ -41,6 +45,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Viburnum opulus",
-  "eppoCode": "VIBOP"
+  "botanicalName": "Viburnum opulus"
 }

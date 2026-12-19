@@ -18,9 +18,12 @@
       {
         "content": "3040695",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HAMVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hamamelis vernalis",
-  "eppoCode": "HAMVE"
+  "botanicalName": "Hamamelis vernalis"
 }

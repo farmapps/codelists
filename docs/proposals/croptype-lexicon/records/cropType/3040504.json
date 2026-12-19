@@ -18,6 +18,10 @@
       {
         "content": "3040504",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMFAL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Ammobium alatum",
-  "eppoCode": "AMFAL"
+  "botanicalName": "Ammobium alatum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040699",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUPMU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lupinus mutabilis",
-  "eppoCode": "LUPMU"
+  "botanicalName": "Lupinus mutabilis"
 }

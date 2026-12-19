@@ -18,9 +18,12 @@
       {
         "content": "3010125",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anemone sp",
-  "eppoCode": "ANMSS"
+  "botanicalName": "Anemone sp"
 }

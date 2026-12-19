@@ -18,6 +18,10 @@
       {
         "content": "3041744",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LRIMU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Liriope muscari",
-  "eppoCode": "LRIMU"
+  "botanicalName": "Liriope muscari"
 }

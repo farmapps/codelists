@@ -18,6 +18,10 @@
       {
         "content": "3040846",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUAL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Sorbus alnifolia",
-  "eppoCode": "SOUAL"
+  "botanicalName": "Sorbus alnifolia"
 }

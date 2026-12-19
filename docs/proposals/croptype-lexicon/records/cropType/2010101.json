@@ -19,6 +19,10 @@
       {
         "content": "2010101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LACSA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "211"
   },
-  "botanicalName": "Lactuca sp",
-  "eppoCode": "LACSA"
+  "botanicalName": "Lactuca sp"
 }

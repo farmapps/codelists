@@ -18,9 +18,12 @@
       {
         "content": "3041432",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPRA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula rapunculoides",
-  "eppoCode": "CMPRA"
+  "botanicalName": "Campanula rapunculoides"
 }

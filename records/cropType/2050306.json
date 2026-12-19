@@ -19,9 +19,12 @@
       {
         "content": "2050306",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEAVD",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Beta vulgaris subsp. vulgaris var. conditiva",
-  "eppoCode": "BEAVD"
+  "botanicalName": "Beta vulgaris subsp. vulgaris var. conditiva"
 }

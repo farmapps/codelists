@@ -18,6 +18,10 @@
       {
         "content": "3040984",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNCF",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Prunus cerasifera",
-  "eppoCode": "PRNCF"
+  "botanicalName": "Prunus cerasifera"
 }

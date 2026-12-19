@@ -19,9 +19,12 @@
       {
         "content": "2060304",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLTU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium cepa",
-  "eppoCode": "ALLTU"
+  "botanicalName": "Allium cepa"
 }

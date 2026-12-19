@@ -18,9 +18,12 @@
       {
         "content": "3041715",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TEKSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Telekia speciosa",
-  "eppoCode": "TEKSP"
+  "botanicalName": "Telekia speciosa"
 }

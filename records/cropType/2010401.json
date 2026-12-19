@@ -19,9 +19,12 @@
       {
         "content": "2010401",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CICIF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cichorium intybus var. foliosum",
-  "eppoCode": "CICIF"
+  "botanicalName": "Cichorium intybus var. foliosum"
 }

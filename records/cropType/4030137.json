@@ -19,9 +19,12 @@
       {
         "content": "4030137",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNDU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus dulcis",
-  "eppoCode": "PRNDU"
+  "botanicalName": "Prunus dulcis"
 }

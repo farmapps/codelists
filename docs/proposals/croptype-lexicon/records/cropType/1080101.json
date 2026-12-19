@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CICIF",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10005996",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "18"
   },
-  "botanicalName": "Cichorium intybus var. foliosum",
-  "eppoCode": "CICIF"
+  "botanicalName": "Cichorium intybus var. foliosum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041000",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOLJM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Solanum jasminoides",
-  "eppoCode": "SOLJM"
+  "botanicalName": "Solanum jasminoides"
 }

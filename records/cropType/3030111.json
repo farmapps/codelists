@@ -18,9 +18,12 @@
       {
         "content": "3030111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BUXSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Buxus sp",
-  "eppoCode": "BUXSS"
+  "botanicalName": "Buxus sp"
 }

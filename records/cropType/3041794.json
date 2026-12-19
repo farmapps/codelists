@@ -18,9 +18,12 @@
       {
         "content": "3041794",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GERCI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geranium cinereum",
-  "eppoCode": "GERCI"
+  "botanicalName": "Geranium cinereum"
 }

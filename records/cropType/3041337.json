@@ -18,9 +18,12 @@
       {
         "content": "3041337",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABICO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Abies concolor",
-  "eppoCode": "ABICO"
+  "botanicalName": "Abies concolor"
 }

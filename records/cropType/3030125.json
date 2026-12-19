@@ -18,9 +18,12 @@
       {
         "content": "3030125",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ULMSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ulmus sp",
-  "eppoCode": "ULMSS"
+  "botanicalName": "Ulmus sp"
 }

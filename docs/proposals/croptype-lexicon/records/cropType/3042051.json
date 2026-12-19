@@ -18,6 +18,10 @@
       {
         "content": "3042051",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GAIGR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Gaillardia x grandiflora",
-  "eppoCode": "GAIGR"
+  "botanicalName": "Gaillardia x grandiflora"
 }

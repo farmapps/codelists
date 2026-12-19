@@ -18,9 +18,12 @@
       {
         "content": "3010196",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AZLSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Azorella sp",
-  "eppoCode": "AZLSS"
+  "botanicalName": "Azorella sp"
 }

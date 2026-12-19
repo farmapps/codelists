@@ -19,9 +19,12 @@
       {
         "content": "8000031",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GUIAB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Guizotia abyssinica",
-  "eppoCode": "GUIAB"
+  "botanicalName": "Guizotia abyssinica"
 }

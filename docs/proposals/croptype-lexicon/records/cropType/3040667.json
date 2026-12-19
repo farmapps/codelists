@@ -18,6 +18,10 @@
       {
         "content": "3040667",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYVSP",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Corylopsis spicata",
-  "eppoCode": "CYVSP"
+  "botanicalName": "Corylopsis spicata"
 }

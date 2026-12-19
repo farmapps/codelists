@@ -18,9 +18,12 @@
       {
         "content": "3041986",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGIOD",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Agrimonia procera",
-  "eppoCode": "AGIOD"
+  "botanicalName": "Agrimonia procera"
 }

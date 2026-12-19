@@ -18,6 +18,10 @@
       {
         "content": "3040871",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRWMS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cornus mas",
-  "eppoCode": "CRWMS"
+  "botanicalName": "Cornus mas"
 }

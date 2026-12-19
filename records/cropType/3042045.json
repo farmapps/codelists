@@ -18,9 +18,12 @@
       {
         "content": "3042045",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALGOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Althaea officinalis",
-  "eppoCode": "ALGOF"
+  "botanicalName": "Althaea officinalis"
 }

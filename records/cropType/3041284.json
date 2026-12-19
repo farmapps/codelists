@@ -18,9 +18,12 @@
       {
         "content": "3041284",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNYE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus x yedoensis",
-  "eppoCode": "PRNYE"
+  "botanicalName": "Prunus x yedoensis"
 }

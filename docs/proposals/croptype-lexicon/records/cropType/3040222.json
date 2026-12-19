@@ -18,6 +18,10 @@
       {
         "content": "3040222",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYJSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Polyscias sp",
-  "eppoCode": "PYJSS"
+  "botanicalName": "Polyscias sp"
 }

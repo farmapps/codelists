@@ -18,9 +18,12 @@
       {
         "content": "3040733",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lonicera caerulea",
-  "eppoCode": "LONCO"
+  "botanicalName": "Lonicera caerulea"
 }

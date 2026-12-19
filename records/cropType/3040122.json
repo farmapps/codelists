@@ -18,9 +18,12 @@
       {
         "content": "3040122",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chrysanthemum sp",
-  "eppoCode": "CHYSS"
+  "botanicalName": "Chrysanthemum sp"
 }

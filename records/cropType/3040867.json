@@ -18,9 +18,12 @@
       {
         "content": "3040867",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUTH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorbus thuringiaca",
-  "eppoCode": "SOUTH"
+  "botanicalName": "Sorbus thuringiaca"
 }

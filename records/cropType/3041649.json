@@ -18,9 +18,12 @@
       {
         "content": "3041649",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LASOV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lagurus ovatus",
-  "eppoCode": "LASOV"
+  "botanicalName": "Lagurus ovatus"
 }

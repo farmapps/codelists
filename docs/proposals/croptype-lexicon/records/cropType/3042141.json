@@ -18,6 +18,10 @@
       {
         "content": "3042141",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXLR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Carex lurida",
-  "eppoCode": "CRXLR"
+  "botanicalName": "Carex lurida"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042167",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BIDTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bidens tripartita",
-  "eppoCode": "BIDTR"
+  "botanicalName": "Bidens tripartita"
 }

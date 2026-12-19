@@ -18,9 +18,12 @@
       {
         "content": "3042139",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXAF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carex acutiformis",
-  "eppoCode": "CRXAF"
+  "botanicalName": "Carex acutiformis"
 }

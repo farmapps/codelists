@@ -18,6 +18,10 @@
       {
         "content": "3040936",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALUJA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Alnus japonica",
-  "eppoCode": "ALUJA"
+  "botanicalName": "Alnus japonica"
 }

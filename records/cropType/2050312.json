@@ -19,9 +19,12 @@
       {
         "content": "2050312",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POMSO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Polymnia sonchifolia",
-  "eppoCode": "POMSO"
+  "botanicalName": "Polymnia sonchifolia"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040443",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GIICA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gilia capitata",
-  "eppoCode": "GIICA"
+  "botanicalName": "Gilia capitata"
 }

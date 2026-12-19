@@ -18,6 +18,10 @@
       {
         "content": "3040723",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAGKO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Magnolia kobus",
-  "eppoCode": "MAGKO"
+  "botanicalName": "Magnolia kobus"
 }

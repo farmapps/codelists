@@ -18,9 +18,12 @@
       {
         "content": "3040521",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IBEUM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Iberis umbellata",
-  "eppoCode": "IBEUM"
+  "botanicalName": "Iberis umbellata"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041992",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARTCM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Artemisia campestris",
-  "eppoCode": "ARTCM"
+  "botanicalName": "Artemisia campestris"
 }

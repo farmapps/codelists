@@ -18,9 +18,12 @@
       {
         "content": "3042183",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PTLPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Potentilla palustris",
-  "eppoCode": "PTLPA"
+  "botanicalName": "Potentilla palustris"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041422",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUNI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Pinus nigra",
-  "eppoCode": "PIUNI"
+  "botanicalName": "Pinus nigra"
 }

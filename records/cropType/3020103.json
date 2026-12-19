@@ -18,9 +18,12 @@
       {
         "content": "3020103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GYPPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gypsophila paniculata",
-  "eppoCode": "GYPPA"
+  "botanicalName": "Gypsophila paniculata"
 }

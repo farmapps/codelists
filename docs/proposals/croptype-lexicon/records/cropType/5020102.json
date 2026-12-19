@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ANKAR",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006050",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "52"
   },
-  "botanicalName": "Angelica archangelica",
-  "eppoCode": "ANKAR"
+  "botanicalName": "Angelica archangelica"
 }

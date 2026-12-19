@@ -18,9 +18,12 @@
       {
         "content": "3040828",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTTPS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cotoneaster prostratus",
-  "eppoCode": "CTTPS"
+  "botanicalName": "Cotoneaster prostratus"
 }

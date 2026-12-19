@@ -18,6 +18,10 @@
       {
         "content": "3041958",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ERVAN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Eriophorum angustifolium",
-  "eppoCode": "ERVAN"
+  "botanicalName": "Eriophorum angustifolium"
 }

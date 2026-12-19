@@ -18,9 +18,12 @@
       {
         "content": "3041750",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHTSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cheilanthes sp",
-  "eppoCode": "CHTSS"
+  "botanicalName": "Cheilanthes sp"
 }

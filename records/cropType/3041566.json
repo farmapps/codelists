@@ -18,9 +18,12 @@
       {
         "content": "3041566",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARVPS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Armeria pseudarmeria",
-  "eppoCode": "ARVPS"
+  "botanicalName": "Armeria pseudarmeria"
 }

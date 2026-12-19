@@ -18,9 +18,12 @@
       {
         "content": "3040469",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLESP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cleome spinosa",
-  "eppoCode": "CLESP"
+  "botanicalName": "Cleome spinosa"
 }

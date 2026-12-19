@@ -18,9 +18,12 @@
       {
         "content": "3040152",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBOP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viburnum opulus",
-  "eppoCode": "VIBOP"
+  "botanicalName": "Viburnum opulus"
 }

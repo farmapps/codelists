@@ -19,9 +19,12 @@
       {
         "content": "5010110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYSOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hyssopus officinalis",
-  "eppoCode": "HYSOF"
+  "botanicalName": "Hyssopus officinalis"
 }

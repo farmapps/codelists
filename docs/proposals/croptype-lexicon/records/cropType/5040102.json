@@ -19,6 +19,10 @@
       {
         "content": "5040102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PNXGI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "54"
   },
-  "botanicalName": "Panax ginseng",
-  "eppoCode": "PNXGI"
+  "botanicalName": "Panax ginseng"
 }

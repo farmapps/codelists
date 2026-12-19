@@ -18,9 +18,12 @@
       {
         "content": "3041110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECCR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aesculus x carnea",
-  "eppoCode": "AECCR"
+  "botanicalName": "Aesculus x carnea"
 }

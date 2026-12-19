@@ -18,6 +18,10 @@
       {
         "content": "3041375",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SEQSE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Sequoia sempervirens",
-  "eppoCode": "SEQSE"
+  "botanicalName": "Sequoia sempervirens"
 }

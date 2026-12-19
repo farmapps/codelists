@@ -18,9 +18,12 @@
       {
         "content": "3041824",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PSSJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pseudosasa japonica",
-  "eppoCode": "PSSJA"
+  "botanicalName": "Pseudosasa japonica"
 }

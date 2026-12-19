@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "AEMFA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006562",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Aechmea fasciata",
-  "eppoCode": "AEMFA"
+  "botanicalName": "Aechmea fasciata"
 }

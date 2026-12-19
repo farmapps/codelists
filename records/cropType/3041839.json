@@ -18,9 +18,12 @@
       {
         "content": "3041839",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RATPI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ratibida pinnata",
-  "eppoCode": "RATPI"
+  "botanicalName": "Ratibida pinnata"
 }

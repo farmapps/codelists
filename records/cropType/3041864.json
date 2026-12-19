@@ -18,9 +18,12 @@
       {
         "content": "3041864",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CNERU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Centranthus ruber",
-  "eppoCode": "CNERU"
+  "botanicalName": "Centranthus ruber"
 }

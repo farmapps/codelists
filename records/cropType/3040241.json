@@ -18,9 +18,12 @@
       {
         "content": "3040241",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRIRO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Primula rosea",
-  "eppoCode": "PRIRO"
+  "botanicalName": "Primula rosea"
 }

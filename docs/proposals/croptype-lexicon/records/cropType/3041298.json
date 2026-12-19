@@ -18,6 +18,10 @@
       {
         "content": "3041298",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALUGL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Alnus glutinosa",
-  "eppoCode": "ALUGL"
+  "botanicalName": "Alnus glutinosa"
 }

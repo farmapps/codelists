@@ -18,6 +18,10 @@
       {
         "content": "3041670",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CWUFA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Cyrtomium falcatum",
-  "eppoCode": "CWUFA"
+  "botanicalName": "Cyrtomium falcatum"
 }

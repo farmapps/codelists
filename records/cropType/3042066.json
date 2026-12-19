@@ -18,9 +18,12 @@
       {
         "content": "3042066",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGVLE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Agave lechuguilla",
-  "eppoCode": "AGVLE"
+  "botanicalName": "Agave lechuguilla"
 }

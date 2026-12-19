@@ -18,9 +18,12 @@
       {
         "content": "3041808",
         "schemeId": "cl263"
+      },
+      {
+        "content": "UCCFI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Yucca filamentosa",
-  "eppoCode": "UCCFI"
+  "botanicalName": "Yucca filamentosa"
 }

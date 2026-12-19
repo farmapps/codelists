@@ -19,9 +19,12 @@
       {
         "content": "2050315",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NELNU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nelumbo nucifera",
-  "eppoCode": "NELNU"
+  "botanicalName": "Nelumbo nucifera"
 }

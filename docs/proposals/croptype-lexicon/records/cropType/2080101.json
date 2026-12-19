@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ZEAMS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006147",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "281"
   },
-  "botanicalName": "Zea mays subsp. saccharata",
-  "eppoCode": "ZEAMS"
+  "botanicalName": "Zea mays subsp. saccharata"
 }

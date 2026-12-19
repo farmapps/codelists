@@ -19,6 +19,10 @@
       {
         "content": "7120103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLEUDJ",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "712"
   },
-  "botanicalName": "Pleurotus djamor",
-  "eppoCode": "PLEUDJ"
+  "botanicalName": "Pleurotus djamor"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041358",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIPJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carpinus japonica",
-  "eppoCode": "CIPJA"
+  "botanicalName": "Carpinus japonica"
 }

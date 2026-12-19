@@ -18,6 +18,10 @@
       {
         "content": "3041217",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NEISI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Neillia sinensis",
-  "eppoCode": "NEISI"
+  "botanicalName": "Neillia sinensis"
 }

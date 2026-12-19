@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CHYHA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006513",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Tanacetum haradjanii",
-  "eppoCode": "CHYHA"
+  "botanicalName": "Tanacetum haradjanii"
 }

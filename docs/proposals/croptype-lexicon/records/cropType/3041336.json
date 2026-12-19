@@ -18,6 +18,10 @@
       {
         "content": "3041336",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALYTR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Aloysia citriodora",
-  "eppoCode": "ALYTR"
+  "botanicalName": "Aloysia citriodora"
 }

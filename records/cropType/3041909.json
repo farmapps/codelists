@@ -18,9 +18,12 @@
       {
         "content": "3041909",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THEPH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phegopteris connectilis",
-  "eppoCode": "THEPH"
+  "botanicalName": "Phegopteris connectilis"
 }

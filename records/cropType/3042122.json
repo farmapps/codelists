@@ -18,9 +18,12 @@
       {
         "content": "3042122",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OSMCI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Osmunda cinnamomea",
-  "eppoCode": "OSMCI"
+  "botanicalName": "Osmunda cinnamomea"
 }

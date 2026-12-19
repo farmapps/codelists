@@ -18,9 +18,12 @@
       {
         "content": "3040725",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EIASC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Erica scoparia",
-  "eppoCode": "EIASC"
+  "botanicalName": "Erica scoparia"
 }

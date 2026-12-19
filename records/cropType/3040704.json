@@ -18,9 +18,12 @@
       {
         "content": "3040704",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEEHI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hedera hibernica",
-  "eppoCode": "HEEHI"
+  "botanicalName": "Hedera hibernica"
 }

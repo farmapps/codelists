@@ -18,6 +18,10 @@
       {
         "content": "3041341",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNTE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Prunus tenella",
-  "eppoCode": "PRNTE"
+  "botanicalName": "Prunus tenella"
 }

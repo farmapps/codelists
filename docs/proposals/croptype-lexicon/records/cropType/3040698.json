@@ -18,6 +18,10 @@
       {
         "content": "3040698",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PDDAM",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Phellodendron amurense",
-  "eppoCode": "PDDAM"
+  "botanicalName": "Phellodendron amurense"
 }

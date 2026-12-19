@@ -18,6 +18,10 @@
       {
         "content": "3042114",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALSPA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Alisma plantago-aquatica",
-  "eppoCode": "ALSPA"
+  "botanicalName": "Alisma plantago-aquatica"
 }

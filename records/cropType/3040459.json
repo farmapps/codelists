@@ -18,9 +18,12 @@
       {
         "content": "3040459",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AETCY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aethusa cynapium",
-  "eppoCode": "AETCY"
+  "botanicalName": "Aethusa cynapium"
 }

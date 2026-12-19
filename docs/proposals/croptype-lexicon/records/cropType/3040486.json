@@ -18,6 +18,10 @@
       {
         "content": "3040486",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRLTI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Coreopsis tinctoria",
-  "eppoCode": "CRLTI"
+  "botanicalName": "Coreopsis tinctoria"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041620",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CGUVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chrysogonum virginianum",
-  "eppoCode": "CGUVI"
+  "botanicalName": "Chrysogonum virginianum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041177",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HASCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Halesia carolina",
-  "eppoCode": "HASCA"
+  "botanicalName": "Halesia carolina"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040700",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PAZTO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Paulownia tomentosa",
-  "eppoCode": "PAZTO"
+  "botanicalName": "Paulownia tomentosa"
 }

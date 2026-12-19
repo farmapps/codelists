@@ -18,6 +18,10 @@
       {
         "content": "3041116",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EIAHE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Erica carnea",
-  "eppoCode": "EIAHE"
+  "botanicalName": "Erica carnea"
 }

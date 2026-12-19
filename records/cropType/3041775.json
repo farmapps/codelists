@@ -18,9 +18,12 @@
       {
         "content": "3041775",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BOBGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bouteloua gracilis",
-  "eppoCode": "BOBGR"
+  "botanicalName": "Bouteloua gracilis"
 }

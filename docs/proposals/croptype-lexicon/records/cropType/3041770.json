@@ -18,6 +18,10 @@
       {
         "content": "3041770",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AAOVA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Aconitum variegatum",
-  "eppoCode": "AAOVA"
+  "botanicalName": "Aconitum variegatum"
 }

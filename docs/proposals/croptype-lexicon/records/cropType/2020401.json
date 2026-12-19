@@ -20,6 +20,10 @@
       {
         "content": "2020401",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHSAU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -35,6 +39,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "224"
   },
-  "botanicalName": "Vigna radiata",
-  "eppoCode": "PHSAU"
+  "botanicalName": "Vigna radiata"
 }

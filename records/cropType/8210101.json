@@ -19,9 +19,12 @@
       {
         "content": "8210101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VITVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vitis vinifera",
-  "eppoCode": "VITVI"
+  "botanicalName": "Vitis vinifera"
 }

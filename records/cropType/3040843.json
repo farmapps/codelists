@@ -18,9 +18,12 @@
       {
         "content": "3040843",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYEQU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hydrangea quercifolia",
-  "eppoCode": "HYEQU"
+  "botanicalName": "Hydrangea quercifolia"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040255",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MTLIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Matthiola incana",
-  "eppoCode": "MTLIN"
+  "botanicalName": "Matthiola incana"
 }

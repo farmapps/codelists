@@ -19,6 +19,10 @@
       {
         "content": "2050315",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NELNU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "253"
   },
-  "botanicalName": "Nelumbo nucifera",
-  "eppoCode": "NELNU"
+  "botanicalName": "Nelumbo nucifera"
 }

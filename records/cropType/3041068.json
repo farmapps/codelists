@@ -18,9 +18,12 @@
       {
         "content": "3041068",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIQOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Liquidambar orientalis",
-  "eppoCode": "LIQOR"
+  "botanicalName": "Liquidambar orientalis"
 }

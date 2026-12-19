@@ -19,9 +19,12 @@
       {
         "content": "2050309",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TROPS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tragopogon porrifolius",
-  "eppoCode": "TROPS"
+  "botanicalName": "Tragopogon porrifolius"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041085",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALBJU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Albizia julibrissin",
-  "eppoCode": "ALBJU"
+  "botanicalName": "Albizia julibrissin"
 }

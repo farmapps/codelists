@@ -18,9 +18,12 @@
       {
         "content": "3042178",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIUVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cicuta virosa",
-  "eppoCode": "CIUVI"
+  "botanicalName": "Cicuta virosa"
 }

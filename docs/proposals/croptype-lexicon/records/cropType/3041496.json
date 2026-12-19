@@ -18,6 +18,10 @@
       {
         "content": "3041496",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ONCSE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Onoclea sensibilis",
-  "eppoCode": "ONCSE"
+  "botanicalName": "Onoclea sensibilis"
 }

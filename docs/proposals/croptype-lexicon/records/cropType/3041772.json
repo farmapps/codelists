@@ -18,6 +18,10 @@
       {
         "content": "3041772",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VESBL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Verbascum blattaria",
-  "eppoCode": "VESBL"
+  "botanicalName": "Verbascum blattaria"
 }

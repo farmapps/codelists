@@ -18,9 +18,12 @@
       {
         "content": "3042137",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GALPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Galium palustre",
-  "eppoCode": "GALPA"
+  "botanicalName": "Galium palustre"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041795",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PESOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pennisetum orientale",
-  "eppoCode": "PESOR"
+  "botanicalName": "Pennisetum orientale"
 }

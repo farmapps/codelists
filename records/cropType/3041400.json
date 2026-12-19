@@ -18,9 +18,12 @@
       {
         "content": "3041400",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viburnum sp",
-  "eppoCode": "VIBSS"
+  "botanicalName": "Viburnum sp"
 }

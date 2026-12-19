@@ -18,9 +18,12 @@
       {
         "content": "3042117",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CNNIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Canna indica",
-  "eppoCode": "CNNIN"
+  "botanicalName": "Canna indica"
 }

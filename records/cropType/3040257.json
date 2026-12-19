@@ -18,9 +18,12 @@
       {
         "content": "3040257",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IPAWA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Impatiens walleriana",
-  "eppoCode": "IPAWA"
+  "botanicalName": "Impatiens walleriana"
 }

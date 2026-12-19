@@ -18,9 +18,12 @@
       {
         "content": "3040394",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NMPMC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nemophila maculata",
-  "eppoCode": "NMPMC"
+  "botanicalName": "Nemophila maculata"
 }

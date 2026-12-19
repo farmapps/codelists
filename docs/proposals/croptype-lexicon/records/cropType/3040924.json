@@ -18,6 +18,10 @@
       {
         "content": "3040924",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MTDEX",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Metrosideros excelsa",
-  "eppoCode": "MTDEX"
+  "botanicalName": "Metrosideros excelsa"
 }

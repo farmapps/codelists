@@ -18,9 +18,12 @@
       {
         "content": "3042164",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SRNSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sarracenia sp",
-  "eppoCode": "SRNSS"
+  "botanicalName": "Sarracenia sp"
 }

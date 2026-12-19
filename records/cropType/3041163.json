@@ -18,9 +18,12 @@
       {
         "content": "3041163",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KAMAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Kalmia angustifolia",
-  "eppoCode": "KAMAN"
+  "botanicalName": "Kalmia angustifolia"
 }

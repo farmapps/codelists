@@ -18,6 +18,10 @@
       {
         "content": "3041476",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NEPGR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Nepeta grandiflora",
-  "eppoCode": "NEPGR"
+  "botanicalName": "Nepeta grandiflora"
 }

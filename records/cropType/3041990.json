@@ -18,9 +18,12 @@
       {
         "content": "3041990",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NEPCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nepeta cataria",
-  "eppoCode": "NEPCA"
+  "botanicalName": "Nepeta cataria"
 }

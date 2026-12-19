@@ -18,9 +18,12 @@
       {
         "content": "3041012",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix euxina",
-  "eppoCode": "SAXFR"
+  "botanicalName": "Salix euxina"
 }

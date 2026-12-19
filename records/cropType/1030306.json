@@ -19,9 +19,12 @@
       {
         "content": "1030306",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRFPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trifolium pratense",
-  "eppoCode": "TRFPR"
+  "botanicalName": "Trifolium pratense"
 }

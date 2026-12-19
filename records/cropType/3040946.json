@@ -18,9 +18,12 @@
       {
         "content": "3040946",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIGJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ligustrum japonicum",
-  "eppoCode": "LIGJA"
+  "botanicalName": "Ligustrum japonicum"
 }

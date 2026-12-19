@@ -18,9 +18,12 @@
       {
         "content": "3040830",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTTFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cotoneaster franchetii",
-  "eppoCode": "CTTFR"
+  "botanicalName": "Cotoneaster franchetii"
 }

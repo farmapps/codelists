@@ -18,6 +18,10 @@
       {
         "content": "3010360",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZMCZA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Zamioculcas zamiifolia",
-  "eppoCode": "ZMCZA"
+  "botanicalName": "Zamioculcas zamiifolia"
 }

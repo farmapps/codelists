@@ -18,9 +18,12 @@
       {
         "content": "3041065",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NEROL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nerium oleander",
-  "eppoCode": "NEROL"
+  "botanicalName": "Nerium oleander"
 }

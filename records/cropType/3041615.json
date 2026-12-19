@@ -18,9 +18,12 @@
       {
         "content": "3041615",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POIPB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Polystichum polyblepharum",
-  "eppoCode": "POIPB"
+  "botanicalName": "Polystichum polyblepharum"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041413",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIEGA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Picea glauca",
-  "eppoCode": "PIEGA"
+  "botanicalName": "Picea glauca"
 }

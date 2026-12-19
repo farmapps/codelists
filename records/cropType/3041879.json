@@ -18,9 +18,12 @@
       {
         "content": "3041879",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THCRO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Thalictrum rochebrunianum",
-  "eppoCode": "THCRO"
+  "botanicalName": "Thalictrum rochebrunianum"
 }

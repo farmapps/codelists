@@ -18,6 +18,10 @@
       {
         "content": "3010349",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DRNSA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Dracaena sanderiana",
-  "eppoCode": "DRNSA"
+  "botanicalName": "Dracaena sanderiana"
 }

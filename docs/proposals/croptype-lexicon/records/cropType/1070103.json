@@ -19,6 +19,10 @@
       {
         "content": "1070103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIUUT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "17"
   },
-  "botanicalName": "Linum usitatissimum",
-  "eppoCode": "LIUUT"
+  "botanicalName": "Linum usitatissimum"
 }

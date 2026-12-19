@@ -18,9 +18,12 @@
       {
         "content": "3041261",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYUSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pyrus salicifolia",
-  "eppoCode": "PYUSA"
+  "botanicalName": "Pyrus salicifolia"
 }

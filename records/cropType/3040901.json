@@ -18,9 +18,12 @@
       {
         "content": "3040901",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HOYCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hoya carnosa",
-  "eppoCode": "HOYCA"
+  "botanicalName": "Hoya carnosa"
 }

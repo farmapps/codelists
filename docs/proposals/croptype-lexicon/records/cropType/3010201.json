@@ -18,6 +18,10 @@
       {
         "content": "3010201",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACFSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Acidanthera sp",
-  "eppoCode": "ACFSS"
+  "botanicalName": "Acidanthera sp"
 }

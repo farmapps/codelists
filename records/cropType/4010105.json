@@ -19,9 +19,12 @@
       {
         "content": "4010105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYDOB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cydonia oblonga",
-  "eppoCode": "CYDOB"
+  "botanicalName": "Cydonia oblonga"
 }

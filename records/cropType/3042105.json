@@ -18,9 +18,12 @@
       {
         "content": "3042105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VERCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Veronica chamaedrys",
-  "eppoCode": "VERCH"
+  "botanicalName": "Veronica chamaedrys"
 }

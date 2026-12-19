@@ -18,9 +18,12 @@
       {
         "content": "3040742",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHICO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Philadelphus coronarius",
-  "eppoCode": "PHICO"
+  "botanicalName": "Philadelphus coronarius"
 }

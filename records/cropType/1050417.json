@@ -19,9 +19,12 @@
       {
         "content": "1050417",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MLISC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Milium vernale",
-  "eppoCode": "MLISC"
+  "botanicalName": "Milium vernale"
 }

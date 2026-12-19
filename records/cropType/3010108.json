@@ -18,9 +18,12 @@
       {
         "content": "3010108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IRISS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Iris sp",
-  "eppoCode": "IRISS"
+  "botanicalName": "Iris sp"
 }

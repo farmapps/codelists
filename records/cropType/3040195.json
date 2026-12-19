@@ -18,9 +18,12 @@
       {
         "content": "3040195",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LVATR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lavatera trimestris",
-  "eppoCode": "LVATR"
+  "botanicalName": "Lavatera trimestris"
 }

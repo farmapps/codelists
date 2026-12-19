@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CHYSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006594",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Chrysanthemum sp",
-  "eppoCode": "CHYSS"
+  "botanicalName": "Chrysanthemum sp"
 }

@@ -19,9 +19,12 @@
       {
         "content": "5010105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MLSOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Melissa officinalis",
-  "eppoCode": "MLSOF"
+  "botanicalName": "Melissa officinalis"
 }

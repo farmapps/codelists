@@ -18,6 +18,10 @@
       {
         "content": "3041483",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTCCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Catananche caerulea",
-  "eppoCode": "CTCCA"
+  "botanicalName": "Catananche caerulea"
 }

@@ -19,9 +19,12 @@
       {
         "content": "1020204",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AVESA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Avena sativa",
-  "eppoCode": "AVESA"
+  "botanicalName": "Avena sativa"
 }

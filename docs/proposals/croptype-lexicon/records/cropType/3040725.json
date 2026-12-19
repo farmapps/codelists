@@ -18,6 +18,10 @@
       {
         "content": "3040725",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EIASC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Erica scoparia",
-  "eppoCode": "EIASC"
+  "botanicalName": "Erica scoparia"
 }

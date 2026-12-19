@@ -18,9 +18,12 @@
       {
         "content": "3040112",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BOUSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bougainvillea sp",
-  "eppoCode": "BOUSS"
+  "botanicalName": "Bougainvillea sp"
 }

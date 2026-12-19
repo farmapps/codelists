@@ -18,9 +18,12 @@
       {
         "content": "3040253",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MYOSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Myosotis sp",
-  "eppoCode": "MYOSS"
+  "botanicalName": "Myosotis sp"
 }

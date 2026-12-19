@@ -18,9 +18,12 @@
       {
         "content": "3041070",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIPOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carpinus orientalis",
-  "eppoCode": "CIPOR"
+  "botanicalName": "Carpinus orientalis"
 }

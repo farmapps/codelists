@@ -18,9 +18,12 @@
       {
         "content": "3042176",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MENAQ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mentha aquatica",
-  "eppoCode": "MENAQ"
+  "botanicalName": "Mentha aquatica"
 }

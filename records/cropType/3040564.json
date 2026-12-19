@@ -18,9 +18,12 @@
       {
         "content": "3040564",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMIVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ammi visnaga",
-  "eppoCode": "AMIVI"
+  "botanicalName": "Ammi visnaga"
 }

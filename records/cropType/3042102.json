@@ -18,9 +18,12 @@
       {
         "content": "3042102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCUAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Scrophularia auriculata",
-  "eppoCode": "SCUAU"
+  "botanicalName": "Scrophularia auriculata"
 }

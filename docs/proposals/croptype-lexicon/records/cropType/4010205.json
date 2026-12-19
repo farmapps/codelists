@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "PRNAR",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10005905",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "412"
   },
-  "botanicalName": "Prunus armeniaca",
-  "eppoCode": "PRNAR"
+  "botanicalName": "Prunus armeniaca"
 }

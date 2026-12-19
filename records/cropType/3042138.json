@@ -18,9 +18,12 @@
       {
         "content": "3042138",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYSTH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lysimachia thyrsiflora",
-  "eppoCode": "LYSTH"
+  "botanicalName": "Lysimachia thyrsiflora"
 }

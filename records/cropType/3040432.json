@@ -18,9 +18,12 @@
       {
         "content": "3040432",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANRCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anthriscus caucalis",
-  "eppoCode": "ANRCA"
+  "botanicalName": "Anthriscus caucalis"
 }

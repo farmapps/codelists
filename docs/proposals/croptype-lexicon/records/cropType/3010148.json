@@ -18,6 +18,10 @@
       {
         "content": "3010148",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SLLPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Oncostema peruviana",
-  "eppoCode": "SLLPE"
+  "botanicalName": "Oncostema peruviana"
 }

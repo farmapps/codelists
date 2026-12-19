@@ -18,9 +18,12 @@
       {
         "content": "3040213",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NRIBO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nerine bowdenii",
-  "eppoCode": "NRIBO"
+  "botanicalName": "Nerine bowdenii"
 }

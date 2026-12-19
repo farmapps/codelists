@@ -18,9 +18,12 @@
       {
         "content": "3041473",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTPFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cystopteris fragilis",
-  "eppoCode": "CTPFR"
+  "botanicalName": "Cystopteris fragilis"
 }

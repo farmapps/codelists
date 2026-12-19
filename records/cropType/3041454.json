@@ -18,9 +18,12 @@
       {
         "content": "3041454",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATADE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cenolophium denudatum",
-  "eppoCode": "ATADE"
+  "botanicalName": "Cenolophium denudatum"
 }

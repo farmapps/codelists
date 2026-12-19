@@ -19,9 +19,12 @@
       {
         "content": "2040107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica oleracea var. gemmifera",
-  "eppoCode": "BRSOF"
+  "botanicalName": "Brassica oleracea var. gemmifera"
 }

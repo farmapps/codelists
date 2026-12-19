@@ -18,9 +18,12 @@
       {
         "content": "3041210",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXCP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix caprea",
-  "eppoCode": "SAXCP"
+  "botanicalName": "Salix caprea"
 }

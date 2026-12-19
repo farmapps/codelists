@@ -18,6 +18,10 @@
       {
         "content": "3040688",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECOC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Aesculus octandra",
-  "eppoCode": "AECOC"
+  "botanicalName": "Aesculus octandra"
 }

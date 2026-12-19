@@ -18,9 +18,12 @@
       {
         "content": "3041172",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBNU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viburnum nudum",
-  "eppoCode": "VIBNU"
+  "botanicalName": "Viburnum nudum"
 }

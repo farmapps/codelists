@@ -18,9 +18,12 @@
       {
         "content": "3040671",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RIBAP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ribes alpinum",
-  "eppoCode": "RIBAP"
+  "botanicalName": "Ribes alpinum"
 }

@@ -1284,9 +1284,9 @@
      "col": "Botanische naam",
      "description": "Botanical (Latin) name"
     },
-    "eppoCode": {
+    "eppo": {
      "col": "Eppo-code",
-     "description": "EPPO code of the crop"
+     "scheme": "eppo"
     }
    },
    "columns": {

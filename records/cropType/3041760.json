@@ -18,9 +18,12 @@
       {
         "content": "3041760",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRLGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Coreopsis grandiflora",
-  "eppoCode": "CRLGR"
+  "botanicalName": "Coreopsis grandiflora"
 }

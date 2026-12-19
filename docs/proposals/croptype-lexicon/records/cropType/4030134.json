@@ -19,6 +19,10 @@
       {
         "content": "4030134",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABOSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "422"
   },
-  "botanicalName": "Aronia sp",
-  "eppoCode": "ABOSS"
+  "botanicalName": "Aronia sp"
 }

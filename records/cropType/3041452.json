@@ -18,9 +18,12 @@
       {
         "content": "3041452",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANOGE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Andropogon gerardii",
-  "eppoCode": "ANOGE"
+  "botanicalName": "Andropogon gerardii"
 }

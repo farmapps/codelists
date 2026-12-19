@@ -18,9 +18,12 @@
       {
         "content": "3041510",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPLT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula latifolia",
-  "eppoCode": "CMPLT"
+  "botanicalName": "Campanula latifolia"
 }

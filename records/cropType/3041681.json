@@ -18,9 +18,12 @@
       {
         "content": "3041681",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SANOB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sanguisorba obtusa",
-  "eppoCode": "SANOB"
+  "botanicalName": "Sanguisorba obtusa"
 }

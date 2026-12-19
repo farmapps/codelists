@@ -18,6 +18,10 @@
       {
         "content": "3041250",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CETOC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Celtis occidentalis",
-  "eppoCode": "CETOC"
+  "botanicalName": "Celtis occidentalis"
 }

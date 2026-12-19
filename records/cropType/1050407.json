@@ -19,9 +19,12 @@
       {
         "content": "1050407",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGSSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Agrostis capillaris",
-  "eppoCode": "AGSSS"
+  "botanicalName": "Agrostis capillaris"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041730",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LRISP",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Liriope spicata",
-  "eppoCode": "LRISP"
+  "botanicalName": "Liriope spicata"
 }

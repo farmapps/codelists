@@ -18,9 +18,12 @@
       {
         "content": "3041629",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEFIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Berteroa incana",
-  "eppoCode": "BEFIN"
+  "botanicalName": "Berteroa incana"
 }

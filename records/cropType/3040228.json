@@ -18,9 +18,12 @@
       {
         "content": "3040228",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PAPSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Papaver sp",
-  "eppoCode": "PAPSS"
+  "botanicalName": "Papaver sp"
 }

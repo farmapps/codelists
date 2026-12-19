@@ -18,9 +18,12 @@
       {
         "content": "2040313",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSIA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica oleracea var. italica x Brassica oleracea var. Alboglabra",
-  "eppoCode": "BRSIA"
+  "botanicalName": "Brassica oleracea var. italica x Brassica oleracea var. Alboglabra"
 }

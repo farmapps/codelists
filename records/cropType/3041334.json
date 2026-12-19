@@ -18,9 +18,12 @@
       {
         "content": "3041334",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUPVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Juniperus virginiana",
-  "eppoCode": "IUPVI"
+  "botanicalName": "Juniperus virginiana"
 }

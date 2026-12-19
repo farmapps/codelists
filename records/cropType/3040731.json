@@ -18,9 +18,12 @@
       {
         "content": "3040731",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOLRA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Solanum rantonnetii",
-  "eppoCode": "SOLRA"
+  "botanicalName": "Solanum rantonnetii"
 }

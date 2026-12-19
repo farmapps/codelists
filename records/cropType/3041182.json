@@ -18,9 +18,12 @@
       {
         "content": "3041182",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEHI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus x hispanica",
-  "eppoCode": "QUEHI"
+  "botanicalName": "Quercus x hispanica"
 }

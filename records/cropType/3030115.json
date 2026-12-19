@@ -18,9 +18,12 @@
       {
         "content": "3030115",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAOSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cytisus scoparius",
-  "eppoCode": "SAOSC"
+  "botanicalName": "Cytisus scoparius"
 }

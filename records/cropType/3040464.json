@@ -18,9 +18,12 @@
       {
         "content": "3040464",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ERXGI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eryngium giganteum",
-  "eppoCode": "ERXGI"
+  "botanicalName": "Eryngium giganteum"
 }

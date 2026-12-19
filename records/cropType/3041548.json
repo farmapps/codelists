@@ -18,9 +18,12 @@
       {
         "content": "3041548",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCBOC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Scabiosa ochroleuca",
-  "eppoCode": "SCBOC"
+  "botanicalName": "Scabiosa ochroleuca"
 }

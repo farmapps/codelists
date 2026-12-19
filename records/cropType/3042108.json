@@ -18,9 +18,12 @@
       {
         "content": "3042108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CULCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cotula coronopifolia",
-  "eppoCode": "CULCO"
+  "botanicalName": "Cotula coronopifolia"
 }

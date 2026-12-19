@@ -18,9 +18,12 @@
       {
         "content": "3041303",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUGNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Juglans nigra",
-  "eppoCode": "IUGNI"
+  "botanicalName": "Juglans nigra"
 }

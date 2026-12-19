@@ -18,9 +18,12 @@
       {
         "content": "3041122",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ULMGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ulmus glabra",
-  "eppoCode": "ULMGL"
+  "botanicalName": "Ulmus glabra"
 }

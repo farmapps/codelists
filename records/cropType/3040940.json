@@ -18,9 +18,12 @@
       {
         "content": "3040940",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OSTJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ostrya japonica",
-  "eppoCode": "OSTJA"
+  "botanicalName": "Ostrya japonica"
 }

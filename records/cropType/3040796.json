@@ -18,9 +18,12 @@
       {
         "content": "3040796",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYRPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Syringa pekinensis",
-  "eppoCode": "SYRPE"
+  "botanicalName": "Syringa pekinensis"
 }

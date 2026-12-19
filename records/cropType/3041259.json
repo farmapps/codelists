@@ -18,9 +18,12 @@
       {
         "content": "3041259",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYUPS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pyrus pyraster",
-  "eppoCode": "PYUPS"
+  "botanicalName": "Pyrus pyraster"
 }

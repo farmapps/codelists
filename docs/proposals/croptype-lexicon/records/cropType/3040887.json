@@ -18,6 +18,10 @@
       {
         "content": "3040887",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECPV",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Aesculus pavia",
-  "eppoCode": "AECPV"
+  "botanicalName": "Aesculus pavia"
 }

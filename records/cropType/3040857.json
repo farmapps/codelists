@@ -18,9 +18,12 @@
       {
         "content": "3040857",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ULMLV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ulmus laevis",
-  "eppoCode": "ULMLV"
+  "botanicalName": "Ulmus laevis"
 }

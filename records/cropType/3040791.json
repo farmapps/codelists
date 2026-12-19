@@ -18,9 +18,12 @@
       {
         "content": "3040791",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorbus cashmiriana",
-  "eppoCode": "SOUCA"
+  "botanicalName": "Sorbus cashmiriana"
 }

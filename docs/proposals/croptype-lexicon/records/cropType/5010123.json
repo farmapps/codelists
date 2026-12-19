@@ -19,6 +19,10 @@
       {
         "content": "5010123",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SANMI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
   "cropGroup": {
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "51"
-  },
-  "eppoCode": "SANMI"
+  }
 }

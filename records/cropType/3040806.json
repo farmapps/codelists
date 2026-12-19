@@ -18,9 +18,12 @@
       {
         "content": "3040806",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CETJU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Celtis julianae",
-  "eppoCode": "CETJU"
+  "botanicalName": "Celtis julianae"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041293",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TILPL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tilia platyphyllos",
-  "eppoCode": "TILPL"
+  "botanicalName": "Tilia platyphyllos"
 }

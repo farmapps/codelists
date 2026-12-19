@@ -19,9 +19,12 @@
       {
         "content": "2040102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica oleracea var. capitata f. rubra",
-  "eppoCode": "BRSOR"
+  "botanicalName": "Brassica oleracea var. capitata f. rubra"
 }

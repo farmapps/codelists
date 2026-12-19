@@ -19,9 +19,12 @@
       {
         "content": "4030121",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DURZI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Durio zibethinus",
-  "eppoCode": "DURZI"
+  "botanicalName": "Durio zibethinus"
 }

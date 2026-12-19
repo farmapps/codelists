@@ -18,6 +18,10 @@
       {
         "content": "3010184",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLNE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Allium neapolitanum",
-  "eppoCode": "ALLNE"
+  "botanicalName": "Allium neapolitanum"
 }

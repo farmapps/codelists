@@ -19,9 +19,12 @@
       {
         "content": "5030101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LOBIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lobelia inflata",
-  "eppoCode": "LOBIN"
+  "botanicalName": "Lobelia inflata"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041573",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALCMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alchemilla mollis",
-  "eppoCode": "ALCMO"
+  "botanicalName": "Alchemilla mollis"
 }

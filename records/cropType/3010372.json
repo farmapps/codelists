@@ -18,9 +18,12 @@
       {
         "content": "3010372",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DIFMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dieffenbachia maculata",
-  "eppoCode": "DIFMA"
+  "botanicalName": "Dieffenbachia maculata"
 }

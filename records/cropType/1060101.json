@@ -19,9 +19,12 @@
       {
         "content": "1060101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PAPSO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Papaver somniferum",
-  "eppoCode": "PAPSO"
+  "botanicalName": "Papaver somniferum"
 }

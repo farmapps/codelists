@@ -18,9 +18,12 @@
       {
         "content": "3040454",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PELPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pelargonium peltatum",
-  "eppoCode": "PELPE"
+  "botanicalName": "Pelargonium peltatum"
 }

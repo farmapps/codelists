@@ -18,9 +18,12 @@
       {
         "content": "3010373",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DRNSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dracaena sp",
-  "eppoCode": "DRNSS"
+  "botanicalName": "Dracaena sp"
 }

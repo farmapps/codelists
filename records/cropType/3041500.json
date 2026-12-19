@@ -18,9 +18,12 @@
       {
         "content": "3041500",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DCKAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dicksonia antarctica",
-  "eppoCode": "DCKAN"
+  "botanicalName": "Dicksonia antarctica"
 }

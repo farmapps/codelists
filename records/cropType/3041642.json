@@ -18,9 +18,12 @@
       {
         "content": "3041642",
         "schemeId": "cl263"
+      },
+      {
+        "content": "WOOFI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Woodwardia fimbriata",
-  "eppoCode": "WOOFI"
+  "botanicalName": "Woodwardia fimbriata"
 }

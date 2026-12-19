@@ -18,6 +18,10 @@
       {
         "content": "3040912",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TILVU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Tilia x vulgaris",
-  "eppoCode": "TILVU"
+  "botanicalName": "Tilia x vulgaris"
 }

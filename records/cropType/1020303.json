@@ -20,9 +20,12 @@
       {
         "content": "1020303",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRZTN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Triticum turgidum x polonicum",
-  "eppoCode": "TRZTN"
+  "botanicalName": "Triticum turgidum x polonicum"
 }

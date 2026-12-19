@@ -19,9 +19,12 @@
       {
         "content": "1050101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LOLPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lolium perenne",
-  "eppoCode": "LOLPE"
+  "botanicalName": "Lolium perenne"
 }

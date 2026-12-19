@@ -18,9 +18,12 @@
       {
         "content": "3030103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSGA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa gallica",
-  "eppoCode": "ROSGA"
+  "botanicalName": "Rosa gallica"
 }

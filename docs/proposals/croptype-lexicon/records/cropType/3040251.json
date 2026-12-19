@@ -18,6 +18,10 @@
       {
         "content": "3040251",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LEOLE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Leonotis leonurus",
-  "eppoCode": "LEOLE"
+  "botanicalName": "Leonotis leonurus"
 }

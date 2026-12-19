@@ -18,6 +18,10 @@
       {
         "content": "3042125",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POLCM",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Persicaria campanulata",
-  "eppoCode": "POLCM"
+  "botanicalName": "Persicaria campanulata"
 }

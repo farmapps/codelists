@@ -19,9 +19,12 @@
       {
         "content": "7130111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LENTED",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lentinula edodes",
-  "eppoCode": "LENTED"
+  "botanicalName": "Lentinula edodes"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3010222",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GLALI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Gladiolus liliaceus",
-  "eppoCode": "GLALI"
+  "botanicalName": "Gladiolus liliaceus"
 }

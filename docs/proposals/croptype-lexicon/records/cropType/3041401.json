@@ -18,6 +18,10 @@
       {
         "content": "3041401",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIOVI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Chionanthus virginicus",
-  "eppoCode": "CIOVI"
+  "botanicalName": "Chionanthus virginicus"
 }

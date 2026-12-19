@@ -18,9 +18,12 @@
       {
         "content": "3042015",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AYLVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anthyllis vulneraria",
-  "eppoCode": "AYLVU"
+  "botanicalName": "Anthyllis vulneraria"
 }

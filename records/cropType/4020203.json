@@ -19,9 +19,12 @@
       {
         "content": "4020203",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VACCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vaccinium corymbosum",
-  "eppoCode": "VACCO"
+  "botanicalName": "Vaccinium corymbosum"
 }

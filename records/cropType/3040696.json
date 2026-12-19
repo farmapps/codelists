@@ -18,9 +18,12 @@
       {
         "content": "3040696",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DIVSE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Diervilla sessilifolia",
-  "eppoCode": "DIVSE"
+  "botanicalName": "Diervilla sessilifolia"
 }

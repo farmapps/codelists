@@ -18,9 +18,12 @@
       {
         "content": "3041780",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SEDAC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sedum acre",
-  "eppoCode": "SEDAC"
+  "botanicalName": "Sedum acre"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041892",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RODPI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rodgersia pinnata",
-  "eppoCode": "RODPI"
+  "botanicalName": "Rodgersia pinnata"
 }

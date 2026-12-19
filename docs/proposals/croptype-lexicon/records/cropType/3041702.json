@@ -18,6 +18,10 @@
       {
         "content": "3041702",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PERSA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Petrorhagia saxifraga",
-  "eppoCode": "PERSA"
+  "botanicalName": "Petrorhagia saxifraga"
 }

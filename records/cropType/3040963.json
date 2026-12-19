@@ -18,9 +18,12 @@
       {
         "content": "3040963",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEBTH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Berberis thunbergii",
-  "eppoCode": "BEBTH"
+  "botanicalName": "Berberis thunbergii"
 }

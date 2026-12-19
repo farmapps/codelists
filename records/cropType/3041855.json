@@ -18,9 +18,12 @@
       {
         "content": "3041855",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MISFL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Miscanthus floridulus",
-  "eppoCode": "MISFL"
+  "botanicalName": "Miscanthus floridulus"
 }

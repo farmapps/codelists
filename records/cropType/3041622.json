@@ -18,9 +18,12 @@
       {
         "content": "3041622",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RANGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ranunculus gramineus",
-  "eppoCode": "RANGR"
+  "botanicalName": "Ranunculus gramineus"
 }

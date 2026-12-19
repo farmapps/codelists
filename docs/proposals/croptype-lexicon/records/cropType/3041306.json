@@ -18,6 +18,10 @@
       {
         "content": "3041306",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUIT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Sorbus intermedia",
-  "eppoCode": "SOUIT"
+  "botanicalName": "Sorbus intermedia"
 }

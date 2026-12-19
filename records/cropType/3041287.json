@@ -18,9 +18,12 @@
       {
         "content": "3041287",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TILTO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tilia tomentosa",
-  "eppoCode": "TILTO"
+  "botanicalName": "Tilia tomentosa"
 }

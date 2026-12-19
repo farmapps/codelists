@@ -18,6 +18,10 @@
       {
         "content": "3041234",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTTHO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cotoneaster horizontalis",
-  "eppoCode": "CTTHO"
+  "botanicalName": "Cotoneaster horizontalis"
 }

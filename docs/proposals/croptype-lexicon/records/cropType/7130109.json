@@ -19,6 +19,10 @@
       {
         "content": "7130109",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LPSTNU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "713"
   },
-  "botanicalName": "Lepista nuda",
-  "eppoCode": "LPSTNU"
+  "botanicalName": "Lepista nuda"
 }

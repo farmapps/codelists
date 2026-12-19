@@ -18,9 +18,12 @@
       {
         "content": "3040173",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IBESE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Iberis sempervirens",
-  "eppoCode": "IBESE"
+  "botanicalName": "Iberis sempervirens"
 }

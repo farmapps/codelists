@@ -18,9 +18,12 @@
       {
         "content": "3041030",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ADMPO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Andromeda polifolia",
-  "eppoCode": "ADMPO"
+  "botanicalName": "Andromeda polifolia"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041870",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DINGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dianthus gratianopolitanus",
-  "eppoCode": "DINGR"
+  "botanicalName": "Dianthus gratianopolitanus"
 }

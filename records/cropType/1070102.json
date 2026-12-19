@@ -19,9 +19,12 @@
       {
         "content": "1070102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CNISA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cannabis sativa",
-  "eppoCode": "CNISA"
+  "botanicalName": "Cannabis sativa"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040538",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANTCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anthemis cotula",
-  "eppoCode": "ANTCO"
+  "botanicalName": "Anthemis cotula"
 }

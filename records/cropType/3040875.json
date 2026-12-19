@@ -18,9 +18,12 @@
       {
         "content": "3040875",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PAQAA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Passiflora alata",
-  "eppoCode": "PAQAA"
+  "botanicalName": "Passiflora alata"
 }

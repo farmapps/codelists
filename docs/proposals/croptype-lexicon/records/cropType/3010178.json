@@ -18,6 +18,10 @@
       {
         "content": "3010178",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SQTSP",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Spiranthes spiralis",
-  "eppoCode": "SQTSP"
+  "botanicalName": "Spiranthes spiralis"
 }

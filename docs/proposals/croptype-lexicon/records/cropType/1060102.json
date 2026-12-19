@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CRMAB",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006458",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "16"
   },
-  "botanicalName": "Crambe abyssinica",
-  "eppoCode": "CRMAB"
+  "botanicalName": "Crambe abyssinica"
 }

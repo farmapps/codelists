@@ -18,6 +18,10 @@
       {
         "content": "3040798",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNPQ",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Prunus pendula f. pendula",
-  "eppoCode": "PRNPQ"
+  "botanicalName": "Prunus pendula f. pendula"
 }

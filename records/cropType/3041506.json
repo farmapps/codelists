@@ -18,9 +18,12 @@
       {
         "content": "3041506",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GILSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gillenia sp",
-  "eppoCode": "GILSS"
+  "botanicalName": "Gillenia sp"
 }

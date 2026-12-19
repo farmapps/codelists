@@ -18,9 +18,12 @@
       {
         "content": "3041208",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HAMIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hamamelis x intermedia",
-  "eppoCode": "HAMIN"
+  "botanicalName": "Hamamelis x intermedia"
 }

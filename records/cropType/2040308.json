@@ -19,9 +19,12 @@
       {
         "content": "2040308",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSNO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica rapa subsp. nipposinica",
-  "eppoCode": "BRSNO"
+  "botanicalName": "Brassica rapa subsp. nipposinica"
 }

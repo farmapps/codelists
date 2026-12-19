@@ -18,9 +18,12 @@
       {
         "content": "3041607",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANCOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anchusa officinalis",
-  "eppoCode": "ANCOF"
+  "botanicalName": "Anchusa officinalis"
 }

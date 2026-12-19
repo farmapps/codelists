@@ -18,9 +18,12 @@
       {
         "content": "3040410",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ismelia carinata",
-  "eppoCode": "CHYCA"
+  "botanicalName": "Ismelia carinata"
 }

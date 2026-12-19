@@ -18,9 +18,12 @@
       {
         "content": "3042190",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BLTST",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bletilla striata",
-  "eppoCode": "BLTST"
+  "botanicalName": "Bletilla striata"
 }

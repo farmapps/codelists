@@ -19,6 +19,10 @@
       {
         "content": "7130110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGCYCY",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "713"
   },
-  "botanicalName": "Agrocybe cylindracea",
-  "eppoCode": "AGCYCY"
+  "botanicalName": "Agrocybe cylindracea"
 }

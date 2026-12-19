@@ -18,6 +18,10 @@
       {
         "content": "3010332",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OPUEX",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Austrocylindropuntia subulata",
-  "eppoCode": "OPUEX"
+  "botanicalName": "Austrocylindropuntia subulata"
 }

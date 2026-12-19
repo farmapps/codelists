@@ -18,9 +18,12 @@
       {
         "content": "3041916",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASLTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Asplenium trichomanes",
-  "eppoCode": "ASLTR"
+  "botanicalName": "Asplenium trichomanes"
 }

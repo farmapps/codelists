@@ -18,9 +18,12 @@
       {
         "content": "3041796",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HLLOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Helleborus orientalis",
-  "eppoCode": "HLLOR"
+  "botanicalName": "Helleborus orientalis"
 }

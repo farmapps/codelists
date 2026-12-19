@@ -18,9 +18,12 @@
       {
         "content": "3042123",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPGEM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sparganium emersum",
-  "eppoCode": "SPGEM"
+  "botanicalName": "Sparganium emersum"
 }

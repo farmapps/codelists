@@ -18,9 +18,12 @@
       {
         "content": "3041051",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Manchurian cherry",
-  "eppoCode": "PRNMA"
+  "botanicalName": "Manchurian cherry"
 }

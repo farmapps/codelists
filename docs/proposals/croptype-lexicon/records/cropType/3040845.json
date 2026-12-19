@@ -18,6 +18,10 @@
       {
         "content": "3040845",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUAN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Sorbus x arnoldiana",
-  "eppoCode": "SOUAN"
+  "botanicalName": "Sorbus x arnoldiana"
 }

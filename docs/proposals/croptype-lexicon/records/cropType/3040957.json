@@ -18,6 +18,10 @@
       {
         "content": "3040957",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBPL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Viburnum plicatum",
-  "eppoCode": "VIBPL"
+  "botanicalName": "Viburnum plicatum"
 }

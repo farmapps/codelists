@@ -18,6 +18,10 @@
       {
         "content": "3041338",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUNL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Pinus nigra subsp. laricio",
-  "eppoCode": "PIUNL"
+  "botanicalName": "Pinus nigra subsp. laricio"
 }

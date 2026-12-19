@@ -19,6 +19,10 @@
       {
         "content": "4030107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNSC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "412"
   },
-  "botanicalName": "Prunus salicina",
-  "eppoCode": "PRNSC"
+  "botanicalName": "Prunus salicina"
 }

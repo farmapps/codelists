@@ -19,9 +19,12 @@
       {
         "content": "4010204",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNDO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus domestica",
-  "eppoCode": "PRNDO"
+  "botanicalName": "Prunus domestica"
 }

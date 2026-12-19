@@ -18,9 +18,12 @@
       {
         "content": "3041797",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PAPOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Papaver orientale",
-  "eppoCode": "PAPOR"
+  "botanicalName": "Papaver orientale"
 }

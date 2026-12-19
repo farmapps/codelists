@@ -18,9 +18,12 @@
       {
         "content": "3040540",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANVCR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anoda cristata",
-  "eppoCode": "ANVCR"
+  "botanicalName": "Anoda cristata"
 }

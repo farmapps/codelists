@@ -18,6 +18,10 @@
       {
         "content": "3041187",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIPTS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Carpinus tschonoskii",
-  "eppoCode": "CIPTS"
+  "botanicalName": "Carpinus tschonoskii"
 }

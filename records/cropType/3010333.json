@@ -18,9 +18,12 @@
       {
         "content": "3010333",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSBOV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crassula ovata",
-  "eppoCode": "CSBOV"
+  "botanicalName": "Crassula ovata"
 }

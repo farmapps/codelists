@@ -18,9 +18,12 @@
       {
         "content": "3040994",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUPNA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lupinus nanus",
-  "eppoCode": "LUPNA"
+  "botanicalName": "Lupinus nanus"
 }

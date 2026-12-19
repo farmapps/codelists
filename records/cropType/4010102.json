@@ -19,9 +19,12 @@
       {
         "content": "4010102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYUCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pyrus communis",
-  "eppoCode": "PYUCO"
+  "botanicalName": "Pyrus communis"
 }

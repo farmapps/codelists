@@ -18,6 +18,10 @@
       {
         "content": "3042186",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARTMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Artemisia maritima",
-  "eppoCode": "ARTMA"
+  "botanicalName": "Artemisia maritima"
 }

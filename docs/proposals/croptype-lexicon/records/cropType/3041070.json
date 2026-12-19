@@ -18,6 +18,10 @@
       {
         "content": "3041070",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIPOR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Carpinus orientalis",
-  "eppoCode": "CIPOR"
+  "botanicalName": "Carpinus orientalis"
 }

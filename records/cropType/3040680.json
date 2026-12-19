@@ -18,9 +18,12 @@
       {
         "content": "3040680",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRCJ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer circinatum",
-  "eppoCode": "ACRCJ"
+  "botanicalName": "Acer circinatum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041386",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUPN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus pinea",
-  "eppoCode": "PIUPN"
+  "botanicalName": "Pinus pinea"
 }

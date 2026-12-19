@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ARTVU",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006044",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "53"
   },
-  "botanicalName": "Artemisia vulgaris",
-  "eppoCode": "ARTVU"
+  "botanicalName": "Artemisia vulgaris"
 }

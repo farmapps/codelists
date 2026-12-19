@@ -18,9 +18,12 @@
       {
         "content": "3041278",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer saccharinum",
-  "eppoCode": "ACRSA"
+  "botanicalName": "Acer saccharinum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042034",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SIPPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Silphium perfoliatum",
-  "eppoCode": "SIPPE"
+  "botanicalName": "Silphium perfoliatum"
 }

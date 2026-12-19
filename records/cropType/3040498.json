@@ -18,9 +18,12 @@
       {
         "content": "3040498",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NMEST",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nemesia strumosa",
-  "eppoCode": "NMEST"
+  "botanicalName": "Nemesia strumosa"
 }

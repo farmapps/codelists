@@ -18,9 +18,12 @@
       {
         "content": "3042006",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAMAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lamium album",
-  "eppoCode": "LAMAL"
+  "botanicalName": "Lamium album"
 }

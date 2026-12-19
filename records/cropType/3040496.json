@@ -18,9 +18,12 @@
       {
         "content": "3040496",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MIBLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mirabilis longiflora",
-  "eppoCode": "MIBLO"
+  "botanicalName": "Mirabilis longiflora"
 }

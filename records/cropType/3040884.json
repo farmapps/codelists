@@ -18,9 +18,12 @@
       {
         "content": "3040884",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus padus",
-  "eppoCode": "PRNPA"
+  "botanicalName": "Prunus padus"
 }

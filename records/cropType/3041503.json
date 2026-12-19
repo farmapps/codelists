@@ -18,9 +18,12 @@
       {
         "content": "3041503",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GERSY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geranium sylvaticum",
-  "eppoCode": "GERSY"
+  "botanicalName": "Geranium sylvaticum"
 }

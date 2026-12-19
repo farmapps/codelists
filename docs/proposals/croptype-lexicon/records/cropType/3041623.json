@@ -18,6 +18,10 @@
       {
         "content": "3041623",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPRO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Campanula rotundifolia",
-  "eppoCode": "CMPRO"
+  "botanicalName": "Campanula rotundifolia"
 }

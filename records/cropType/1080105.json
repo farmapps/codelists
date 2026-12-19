@@ -19,9 +19,12 @@
       {
         "content": "1080105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RBITI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rubia tinctorum",
-  "eppoCode": "RBITI"
+  "botanicalName": "Rubia tinctorum"
 }

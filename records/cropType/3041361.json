@@ -18,9 +18,12 @@
       {
         "content": "3041361",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TAXCU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Taxus cuspidata",
-  "eppoCode": "TAXCU"
+  "botanicalName": "Taxus cuspidata"
 }

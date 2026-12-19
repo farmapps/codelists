@@ -19,9 +19,12 @@
       {
         "content": "1050203",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FESAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Schedonorus arundinaceus",
-  "eppoCode": "FESAR"
+  "botanicalName": "Schedonorus arundinaceus"
 }

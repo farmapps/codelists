@@ -19,9 +19,12 @@
       {
         "content": "2040105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSON",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica oleracea var. capitata f. conica",
-  "eppoCode": "BRSON"
+  "botanicalName": "Brassica oleracea var. capitata f. conica"
 }

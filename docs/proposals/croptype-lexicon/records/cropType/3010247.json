@@ -18,6 +18,10 @@
       {
         "content": "3010247",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AAESI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Arisaema sikokianum",
-  "eppoCode": "AAESI"
+  "botanicalName": "Arisaema sikokianum"
 }

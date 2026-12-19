@@ -18,9 +18,12 @@
       {
         "content": "3040425",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZIIEL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Zinnia elegans",
-  "eppoCode": "ZIIEL"
+  "botanicalName": "Zinnia elegans"
 }

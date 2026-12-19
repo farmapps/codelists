@@ -19,9 +19,12 @@
       {
         "content": "2030207",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CUMMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cucumis melo",
-  "eppoCode": "CUMMI"
+  "botanicalName": "Cucumis melo"
 }

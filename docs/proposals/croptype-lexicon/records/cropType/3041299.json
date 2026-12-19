@@ -18,6 +18,10 @@
       {
         "content": "3041299",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUBOC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Rubus occidentalis",
-  "eppoCode": "RUBOC"
+  "botanicalName": "Rubus occidentalis"
 }

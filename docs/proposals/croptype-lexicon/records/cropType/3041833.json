@@ -18,6 +18,10 @@
       {
         "content": "3041833",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATLCI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Astilbe chinensis",
-  "eppoCode": "ATLCI"
+  "botanicalName": "Astilbe chinensis"
 }

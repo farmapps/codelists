@@ -19,6 +19,10 @@
       {
         "content": "1080113",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RESLT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "18"
   },
-  "botanicalName": "Reseda luteola",
-  "eppoCode": "RESLT"
+  "botanicalName": "Reseda luteola"
 }

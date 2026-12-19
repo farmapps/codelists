@@ -18,9 +18,12 @@
       {
         "content": "3040271",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorbus sp",
-  "eppoCode": "SOUSS"
+  "botanicalName": "Sorbus sp"
 }

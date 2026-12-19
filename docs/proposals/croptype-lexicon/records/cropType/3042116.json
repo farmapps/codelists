@@ -18,6 +18,10 @@
       {
         "content": "3042116",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MENLO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Mentha longifolia",
-  "eppoCode": "MENLO"
+  "botanicalName": "Mentha longifolia"
 }

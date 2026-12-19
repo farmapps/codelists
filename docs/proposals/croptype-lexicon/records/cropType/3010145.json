@@ -18,6 +18,10 @@
       {
         "content": "3010145",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IPHUN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Ipheion uniflorum",
-  "eppoCode": "IPHUN"
+  "botanicalName": "Ipheion uniflorum"
 }

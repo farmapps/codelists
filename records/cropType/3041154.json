@@ -18,9 +18,12 @@
       {
         "content": "3041154",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYUCN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pyrus x canescens",
-  "eppoCode": "PYUCN"
+  "botanicalName": "Pyrus x canescens"
 }

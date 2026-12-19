@@ -18,6 +18,10 @@
       {
         "content": "3041736",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LTSPY",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Liatris pycnostachya",
-  "eppoCode": "LTSPY"
+  "botanicalName": "Liatris pycnostachya"
 }

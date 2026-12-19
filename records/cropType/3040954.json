@@ -18,9 +18,12 @@
       {
         "content": "3040954",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNSL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus serrulata",
-  "eppoCode": "PRNSL"
+  "botanicalName": "Prunus serrulata"
 }

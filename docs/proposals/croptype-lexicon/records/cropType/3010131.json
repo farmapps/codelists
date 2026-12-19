@@ -18,6 +18,10 @@
       {
         "content": "3010131",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMNE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Anemone nemorosa",
-  "eppoCode": "ANMNE"
+  "botanicalName": "Anemone nemorosa"
 }

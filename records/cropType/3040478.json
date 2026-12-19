@@ -18,9 +18,12 @@
       {
         "content": "3040478",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYCAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anchusa arvensis",
-  "eppoCode": "LYCAR"
+  "botanicalName": "Anchusa arvensis"
 }

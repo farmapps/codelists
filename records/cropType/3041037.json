@@ -18,9 +18,12 @@
       {
         "content": "3041037",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIGDE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ligustrum delavayanum",
-  "eppoCode": "LIGDE"
+  "botanicalName": "Ligustrum delavayanum"
 }

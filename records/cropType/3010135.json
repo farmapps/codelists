@@ -18,9 +18,12 @@
       {
         "content": "3010135",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIXFO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chionodoxa forbesii",
-  "eppoCode": "CIXFO"
+  "botanicalName": "Chionodoxa forbesii"
 }

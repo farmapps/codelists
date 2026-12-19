@@ -18,9 +18,12 @@
       {
         "content": "3041096",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSCPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crataegus x prunifolia",
-  "eppoCode": "CSCPR"
+  "botanicalName": "Crataegus x prunifolia"
 }

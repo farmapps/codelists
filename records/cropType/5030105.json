@@ -18,9 +18,12 @@
       {
         "content": "5030105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUDPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Echinacea purpurea",
-  "eppoCode": "RUDPU"
+  "botanicalName": "Echinacea purpurea"
 }

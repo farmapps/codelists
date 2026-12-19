@@ -18,9 +18,12 @@
       {
         "content": "3042010",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATRBE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Atropa belladonna",
-  "eppoCode": "ATRBE"
+  "botanicalName": "Atropa belladonna"
 }

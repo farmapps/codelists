@@ -18,9 +18,12 @@
       {
         "content": "3040259",
         "schemeId": "cl263"
+      },
+      {
+        "content": "WSTSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Wisteria sinensis",
-  "eppoCode": "WSTSI"
+  "botanicalName": "Wisteria sinensis"
 }

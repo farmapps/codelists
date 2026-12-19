@@ -18,9 +18,12 @@
       {
         "content": "3040870",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GELSE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gelsemium sempervirens",
-  "eppoCode": "GELSE"
+  "botanicalName": "Gelsemium sempervirens"
 }

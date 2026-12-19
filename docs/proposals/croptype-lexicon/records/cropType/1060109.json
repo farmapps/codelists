@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "HELAN",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006637",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "16"
   },
-  "botanicalName": "Helanthium",
-  "eppoCode": "HELAN"
+  "botanicalName": "Helanthium"
 }

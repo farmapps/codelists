@@ -18,9 +18,12 @@
       {
         "content": "3042188",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCPMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bolboschoenus maritimus",
-  "eppoCode": "SCPMA"
+  "botanicalName": "Bolboschoenus maritimus"
 }

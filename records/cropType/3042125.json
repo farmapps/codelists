@@ -18,9 +18,12 @@
       {
         "content": "3042125",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POLCM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Persicaria campanulata",
-  "eppoCode": "POLCM"
+  "botanicalName": "Persicaria campanulata"
 }

@@ -19,9 +19,12 @@
       {
         "content": "1080107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHCTA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phacelia tanacetifolia",
-  "eppoCode": "PHCTA"
+  "botanicalName": "Phacelia tanacetifolia"
 }

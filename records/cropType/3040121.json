@@ -18,9 +18,12 @@
       {
         "content": "3040121",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FOSIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Forsythia x intermedia",
-  "eppoCode": "FOSIN"
+  "botanicalName": "Forsythia x intermedia"
 }

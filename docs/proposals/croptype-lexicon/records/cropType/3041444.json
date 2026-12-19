@@ -18,6 +18,10 @@
       {
         "content": "3041444",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STAMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Stachys grandiflora",
-  "eppoCode": "STAMA"
+  "botanicalName": "Stachys grandiflora"
 }

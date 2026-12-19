@@ -18,9 +18,12 @@
       {
         "content": "3041670",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CWUFA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cyrtomium falcatum",
-  "eppoCode": "CWUFA"
+  "botanicalName": "Cyrtomium falcatum"
 }

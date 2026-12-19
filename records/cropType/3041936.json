@@ -18,9 +18,12 @@
       {
         "content": "3041936",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRZME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Briza media",
-  "eppoCode": "BRZME"
+  "botanicalName": "Briza media"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040155",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PELSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pelargonium sp",
-  "eppoCode": "PELSS"
+  "botanicalName": "Pelargonium sp"
 }

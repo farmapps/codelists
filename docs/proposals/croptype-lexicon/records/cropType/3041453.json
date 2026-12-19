@@ -18,6 +18,10 @@
       {
         "content": "3041453",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLXGR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Platycodon grandiflorus",
-  "eppoCode": "PLXGR"
+  "botanicalName": "Platycodon grandiflorus"
 }

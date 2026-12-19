@@ -19,9 +19,12 @@
       {
         "content": "4030102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSNSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Castanea sp",
-  "eppoCode": "CSNSS"
+  "botanicalName": "Castanea sp"
 }

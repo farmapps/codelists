@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CUUPG",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006015",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "231"
   },
-  "botanicalName": "Cucurbita pepo var. giromontiina",
-  "eppoCode": "CUUPG"
+  "botanicalName": "Cucurbita pepo var. giromontiina"
 }

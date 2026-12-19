@@ -19,9 +19,12 @@
       {
         "content": "1050301",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FESPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Schedonorus pratensis",
-  "eppoCode": "FESPR"
+  "botanicalName": "Schedonorus pratensis"
 }

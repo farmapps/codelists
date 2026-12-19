@@ -19,9 +19,12 @@
       {
         "content": "2080101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZEAMS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Zea mays subsp. saccharata",
-  "eppoCode": "ZEAMS"
+  "botanicalName": "Zea mays subsp. saccharata"
 }

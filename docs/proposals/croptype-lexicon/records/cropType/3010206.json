@@ -18,6 +18,10 @@
       {
         "content": "3010206",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYRRA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Lycoris radiata",
-  "eppoCode": "LYRRA"
+  "botanicalName": "Lycoris radiata"
 }

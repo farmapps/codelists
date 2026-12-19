@@ -18,9 +18,12 @@
       {
         "content": "3010115",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GAOCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Galtonia candicans",
-  "eppoCode": "GAOCA"
+  "botanicalName": "Galtonia candicans"
 }

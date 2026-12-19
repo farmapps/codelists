@@ -18,9 +18,12 @@
       {
         "content": "3040780",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POPSM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Populus simonii",
-  "eppoCode": "POPSM"
+  "botanicalName": "Populus simonii"
 }

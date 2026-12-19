@@ -18,6 +18,10 @@
       {
         "content": "3041808",
         "schemeId": "cl263"
+      },
+      {
+        "content": "UCCFI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Yucca filamentosa",
-  "eppoCode": "UCCFI"
+  "botanicalName": "Yucca filamentosa"
 }

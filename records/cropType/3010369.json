@@ -18,9 +18,12 @@
       {
         "content": "3010369",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RHOIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Azalea indica",
-  "eppoCode": "RHOIN"
+  "botanicalName": "Azalea indica"
 }

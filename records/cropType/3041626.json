@@ -18,9 +18,12 @@
       {
         "content": "3041626",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SDLOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sidalcea oregana",
-  "eppoCode": "SDLOR"
+  "botanicalName": "Sidalcea oregana"
 }

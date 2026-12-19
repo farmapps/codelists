@@ -18,6 +18,10 @@
       {
         "content": "3041005",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KOKAM",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Kolkwitzia amabilis",
-  "eppoCode": "KOKAM"
+  "botanicalName": "Kolkwitzia amabilis"
 }

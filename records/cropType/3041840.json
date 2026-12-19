@@ -18,9 +18,12 @@
       {
         "content": "3041840",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PFTPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dalea purpurea",
-  "eppoCode": "PFTPU"
+  "botanicalName": "Dalea purpurea"
 }

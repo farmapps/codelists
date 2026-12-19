@@ -19,9 +19,12 @@
       {
         "content": "2050104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RAPSL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Raphanus sativus var. longipinnatus",
-  "eppoCode": "RAPSL"
+  "botanicalName": "Raphanus sativus var. longipinnatus"
 }

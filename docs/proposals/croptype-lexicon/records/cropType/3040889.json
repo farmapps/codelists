@@ -18,6 +18,10 @@
       {
         "content": "3040889",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSNI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Rosa nitida",
-  "eppoCode": "ROSNI"
+  "botanicalName": "Rosa nitida"
 }

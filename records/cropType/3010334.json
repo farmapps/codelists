@@ -18,9 +18,12 @@
       {
         "content": "3010334",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSXST",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cleistocactus strausii",
-  "eppoCode": "CSXST"
+  "botanicalName": "Cleistocactus strausii"
 }

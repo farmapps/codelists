@@ -18,6 +18,10 @@
       {
         "content": "3040384",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VEDFA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Venidium fastuosum",
-  "eppoCode": "VEDFA"
+  "botanicalName": "Venidium fastuosum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040691",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POPTM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Populus tremuloides",
-  "eppoCode": "POPTM"
+  "botanicalName": "Populus tremuloides"
 }

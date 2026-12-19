@@ -18,6 +18,10 @@
       {
         "content": "3041288",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABIAL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Abies alba",
-  "eppoCode": "ABIAL"
+  "botanicalName": "Abies alba"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "APUNO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Apium nodiflorum",
-  "eppoCode": "APUNO"
+  "botanicalName": "Apium nodiflorum"
 }

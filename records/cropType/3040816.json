@@ -18,9 +18,12 @@
       {
         "content": "3040816",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMELA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amelanchier laevis",
-  "eppoCode": "AMELA"
+  "botanicalName": "Amelanchier laevis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041024",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAEIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lagerstroemia indica",
-  "eppoCode": "LAEIN"
+  "botanicalName": "Lagerstroemia indica"
 }

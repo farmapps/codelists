@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "FRXEX",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10003714",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Fraxinus excelsior",
-  "eppoCode": "FRXEX"
+  "botanicalName": "Fraxinus excelsior"
 }

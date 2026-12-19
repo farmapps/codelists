@@ -19,9 +19,12 @@
       {
         "content": "1060108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMAAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Camelina alyssum",
-  "eppoCode": "CMAAL"
+  "botanicalName": "Camelina alyssum"
 }

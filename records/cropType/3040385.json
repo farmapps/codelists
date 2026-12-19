@@ -18,9 +18,12 @@
       {
         "content": "3040385",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASEAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Asperula arvensis",
-  "eppoCode": "ASEAR"
+  "botanicalName": "Asperula arvensis"
 }

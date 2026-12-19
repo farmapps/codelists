@@ -18,6 +18,10 @@
       {
         "content": "3041693",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SLNCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Selinum carvifolia",
-  "eppoCode": "SLNCA"
+  "botanicalName": "Selinum carvifolia"
 }

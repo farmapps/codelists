@@ -18,9 +18,12 @@
       {
         "content": "3040424",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CONTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Convolvulus tricolor",
-  "eppoCode": "CONTR"
+  "botanicalName": "Convolvulus tricolor"
 }

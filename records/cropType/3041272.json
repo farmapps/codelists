@@ -18,9 +18,12 @@
       {
         "content": "3041272",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHSPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chimonanthus praecox",
-  "eppoCode": "CHSPR"
+  "botanicalName": "Chimonanthus praecox"
 }

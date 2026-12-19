@@ -18,9 +18,12 @@
       {
         "content": "3041085",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALBJU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Albizia julibrissin",
-  "eppoCode": "ALBJU"
+  "botanicalName": "Albizia julibrissin"
 }

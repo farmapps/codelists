@@ -18,9 +18,12 @@
       {
         "content": "3041267",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONHY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lonicera henryi",
-  "eppoCode": "LONHY"
+  "botanicalName": "Lonicera henryi"
 }

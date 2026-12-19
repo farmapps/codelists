@@ -18,6 +18,10 @@
       {
         "content": "3041034",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUTAX",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Leucothoe axillaris",
-  "eppoCode": "LUTAX"
+  "botanicalName": "Leucothoe axillaris"
 }

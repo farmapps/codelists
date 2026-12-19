@@ -18,9 +18,12 @@
       {
         "content": "3040199",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUPML",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eupatorium maculatum",
-  "eppoCode": "EUPML"
+  "botanicalName": "Eupatorium maculatum"
 }

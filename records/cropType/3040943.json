@@ -18,9 +18,12 @@
       {
         "content": "3040943",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUOFO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euonymus fortunei",
-  "eppoCode": "EUOFO"
+  "botanicalName": "Euonymus fortunei"
 }

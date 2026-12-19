@@ -18,6 +18,10 @@
       {
         "content": "3040554",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DRAMO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Dracocephalum moldavicum",
-  "eppoCode": "DRAMO"
+  "botanicalName": "Dracocephalum moldavicum"
 }

@@ -19,9 +19,12 @@
       {
         "content": "1040104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SINAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sinapis alba",
-  "eppoCode": "SINAL"
+  "botanicalName": "Sinapis alba"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041286",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus pubescens",
-  "eppoCode": "QUEPU"
+  "botanicalName": "Quercus pubescens"
 }

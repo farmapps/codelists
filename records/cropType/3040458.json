@@ -18,9 +18,12 @@
       {
         "content": "3040458",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SILCR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Silene coelirosa",
-  "eppoCode": "SILCR"
+  "botanicalName": "Silene coelirosa"
 }

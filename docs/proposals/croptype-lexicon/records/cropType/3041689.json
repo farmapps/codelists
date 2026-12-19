@@ -18,6 +18,10 @@
       {
         "content": "3041689",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DIWSI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Dipsacus fullonum",
-  "eppoCode": "DIWSI"
+  "botanicalName": "Dipsacus fullonum"
 }

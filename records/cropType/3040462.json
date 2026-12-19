@@ -18,9 +18,12 @@
       {
         "content": "3040462",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LMPSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lampranthus sp",
-  "eppoCode": "LMPSS"
+  "botanicalName": "Lampranthus sp"
 }

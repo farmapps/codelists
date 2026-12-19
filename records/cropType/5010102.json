@@ -19,9 +19,12 @@
       {
         "content": "5010102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium schoenoprasum",
-  "eppoCode": "ALLSC"
+  "botanicalName": "Allium schoenoprasum"
 }

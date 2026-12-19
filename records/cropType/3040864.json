@@ -18,9 +18,12 @@
       {
         "content": "3040864",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FUCMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fuchsia magellanica",
-  "eppoCode": "FUCMA"
+  "botanicalName": "Fuchsia magellanica"
 }

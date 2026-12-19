@@ -18,6 +18,10 @@
       {
         "content": "3010228",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CVOSA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Crocus sativus",
-  "eppoCode": "CVOSA"
+  "botanicalName": "Crocus sativus"
 }

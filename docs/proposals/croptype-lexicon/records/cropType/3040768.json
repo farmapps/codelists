@@ -18,6 +18,10 @@
       {
         "content": "3040768",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRWSR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cornus sericea",
-  "eppoCode": "CRWSR"
+  "botanicalName": "Cornus sericea"
 }

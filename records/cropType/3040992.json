@@ -18,9 +18,12 @@
       {
         "content": "3040992",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aesculus parviflora",
-  "eppoCode": "AECPA"
+  "botanicalName": "Aesculus parviflora"
 }

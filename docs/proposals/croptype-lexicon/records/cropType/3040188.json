@@ -18,6 +18,10 @@
       {
         "content": "3040188",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ECPSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "34"
   },
-  "botanicalName": "Echinops sp",
-  "eppoCode": "ECPSS"
+  "botanicalName": "Echinops sp"
 }

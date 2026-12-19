@@ -18,6 +18,10 @@
       {
         "content": "3040214",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NRGCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Neoregelia carolinae",
-  "eppoCode": "NRGCA"
+  "botanicalName": "Neoregelia carolinae"
 }

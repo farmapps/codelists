@@ -18,9 +18,12 @@
       {
         "content": "3041890",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEEDI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Penstemon digitalis",
-  "eppoCode": "PEEDI"
+  "botanicalName": "Penstemon digitalis"
 }

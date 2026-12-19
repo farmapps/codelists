@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "BRSNO",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006444",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "243"
   },
-  "botanicalName": "Brassica rapa subsp. nipposinica",
-  "eppoCode": "BRSNO"
+  "botanicalName": "Brassica rapa subsp. nipposinica"
 }

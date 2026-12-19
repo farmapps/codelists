@@ -18,6 +18,10 @@
       {
         "content": "3040548",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HELPR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Helianthus praecox",
-  "eppoCode": "HELPR"
+  "botanicalName": "Helianthus praecox"
 }

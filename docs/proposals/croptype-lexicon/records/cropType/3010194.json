@@ -18,6 +18,10 @@
       {
         "content": "3010194",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TUHVI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Tulbaghia violacea",
-  "eppoCode": "TUHVI"
+  "botanicalName": "Tulbaghia violacea"
 }

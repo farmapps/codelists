@@ -19,9 +19,12 @@
       {
         "content": "4030133",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RIBNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ribes nigrum",
-  "eppoCode": "RIBNI"
+  "botanicalName": "Ribes nigrum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041456",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HAOSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Halimiocistus sahucii",
-  "eppoCode": "HAOSA"
+  "botanicalName": "Halimiocistus sahucii"
 }

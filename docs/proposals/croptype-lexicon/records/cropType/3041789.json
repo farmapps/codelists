@@ -18,6 +18,10 @@
       {
         "content": "3041789",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AATSI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Actaea simplex",
-  "eppoCode": "AATSI"
+  "botanicalName": "Actaea simplex"
 }

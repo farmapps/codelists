@@ -18,9 +18,12 @@
       {
         "content": "3041318",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEULI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cedrus libani",
-  "eppoCode": "CEULI"
+  "botanicalName": "Cedrus libani"
 }

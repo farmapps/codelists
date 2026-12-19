@@ -19,9 +19,12 @@
       {
         "content": "1010202",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEAVC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Beta vulgaris subsp. vulgaris var. crassa",
-  "eppoCode": "BEAVC"
+  "botanicalName": "Beta vulgaris subsp. vulgaris var. crassa"
 }

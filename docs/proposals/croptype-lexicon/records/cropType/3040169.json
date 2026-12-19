@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "HYPCA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006490",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Hypericum calycinum",
-  "eppoCode": "HYPCA"
+  "botanicalName": "Hypericum calycinum"
 }

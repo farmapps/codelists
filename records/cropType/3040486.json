@@ -18,9 +18,12 @@
       {
         "content": "3040486",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRLTI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Coreopsis tinctoria",
-  "eppoCode": "CRLTI"
+  "botanicalName": "Coreopsis tinctoria"
 }

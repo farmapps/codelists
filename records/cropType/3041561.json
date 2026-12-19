@@ -18,9 +18,12 @@
       {
         "content": "3041561",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRAVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tradescantia virginiana",
-  "eppoCode": "TRAVI"
+  "botanicalName": "Tradescantia virginiana"
 }

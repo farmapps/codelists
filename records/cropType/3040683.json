@@ -18,9 +18,12 @@
       {
         "content": "3040683",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ULMAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ulmus americana",
-  "eppoCode": "ULMAM"
+  "botanicalName": "Ulmus americana"
 }

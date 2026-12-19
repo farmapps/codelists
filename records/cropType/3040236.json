@@ -18,9 +18,12 @@
       {
         "content": "3040236",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASGPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Asperugo procumbens",
-  "eppoCode": "ASGPR"
+  "botanicalName": "Asperugo procumbens"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3042132",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STAPA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Stachys palustris",
-  "eppoCode": "STAPA"
+  "botanicalName": "Stachys palustris"
 }

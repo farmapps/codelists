@@ -18,6 +18,10 @@
       {
         "content": "3041010",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSAG",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Rosa agrestis",
-  "eppoCode": "ROSAG"
+  "botanicalName": "Rosa agrestis"
 }

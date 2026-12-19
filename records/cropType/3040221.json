@@ -18,9 +18,12 @@
       {
         "content": "3040221",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRTTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Parthenocissus tricuspidata",
-  "eppoCode": "PRTTR"
+  "botanicalName": "Parthenocissus tricuspidata"
 }

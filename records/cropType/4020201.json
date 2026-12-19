@@ -18,9 +18,12 @@
       {
         "content": "4020201",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RIBRU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ribes rubrum",
-  "eppoCode": "RIBRU"
+  "botanicalName": "Ribes rubrum"
 }

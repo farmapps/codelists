@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "RIBRU",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006193",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "422"
   },
-  "botanicalName": "Ribes rubrum",
-  "eppoCode": "RIBRU"
+  "botanicalName": "Ribes rubrum"
 }

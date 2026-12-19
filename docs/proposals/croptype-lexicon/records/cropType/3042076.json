@@ -18,6 +18,10 @@
       {
         "content": "3042076",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HIBMO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Hibiscus moscheutos",
-  "eppoCode": "HIBMO"
+  "botanicalName": "Hibiscus moscheutos"
 }

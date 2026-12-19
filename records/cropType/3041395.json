@@ -18,9 +18,12 @@
       {
         "content": "3041395",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus pumila",
-  "eppoCode": "PIUPU"
+  "botanicalName": "Pinus pumila"
 }

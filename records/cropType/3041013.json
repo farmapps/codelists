@@ -18,9 +18,12 @@
       {
         "content": "3041013",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXRU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix x rubens",
-  "eppoCode": "SAXRU"
+  "botanicalName": "Salix x rubens"
 }

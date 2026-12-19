@@ -18,9 +18,12 @@
       {
         "content": "3030121",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRXEX",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fraxinus excelsior",
-  "eppoCode": "FRXEX"
+  "botanicalName": "Fraxinus excelsior"
 }

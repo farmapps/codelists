@@ -18,9 +18,12 @@
       {
         "content": "3040466",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DIDCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Didiscus caeruleus",
-  "eppoCode": "DIDCA"
+  "botanicalName": "Didiscus caeruleus"
 }

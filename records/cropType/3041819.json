@@ -18,9 +18,12 @@
       {
         "content": "3041819",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MTHRE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mitchella repens",
-  "eppoCode": "MTHRE"
+  "botanicalName": "Mitchella repens"
 }

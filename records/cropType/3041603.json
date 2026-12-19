@@ -18,9 +18,12 @@
       {
         "content": "3041603",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MOADI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Monarda didyma",
-  "eppoCode": "MOADI"
+  "botanicalName": "Monarda didyma"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041982",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GALVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Galium verum",
-  "eppoCode": "GALVE"
+  "botanicalName": "Galium verum"
 }

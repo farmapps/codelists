@@ -18,6 +18,10 @@
       {
         "content": "3041310",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABUSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Abutilon sp",
-  "eppoCode": "ABUSS"
+  "botanicalName": "Abutilon sp"
 }

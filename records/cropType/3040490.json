@@ -18,9 +18,12 @@
       {
         "content": "3040490",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGEHO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ageratum houstonianum",
-  "eppoCode": "AGEHO"
+  "botanicalName": "Ageratum houstonianum"
 }

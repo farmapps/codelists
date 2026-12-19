@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "RIBUC",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10005932",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "422"
   },
-  "botanicalName": "Ribes uva-crispa",
-  "eppoCode": "RIBUC"
+  "botanicalName": "Ribes uva-crispa"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040565",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OMPLI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Omphalodes linifolia",
-  "eppoCode": "OMPLI"
+  "botanicalName": "Omphalodes linifolia"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041323",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUMU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus mugo",
-  "eppoCode": "PIUMU"
+  "botanicalName": "Pinus mugo"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041282",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MORAL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Morus alba",
-  "eppoCode": "MORAL"
+  "botanicalName": "Morus alba"
 }

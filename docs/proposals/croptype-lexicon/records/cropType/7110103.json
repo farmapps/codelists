@@ -19,6 +19,10 @@
       {
         "content": "7110103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGARBI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "711"
   },
-  "botanicalName": "Agaricus bisporus",
-  "eppoCode": "AGARBI"
+  "botanicalName": "Agaricus bisporus"
 }

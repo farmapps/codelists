@@ -18,6 +18,10 @@
       {
         "content": "3041362",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUPF",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Pinus parviflora",
-  "eppoCode": "PIUPF"
+  "botanicalName": "Pinus parviflora"
 }

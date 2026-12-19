@@ -18,9 +18,12 @@
       {
         "content": "3040436",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LQNAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lonas annua",
-  "eppoCode": "LQNAN"
+  "botanicalName": "Lonas annua"
 }

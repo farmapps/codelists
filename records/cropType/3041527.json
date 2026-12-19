@@ -18,9 +18,12 @@
       {
         "content": "3041527",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MENVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mentha villosa",
-  "eppoCode": "MENVI"
+  "botanicalName": "Mentha villosa"
 }

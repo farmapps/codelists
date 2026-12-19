@@ -18,9 +18,12 @@
       {
         "content": "3040219",
         "schemeId": "cl263"
+      },
+      {
+        "content": "XEAAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Xeranthemum annuum",
-  "eppoCode": "XEAAN"
+  "botanicalName": "Xeranthemum annuum"
 }

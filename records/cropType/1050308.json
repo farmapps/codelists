@@ -19,9 +19,12 @@
       {
         "content": "1050308",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POAPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Poa pratensis",
-  "eppoCode": "POAPR"
+  "botanicalName": "Poa pratensis"
 }

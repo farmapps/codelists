@@ -18,9 +18,12 @@
       {
         "content": "3041820",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYSNU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lysimachia nummularia",
-  "eppoCode": "LYSNU"
+  "botanicalName": "Lysimachia nummularia"
 }

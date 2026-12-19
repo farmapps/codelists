@@ -19,9 +19,12 @@
       {
         "content": "2040104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSOS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica oleracea convar. capitata var. sabauda",
-  "eppoCode": "BRSOS"
+  "botanicalName": "Brassica oleracea convar. capitata var. sabauda"
 }

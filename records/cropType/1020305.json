@@ -19,9 +19,12 @@
       {
         "content": "1020305",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SORVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorghum bicolor",
-  "eppoCode": "SORVU"
+  "botanicalName": "Sorghum bicolor"
 }

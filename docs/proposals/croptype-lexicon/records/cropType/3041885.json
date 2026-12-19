@@ -18,6 +18,10 @@
       {
         "content": "3041885",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BMOMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Anemonopsis macrophylla",
-  "eppoCode": "BMOMA"
+  "botanicalName": "Anemonopsis macrophylla"
 }

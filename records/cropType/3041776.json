@@ -18,9 +18,12 @@
       {
         "content": "3041776",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MALMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Malva moschata",
-  "eppoCode": "MALMO"
+  "botanicalName": "Malva moschata"
 }

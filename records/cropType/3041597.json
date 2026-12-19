@@ -18,9 +18,12 @@
       {
         "content": "3041597",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABGMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arum maculatum",
-  "eppoCode": "ABGMA"
+  "botanicalName": "Arum maculatum"
 }

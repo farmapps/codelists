@@ -18,9 +18,12 @@
       {
         "content": "3040975",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IPOQU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ipomoea quamoclit",
-  "eppoCode": "IPOQU"
+  "botanicalName": "Ipomoea quamoclit"
 }

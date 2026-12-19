@@ -18,6 +18,10 @@
       {
         "content": "3042098",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MIUGU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Mimulus guttatus",
-  "eppoCode": "MIUGU"
+  "botanicalName": "Mimulus guttatus"
 }

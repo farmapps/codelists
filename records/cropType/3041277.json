@@ -18,9 +18,12 @@
       {
         "content": "3041277",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALUIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alnus incana",
-  "eppoCode": "ALUIN"
+  "botanicalName": "Alnus incana"
 }

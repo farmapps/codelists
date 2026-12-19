@@ -18,9 +18,12 @@
       {
         "content": "3010374",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SNPIO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Saintpaulia ionantha",
-  "eppoCode": "SNPIO"
+  "botanicalName": "Saintpaulia ionantha"
 }

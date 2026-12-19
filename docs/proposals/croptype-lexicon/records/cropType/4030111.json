@@ -19,6 +19,10 @@
       {
         "content": "4030111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIDCL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "413"
   },
-  "botanicalName": "Citrus clementina",
-  "eppoCode": "CIDCL"
+  "botanicalName": "Citrus clementina"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040568",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RIICO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Ricinus communis",
-  "eppoCode": "RIICO"
+  "botanicalName": "Ricinus communis"
 }

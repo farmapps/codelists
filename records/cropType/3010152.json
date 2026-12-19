@@ -18,9 +18,12 @@
       {
         "content": "3010152",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TULOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tulipa orphanidea",
-  "eppoCode": "TULOR"
+  "botanicalName": "Tulipa orphanidea"
 }

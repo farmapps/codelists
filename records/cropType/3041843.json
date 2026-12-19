@@ -18,9 +18,12 @@
       {
         "content": "3041843",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYHCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lychnis coronaria",
-  "eppoCode": "LYHCO"
+  "botanicalName": "Lychnis coronaria"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040530",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ESHCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eschscholzia californica",
-  "eppoCode": "ESHCA"
+  "botanicalName": "Eschscholzia californica"
 }

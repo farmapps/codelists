@@ -18,9 +18,12 @@
       {
         "content": "3041060",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSAC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa acicularis",
-  "eppoCode": "ROSAC"
+  "botanicalName": "Rosa acicularis"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041355",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHCPI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Chamaecyparis pisifera",
-  "eppoCode": "CHCPI"
+  "botanicalName": "Chamaecyparis pisifera"
 }

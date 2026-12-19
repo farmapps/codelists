@@ -18,9 +18,12 @@
       {
         "content": "3041265",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNSU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus subhirtella",
-  "eppoCode": "PRNSU"
+  "botanicalName": "Prunus subhirtella"
 }

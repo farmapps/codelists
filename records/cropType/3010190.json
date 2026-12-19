@@ -18,9 +18,12 @@
       {
         "content": "3010190",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OTGTH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ornithogalum thyrsoides",
-  "eppoCode": "OTGTH"
+  "botanicalName": "Ornithogalum thyrsoides"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3042130",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALAPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Alliaria petiolata",
-  "eppoCode": "ALAPE"
+  "botanicalName": "Alliaria petiolata"
 }

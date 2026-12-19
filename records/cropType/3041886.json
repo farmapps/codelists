@@ -18,9 +18,12 @@
       {
         "content": "3041886",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BNJAS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Boltonia asteroides",
-  "eppoCode": "BNJAS"
+  "botanicalName": "Boltonia asteroides"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041529",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYPLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cyperus longus",
-  "eppoCode": "CYPLO"
+  "botanicalName": "Cyperus longus"
 }

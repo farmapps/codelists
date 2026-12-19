@@ -18,9 +18,12 @@
       {
         "content": "3041295",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OXDAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Oxydendrum arboreum",
-  "eppoCode": "OXDAR"
+  "botanicalName": "Oxydendrum arboreum"
 }

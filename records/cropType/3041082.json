@@ -18,9 +18,12 @@
       {
         "content": "3041082",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PTTPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Parrotia persica",
-  "eppoCode": "PTTPE"
+  "botanicalName": "Parrotia persica"
 }

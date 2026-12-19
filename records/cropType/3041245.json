@@ -18,9 +18,12 @@
       {
         "content": "3041245",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RHACT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rhamnus cathartica",
-  "eppoCode": "RHACT"
+  "botanicalName": "Rhamnus cathartica"
 }

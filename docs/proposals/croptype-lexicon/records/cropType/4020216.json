@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "SOUDO",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006432",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "422"
   },
-  "botanicalName": "Sorbus domestica",
-  "eppoCode": "SOUDO"
+  "botanicalName": "Sorbus domestica"
 }

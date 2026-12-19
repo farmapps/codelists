@@ -18,9 +18,12 @@
       {
         "content": "3041026",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEIM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus imbricaria",
-  "eppoCode": "QUEIM"
+  "botanicalName": "Quercus imbricaria"
 }

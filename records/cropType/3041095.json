@@ -18,9 +18,12 @@
       {
         "content": "3041095",
         "schemeId": "cl263"
+      },
+      {
+        "content": "COTCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cotinus coggygria",
-  "eppoCode": "COTCO"
+  "botanicalName": "Cotinus coggygria"
 }

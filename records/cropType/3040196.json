@@ -19,9 +19,12 @@
       {
         "content": "3040196",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CNKMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Convallaria majalis",
-  "eppoCode": "CNKMA"
+  "botanicalName": "Convallaria majalis"
 }

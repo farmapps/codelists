@@ -18,9 +18,12 @@
       {
         "content": "3042050",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POXPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phlox paniculata",
-  "eppoCode": "POXPA"
+  "botanicalName": "Phlox paniculata"
 }

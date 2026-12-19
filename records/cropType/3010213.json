@@ -18,9 +18,12 @@
       {
         "content": "3010213",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MUSAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Muscari armeniacum",
-  "eppoCode": "MUSAR"
+  "botanicalName": "Muscari armeniacum"
 }

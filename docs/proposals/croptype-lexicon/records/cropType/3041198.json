@@ -18,6 +18,10 @@
       {
         "content": "3041198",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPVBI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Spiraea x billardii",
-  "eppoCode": "SPVBI"
+  "botanicalName": "Spiraea x billardii"
 }

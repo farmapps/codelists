@@ -18,9 +18,12 @@
       {
         "content": "3041598",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAMMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lamium maculatum",
-  "eppoCode": "LAMMA"
+  "botanicalName": "Lamium maculatum"
 }

@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "HBESS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006517",
         "schemeId": "gs1-gpc"
       }
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "34"
   },
-  "botanicalName": "Hebe sp",
-  "eppoCode": "HBESS"
+  "botanicalName": "Hebe sp"
 }

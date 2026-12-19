@@ -18,6 +18,10 @@
       {
         "content": "3040702",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GAHSH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Gaultheria shallon",
-  "eppoCode": "GAHSH"
+  "botanicalName": "Gaultheria shallon"
 }

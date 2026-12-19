@@ -18,9 +18,12 @@
       {
         "content": "3042135",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LOTUL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lotus pedunculatus",
-  "eppoCode": "LOTUL"
+  "botanicalName": "Lotus pedunculatus"
 }

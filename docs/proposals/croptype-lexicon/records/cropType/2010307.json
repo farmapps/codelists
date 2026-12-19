@@ -19,6 +19,10 @@
       {
         "content": "2010307",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLAPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "213"
   },
-  "botanicalName": "Claytonia perfoliata",
-  "eppoCode": "CLAPE"
+  "botanicalName": "Claytonia perfoliata"
 }

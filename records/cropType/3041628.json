@@ -18,9 +18,12 @@
       {
         "content": "3041628",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NEPPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nepeta faassenii",
-  "eppoCode": "NEPPA"
+  "botanicalName": "Nepeta faassenii"
 }

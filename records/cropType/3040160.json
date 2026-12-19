@@ -18,9 +18,12 @@
       {
         "content": "3040160",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LCASS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Leucanthemum sp",
-  "eppoCode": "LCASS"
+  "botanicalName": "Leucanthemum sp"
 }

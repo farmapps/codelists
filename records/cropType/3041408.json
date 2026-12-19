@@ -18,9 +18,12 @@
       {
         "content": "3041408",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUPME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Juniperus x media",
-  "eppoCode": "IUPME"
+  "botanicalName": "Juniperus x media"
 }

@@ -19,6 +19,10 @@
       {
         "content": "1040105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSNI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "14"
   },
-  "botanicalName": "Brassica nigra",
-  "eppoCode": "BRSNI"
+  "botanicalName": "Brassica nigra"
 }

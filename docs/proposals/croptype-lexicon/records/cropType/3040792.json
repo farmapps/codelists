@@ -18,6 +18,10 @@
       {
         "content": "3040792",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TOOSI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Toona sinensis",
-  "eppoCode": "TOOSI"
+  "botanicalName": "Toona sinensis"
 }

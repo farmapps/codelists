@@ -18,9 +18,12 @@
       {
         "content": "3041027",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNLR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus laurocerasus",
-  "eppoCode": "PRNLR"
+  "botanicalName": "Prunus laurocerasus"
 }

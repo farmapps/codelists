@@ -18,9 +18,12 @@
       {
         "content": "3041964",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAISU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sagina subulata",
-  "eppoCode": "SAISU"
+  "botanicalName": "Sagina subulata"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040434",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LMADO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Limnanthes douglasii",
-  "eppoCode": "LMADO"
+  "botanicalName": "Limnanthes douglasii"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041005",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KOKAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Kolkwitzia amabilis",
-  "eppoCode": "KOKAM"
+  "botanicalName": "Kolkwitzia amabilis"
 }

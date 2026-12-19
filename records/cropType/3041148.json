@@ -18,9 +18,12 @@
       {
         "content": "3041148",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus triloba",
-  "eppoCode": "PRNTR"
+  "botanicalName": "Prunus triloba"
 }

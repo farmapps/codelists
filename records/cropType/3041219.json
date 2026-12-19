@@ -18,9 +18,12 @@
       {
         "content": "3041219",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONCP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lonicera caprifolium",
-  "eppoCode": "LONCP"
+  "botanicalName": "Lonicera caprifolium"
 }

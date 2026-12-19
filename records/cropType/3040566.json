@@ -18,9 +18,12 @@
       {
         "content": "3040566",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPHMG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euphorbia marginata",
-  "eppoCode": "EPHMG"
+  "botanicalName": "Euphorbia marginata"
 }

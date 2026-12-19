@@ -18,9 +18,12 @@
       {
         "content": "3040851",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRAAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Caragana arborescens",
-  "eppoCode": "CRAAR"
+  "botanicalName": "Caragana arborescens"
 }

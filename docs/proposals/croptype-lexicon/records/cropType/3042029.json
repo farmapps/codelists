@@ -18,6 +18,10 @@
       {
         "content": "3042029",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RAOAU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Raoulia australis",
-  "eppoCode": "RAOAU"
+  "botanicalName": "Raoulia australis"
 }

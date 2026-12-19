@@ -18,9 +18,12 @@
       {
         "content": "3041593",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HUTAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pritzelago alpina",
-  "eppoCode": "HUTAL"
+  "botanicalName": "Pritzelago alpina"
 }

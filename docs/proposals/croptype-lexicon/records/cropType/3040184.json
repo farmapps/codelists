@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "EPHPU",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006621",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Euphorbia pulcherrima",
-  "eppoCode": "EPHPU"
+  "botanicalName": "Euphorbia pulcherrima"
 }

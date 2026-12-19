@@ -18,9 +18,12 @@
       {
         "content": "3040951",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GIKBI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ginkgo biloba",
-  "eppoCode": "GIKBI"
+  "botanicalName": "Ginkgo biloba"
 }

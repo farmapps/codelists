@@ -18,9 +18,12 @@
       {
         "content": "3040983",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MABBA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Malus baccata",
-  "eppoCode": "MABBA"
+  "botanicalName": "Malus baccata"
 }

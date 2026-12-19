@@ -18,9 +18,12 @@
       {
         "content": "3041363",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUJE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus jeffreyi",
-  "eppoCode": "PIUJE"
+  "botanicalName": "Pinus jeffreyi"
 }

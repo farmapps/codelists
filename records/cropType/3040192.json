@@ -18,9 +18,12 @@
       {
         "content": "3040192",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LGLDE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ligularia dentata",
-  "eppoCode": "LGLDE"
+  "botanicalName": "Ligularia dentata"
 }

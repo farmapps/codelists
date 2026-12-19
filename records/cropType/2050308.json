@@ -19,9 +19,12 @@
       {
         "content": "2050308",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCVHI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Scorzonera hispanica",
-  "eppoCode": "SCVHI"
+  "botanicalName": "Scorzonera hispanica"
 }

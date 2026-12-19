@@ -18,9 +18,12 @@
       {
         "content": "3010119",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLAF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium aflatunense",
-  "eppoCode": "ALLAF"
+  "botanicalName": "Allium aflatunense"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041463",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASTAM",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Aster amellus",
-  "eppoCode": "ASTAM"
+  "botanicalName": "Aster amellus"
 }

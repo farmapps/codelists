@@ -18,9 +18,12 @@
       {
         "content": "3041660",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EQUFL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Equisetum fluviatile",
-  "eppoCode": "EQUFL"
+  "botanicalName": "Equisetum fluviatile"
 }

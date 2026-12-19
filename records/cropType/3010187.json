@@ -18,9 +18,12 @@
       {
         "content": "3010187",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLCP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium christophii",
-  "eppoCode": "ALLCP"
+  "botanicalName": "Allium christophii"
 }

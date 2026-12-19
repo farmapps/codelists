@@ -18,6 +18,10 @@
       {
         "content": "3040926",
         "schemeId": "cl263"
+      },
+      {
+        "content": "INDHT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Indigofera heterantha",
-  "eppoCode": "INDHT"
+  "botanicalName": "Indigofera heterantha"
 }

@@ -19,9 +19,12 @@
       {
         "content": "2010306",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POROS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Portulaca oleracea subsp. sativa",
-  "eppoCode": "POROS"
+  "botanicalName": "Portulaca oleracea subsp. sativa"
 }

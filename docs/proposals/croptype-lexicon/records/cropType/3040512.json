@@ -18,6 +18,10 @@
       {
         "content": "3040512",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZIIPA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Zinnia peruviana",
-  "eppoCode": "ZIIPA"
+  "botanicalName": "Zinnia peruviana"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041345",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABIFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Abies fraseri",
-  "eppoCode": "ABIFR"
+  "botanicalName": "Abies fraseri"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040957",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBPL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viburnum plicatum",
-  "eppoCode": "VIBPL"
+  "botanicalName": "Viburnum plicatum"
 }

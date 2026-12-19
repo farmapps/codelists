@@ -18,9 +18,12 @@
       {
         "content": "3040947",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorbus commixta",
-  "eppoCode": "SOUCO"
+  "botanicalName": "Sorbus commixta"
 }

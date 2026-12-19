@@ -18,6 +18,10 @@
       {
         "content": "3041258",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUAU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Sorbus aucuparia",
-  "eppoCode": "SOUAU"
+  "botanicalName": "Sorbus aucuparia"
 }

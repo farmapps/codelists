@@ -18,9 +18,12 @@
       {
         "content": "3040207",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BELPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bellis perennis",
-  "eppoCode": "BELPE"
+  "botanicalName": "Bellis perennis"
 }

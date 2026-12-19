@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "SOOSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006510",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Solidago sp",
-  "eppoCode": "SOOSS"
+  "botanicalName": "Solidago sp"
 }

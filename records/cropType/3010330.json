@@ -18,9 +18,12 @@
       {
         "content": "3010330",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EHNGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Echinocactus grusonii",
-  "eppoCode": "EHNGR"
+  "botanicalName": "Echinocactus grusonii"
 }

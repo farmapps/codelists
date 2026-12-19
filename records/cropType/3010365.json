@@ -18,9 +18,12 @@
       {
         "content": "3010365",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CJFMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Citrofortunella microcarpa",
-  "eppoCode": "CJFMI"
+  "botanicalName": "Citrofortunella microcarpa"
 }

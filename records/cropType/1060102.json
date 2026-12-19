@@ -19,9 +19,12 @@
       {
         "content": "1060102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRMAB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crambe abyssinica",
-  "eppoCode": "CRMAB"
+  "botanicalName": "Crambe abyssinica"
 }

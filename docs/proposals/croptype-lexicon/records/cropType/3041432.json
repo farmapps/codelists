@@ -18,6 +18,10 @@
       {
         "content": "3041432",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPRA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Campanula rapunculoides",
-  "eppoCode": "CMPRA"
+  "botanicalName": "Campanula rapunculoides"
 }

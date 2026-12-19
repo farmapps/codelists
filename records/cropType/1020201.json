@@ -20,9 +20,12 @@
       {
         "content": "1020201",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRZAS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Triticum aestivum",
-  "eppoCode": "TRZAS"
+  "botanicalName": "Triticum aestivum"
 }

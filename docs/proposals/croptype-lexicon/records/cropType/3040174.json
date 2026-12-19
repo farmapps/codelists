@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "MEKCR",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006615",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "342"
   },
-  "botanicalName": "Mesembryanthemum crystallinum",
-  "eppoCode": "MEKCR"
+  "botanicalName": "Mesembryanthemum crystallinum"
 }

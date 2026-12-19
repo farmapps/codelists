@@ -18,9 +18,12 @@
       {
         "content": "3041050",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYPAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hypericum androsaemum",
-  "eppoCode": "HYPAN"
+  "botanicalName": "Hypericum androsaemum"
 }

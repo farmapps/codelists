@@ -18,9 +18,12 @@
       {
         "content": "3041175",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHPOP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Physocarpus opulifolius",
-  "eppoCode": "PHPOP"
+  "botanicalName": "Physocarpus opulifolius"
 }

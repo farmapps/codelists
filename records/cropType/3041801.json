@@ -18,9 +18,12 @@
       {
         "content": "3041801",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANCIT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anchusa azurea",
-  "eppoCode": "ANCIT"
+  "botanicalName": "Anchusa azurea"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040489",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TITRO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tithonia rotundifolia",
-  "eppoCode": "TITRO"
+  "botanicalName": "Tithonia rotundifolia"
 }

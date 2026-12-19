@@ -19,9 +19,12 @@
       {
         "content": "4030106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHXDA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phoenix dactylifera",
-  "eppoCode": "PHXDA"
+  "botanicalName": "Phoenix dactylifera"
 }

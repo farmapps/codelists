@@ -18,9 +18,12 @@
       {
         "content": "3040272",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHEBH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chenopodium bonus-henricus",
-  "eppoCode": "CHEBH"
+  "botanicalName": "Chenopodium bonus-henricus"
 }

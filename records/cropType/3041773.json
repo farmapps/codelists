@@ -18,9 +18,12 @@
       {
         "content": "3041773",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MUEAX",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Muehlenbeckia axillaris",
-  "eppoCode": "MUEAX"
+  "botanicalName": "Muehlenbeckia axillaris"
 }

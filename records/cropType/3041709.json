@@ -18,9 +18,12 @@
       {
         "content": "3041709",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GEURI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geum rivale",
-  "eppoCode": "GEURI"
+  "botanicalName": "Geum rivale"
 }

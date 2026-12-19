@@ -18,9 +18,12 @@
       {
         "content": "3041596",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PUMOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pulmonaria officinalis",
-  "eppoCode": "PUMOF"
+  "botanicalName": "Pulmonaria officinalis"
 }

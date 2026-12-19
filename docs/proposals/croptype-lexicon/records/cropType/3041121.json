@@ -18,6 +18,10 @@
       {
         "content": "3041121",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BETPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Betula pendula",
-  "eppoCode": "BETPE"
+  "botanicalName": "Betula pendula"
 }

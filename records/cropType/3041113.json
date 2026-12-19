@@ -18,9 +18,12 @@
       {
         "content": "3041113",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSCMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crataegus x media",
-  "eppoCode": "CSCMI"
+  "botanicalName": "Crataegus x media"
 }

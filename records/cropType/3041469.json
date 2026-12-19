@@ -18,9 +18,12 @@
       {
         "content": "3041469",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MLTME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Melittis melissophyllum",
-  "eppoCode": "MLTME"
+  "botanicalName": "Melittis melissophyllum"
 }

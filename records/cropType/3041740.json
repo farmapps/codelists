@@ -18,9 +18,12 @@
       {
         "content": "3041740",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PUMLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pulmonaria longifolia",
-  "eppoCode": "PUMLO"
+  "botanicalName": "Pulmonaria longifolia"
 }

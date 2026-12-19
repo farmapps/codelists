@@ -18,9 +18,12 @@
       {
         "content": "3010144",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYASS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hyacinthus sp",
-  "eppoCode": "HYASS"
+  "botanicalName": "Hyacinthus sp"
 }

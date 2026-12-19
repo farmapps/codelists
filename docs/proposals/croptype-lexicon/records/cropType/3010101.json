@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "AMYSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006487",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Amaryllis sp",
-  "eppoCode": "AMYSS"
+  "botanicalName": "Amaryllis sp"
 }

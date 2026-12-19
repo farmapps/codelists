@@ -18,9 +18,12 @@
       {
         "content": "3041077",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRNPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Broussonetia papyrifera",
-  "eppoCode": "BRNPA"
+  "botanicalName": "Broussonetia papyrifera"
 }

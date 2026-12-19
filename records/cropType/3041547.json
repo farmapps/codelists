@@ -18,9 +18,12 @@
       {
         "content": "3041547",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BLESP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Blechnum spicant",
-  "eppoCode": "BLESP"
+  "botanicalName": "Blechnum spicant"
 }

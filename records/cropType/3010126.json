@@ -18,9 +18,12 @@
       {
         "content": "3010126",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AHMGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Achimenes grandiflora",
-  "eppoCode": "AHMGR"
+  "botanicalName": "Achimenes grandiflora"
 }

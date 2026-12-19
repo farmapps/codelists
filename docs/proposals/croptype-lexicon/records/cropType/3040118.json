@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CASFI",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006437",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cassia fistula",
-  "eppoCode": "CASFI"
+  "botanicalName": "Cassia fistula"
 }

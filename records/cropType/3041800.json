@@ -18,9 +18,12 @@
       {
         "content": "3041800",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TSNOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trachystemon orientalis",
-  "eppoCode": "TSNOR"
+  "botanicalName": "Trachystemon orientalis"
 }

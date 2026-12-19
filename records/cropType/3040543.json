@@ -18,9 +18,12 @@
       {
         "content": "3040543",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Argyranthemum frutescens",
-  "eppoCode": "CHYFR"
+  "botanicalName": "Argyranthemum frutescens"
 }

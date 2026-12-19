@@ -18,9 +18,12 @@
       {
         "content": "3041894",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TIACO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tiarella cordifolia",
-  "eppoCode": "TIACO"
+  "botanicalName": "Tiarella cordifolia"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041368",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEXHF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cephalotaxus harringtonia var. fastigiata",
-  "eppoCode": "CEXHF"
+  "botanicalName": "Cephalotaxus harringtonia var. fastigiata"
 }

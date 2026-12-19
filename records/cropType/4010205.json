@@ -19,9 +19,12 @@
       {
         "content": "4010205",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus armeniaca",
-  "eppoCode": "PRNAR"
+  "botanicalName": "Prunus armeniaca"
 }

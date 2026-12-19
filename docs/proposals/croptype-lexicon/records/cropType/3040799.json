@@ -18,6 +18,10 @@
       {
         "content": "3040799",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMIGR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Campsis grandiflora",
-  "eppoCode": "CMIGR"
+  "botanicalName": "Campsis grandiflora"
 }

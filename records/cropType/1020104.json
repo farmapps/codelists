@@ -19,9 +19,12 @@
       {
         "content": "1020104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TTLWI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Triticosecale",
-  "eppoCode": "TTLWI"
+  "botanicalName": "Triticosecale"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042143",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASTUM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aster umbellatus",
-  "eppoCode": "ASTUM"
+  "botanicalName": "Aster umbellatus"
 }

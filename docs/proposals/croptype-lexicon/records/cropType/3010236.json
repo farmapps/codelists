@@ -18,6 +18,10 @@
       {
         "content": "3010236",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ISOAX",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Isotoma axillaris",
-  "eppoCode": "ISOAX"
+  "botanicalName": "Isotoma axillaris"
 }

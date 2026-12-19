@@ -18,9 +18,12 @@
       {
         "content": "3041562",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPMPI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Epimedium pinnatum",
-  "eppoCode": "EPMPI"
+  "botanicalName": "Epimedium pinnatum"
 }

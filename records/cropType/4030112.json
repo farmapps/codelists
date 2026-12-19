@@ -19,9 +19,12 @@
       {
         "content": "4030112",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIDPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Citrus paradisi",
-  "eppoCode": "CIDPA"
+  "botanicalName": "Citrus paradisi"
 }

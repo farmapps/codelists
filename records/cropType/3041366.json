@@ -18,9 +18,12 @@
       {
         "content": "3041366",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIEOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Picea orientalis",
-  "eppoCode": "PIEOR"
+  "botanicalName": "Picea orientalis"
 }

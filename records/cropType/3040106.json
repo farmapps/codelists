@@ -18,9 +18,12 @@
       {
         "content": "3040106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALWCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allamanda cathartica",
-  "eppoCode": "ALWCA"
+  "botanicalName": "Allamanda cathartica"
 }

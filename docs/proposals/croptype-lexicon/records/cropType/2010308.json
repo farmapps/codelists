@@ -19,6 +19,10 @@
       {
         "content": "2010308",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMADU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "213"
   },
-  "botanicalName": "Amaranthus dubius",
-  "eppoCode": "AMADU"
+  "botanicalName": "Amaranthus dubius"
 }

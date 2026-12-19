@@ -18,9 +18,12 @@
       {
         "content": "3041533",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula portenschlagiana",
-  "eppoCode": "CMPPR"
+  "botanicalName": "Campanula portenschlagiana"
 }

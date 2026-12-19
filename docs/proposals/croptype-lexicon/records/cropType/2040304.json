@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "BRSCH",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006145",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "243"
   },
-  "botanicalName": "Brassica chinensis",
-  "eppoCode": "BRSCH"
+  "botanicalName": "Brassica chinensis"
 }

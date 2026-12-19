@@ -18,9 +18,12 @@
       {
         "content": "3040523",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CKAUN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Clarkia unguiculata",
-  "eppoCode": "CKAUN"
+  "botanicalName": "Clarkia unguiculata"
 }

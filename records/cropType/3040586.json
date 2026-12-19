@@ -18,9 +18,12 @@
       {
         "content": "3040586",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SMYPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Smyrnium perfoliatum",
-  "eppoCode": "SMYPE"
+  "botanicalName": "Smyrnium perfoliatum"
 }

@@ -19,6 +19,10 @@
       {
         "content": "4030116",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPXDU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "414"
   },
-  "botanicalName": "Spondias dulcis",
-  "eppoCode": "SPXDU"
+  "botanicalName": "Spondias dulcis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040395",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SVTCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sutera cordata",
-  "eppoCode": "SVTCO"
+  "botanicalName": "Sutera cordata"
 }

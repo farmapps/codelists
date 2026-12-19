@@ -18,9 +18,12 @@
       {
         "content": "3040738",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIEPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Picea pungens",
-  "eppoCode": "PIEPU"
+  "botanicalName": "Picea pungens"
 }

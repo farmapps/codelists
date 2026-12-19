@@ -18,9 +18,12 @@
       {
         "content": "3040973",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUOAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euonymus alatus",
-  "eppoCode": "EUOAL"
+  "botanicalName": "Euonymus alatus"
 }

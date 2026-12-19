@@ -18,9 +18,12 @@
       {
         "content": "3041975",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DOROR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Doronicum orientale",
-  "eppoCode": "DOROR"
+  "botanicalName": "Doronicum orientale"
 }

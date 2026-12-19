@@ -18,9 +18,12 @@
       {
         "content": "3041239",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYECO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pyracantha coccinea",
-  "eppoCode": "PYECO"
+  "botanicalName": "Pyracantha coccinea"
 }

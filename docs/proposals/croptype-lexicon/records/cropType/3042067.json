@@ -18,6 +18,10 @@
       {
         "content": "3042067",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SEPMR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "342"
   },
-  "botanicalName": "Sempervivum marmoreum",
-  "eppoCode": "SEPMR"
+  "botanicalName": "Sempervivum marmoreum"
 }

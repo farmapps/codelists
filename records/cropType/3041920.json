@@ -18,9 +18,12 @@
       {
         "content": "3041920",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACEBU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acaena buchananii",
-  "eppoCode": "ACEBU"
+  "botanicalName": "Acaena buchananii"
 }

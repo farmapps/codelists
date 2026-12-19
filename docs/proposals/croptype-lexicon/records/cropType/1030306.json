@@ -19,6 +19,10 @@
       {
         "content": "1030306",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRFPR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "133"
   },
-  "botanicalName": "Trifolium pratense",
-  "eppoCode": "TRFPR"
+  "botanicalName": "Trifolium pratense"
 }

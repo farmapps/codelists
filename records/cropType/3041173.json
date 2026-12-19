@@ -18,9 +18,12 @@
       {
         "content": "3041173",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBRY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viburnum rhytidophyllum",
-  "eppoCode": "VIBRY"
+  "botanicalName": "Viburnum rhytidophyllum"
 }

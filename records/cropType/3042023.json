@@ -18,9 +18,12 @@
       {
         "content": "3042023",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASNMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Astrantia major",
-  "eppoCode": "ASNMA"
+  "botanicalName": "Astrantia major"
 }

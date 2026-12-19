@@ -18,9 +18,12 @@
       {
         "content": "3040224",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEUSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Petunia sp",
-  "eppoCode": "PEUSS"
+  "botanicalName": "Petunia sp"
 }

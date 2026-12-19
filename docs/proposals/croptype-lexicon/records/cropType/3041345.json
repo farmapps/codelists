@@ -18,6 +18,10 @@
       {
         "content": "3041345",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABIFR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Abies fraseri",
-  "eppoCode": "ABIFR"
+  "botanicalName": "Abies fraseri"
 }

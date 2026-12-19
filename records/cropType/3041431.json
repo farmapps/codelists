@@ -18,9 +18,12 @@
       {
         "content": "3041431",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CERBI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cerastium biebersteinii",
-  "eppoCode": "CERBI"
+  "botanicalName": "Cerastium biebersteinii"
 }

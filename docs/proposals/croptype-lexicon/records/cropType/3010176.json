@@ -18,6 +18,10 @@
       {
         "content": "3010176",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEGSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Begonia sp",
-  "eppoCode": "BEGSS"
+  "botanicalName": "Begonia sp"
 }

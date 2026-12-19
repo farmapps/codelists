@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "BRSOF",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10005996",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "241"
   },
-  "botanicalName": "Brassica oleracea var. gemmifera",
-  "eppoCode": "BRSOF"
+  "botanicalName": "Brassica oleracea var. gemmifera"
 }

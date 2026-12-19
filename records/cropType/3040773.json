@@ -18,9 +18,12 @@
       {
         "content": "3040773",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEMSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cestrum sp",
-  "eppoCode": "CEMSS"
+  "botanicalName": "Cestrum sp"
 }

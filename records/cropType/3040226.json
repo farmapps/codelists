@@ -18,9 +18,12 @@
       {
         "content": "3040226",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POXSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phlox sp",
-  "eppoCode": "POXSS"
+  "botanicalName": "Phlox sp"
 }

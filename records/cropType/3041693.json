@@ -18,9 +18,12 @@
       {
         "content": "3041693",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SLNCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Selinum carvifolia",
-  "eppoCode": "SLNCA"
+  "botanicalName": "Selinum carvifolia"
 }

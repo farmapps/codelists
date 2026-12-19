@@ -18,6 +18,10 @@
       {
         "content": "3040423",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMSSU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Cosmos sulphureus",
-  "eppoCode": "CMSSU"
+  "botanicalName": "Cosmos sulphureus"
 }

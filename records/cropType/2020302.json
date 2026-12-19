@@ -19,9 +19,12 @@
       {
         "content": "2020302",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TTGPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tetragonolobus purpureus",
-  "eppoCode": "TTGPU"
+  "botanicalName": "Tetragonolobus purpureus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040273",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MUSBO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Muscari botryoides",
-  "eppoCode": "MUSBO"
+  "botanicalName": "Muscari botryoides"
 }

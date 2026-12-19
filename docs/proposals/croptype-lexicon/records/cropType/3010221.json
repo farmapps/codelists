@@ -18,6 +18,10 @@
       {
         "content": "3010221",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IRIGE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Iris germanica",
-  "eppoCode": "IRIGE"
+  "botanicalName": "Iris germanica"
 }

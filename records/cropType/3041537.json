@@ -18,9 +18,12 @@
       {
         "content": "3041537",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PCHTE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pachysandra terminalis",
-  "eppoCode": "PCHTE"
+  "botanicalName": "Pachysandra terminalis"
 }

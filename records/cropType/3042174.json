@@ -18,9 +18,12 @@
       {
         "content": "3042174",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MEYTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Menyanthes trifoliata",
-  "eppoCode": "MEYTR"
+  "botanicalName": "Menyanthes trifoliata"
 }

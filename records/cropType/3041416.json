@@ -18,9 +18,12 @@
       {
         "content": "3041416",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUPSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Juniperus sabina",
-  "eppoCode": "IUPSA"
+  "botanicalName": "Juniperus sabina"
 }

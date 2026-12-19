@@ -18,9 +18,12 @@
       {
         "content": "3040885",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEAS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus acutissima",
-  "eppoCode": "QUEAS"
+  "botanicalName": "Quercus acutissima"
 }

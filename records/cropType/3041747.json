@@ -18,9 +18,12 @@
       {
         "content": "3041747",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GLYMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Glyceria maxima",
-  "eppoCode": "GLYMA"
+  "botanicalName": "Glyceria maxima"
 }

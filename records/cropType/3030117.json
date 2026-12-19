@@ -18,9 +18,12 @@
       {
         "content": "3030117",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHCOB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chamaecyparis obtusa",
-  "eppoCode": "CHCOB"
+  "botanicalName": "Chamaecyparis obtusa"
 }

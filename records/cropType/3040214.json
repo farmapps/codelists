@@ -18,9 +18,12 @@
       {
         "content": "3040214",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NRGCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Neoregelia carolinae",
-  "eppoCode": "NRGCA"
+  "botanicalName": "Neoregelia carolinae"
 }

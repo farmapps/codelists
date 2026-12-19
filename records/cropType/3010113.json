@@ -18,9 +18,12 @@
       {
         "content": "3010113",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PUKSL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Puschkinia scilloides var. libanotica",
-  "eppoCode": "PUKSL"
+  "botanicalName": "Puschkinia scilloides var. libanotica"
 }

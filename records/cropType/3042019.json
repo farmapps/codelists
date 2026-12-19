@@ -18,9 +18,12 @@
       {
         "content": "3042019",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LMYAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Leymus arenarius",
-  "eppoCode": "LMYAR"
+  "botanicalName": "Leymus arenarius"
 }

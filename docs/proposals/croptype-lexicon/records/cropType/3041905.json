@@ -18,6 +18,10 @@
       {
         "content": "3041905",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OPPPL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Ophiopogon planiscapus",
-  "eppoCode": "OPPPL"
+  "botanicalName": "Ophiopogon planiscapus"
 }

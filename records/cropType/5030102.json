@@ -19,9 +19,12 @@
       {
         "content": "5030102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DIKLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Digitalis lanata",
-  "eppoCode": "DIKLA"
+  "botanicalName": "Digitalis lanata"
 }

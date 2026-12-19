@@ -19,9 +19,12 @@
       {
         "content": "4020215",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSCAZ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crataegus azarolus",
-  "eppoCode": "CSCAZ"
+  "botanicalName": "Crataegus azarolus"
 }

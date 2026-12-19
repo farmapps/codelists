@@ -18,9 +18,12 @@
       {
         "content": "3041048",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MDVSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mandevilla sp",
-  "eppoCode": "MDVSS"
+  "botanicalName": "Mandevilla sp"
 }

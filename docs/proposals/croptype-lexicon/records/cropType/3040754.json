@@ -18,6 +18,10 @@
       {
         "content": "3040754",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLVAM",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Clematis armandii",
-  "eppoCode": "CLVAM"
+  "botanicalName": "Clematis armandii"
 }

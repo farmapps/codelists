@@ -18,6 +18,10 @@
       {
         "content": "3040818",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IPOTO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Ipomoea tricolor",
-  "eppoCode": "IPOTO"
+  "botanicalName": "Ipomoea tricolor"
 }

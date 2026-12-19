@@ -18,9 +18,12 @@
       {
         "content": "3041212",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXBA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix babylonica",
-  "eppoCode": "SAXBA"
+  "botanicalName": "Salix babylonica"
 }

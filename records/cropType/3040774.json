@@ -18,9 +18,12 @@
       {
         "content": "3040774",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYPCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Symphoricarpos chenaultii",
-  "eppoCode": "SYPCH"
+  "botanicalName": "Symphoricarpos chenaultii"
 }

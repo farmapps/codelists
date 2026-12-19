@@ -18,9 +18,12 @@
       {
         "content": "3041677",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEDJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Petasites japonicus",
-  "eppoCode": "PEDJA"
+  "botanicalName": "Petasites japonicus"
 }

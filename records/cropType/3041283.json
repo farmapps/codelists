@@ -18,9 +18,12 @@
       {
         "content": "3041283",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viburnum lantana",
-  "eppoCode": "VIBLA"
+  "botanicalName": "Viburnum lantana"
 }

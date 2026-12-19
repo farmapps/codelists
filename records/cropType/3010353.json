@@ -18,9 +18,12 @@
       {
         "content": "3010353",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEOOB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Peperomia obtusifolia",
-  "eppoCode": "PEOOB"
+  "botanicalName": "Peperomia obtusifolia"
 }

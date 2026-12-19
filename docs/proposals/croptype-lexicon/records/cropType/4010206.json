@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "PRNPS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10005912",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "412"
   },
-  "botanicalName": "Prunus persica",
-  "eppoCode": "PRNPS"
+  "botanicalName": "Prunus persica"
 }

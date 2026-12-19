@@ -18,9 +18,12 @@
       {
         "content": "3041031",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PTATR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ptelea trifoliata",
-  "eppoCode": "PTATR"
+  "botanicalName": "Ptelea trifoliata"
 }

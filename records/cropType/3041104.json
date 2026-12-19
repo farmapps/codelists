@@ -18,9 +18,12 @@
       {
         "content": "3041104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABOAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aronia arbutifolia",
-  "eppoCode": "ABOAR"
+  "botanicalName": "Aronia arbutifolia"
 }

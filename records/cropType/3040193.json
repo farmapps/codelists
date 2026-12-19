@@ -18,9 +18,12 @@
       {
         "content": "3040193",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VERLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Veronica longifolia",
-  "eppoCode": "VERLO"
+  "botanicalName": "Veronica longifolia"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041330",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHCLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chamaecyparis lawsoniana",
-  "eppoCode": "CHCLA"
+  "botanicalName": "Chamaecyparis lawsoniana"
 }

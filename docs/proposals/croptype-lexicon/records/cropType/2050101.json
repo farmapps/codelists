@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "RAPSR",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006114",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "251"
   },
-  "botanicalName": "Raphanus sativus",
-  "eppoCode": "RAPSR"
+  "botanicalName": "Raphanus sativus"
 }

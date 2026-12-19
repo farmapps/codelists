@@ -18,9 +18,12 @@
       {
         "content": "3041314",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARDME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arbutus menziesii",
-  "eppoCode": "ARDME"
+  "botanicalName": "Arbutus menziesii"
 }

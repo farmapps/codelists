@@ -18,6 +18,10 @@
       {
         "content": "3041440",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OEOMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Oenothera macrocarpa",
-  "eppoCode": "OEOMA"
+  "botanicalName": "Oenothera macrocarpa"
 }

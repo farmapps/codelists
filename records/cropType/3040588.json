@@ -18,9 +18,12 @@
       {
         "content": "3040588",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VESTH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Verbascum thapsus",
-  "eppoCode": "VESTH"
+  "botanicalName": "Verbascum thapsus"
 }

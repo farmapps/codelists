@@ -19,9 +19,12 @@
       {
         "content": "1050405",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PESPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pennisetum purpureum",
-  "eppoCode": "PESPU"
+  "botanicalName": "Pennisetum purpureum"
 }

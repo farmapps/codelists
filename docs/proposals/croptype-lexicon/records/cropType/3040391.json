@@ -18,6 +18,10 @@
       {
         "content": "3040391",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PELOD",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Pelargonium odoratissimum",
-  "eppoCode": "PELOD"
+  "botanicalName": "Pelargonium odoratissimum"
 }

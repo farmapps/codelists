@@ -18,9 +18,12 @@
       {
         "content": "3041889",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DAQPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Darmera peltata",
-  "eppoCode": "DAQPE"
+  "botanicalName": "Darmera peltata"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041750",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHTSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Cheilanthes sp",
-  "eppoCode": "CHTSS"
+  "botanicalName": "Cheilanthes sp"
 }

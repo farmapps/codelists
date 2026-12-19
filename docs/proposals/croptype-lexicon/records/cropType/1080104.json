@@ -19,6 +19,10 @@
       {
         "content": "1080104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HUMLU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "18"
   },
-  "botanicalName": "Humulus lupulus",
-  "eppoCode": "HUMLU"
+  "botanicalName": "Humulus lupulus"
 }

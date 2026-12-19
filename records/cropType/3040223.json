@@ -18,9 +18,12 @@
       {
         "content": "3040223",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LTHSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lathyrus sp",
-  "eppoCode": "LTHSS"
+  "botanicalName": "Lathyrus sp"
 }

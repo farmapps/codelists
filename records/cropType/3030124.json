@@ -18,9 +18,12 @@
       {
         "content": "3030124",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIESS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Picea sp",
-  "eppoCode": "PIESS"
+  "botanicalName": "Picea sp"
 }

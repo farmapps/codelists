@@ -18,9 +18,12 @@
       {
         "content": "3041448",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASFCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Astelia chathamica",
-  "eppoCode": "ASFCH"
+  "botanicalName": "Astelia chathamica"
 }

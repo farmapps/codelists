@@ -19,9 +19,12 @@
       {
         "content": "5020101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LEWOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Levisticum officinale",
-  "eppoCode": "LEWOF"
+  "botanicalName": "Levisticum officinale"
 }

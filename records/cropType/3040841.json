@@ -18,9 +18,12 @@
       {
         "content": "3040841",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXAE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix aegyptiaca",
-  "eppoCode": "SAXAE"
+  "botanicalName": "Salix aegyptiaca"
 }

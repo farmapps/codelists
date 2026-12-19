@@ -18,9 +18,12 @@
       {
         "content": "3041223",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RHOAF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Laburnocytisus adamii",
-  "eppoCode": "RHOAF"
+  "botanicalName": "Laburnocytisus adamii"
 }

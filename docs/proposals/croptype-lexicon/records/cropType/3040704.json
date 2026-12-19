@@ -18,6 +18,10 @@
       {
         "content": "3040704",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEEHI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Hedera hibernica",
-  "eppoCode": "HEEHI"
+  "botanicalName": "Hedera hibernica"
 }

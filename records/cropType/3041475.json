@@ -18,9 +18,12 @@
       {
         "content": "3041475",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VEBHA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Verbena hastata",
-  "eppoCode": "VEBHA"
+  "botanicalName": "Verbena hastata"
 }

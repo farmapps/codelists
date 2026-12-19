@@ -18,6 +18,10 @@
       {
         "content": "3042148",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LEROR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Leersia oryzoides",
-  "eppoCode": "LEROR"
+  "botanicalName": "Leersia oryzoides"
 }

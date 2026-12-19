@@ -18,9 +18,12 @@
       {
         "content": "3041618",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLLAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phyllostachys aurea",
-  "eppoCode": "PLLAR"
+  "botanicalName": "Phyllostachys aurea"
 }

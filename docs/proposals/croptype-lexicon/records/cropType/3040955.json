@@ -18,6 +18,10 @@
       {
         "content": "3040955",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNSG",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Prunus sargentii",
-  "eppoCode": "PRNSG"
+  "botanicalName": "Prunus sargentii"
 }

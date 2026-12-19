@@ -18,9 +18,12 @@
       {
         "content": "3040838",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABIPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Abies procera",
-  "eppoCode": "ABIPR"
+  "botanicalName": "Abies procera"
 }

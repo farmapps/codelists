@@ -19,9 +19,12 @@
       {
         "content": "2030203",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CUUPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cucurbita pepo",
-  "eppoCode": "CUUPE"
+  "botanicalName": "Cucurbita pepo"
 }

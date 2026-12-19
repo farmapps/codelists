@@ -18,6 +18,10 @@
       {
         "content": "3041195",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CUNVU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Calluna vulgaris",
-  "eppoCode": "CUNVU"
+  "botanicalName": "Calluna vulgaris"
 }

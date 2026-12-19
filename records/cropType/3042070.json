@@ -18,9 +18,12 @@
       {
         "content": "3042070",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGVPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Agave parryi",
-  "eppoCode": "AGVPA"
+  "botanicalName": "Agave parryi"
 }

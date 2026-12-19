@@ -18,6 +18,10 @@
       {
         "content": "3041644",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VINMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Vinca major",
-  "eppoCode": "VINMA"
+  "botanicalName": "Vinca major"
 }

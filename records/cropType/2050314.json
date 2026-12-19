@@ -19,9 +19,12 @@
       {
         "content": "2050314",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MANES",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Manihot esculenta",
-  "eppoCode": "MANES"
+  "botanicalName": "Manihot esculenta"
 }

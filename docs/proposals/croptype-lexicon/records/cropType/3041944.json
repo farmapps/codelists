@@ -18,6 +18,10 @@
       {
         "content": "3041944",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARXMO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Arnica montana",
-  "eppoCode": "ARXMO"
+  "botanicalName": "Arnica montana"
 }

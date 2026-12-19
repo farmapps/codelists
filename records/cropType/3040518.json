@@ -18,9 +18,12 @@
       {
         "content": "3040518",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SALFA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salvia involucrata",
-  "eppoCode": "SALFA"
+  "botanicalName": "Salvia involucrata"
 }

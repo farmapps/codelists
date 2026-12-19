@@ -18,9 +18,12 @@
       {
         "content": "3041943",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DOEME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dodecatheon meadia",
-  "eppoCode": "DOEME"
+  "botanicalName": "Dodecatheon meadia"
 }

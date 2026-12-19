@@ -18,9 +18,12 @@
       {
         "content": "3041803",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MOAPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Monarda punctata",
-  "eppoCode": "MOAPU"
+  "botanicalName": "Monarda punctata"
 }

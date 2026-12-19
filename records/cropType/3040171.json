@@ -18,9 +18,12 @@
       {
         "content": "3040171",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HSTSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hosta sp",
-  "eppoCode": "HSTSS"
+  "botanicalName": "Hosta sp"
 }

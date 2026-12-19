@@ -18,9 +18,12 @@
       {
         "content": "3042169",
         "schemeId": "cl263"
+      },
+      {
+        "content": "WOOVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Woodwardia virginica",
-  "eppoCode": "WOOVI"
+  "botanicalName": "Woodwardia virginica"
 }

@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "PARCR",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006198",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "51"
   },
-  "botanicalName": "Petroselinum crispum",
-  "eppoCode": "PARCR"
+  "botanicalName": "Petroselinum crispum"
 }

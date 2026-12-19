@@ -18,9 +18,12 @@
       {
         "content": "3040419",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSPCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Callistephus chinensis",
-  "eppoCode": "CSPCH"
+  "botanicalName": "Callistephus chinensis"
 }

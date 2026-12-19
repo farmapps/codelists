@@ -18,9 +18,12 @@
       {
         "content": "3040893",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POPCN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Populus x canescens",
-  "eppoCode": "POPCN"
+  "botanicalName": "Populus x canescens"
 }

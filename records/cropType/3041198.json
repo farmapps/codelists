@@ -18,9 +18,12 @@
       {
         "content": "3041198",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPVBI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Spiraea x billardii",
-  "eppoCode": "SPVBI"
+  "botanicalName": "Spiraea x billardii"
 }

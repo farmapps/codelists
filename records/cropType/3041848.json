@@ -18,9 +18,12 @@
       {
         "content": "3041848",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HCHMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Heuchera micrantha",
-  "eppoCode": "HCHMI"
+  "botanicalName": "Heuchera micrantha"
 }

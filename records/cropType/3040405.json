@@ -18,9 +18,12 @@
       {
         "content": "3040405",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AYSAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alyssum alyssoides",
-  "eppoCode": "AYSAL"
+  "botanicalName": "Alyssum alyssoides"
 }

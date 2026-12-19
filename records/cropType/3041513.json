@@ -18,9 +18,12 @@
       {
         "content": "3041513",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRUGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunella grandiflora",
-  "eppoCode": "PRUGR"
+  "botanicalName": "Prunella grandiflora"
 }

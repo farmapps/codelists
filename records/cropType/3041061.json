@@ -18,9 +18,12 @@
       {
         "content": "3041061",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYUPY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pyrus pyrifolia",
-  "eppoCode": "PYUPY"
+  "botanicalName": "Pyrus pyrifolia"
 }

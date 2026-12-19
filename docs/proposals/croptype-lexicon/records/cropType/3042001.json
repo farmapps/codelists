@@ -18,6 +18,10 @@
       {
         "content": "3042001",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SESAU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Sesleria autumnalis",
-  "eppoCode": "SESAU"
+  "botanicalName": "Sesleria autumnalis"
 }

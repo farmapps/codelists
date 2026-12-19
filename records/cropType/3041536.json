@@ -18,9 +18,12 @@
       {
         "content": "3041536",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACDCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stipa calamagrostis",
-  "eppoCode": "ACDCA"
+  "botanicalName": "Stipa calamagrostis"
 }

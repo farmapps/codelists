@@ -19,9 +19,12 @@
       {
         "content": "1050302",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POACH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Poa chaixii",
-  "eppoCode": "POACH"
+  "botanicalName": "Poa chaixii"
 }

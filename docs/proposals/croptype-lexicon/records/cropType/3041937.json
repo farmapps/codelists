@@ -18,6 +18,10 @@
       {
         "content": "3041937",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSXP",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Rosa Polyantha hybrids",
-  "eppoCode": "ROSXP"
+  "botanicalName": "Rosa Polyantha hybrids"
 }

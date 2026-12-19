@@ -18,9 +18,12 @@
       {
         "content": "3040720",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAMRA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sambucus racemosa",
-  "eppoCode": "SAMRA"
+  "botanicalName": "Sambucus racemosa"
 }

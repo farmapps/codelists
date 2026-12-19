@@ -18,9 +18,12 @@
       {
         "content": "3040888",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aesculus glabra",
-  "eppoCode": "AECGL"
+  "botanicalName": "Aesculus glabra"
 }

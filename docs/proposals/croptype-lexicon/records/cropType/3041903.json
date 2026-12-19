@@ -18,6 +18,10 @@
       {
         "content": "3041903",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RHEPT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Rheum palmatum var. tanguticum",
-  "eppoCode": "RHEPT"
+  "botanicalName": "Rheum palmatum var. tanguticum"
 }

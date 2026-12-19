@@ -18,6 +18,10 @@
       {
         "content": "3042163",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THADA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Thalia dealbata",
-  "eppoCode": "THADA"
+  "botanicalName": "Thalia dealbata"
 }

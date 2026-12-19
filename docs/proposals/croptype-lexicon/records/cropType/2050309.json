@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "TROPS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006367",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "253"
   },
-  "botanicalName": "Tragopogon porrifolius",
-  "eppoCode": "TROPS"
+  "botanicalName": "Tragopogon porrifolius"
 }

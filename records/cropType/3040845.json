@@ -18,9 +18,12 @@
       {
         "content": "3040845",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorbus x arnoldiana",
-  "eppoCode": "SOUAN"
+  "botanicalName": "Sorbus x arnoldiana"
 }

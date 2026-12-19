@@ -18,9 +18,12 @@
       {
         "content": "3041372",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEATH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ceanothus thyrsiflorus",
-  "eppoCode": "CEATH"
+  "botanicalName": "Ceanothus thyrsiflorus"
 }

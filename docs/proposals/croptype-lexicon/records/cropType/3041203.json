@@ -18,6 +18,10 @@
       {
         "content": "3041203",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONTA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Lonicera tatarica",
-  "eppoCode": "LONTA"
+  "botanicalName": "Lonicera tatarica"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040716",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEBCD",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Berberis candidula",
-  "eppoCode": "BEBCD"
+  "botanicalName": "Berberis candidula"
 }

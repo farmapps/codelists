@@ -19,9 +19,12 @@
       {
         "content": "2020110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHSVN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phaseolus vulgaris subsp. nanus",
-  "eppoCode": "PHSVN"
+  "botanicalName": "Phaseolus vulgaris subsp. nanus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041751",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PUMAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pulmonaria angustifolia",
-  "eppoCode": "PUMAN"
+  "botanicalName": "Pulmonaria angustifolia"
 }

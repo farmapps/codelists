@@ -18,6 +18,10 @@
       {
         "content": "3040904",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIGOV",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Ligustrum ovalifolium",
-  "eppoCode": "LIGOV"
+  "botanicalName": "Ligustrum ovalifolium"
 }

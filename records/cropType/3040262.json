@@ -18,9 +18,12 @@
       {
         "content": "3040262",
         "schemeId": "cl263"
+      },
+      {
+        "content": "UCCSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Yucca sp",
-  "eppoCode": "UCCSS"
+  "botanicalName": "Yucca sp"
 }

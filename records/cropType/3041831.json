@@ -18,9 +18,12 @@
       {
         "content": "3041831",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MCYCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Macleaya cordata",
-  "eppoCode": "MCYCO"
+  "botanicalName": "Macleaya cordata"
 }

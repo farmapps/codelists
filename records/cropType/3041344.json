@@ -18,9 +18,12 @@
       {
         "content": "3041344",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAXDE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Larix decidua",
-  "eppoCode": "LAXDE"
+  "botanicalName": "Larix decidua"
 }

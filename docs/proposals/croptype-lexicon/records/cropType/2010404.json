@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "VLLLO",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006086",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "214"
   },
-  "botanicalName": "Valerianella locusta",
-  "eppoCode": "VLLLO"
+  "botanicalName": "Valerianella locusta"
 }

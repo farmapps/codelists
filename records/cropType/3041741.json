@@ -18,9 +18,12 @@
       {
         "content": "3041741",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LSISS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Laserpitium sp",
-  "eppoCode": "LSISS"
+  "botanicalName": "Laserpitium sp"
 }

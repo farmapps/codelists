@@ -18,9 +18,12 @@
       {
         "content": "3041893",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RODPO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rodgersia podophylla",
-  "eppoCode": "RODPO"
+  "botanicalName": "Rodgersia podophylla"
 }

@@ -19,6 +19,10 @@
       {
         "content": "2070112",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAAEU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "271"
   },
-  "botanicalName": "Salicornia europaea",
-  "eppoCode": "SAAEU"
+  "botanicalName": "Salicornia europaea"
 }

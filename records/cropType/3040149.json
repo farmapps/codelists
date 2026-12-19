@@ -18,9 +18,12 @@
       {
         "content": "3040149",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GAIAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gaillardia aristata",
-  "eppoCode": "GAIAR"
+  "botanicalName": "Gaillardia aristata"
 }

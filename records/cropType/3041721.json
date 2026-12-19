@@ -18,9 +18,12 @@
       {
         "content": "3041721",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUPRU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ageratina altissima",
-  "eppoCode": "EUPRU"
+  "botanicalName": "Ageratina altissima"
 }

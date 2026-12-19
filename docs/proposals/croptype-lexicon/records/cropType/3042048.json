@@ -18,6 +18,10 @@
       {
         "content": "3042048",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HSTSI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Hosta sieboldiana",
-  "eppoCode": "HSTSI"
+  "botanicalName": "Hosta sieboldiana"
 }

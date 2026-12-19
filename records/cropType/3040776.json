@@ -18,9 +18,12 @@
       {
         "content": "3040776",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NOFDO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nothofagus dombeyi",
-  "eppoCode": "NOFDO"
+  "botanicalName": "Nothofagus dombeyi"
 }

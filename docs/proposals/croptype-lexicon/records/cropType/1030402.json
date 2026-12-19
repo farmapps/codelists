@@ -20,6 +20,10 @@
       {
         "content": "1030402",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUPLU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -35,6 +39,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "134"
   },
-  "botanicalName": "Lupinus luteus",
-  "eppoCode": "LUPLU"
+  "botanicalName": "Lupinus luteus"
 }

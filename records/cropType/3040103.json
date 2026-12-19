@@ -18,9 +18,12 @@
       {
         "content": "3040103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PAOSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Paeonia sp",
-  "eppoCode": "PAOSS"
+  "botanicalName": "Paeonia sp"
 }

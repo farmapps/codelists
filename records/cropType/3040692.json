@@ -18,9 +18,12 @@
       {
         "content": "3040692",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRXPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fraxinus pennsylvanica",
-  "eppoCode": "FRXPE"
+  "botanicalName": "Fraxinus pennsylvanica"
 }

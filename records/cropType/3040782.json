@@ -18,9 +18,12 @@
       {
         "content": "3040782",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAGSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Magnolia sieboldii",
-  "eppoCode": "MAGSI"
+  "botanicalName": "Magnolia sieboldii"
 }

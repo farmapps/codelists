@@ -18,9 +18,12 @@
       {
         "content": "3041205",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNSR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus serrula",
-  "eppoCode": "PRNSR"
+  "botanicalName": "Prunus serrula"
 }

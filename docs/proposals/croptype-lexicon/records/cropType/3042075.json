@@ -18,6 +18,10 @@
       {
         "content": "3042075",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MYPSP",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Myriophyllum spicatum",
-  "eppoCode": "MYPSP"
+  "botanicalName": "Myriophyllum spicatum"
 }

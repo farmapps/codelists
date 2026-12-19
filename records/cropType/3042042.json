@@ -18,9 +18,12 @@
       {
         "content": "3042042",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VESNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Verbascum nigrum",
-  "eppoCode": "VESNI"
+  "botanicalName": "Verbascum nigrum"
 }

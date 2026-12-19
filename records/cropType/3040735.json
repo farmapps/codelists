@@ -18,9 +18,12 @@
       {
         "content": "3040735",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PAQCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Passiflora caerulea",
-  "eppoCode": "PAQCO"
+  "botanicalName": "Passiflora caerulea"
 }

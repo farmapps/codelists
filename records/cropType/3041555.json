@@ -18,9 +18,12 @@
       {
         "content": "3041555",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMEHU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chamaerops humilis",
-  "eppoCode": "CMEHU"
+  "botanicalName": "Chamaerops humilis"
 }

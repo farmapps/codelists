@@ -18,6 +18,10 @@
       {
         "content": "3040750",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYLCO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Corylus colurna",
-  "eppoCode": "CYLCO"
+  "botanicalName": "Corylus colurna"
 }

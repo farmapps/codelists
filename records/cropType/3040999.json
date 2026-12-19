@@ -18,9 +18,12 @@
       {
         "content": "3040999",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MDYER",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Maurandya erubescens",
-  "eppoCode": "MDYER"
+  "botanicalName": "Maurandya erubescens"
 }

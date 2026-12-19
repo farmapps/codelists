@@ -19,9 +19,12 @@
       {
         "content": "5020102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANKAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Angelica archangelica",
-  "eppoCode": "ANKAR"
+  "botanicalName": "Angelica archangelica"
 }

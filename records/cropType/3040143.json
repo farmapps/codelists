@@ -18,9 +18,12 @@
       {
         "content": "3040143",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EYOSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euryops speciosissimus",
-  "eppoCode": "EYOSP"
+  "botanicalName": "Euryops speciosissimus"
 }

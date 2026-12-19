@@ -18,6 +18,10 @@
       {
         "content": "3040906",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSCF",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Rosa corymbifera",
-  "eppoCode": "ROSCF"
+  "botanicalName": "Rosa corymbifera"
 }

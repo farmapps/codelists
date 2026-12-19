@@ -18,9 +18,12 @@
       {
         "content": "3041668",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VEBBO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Verbena bonariensis",
-  "eppoCode": "VEBBO"
+  "botanicalName": "Verbena bonariensis"
 }

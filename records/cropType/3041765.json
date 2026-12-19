@@ -18,9 +18,12 @@
       {
         "content": "3041765",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FIIRU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Filipendula rubra",
-  "eppoCode": "FIIRU"
+  "botanicalName": "Filipendula rubra"
 }

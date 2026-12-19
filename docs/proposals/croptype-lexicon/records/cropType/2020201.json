@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "PHSLU",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10005982",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "222"
   },
-  "botanicalName": "Phaseolus lunatus",
-  "eppoCode": "PHSLU"
+  "botanicalName": "Phaseolus lunatus"
 }

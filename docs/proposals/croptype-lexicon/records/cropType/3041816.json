@@ -18,6 +18,10 @@
       {
         "content": "3041816",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LTDSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Lithodora sp",
-  "eppoCode": "LTDSS"
+  "botanicalName": "Lithodora sp"
 }

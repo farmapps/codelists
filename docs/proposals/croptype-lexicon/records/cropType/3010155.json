@@ -18,6 +18,10 @@
       {
         "content": "3010155",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLCR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Allium cernuum",
-  "eppoCode": "ALLCR"
+  "botanicalName": "Allium cernuum"
 }

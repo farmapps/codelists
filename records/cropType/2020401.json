@@ -20,9 +20,12 @@
       {
         "content": "2020401",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHSAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vigna radiata",
-  "eppoCode": "PHSAU"
+  "botanicalName": "Vigna radiata"
 }

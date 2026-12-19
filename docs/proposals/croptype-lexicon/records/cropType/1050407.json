@@ -19,6 +19,10 @@
       {
         "content": "1050407",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGSSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "154"
   },
-  "botanicalName": "Agrostis capillaris",
-  "eppoCode": "AGSSS"
+  "botanicalName": "Agrostis capillaris"
 }

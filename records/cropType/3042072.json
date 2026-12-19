@@ -18,9 +18,12 @@
       {
         "content": "3042072",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGVAE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Agave attenuata",
-  "eppoCode": "AGVAE"
+  "botanicalName": "Agave attenuata"
 }

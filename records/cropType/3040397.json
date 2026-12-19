@@ -18,9 +18,12 @@
       {
         "content": "3040397",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IPABA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Impatiens balsamina",
-  "eppoCode": "IPABA"
+  "botanicalName": "Impatiens balsamina"
 }

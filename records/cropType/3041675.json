@@ -18,9 +18,12 @@
       {
         "content": "3041675",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRZSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fargesia nitida",
-  "eppoCode": "FRZSP"
+  "botanicalName": "Fargesia nitida"
 }

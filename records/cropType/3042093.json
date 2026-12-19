@@ -18,9 +18,12 @@
       {
         "content": "3042093",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RANFM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ranunculus flammula",
-  "eppoCode": "RANFM"
+  "botanicalName": "Ranunculus flammula"
 }

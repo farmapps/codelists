@@ -18,9 +18,12 @@
       {
         "content": "3040756",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KAMLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Kalmia latifolia",
-  "eppoCode": "KAMLA"
+  "botanicalName": "Kalmia latifolia"
 }

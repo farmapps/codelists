@@ -18,9 +18,12 @@
       {
         "content": "3041355",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHCPI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chamaecyparis pisifera",
-  "eppoCode": "CHCPI"
+  "botanicalName": "Chamaecyparis pisifera"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041745",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HPTNO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hepatica nobilis",
-  "eppoCode": "HPTNO"
+  "botanicalName": "Hepatica nobilis"
 }

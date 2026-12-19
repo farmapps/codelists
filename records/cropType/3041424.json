@@ -18,9 +18,12 @@
       {
         "content": "3041424",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARTAB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Artemisia absinthium",
-  "eppoCode": "ARTAB"
+  "botanicalName": "Artemisia absinthium"
 }

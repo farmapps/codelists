@@ -19,6 +19,10 @@
       {
         "content": "1020105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRZSP",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "121"
   },
-  "botanicalName": "Triticum spelta",
-  "eppoCode": "TRZSP"
+  "botanicalName": "Triticum spelta"
 }

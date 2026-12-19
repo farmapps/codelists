@@ -18,9 +18,12 @@
       {
         "content": "3040567",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPHOB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euphorbia oblongata",
-  "eppoCode": "EPHOB"
+  "botanicalName": "Euphorbia oblongata"
 }

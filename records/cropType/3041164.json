@@ -18,9 +18,12 @@
       {
         "content": "3041164",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ELGAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Elaeagnus angustifolia",
-  "eppoCode": "ELGAN"
+  "botanicalName": "Elaeagnus angustifolia"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3010349",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DRNSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dracaena sanderiana",
-  "eppoCode": "DRNSA"
+  "botanicalName": "Dracaena sanderiana"
 }

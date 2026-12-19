@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "HEOAR",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006639",
         "schemeId": "gs1-gpc"
       }
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "34"
   },
-  "botanicalName": "Heliotropium arborescens",
-  "eppoCode": "HEOAR"
+  "botanicalName": "Heliotropium arborescens"
 }

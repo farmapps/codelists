@@ -19,9 +19,12 @@
       {
         "content": "2010202",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CICEN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cichorium endivia",
-  "eppoCode": "CICEN"
+  "botanicalName": "Cichorium endivia"
 }

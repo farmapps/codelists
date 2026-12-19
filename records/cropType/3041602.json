@@ -18,9 +18,12 @@
       {
         "content": "3041602",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGIEU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Agrimonia eupatoria",
-  "eppoCode": "AGIEU"
+  "botanicalName": "Agrimonia eupatoria"
 }

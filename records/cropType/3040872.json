@@ -18,9 +18,12 @@
       {
         "content": "3040872",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix x sepulcralis",
-  "eppoCode": "SAXSC"
+  "botanicalName": "Salix x sepulcralis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040844",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALUSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alnus x spaethii",
-  "eppoCode": "ALUSP"
+  "botanicalName": "Alnus x spaethii"
 }

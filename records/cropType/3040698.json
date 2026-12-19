@@ -18,9 +18,12 @@
       {
         "content": "3040698",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PDDAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phellodendron amurense",
-  "eppoCode": "PDDAM"
+  "botanicalName": "Phellodendron amurense"
 }

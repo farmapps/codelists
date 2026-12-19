@@ -18,9 +18,12 @@
       {
         "content": "3010169",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLSD",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium scorodoprasum",
-  "eppoCode": "ALLSD"
+  "botanicalName": "Allium scorodoprasum"
 }

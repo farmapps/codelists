@@ -18,6 +18,10 @@
       {
         "content": "3041911",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUUNI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Luzula nivea",
-  "eppoCode": "LUUNI"
+  "botanicalName": "Luzula nivea"
 }

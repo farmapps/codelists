@@ -18,6 +18,10 @@
       {
         "content": "3040986",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROBVI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Robinia viscosa",
-  "eppoCode": "ROBVI"
+  "botanicalName": "Robinia viscosa"
 }

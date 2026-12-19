@@ -18,9 +18,12 @@
       {
         "content": "3042140",
         "schemeId": "cl263"
+      },
+      {
+        "content": "APUIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Apium inundatum",
-  "eppoCode": "APUIN"
+  "botanicalName": "Apium inundatum"
 }

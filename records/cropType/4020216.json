@@ -19,9 +19,12 @@
       {
         "content": "4020216",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUDO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorbus domestica",
-  "eppoCode": "SOUDO"
+  "botanicalName": "Sorbus domestica"
 }

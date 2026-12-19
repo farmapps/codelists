@@ -18,9 +18,12 @@
       {
         "content": "3041799",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GEUCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geum coccineum",
-  "eppoCode": "GEUCO"
+  "botanicalName": "Geum coccineum"
 }

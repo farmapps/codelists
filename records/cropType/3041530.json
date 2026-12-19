@@ -18,9 +18,12 @@
       {
         "content": "3041530",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYPGB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cyperus glaber",
-  "eppoCode": "CYPGB"
+  "botanicalName": "Cyperus glaber"
 }

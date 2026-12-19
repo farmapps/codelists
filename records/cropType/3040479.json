@@ -18,9 +18,12 @@
       {
         "content": "3040479",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POLCT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Persicaria capitata",
-  "eppoCode": "POLCT"
+  "botanicalName": "Persicaria capitata"
 }

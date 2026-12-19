@@ -18,6 +18,10 @@
       {
         "content": "3041751",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PUMAN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Pulmonaria angustifolia",
-  "eppoCode": "PUMAN"
+  "botanicalName": "Pulmonaria angustifolia"
 }

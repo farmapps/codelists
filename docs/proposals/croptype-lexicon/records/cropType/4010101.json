@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "MABSD",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10005900",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "411"
   },
-  "botanicalName": "Malus domestica",
-  "eppoCode": "MABSD"
+  "botanicalName": "Malus domestica"
 }

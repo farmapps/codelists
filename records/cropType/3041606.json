@@ -18,9 +18,12 @@
       {
         "content": "3041606",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BOYLU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Botrychium lunaria",
-  "eppoCode": "BOYLU"
+  "botanicalName": "Botrychium lunaria"
 }

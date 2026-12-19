@@ -18,9 +18,12 @@
       {
         "content": "3040907",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GENLY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Genista lydia",
-  "eppoCode": "GENLY"
+  "botanicalName": "Genista lydia"
 }

@@ -19,9 +19,12 @@
       {
         "content": "2040207",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSOW",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica oleracea var. alboglabra",
-  "eppoCode": "BRSOW"
+  "botanicalName": "Brassica oleracea var. alboglabra"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040840",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSRB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa rubiginosa",
-  "eppoCode": "ROSRB"
+  "botanicalName": "Rosa rubiginosa"
 }

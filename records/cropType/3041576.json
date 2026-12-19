@@ -18,9 +18,12 @@
       {
         "content": "3041576",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAVSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lavandula pedunculata",
-  "eppoCode": "LAVSP"
+  "botanicalName": "Lavandula pedunculata"
 }

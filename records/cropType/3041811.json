@@ -18,9 +18,12 @@
       {
         "content": "3041811",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASCSY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Asclepias syriaca",
-  "eppoCode": "ASCSY"
+  "botanicalName": "Asclepias syriaca"
 }

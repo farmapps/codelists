@@ -18,6 +18,10 @@
       {
         "content": "3042105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VERCH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Veronica chamaedrys",
-  "eppoCode": "VERCH"
+  "botanicalName": "Veronica chamaedrys"
 }

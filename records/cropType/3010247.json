@@ -18,9 +18,12 @@
       {
         "content": "3010247",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AAESI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arisaema sikokianum",
-  "eppoCode": "AAESI"
+  "botanicalName": "Arisaema sikokianum"
 }

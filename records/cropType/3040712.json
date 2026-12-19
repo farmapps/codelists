@@ -18,9 +18,12 @@
       {
         "content": "3040712",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSCS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa caesia",
-  "eppoCode": "ROSCS"
+  "botanicalName": "Rosa caesia"
 }

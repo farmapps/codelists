@@ -19,9 +19,12 @@
       {
         "content": "4030110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIDLI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Citrus limon",
-  "eppoCode": "CIDLI"
+  "botanicalName": "Citrus limon"
 }

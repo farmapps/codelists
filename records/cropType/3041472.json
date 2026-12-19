@@ -18,9 +18,12 @@
       {
         "content": "3041472",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SILSH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Silene schafta",
-  "eppoCode": "SILSH"
+  "botanicalName": "Silene schafta"
 }

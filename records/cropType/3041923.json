@@ -18,9 +18,12 @@
       {
         "content": "3041923",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POIAC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Polystichum aculeatum",
-  "eppoCode": "POIAC"
+  "botanicalName": "Polystichum aculeatum"
 }

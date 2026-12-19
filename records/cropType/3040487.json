@@ -18,9 +18,12 @@
       {
         "content": "3040487",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPHFU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euphorbia fulgens",
-  "eppoCode": "EPHFU"
+  "botanicalName": "Euphorbia fulgens"
 }

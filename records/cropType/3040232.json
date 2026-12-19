@@ -18,9 +18,12 @@
       {
         "content": "3040232",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIRJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pieris japonica",
-  "eppoCode": "PIRJA"
+  "botanicalName": "Pieris japonica"
 }

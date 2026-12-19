@@ -18,9 +18,12 @@
       {
         "content": "3041792",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GERVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geranium versicolor",
-  "eppoCode": "GERVE"
+  "botanicalName": "Geranium versicolor"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040237",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHVOB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chelone obliqua",
-  "eppoCode": "CHVOB"
+  "botanicalName": "Chelone obliqua"
 }

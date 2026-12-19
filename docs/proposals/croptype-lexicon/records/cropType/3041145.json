@@ -18,6 +18,10 @@
       {
         "content": "3041145",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ULMPU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Ulmus pumila",
-  "eppoCode": "ULMPU"
+  "botanicalName": "Ulmus pumila"
 }

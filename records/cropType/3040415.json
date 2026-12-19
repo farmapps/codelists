@@ -18,9 +18,12 @@
       {
         "content": "3040415",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SLGSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salpiglossis sinuata",
-  "eppoCode": "SLGSI"
+  "botanicalName": "Salpiglossis sinuata"
 }

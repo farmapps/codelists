@@ -18,9 +18,12 @@
       {
         "content": "3041588",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AQICH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aquilegia chrysantha",
-  "eppoCode": "AQICH"
+  "botanicalName": "Aquilegia chrysantha"
 }

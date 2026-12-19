@@ -18,6 +18,10 @@
       {
         "content": "3010369",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RHOIN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Azalea indica",
-  "eppoCode": "RHOIN"
+  "botanicalName": "Azalea indica"
 }

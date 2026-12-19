@@ -18,6 +18,10 @@
       {
         "content": "3040708",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CELOR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Celastrus orbiculatus",
-  "eppoCode": "CELOR"
+  "botanicalName": "Celastrus orbiculatus"
 }

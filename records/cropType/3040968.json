@@ -18,9 +18,12 @@
       {
         "content": "3040968",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONBW",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lonicera x brownii",
-  "eppoCode": "LONBW"
+  "botanicalName": "Lonicera x brownii"
 }

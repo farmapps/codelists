@@ -18,9 +18,12 @@
       {
         "content": "3041748",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SILVM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Silene maritima",
-  "eppoCode": "SILVM"
+  "botanicalName": "Silene maritima"
 }

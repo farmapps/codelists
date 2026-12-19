@@ -18,9 +18,12 @@
       {
         "content": "3041535",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEVMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hesperis matronalis",
-  "eppoCode": "HEVMA"
+  "botanicalName": "Hesperis matronalis"
 }

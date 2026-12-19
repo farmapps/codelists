@@ -19,9 +19,12 @@
       {
         "content": "1080102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CICIS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cichorium intybus var. sativum",
-  "eppoCode": "CICIS"
+  "botanicalName": "Cichorium intybus var. sativum"
 }

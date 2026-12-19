@@ -18,9 +18,12 @@
       {
         "content": "3042011",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPHCW",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euphorbia characias subsp. wulfenii",
-  "eppoCode": "EPHCW"
+  "botanicalName": "Euphorbia characias subsp. wulfenii"
 }

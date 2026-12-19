@@ -18,9 +18,12 @@
       {
         "content": "3040535",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IPASS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Impatiens sp",
-  "eppoCode": "IPASS"
+  "botanicalName": "Impatiens sp"
 }

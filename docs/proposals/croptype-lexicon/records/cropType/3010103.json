@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "GLASS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006484",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Gladiolus sp",
-  "eppoCode": "GLASS"
+  "botanicalName": "Gladiolus sp"
 }

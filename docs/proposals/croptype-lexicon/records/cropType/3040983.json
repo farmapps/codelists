@@ -18,6 +18,10 @@
       {
         "content": "3040983",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MABBA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Malus baccata",
-  "eppoCode": "MABBA"
+  "botanicalName": "Malus baccata"
 }

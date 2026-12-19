@@ -18,9 +18,12 @@
       {
         "content": "3041949",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SMLRA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Smilacina racemosa",
-  "eppoCode": "SMLRA"
+  "botanicalName": "Smilacina racemosa"
 }

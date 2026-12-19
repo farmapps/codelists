@@ -19,9 +19,12 @@
       {
         "content": "1050303",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POAPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Poa palustris",
-  "eppoCode": "POAPA"
+  "botanicalName": "Poa palustris"
 }

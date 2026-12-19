@@ -18,9 +18,12 @@
       {
         "content": "3040919",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TILFL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tilia flavescens",
-  "eppoCode": "TILFL"
+  "botanicalName": "Tilia flavescens"
 }

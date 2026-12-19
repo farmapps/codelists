@@ -18,9 +18,12 @@
       {
         "content": "3040847",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DATSU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brugmansia suaveolens",
-  "eppoCode": "DATSU"
+  "botanicalName": "Brugmansia suaveolens"
 }

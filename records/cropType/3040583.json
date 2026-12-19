@@ -18,9 +18,12 @@
       {
         "content": "3040583",
         "schemeId": "cl263"
+      },
+      {
+        "content": "URSAT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ursinia anthemoides",
-  "eppoCode": "URSAT"
+  "botanicalName": "Ursinia anthemoides"
 }

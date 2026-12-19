@@ -18,9 +18,12 @@
       {
         "content": "3041578",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PTLNE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Potentilla nepalensis",
-  "eppoCode": "PTLNE"
+  "botanicalName": "Potentilla nepalensis"
 }

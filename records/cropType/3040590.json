@@ -18,9 +18,12 @@
       {
         "content": "3040590",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AKAPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alcea pallida",
-  "eppoCode": "AKAPA"
+  "botanicalName": "Alcea pallida"
 }

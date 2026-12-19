@@ -18,9 +18,12 @@
       {
         "content": "3042044",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CENDB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Centaurea dealbata",
-  "eppoCode": "CENDB"
+  "botanicalName": "Centaurea dealbata"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041802",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CPUOP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chrysosplenium oppositifolium",
-  "eppoCode": "CPUOP"
+  "botanicalName": "Chrysosplenium oppositifolium"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040422",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMSBI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cosmos bipinnatus",
-  "eppoCode": "CMSBI"
+  "botanicalName": "Cosmos bipinnatus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041756",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GUAMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gunnera manicata",
-  "eppoCode": "GUAMA"
+  "botanicalName": "Gunnera manicata"
 }

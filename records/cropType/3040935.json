@@ -18,9 +18,12 @@
       {
         "content": "3040935",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMYJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cryptomeria japonica",
-  "eppoCode": "CMYJA"
+  "botanicalName": "Cryptomeria japonica"
 }

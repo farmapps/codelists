@@ -18,6 +18,10 @@
       {
         "content": "3042025",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TNTEU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Trientalis europaea",
-  "eppoCode": "TNTEU"
+  "botanicalName": "Trientalis europaea"
 }

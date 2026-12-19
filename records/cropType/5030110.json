@@ -19,9 +19,12 @@
       {
         "content": "5030110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACHMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Achillea millefolium",
-  "eppoCode": "ACHMI"
+  "botanicalName": "Achillea millefolium"
 }

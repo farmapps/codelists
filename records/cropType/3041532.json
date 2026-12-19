@@ -18,9 +18,12 @@
       {
         "content": "3041532",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEGSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hemerocallis sp",
-  "eppoCode": "HEGSS"
+  "botanicalName": "Hemerocallis sp"
 }

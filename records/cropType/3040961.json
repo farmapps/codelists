@@ -18,9 +18,12 @@
       {
         "content": "3040961",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VITCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vitis coignetiae",
-  "eppoCode": "VITCO"
+  "botanicalName": "Vitis coignetiae"
 }

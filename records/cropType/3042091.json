@@ -18,9 +18,12 @@
       {
         "content": "3042091",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EQUSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Equisetum scirpoides",
-  "eppoCode": "EQUSC"
+  "botanicalName": "Equisetum scirpoides"
 }

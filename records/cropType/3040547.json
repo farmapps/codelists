@@ -18,9 +18,12 @@
       {
         "content": "3040547",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BIDFE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bidens ferulifolia",
-  "eppoCode": "BIDFE"
+  "botanicalName": "Bidens ferulifolia"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042076",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HIBMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hibiscus moscheutos",
-  "eppoCode": "HIBMO"
+  "botanicalName": "Hibiscus moscheutos"
 }

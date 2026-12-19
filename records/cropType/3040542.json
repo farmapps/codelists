@@ -18,9 +18,12 @@
       {
         "content": "3040542",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HECPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Helichrysum petiolare",
-  "eppoCode": "HECPE"
+  "botanicalName": "Helichrysum petiolare"
 }

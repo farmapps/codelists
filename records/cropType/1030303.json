@@ -19,9 +19,12 @@
       {
         "content": "1030303",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MEDLU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Medicago lupulina",
-  "eppoCode": "MEDLU"
+  "botanicalName": "Medicago lupulina"
 }

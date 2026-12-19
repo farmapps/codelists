@@ -18,9 +18,12 @@
       {
         "content": "3040312",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OTGUM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ornithogalum umbellatum",
-  "eppoCode": "OTGUM"
+  "botanicalName": "Ornithogalum umbellatum"
 }

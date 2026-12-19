@@ -18,9 +18,12 @@
       {
         "content": "3040768",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRWSR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cornus sericea",
-  "eppoCode": "CRWSR"
+  "botanicalName": "Cornus sericea"
 }

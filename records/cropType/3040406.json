@@ -18,9 +18,12 @@
       {
         "content": "3040406",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIISI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Limonium sinuatum",
-  "eppoCode": "LIISI"
+  "botanicalName": "Limonium sinuatum"
 }

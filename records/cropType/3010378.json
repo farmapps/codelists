@@ -19,9 +19,12 @@
       {
         "content": "3010378",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ETHHI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eranthis hyemalis",
-  "eppoCode": "ETHHI"
+  "botanicalName": "Eranthis hyemalis"
 }

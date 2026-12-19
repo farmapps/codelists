@@ -18,6 +18,10 @@
       {
         "content": "3041942",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIOWH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Viola x wittrockiana",
-  "eppoCode": "VIOWH"
+  "botanicalName": "Viola x wittrockiana"
 }

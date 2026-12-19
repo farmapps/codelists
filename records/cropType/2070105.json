@@ -19,9 +19,12 @@
       {
         "content": "2070105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYUCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cynara cardunculus",
-  "eppoCode": "CYUCA"
+  "botanicalName": "Cynara cardunculus"
 }

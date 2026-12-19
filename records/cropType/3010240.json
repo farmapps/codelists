@@ -18,9 +18,12 @@
       {
         "content": "3010240",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZMAVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sauromatum venosum",
-  "eppoCode": "ZMAVE"
+  "botanicalName": "Sauromatum venosum"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3010337",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DIFSE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Dieffenbachia seguine",
-  "eppoCode": "DIFSE"
+  "botanicalName": "Dieffenbachia seguine"
 }

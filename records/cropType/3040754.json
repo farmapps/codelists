@@ -18,9 +18,12 @@
       {
         "content": "3040754",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLVAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Clematis armandii",
-  "eppoCode": "CLVAM"
+  "botanicalName": "Clematis armandii"
 }

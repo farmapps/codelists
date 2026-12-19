@@ -18,9 +18,12 @@
       {
         "content": "3010221",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IRIGE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Iris germanica",
-  "eppoCode": "IRIGE"
+  "botanicalName": "Iris germanica"
 }

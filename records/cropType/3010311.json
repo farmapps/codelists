@@ -18,9 +18,12 @@
       {
         "content": "3010311",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CDIVA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Codiaeum variegatum",
-  "eppoCode": "CDIVA"
+  "botanicalName": "Codiaeum variegatum"
 }

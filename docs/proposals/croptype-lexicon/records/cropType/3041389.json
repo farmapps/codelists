@@ -18,6 +18,10 @@
       {
         "content": "3041389",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Prunus sp",
-  "eppoCode": "PRNSS"
+  "botanicalName": "Prunus sp"
 }

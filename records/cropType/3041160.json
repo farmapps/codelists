@@ -18,9 +18,12 @@
       {
         "content": "3041160",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNSN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus spinosa",
-  "eppoCode": "PRNSN"
+  "botanicalName": "Prunus spinosa"
 }

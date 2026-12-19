@@ -18,6 +18,10 @@
       {
         "content": "3042107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCDGA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Scutellaria galericulata",
-  "eppoCode": "SCDGA"
+  "botanicalName": "Scutellaria galericulata"
 }

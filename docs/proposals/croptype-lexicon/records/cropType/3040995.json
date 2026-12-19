@@ -18,6 +18,10 @@
       {
         "content": "3040995",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRAAN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Fragaria x ananassa",
-  "eppoCode": "FRAAN"
+  "botanicalName": "Fragaria x ananassa"
 }

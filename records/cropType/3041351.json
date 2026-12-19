@@ -18,9 +18,12 @@
       {
         "content": "3041351",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEUDE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cedrus deodara",
-  "eppoCode": "CEUDE"
+  "botanicalName": "Cedrus deodara"
 }

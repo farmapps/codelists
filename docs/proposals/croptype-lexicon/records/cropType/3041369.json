@@ -18,6 +18,10 @@
       {
         "content": "3041369",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRCP",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Acer cappadocicum",
-  "eppoCode": "ACRCP"
+  "botanicalName": "Acer cappadocicum"
 }

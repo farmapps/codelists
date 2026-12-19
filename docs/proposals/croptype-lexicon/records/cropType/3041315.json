@@ -18,6 +18,10 @@
       {
         "content": "3041315",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CCSCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cercis canadensis",
-  "eppoCode": "CCSCA"
+  "botanicalName": "Cercis canadensis"
 }

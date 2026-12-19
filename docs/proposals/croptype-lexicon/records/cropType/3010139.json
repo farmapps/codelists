@@ -18,6 +18,10 @@
       {
         "content": "3010139",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EYRRE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Erythronium revolutum",
-  "eppoCode": "EYRRE"
+  "botanicalName": "Erythronium revolutum"
 }

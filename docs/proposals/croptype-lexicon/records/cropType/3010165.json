@@ -18,6 +18,10 @@
       {
         "content": "3010165",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NARJO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Narcissus jonquilla",
-  "eppoCode": "NARJO"
+  "botanicalName": "Narcissus jonquilla"
 }

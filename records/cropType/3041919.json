@@ -18,9 +18,12 @@
       {
         "content": "3041919",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STIAC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acinos arvensis",
-  "eppoCode": "STIAC"
+  "botanicalName": "Acinos arvensis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040396",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IPABF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Impatiens balfourii",
-  "eppoCode": "IPABF"
+  "botanicalName": "Impatiens balfourii"
 }

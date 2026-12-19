@@ -18,9 +18,12 @@
       {
         "content": "3020102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CAUSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carthamus sp",
-  "eppoCode": "CAUSS"
+  "botanicalName": "Carthamus sp"
 }

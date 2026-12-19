@@ -18,9 +18,12 @@
       {
         "content": "3010188",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLKA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium karataviense",
-  "eppoCode": "ALLKA"
+  "botanicalName": "Allium karataviense"
 }

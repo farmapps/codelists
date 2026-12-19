@@ -18,9 +18,12 @@
       {
         "content": "3040708",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CELOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Celastrus orbiculatus",
-  "eppoCode": "CELOR"
+  "botanicalName": "Celastrus orbiculatus"
 }

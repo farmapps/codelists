@@ -18,9 +18,12 @@
       {
         "content": "3041646",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HKNMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hakonechloa macra",
-  "eppoCode": "HKNMA"
+  "botanicalName": "Hakonechloa macra"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041477",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HPTTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hepatica transsilvanica",
-  "eppoCode": "HPTTR"
+  "botanicalName": "Hepatica transsilvanica"
 }

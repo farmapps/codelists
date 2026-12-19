@@ -18,6 +18,10 @@
       {
         "content": "3010304",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BGHIN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Brighamia insignis",
-  "eppoCode": "BGHIN"
+  "botanicalName": "Brighamia insignis"
 }

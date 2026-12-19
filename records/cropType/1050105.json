@@ -19,9 +19,12 @@
       {
         "content": "1050105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FETAS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Schedolium loliaceum",
-  "eppoCode": "FETAS"
+  "botanicalName": "Schedolium loliaceum"
 }

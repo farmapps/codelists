@@ -18,9 +18,12 @@
       {
         "content": "3041251",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLTOC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Platanus occidentalis",
-  "eppoCode": "PLTOC"
+  "botanicalName": "Platanus occidentalis"
 }

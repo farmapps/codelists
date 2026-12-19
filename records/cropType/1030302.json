@@ -19,9 +19,12 @@
       {
         "content": "1030302",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRFHY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trifolium hybridum",
-  "eppoCode": "TRFHY"
+  "botanicalName": "Trifolium hybridum"
 }

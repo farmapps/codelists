@@ -18,9 +18,12 @@
       {
         "content": "3040513",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DIKAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Digitalis aurea",
-  "eppoCode": "DIKAU"
+  "botanicalName": "Digitalis aurea"
 }

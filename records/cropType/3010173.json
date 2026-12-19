@@ -18,9 +18,12 @@
       {
         "content": "3010173",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMAP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anemone apennina",
-  "eppoCode": "ANMAP"
+  "botanicalName": "Anemone apennina"
 }

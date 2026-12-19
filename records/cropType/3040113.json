@@ -18,9 +18,12 @@
       {
         "content": "3040113",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BVASS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bouvardia sp",
-  "eppoCode": "BVASS"
+  "botanicalName": "Bouvardia sp"
 }

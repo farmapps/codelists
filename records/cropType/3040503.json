@@ -18,9 +18,12 @@
       {
         "content": "3040503",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMARE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amaranthus retroflexus",
-  "eppoCode": "AMARE"
+  "botanicalName": "Amaranthus retroflexus"
 }

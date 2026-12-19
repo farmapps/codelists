@@ -19,9 +19,12 @@
       {
         "content": "1050304",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POACO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Poa compressa",
-  "eppoCode": "POACO"
+  "botanicalName": "Poa compressa"
 }

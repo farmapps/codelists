@@ -18,9 +18,12 @@
       {
         "content": "3030128",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TSUDI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tsuga diversifolia",
-  "eppoCode": "TSUDI"
+  "botanicalName": "Tsuga diversifolia"
 }

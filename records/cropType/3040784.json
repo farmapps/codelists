@@ -18,9 +18,12 @@
       {
         "content": "3040784",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRDA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer davidii",
-  "eppoCode": "ACRDA"
+  "botanicalName": "Acer davidii"
 }

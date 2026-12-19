@@ -19,9 +19,12 @@
       {
         "content": "2010307",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLAPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Claytonia perfoliata",
-  "eppoCode": "CLAPE"
+  "botanicalName": "Claytonia perfoliata"
 }

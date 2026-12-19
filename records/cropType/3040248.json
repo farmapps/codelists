@@ -18,9 +18,12 @@
       {
         "content": "3040248",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYPDO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Symphoricarpos doorenbosii",
-  "eppoCode": "SYPDO"
+  "botanicalName": "Symphoricarpos doorenbosii"
 }

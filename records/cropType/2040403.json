@@ -19,9 +19,12 @@
       {
         "content": "2040403",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSOL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica oleracea var. gongylodes",
-  "eppoCode": "BRSOL"
+  "botanicalName": "Brassica oleracea var. gongylodes"
 }

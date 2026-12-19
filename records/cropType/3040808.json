@@ -18,9 +18,12 @@
       {
         "content": "3040808",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUCCI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Corymbia citriodora",
-  "eppoCode": "EUCCI"
+  "botanicalName": "Corymbia citriodora"
 }

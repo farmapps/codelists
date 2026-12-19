@@ -19,6 +19,10 @@
       {
         "content": "4030112",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIDPA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "413"
   },
-  "botanicalName": "Citrus paradisi",
-  "eppoCode": "CIDPA"
+  "botanicalName": "Citrus paradisi"
 }

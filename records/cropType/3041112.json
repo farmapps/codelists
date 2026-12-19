@@ -18,9 +18,12 @@
       {
         "content": "3041112",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSCML",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crataegus mollis",
-  "eppoCode": "CSCML"
+  "botanicalName": "Crataegus mollis"
 }

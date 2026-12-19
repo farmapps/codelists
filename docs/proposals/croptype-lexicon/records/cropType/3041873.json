@@ -18,6 +18,10 @@
       {
         "content": "3041873",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SEDSL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Hylotelephium spectabile",
-  "eppoCode": "SEDSL"
+  "botanicalName": "Hylotelephium spectabile"
 }

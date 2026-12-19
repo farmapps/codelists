@@ -18,6 +18,10 @@
       {
         "content": "3010134",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMBL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Anemone blanda",
-  "eppoCode": "ANMBL"
+  "botanicalName": "Anemone blanda"
 }

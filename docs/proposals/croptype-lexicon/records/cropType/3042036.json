@@ -18,6 +18,10 @@
       {
         "content": "3042036",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEFHE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Heliopsis helianthoides",
-  "eppoCode": "HEFHE"
+  "botanicalName": "Heliopsis helianthoides"
 }

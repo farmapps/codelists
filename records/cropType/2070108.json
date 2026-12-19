@@ -19,9 +19,12 @@
       {
         "content": "2070108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLPO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium porrum",
-  "eppoCode": "ALLPO"
+  "botanicalName": "Allium porrum"
 }

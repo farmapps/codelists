@@ -18,9 +18,12 @@
       {
         "content": "3042004",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NIERE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nierembergia repens",
-  "eppoCode": "NIERE"
+  "botanicalName": "Nierembergia repens"
 }

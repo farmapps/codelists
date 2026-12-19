@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ATLJA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006526",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Astilbe japonica",
-  "eppoCode": "ATLJA"
+  "botanicalName": "Astilbe japonica"
 }

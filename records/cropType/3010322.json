@@ -18,9 +18,12 @@
       {
         "content": "3010322",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FIUBE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ficus benjamina",
-  "eppoCode": "FIUBE"
+  "botanicalName": "Ficus benjamina"
 }

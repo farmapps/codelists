@@ -18,9 +18,12 @@
       {
         "content": "3040184",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPHPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euphorbia pulcherrima",
-  "eppoCode": "EPHPU"
+  "botanicalName": "Euphorbia pulcherrima"
 }

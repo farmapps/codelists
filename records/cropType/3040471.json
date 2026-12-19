@@ -18,9 +18,12 @@
       {
         "content": "3040471",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TAGPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tagetes patula",
-  "eppoCode": "TAGPA"
+  "botanicalName": "Tagetes patula"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040816",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMELA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Amelanchier laevis",
-  "eppoCode": "AMELA"
+  "botanicalName": "Amelanchier laevis"
 }

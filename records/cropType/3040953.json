@@ -18,9 +18,12 @@
       {
         "content": "3040953",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYRRT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Syringa reticulata",
-  "eppoCode": "SYRRT"
+  "botanicalName": "Syringa reticulata"
 }

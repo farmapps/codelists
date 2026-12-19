@@ -18,9 +18,12 @@
       {
         "content": "3042025",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TNTEU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trientalis europaea",
-  "eppoCode": "TNTEU"
+  "botanicalName": "Trientalis europaea"
 }

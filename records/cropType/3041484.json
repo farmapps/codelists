@@ -18,9 +18,12 @@
       {
         "content": "3041484",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BAPAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Baptisia australis",
-  "eppoCode": "BAPAU"
+  "botanicalName": "Baptisia australis"
 }

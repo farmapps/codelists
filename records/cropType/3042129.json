@@ -18,9 +18,12 @@
       {
         "content": "3042129",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TYHAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Typha angustifolia",
-  "eppoCode": "TYHAN"
+  "botanicalName": "Typha angustifolia"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3010159",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIXLU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Chionodoxa luciliae",
-  "eppoCode": "CIXLU"
+  "botanicalName": "Chionodoxa luciliae"
 }

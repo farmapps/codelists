@@ -18,6 +18,10 @@
       {
         "content": "3010133",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMVI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Anemone vitifolia",
-  "eppoCode": "ANMVI"
+  "botanicalName": "Anemone vitifolia"
 }

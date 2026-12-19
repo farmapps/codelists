@@ -18,9 +18,12 @@
       {
         "content": "3041737",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PESAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pennisetum alopecuroides",
-  "eppoCode": "PESAL"
+  "botanicalName": "Pennisetum alopecuroides"
 }

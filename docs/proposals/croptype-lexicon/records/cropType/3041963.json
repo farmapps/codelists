@@ -18,6 +18,10 @@
       {
         "content": "3041963",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSBCO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Crassula coccinea",
-  "eppoCode": "CSBCO"
+  "botanicalName": "Crassula coccinea"
 }

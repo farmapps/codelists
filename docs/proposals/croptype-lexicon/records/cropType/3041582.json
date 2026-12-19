@@ -18,6 +18,10 @@
       {
         "content": "3041582",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACHFI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Achillea filipendulina",
-  "eppoCode": "ACHFI"
+  "botanicalName": "Achillea filipendulina"
 }

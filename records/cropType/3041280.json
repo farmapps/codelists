@@ -18,9 +18,12 @@
       {
         "content": "3041280",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BETUT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Betula utilis",
-  "eppoCode": "BETUT"
+  "botanicalName": "Betula utilis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040962",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZELSE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Zelkova serrata",
-  "eppoCode": "ZELSE"
+  "botanicalName": "Zelkova serrata"
 }

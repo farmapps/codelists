@@ -18,9 +18,12 @@
       {
         "content": "3040251",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LEOLE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Leonotis leonurus",
-  "eppoCode": "LEOLE"
+  "botanicalName": "Leonotis leonurus"
 }

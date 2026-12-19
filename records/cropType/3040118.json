@@ -18,9 +18,12 @@
       {
         "content": "3040118",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CASFI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cassia fistula",
-  "eppoCode": "CASFI"
+  "botanicalName": "Cassia fistula"
 }

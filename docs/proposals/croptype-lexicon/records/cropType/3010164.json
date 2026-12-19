@@ -18,6 +18,10 @@
       {
         "content": "3010164",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GLABY",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Gladiolus communis subsp. byzantinus",
-  "eppoCode": "GLABY"
+  "botanicalName": "Gladiolus communis subsp. byzantinus"
 }

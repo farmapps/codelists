@@ -18,6 +18,10 @@
       {
         "content": "3040876",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRHN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Acer henryi",
-  "eppoCode": "ACRHN"
+  "botanicalName": "Acer henryi"
 }

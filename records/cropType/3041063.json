@@ -18,9 +18,12 @@
       {
         "content": "3041063",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRPL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer platanoides",
-  "eppoCode": "ACRPL"
+  "botanicalName": "Acer platanoides"
 }

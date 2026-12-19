@@ -18,9 +18,12 @@
       {
         "content": "3041001",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LTHLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lathyrus latifolius",
-  "eppoCode": "LTHLA"
+  "botanicalName": "Lathyrus latifolius"
 }

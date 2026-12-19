@@ -18,9 +18,12 @@
       {
         "content": "3041609",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PGTMU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Polygonatum multiflorum",
-  "eppoCode": "PGTMU"
+  "botanicalName": "Polygonatum multiflorum"
 }

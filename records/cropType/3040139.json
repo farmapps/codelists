@@ -18,9 +18,12 @@
       {
         "content": "3040139",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VERSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Veronica sp",
-  "eppoCode": "VERSS"
+  "botanicalName": "Veronica sp"
 }

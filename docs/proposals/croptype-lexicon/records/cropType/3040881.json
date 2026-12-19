@@ -18,6 +18,10 @@
       {
         "content": "3040881",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMEAR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Amelanchier arborea",
-  "eppoCode": "AMEAR"
+  "botanicalName": "Amelanchier arborea"
 }

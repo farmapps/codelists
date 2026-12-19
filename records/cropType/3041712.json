@@ -18,9 +18,12 @@
       {
         "content": "3041712",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CENJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Centaurea jacea",
-  "eppoCode": "CENJA"
+  "botanicalName": "Centaurea jacea"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040831",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTTBU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cotoneaster bullatus",
-  "eppoCode": "CTTBU"
+  "botanicalName": "Cotoneaster bullatus"
 }

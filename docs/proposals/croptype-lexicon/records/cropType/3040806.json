@@ -18,6 +18,10 @@
       {
         "content": "3040806",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CETJU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Celtis julianae",
-  "eppoCode": "CETJU"
+  "botanicalName": "Celtis julianae"
 }

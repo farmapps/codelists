@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "BOROF",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006047",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "53"
   },
-  "botanicalName": "Borago officinalis",
-  "eppoCode": "BOROF"
+  "botanicalName": "Borago officinalis"
 }

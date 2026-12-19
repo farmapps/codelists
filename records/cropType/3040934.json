@@ -18,9 +18,12 @@
       {
         "content": "3040934",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FAUJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fagus japonica",
-  "eppoCode": "FAUJA"
+  "botanicalName": "Fagus japonica"
 }

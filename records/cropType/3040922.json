@@ -18,9 +18,12 @@
       {
         "content": "3040922",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUMUL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eucommia ulmoides",
-  "eppoCode": "EUMUL"
+  "botanicalName": "Eucommia ulmoides"
 }

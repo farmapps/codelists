@@ -18,6 +18,10 @@
       {
         "content": "3041793",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GERCG",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Geranium x cantabrigiense",
-  "eppoCode": "GERCG"
+  "botanicalName": "Geranium x cantabrigiense"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3010361",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HIBRS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hibiscus rosa-sinensis",
-  "eppoCode": "HIBRS"
+  "botanicalName": "Hibiscus rosa-sinensis"
 }

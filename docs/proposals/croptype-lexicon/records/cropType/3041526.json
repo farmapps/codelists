@@ -18,6 +18,10 @@
       {
         "content": "3041526",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HLLLC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Helleborus argutifolius",
-  "eppoCode": "HLLLC"
+  "botanicalName": "Helleborus argutifolius"
 }

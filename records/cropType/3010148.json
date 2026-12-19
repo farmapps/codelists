@@ -18,9 +18,12 @@
       {
         "content": "3010148",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SLLPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Oncostema peruviana",
-  "eppoCode": "SLLPE"
+  "botanicalName": "Oncostema peruviana"
 }

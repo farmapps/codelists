@@ -18,9 +18,12 @@
       {
         "content": "3020108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASTSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aster sp",
-  "eppoCode": "ASTSS"
+  "botanicalName": "Aster sp"
 }

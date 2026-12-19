@@ -19,9 +19,12 @@
       {
         "content": "1050102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARREL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arrhenatherum elatius",
-  "eppoCode": "ARREL"
+  "botanicalName": "Arrhenatherum elatius"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040593",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALGCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Althaea cannabina",
-  "eppoCode": "ALGCA"
+  "botanicalName": "Althaea cannabina"
 }

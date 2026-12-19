@@ -18,9 +18,12 @@
       {
         "content": "3042154",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRIFL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Primula florindae",
-  "eppoCode": "PRIFL"
+  "botanicalName": "Primula florindae"
 }

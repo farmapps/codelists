@@ -18,9 +18,12 @@
       {
         "content": "3010219",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OXAFV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Oxalis flava",
-  "eppoCode": "OXAFV"
+  "botanicalName": "Oxalis flava"
 }

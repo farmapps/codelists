@@ -18,9 +18,12 @@
       {
         "content": "3040703",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CVBAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cupressus arizonica",
-  "eppoCode": "CVBAR"
+  "botanicalName": "Cupressus arizonica"
 }

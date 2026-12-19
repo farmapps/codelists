@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "LEWOF",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006057",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "51"
   },
-  "botanicalName": "Levisticum officinale",
-  "eppoCode": "LEWOF"
+  "botanicalName": "Levisticum officinale"
 }

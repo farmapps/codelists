@@ -19,9 +19,12 @@
       {
         "content": "2030302",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYPES",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Solanum lycopersicum",
-  "eppoCode": "LYPES"
+  "botanicalName": "Solanum lycopersicum"
 }

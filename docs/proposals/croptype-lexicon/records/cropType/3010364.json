@@ -18,6 +18,10 @@
       {
         "content": "3010364",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HIBTR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Hibiscus trionum",
-  "eppoCode": "HIBTR"
+  "botanicalName": "Hibiscus trionum"
 }

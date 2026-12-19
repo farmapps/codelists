@@ -18,9 +18,12 @@
       {
         "content": "3041483",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTCCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Catananche caerulea",
-  "eppoCode": "CTCCA"
+  "botanicalName": "Catananche caerulea"
 }

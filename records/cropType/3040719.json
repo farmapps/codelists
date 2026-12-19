@@ -18,9 +18,12 @@
       {
         "content": "3040719",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GAHPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gaultheria procumbens",
-  "eppoCode": "GAHPR"
+  "botanicalName": "Gaultheria procumbens"
 }

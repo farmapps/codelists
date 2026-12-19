@@ -18,9 +18,12 @@
       {
         "content": "3040681",
         "schemeId": "cl263"
+      },
+      {
+        "content": "APOAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Apios americana",
-  "eppoCode": "APOAM"
+  "botanicalName": "Apios americana"
 }

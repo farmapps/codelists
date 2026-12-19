@@ -19,9 +19,12 @@
       {
         "content": "2020201",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHSLU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phaseolus lunatus",
-  "eppoCode": "PHSLU"
+  "botanicalName": "Phaseolus lunatus"
 }

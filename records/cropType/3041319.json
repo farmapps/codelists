@@ -18,9 +18,12 @@
       {
         "content": "3041319",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEUAT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cedrus atlantica",
-  "eppoCode": "CEUAT"
+  "botanicalName": "Cedrus atlantica"
 }

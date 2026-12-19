@@ -18,9 +18,12 @@
       {
         "content": "3042126",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BIDCE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bidens cernua",
-  "eppoCode": "BIDCE"
+  "botanicalName": "Bidens cernua"
 }

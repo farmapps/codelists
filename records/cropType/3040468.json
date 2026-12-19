@@ -18,9 +18,12 @@
       {
         "content": "3040468",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLESS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cleome sp",
-  "eppoCode": "CLESS"
+  "botanicalName": "Cleome sp"
 }

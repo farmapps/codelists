@@ -19,9 +19,12 @@
       {
         "content": "2010111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LACSR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lactuca sp",
-  "eppoCode": "LACSR"
+  "botanicalName": "Lactuca sp"
 }

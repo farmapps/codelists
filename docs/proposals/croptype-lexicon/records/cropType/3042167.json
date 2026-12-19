@@ -18,6 +18,10 @@
       {
         "content": "3042167",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BIDTR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Bidens tripartita",
-  "eppoCode": "BIDTR"
+  "botanicalName": "Bidens tripartita"
 }

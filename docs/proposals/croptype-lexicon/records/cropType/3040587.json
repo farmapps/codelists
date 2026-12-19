@@ -18,6 +18,10 @@
       {
         "content": "3040587",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PAPNU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Papaver nudicaule",
-  "eppoCode": "PAPNU"
+  "botanicalName": "Papaver nudicaule"
 }

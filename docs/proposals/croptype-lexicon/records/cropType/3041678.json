@@ -18,6 +18,10 @@
       {
         "content": "3041678",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYIJA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Hylomecon japonicum",
-  "eppoCode": "HYIJA"
+  "botanicalName": "Hylomecon japonicum"
 }

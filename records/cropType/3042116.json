@@ -18,9 +18,12 @@
       {
         "content": "3042116",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MENLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mentha longifolia",
-  "eppoCode": "MENLO"
+  "botanicalName": "Mentha longifolia"
 }

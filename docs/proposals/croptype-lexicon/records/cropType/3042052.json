@@ -18,6 +18,10 @@
       {
         "content": "3042052",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POXSU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Phlox subulata",
-  "eppoCode": "POXSU"
+  "botanicalName": "Phlox subulata"
 }

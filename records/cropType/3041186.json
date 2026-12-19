@@ -18,9 +18,12 @@
       {
         "content": "3041186",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPVNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Spiraea nipponica",
-  "eppoCode": "SPVNI"
+  "botanicalName": "Spiraea nipponica"
 }

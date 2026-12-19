@@ -18,6 +18,10 @@
       {
         "content": "3040385",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASEAR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Asperula arvensis",
-  "eppoCode": "ASEAR"
+  "botanicalName": "Asperula arvensis"
 }

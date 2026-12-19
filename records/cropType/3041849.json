@@ -18,9 +18,12 @@
       {
         "content": "3041849",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HCLTI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Heucherella tiarelloides",
-  "eppoCode": "HCLTI"
+  "botanicalName": "Heucherella tiarelloides"
 }

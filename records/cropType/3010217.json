@@ -18,9 +18,12 @@
       {
         "content": "3010217",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TTRCR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crocosmia x crocosmiiflora",
-  "eppoCode": "TTRCR"
+  "botanicalName": "Crocosmia x crocosmiiflora"
 }

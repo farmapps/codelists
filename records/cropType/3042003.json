@@ -18,9 +18,12 @@
       {
         "content": "3042003",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PESVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pennisetum villosum",
-  "eppoCode": "PESVI"
+  "botanicalName": "Pennisetum villosum"
 }

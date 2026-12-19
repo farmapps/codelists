@@ -18,9 +18,12 @@
       {
         "content": "3040545",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRWSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Protea sp",
-  "eppoCode": "PRWSS"
+  "botanicalName": "Protea sp"
 }

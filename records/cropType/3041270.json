@@ -18,9 +18,12 @@
       {
         "content": "3041270",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TILCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tilia cordata",
-  "eppoCode": "TILCO"
+  "botanicalName": "Tilia cordata"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040245",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALGRO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alcea rosea",
-  "eppoCode": "ALGRO"
+  "botanicalName": "Alcea rosea"
 }

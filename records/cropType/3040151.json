@@ -18,9 +18,12 @@
       {
         "content": "3040151",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GADJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gardenia jasminoides",
-  "eppoCode": "GADJA"
+  "botanicalName": "Gardenia jasminoides"
 }

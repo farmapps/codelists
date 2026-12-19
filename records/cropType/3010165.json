@@ -18,9 +18,12 @@
       {
         "content": "3010165",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NARJO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Narcissus jonquilla",
-  "eppoCode": "NARJO"
+  "botanicalName": "Narcissus jonquilla"
 }

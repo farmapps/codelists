@@ -18,9 +18,12 @@
       {
         "content": "3041669",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VENNO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vernonia noveboracensis",
-  "eppoCode": "VENNO"
+  "botanicalName": "Vernonia noveboracensis"
 }

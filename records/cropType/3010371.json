@@ -18,9 +18,12 @@
       {
         "content": "3010371",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CVNSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Croton sp",
-  "eppoCode": "CVNSS"
+  "botanicalName": "Croton sp"
 }

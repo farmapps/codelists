@@ -18,6 +18,10 @@
       {
         "content": "3040687",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSCPU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Crataegus punctata",
-  "eppoCode": "CSCPU"
+  "botanicalName": "Crataegus punctata"
 }

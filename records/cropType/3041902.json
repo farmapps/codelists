@@ -18,9 +18,12 @@
       {
         "content": "3041902",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HLTSE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Helictotrichon sempervirens",
-  "eppoCode": "HLTSE"
+  "botanicalName": "Helictotrichon sempervirens"
 }

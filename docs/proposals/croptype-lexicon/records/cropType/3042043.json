@@ -18,6 +18,10 @@
       {
         "content": "3042043",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SELHE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Selaginella helvetica",
-  "eppoCode": "SELHE"
+  "botanicalName": "Selaginella helvetica"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042067",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SEPMR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sempervivum marmoreum",
-  "eppoCode": "SEPMR"
+  "botanicalName": "Sempervivum marmoreum"
 }

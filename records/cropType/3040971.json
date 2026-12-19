@@ -18,9 +18,12 @@
       {
         "content": "3040971",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TOPPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tropaeolum peregrinum",
-  "eppoCode": "TOPPE"
+  "botanicalName": "Tropaeolum peregrinum"
 }

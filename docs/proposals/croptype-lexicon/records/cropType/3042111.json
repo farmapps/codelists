@@ -18,6 +18,10 @@
       {
         "content": "3042111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RANLI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Ranunculus lingua",
-  "eppoCode": "RANLI"
+  "botanicalName": "Ranunculus lingua"
 }

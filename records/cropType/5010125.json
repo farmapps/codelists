@@ -19,9 +19,12 @@
       {
         "content": "5010125",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SALOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salvia officinalis",
-  "eppoCode": "SALOF"
+  "botanicalName": "Salvia officinalis"
 }

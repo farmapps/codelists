@@ -18,9 +18,12 @@
       {
         "content": "3040869",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BETAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Betula alleghaniensis",
-  "eppoCode": "BETAL"
+  "botanicalName": "Betula alleghaniensis"
 }

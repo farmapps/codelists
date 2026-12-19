@@ -18,9 +18,12 @@
       {
         "content": "3041883",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYSVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Physostegia virginiana",
-  "eppoCode": "PYSVI"
+  "botanicalName": "Physostegia virginiana"
 }

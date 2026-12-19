@@ -18,9 +18,12 @@
       {
         "content": "3040810",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DEZHY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Deutzia x hybrida",
-  "eppoCode": "DEZHY"
+  "botanicalName": "Deutzia x hybrida"
 }

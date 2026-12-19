@@ -18,6 +18,10 @@
       {
         "content": "3010162",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYZCO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Cyclamen coum",
-  "eppoCode": "CYZCO"
+  "botanicalName": "Cyclamen coum"
 }

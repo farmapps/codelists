@@ -18,9 +18,12 @@
       {
         "content": "3030116",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEUSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cedrus sp",
-  "eppoCode": "CEUSS"
+  "botanicalName": "Cedrus sp"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041180",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Acer campestre",
-  "eppoCode": "ACRCA"
+  "botanicalName": "Acer campestre"
 }

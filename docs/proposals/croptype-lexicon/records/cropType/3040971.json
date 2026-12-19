@@ -18,6 +18,10 @@
       {
         "content": "3040971",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TOPPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Tropaeolum peregrinum",
-  "eppoCode": "TOPPE"
+  "botanicalName": "Tropaeolum peregrinum"
 }

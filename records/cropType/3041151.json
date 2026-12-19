@@ -18,9 +18,12 @@
       {
         "content": "3041151",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MABTO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Malus toringo",
-  "eppoCode": "MABTO"
+  "botanicalName": "Malus toringo"
 }

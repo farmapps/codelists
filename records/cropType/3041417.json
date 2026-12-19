@@ -18,9 +18,12 @@
       {
         "content": "3041417",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABILA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Abies lasiocarpa",
-  "eppoCode": "ABILA"
+  "botanicalName": "Abies lasiocarpa"
 }

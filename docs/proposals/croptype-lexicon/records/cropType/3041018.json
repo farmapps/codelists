@@ -18,6 +18,10 @@
       {
         "content": "3041018",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTTSA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cotoneaster salicifolius",
-  "eppoCode": "CTTSA"
+  "botanicalName": "Cotoneaster salicifolius"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040440",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARISE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arenaria serpyllifolia",
-  "eppoCode": "ARISE"
+  "botanicalName": "Arenaria serpyllifolia"
 }

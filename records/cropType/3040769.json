@@ -18,9 +18,12 @@
       {
         "content": "3040769",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POPCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Populus x canadensis",
-  "eppoCode": "POPCA"
+  "botanicalName": "Populus x canadensis"
 }

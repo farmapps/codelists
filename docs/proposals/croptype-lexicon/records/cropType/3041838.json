@@ -18,6 +18,10 @@
       {
         "content": "3041838",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HTTVI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Heterotheca villosa",
-  "eppoCode": "HTTVI"
+  "botanicalName": "Heterotheca villosa"
 }

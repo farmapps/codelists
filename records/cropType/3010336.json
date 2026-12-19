@@ -18,9 +18,12 @@
       {
         "content": "3010336",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYNPO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Syngonium podophyllum",
-  "eppoCode": "SYNPO"
+  "botanicalName": "Syngonium podophyllum"
 }

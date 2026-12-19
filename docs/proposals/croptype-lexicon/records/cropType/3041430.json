@@ -18,6 +18,10 @@
       {
         "content": "3041430",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THCAQ",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Thalictrum aquilegiifolium",
-  "eppoCode": "THCAQ"
+  "botanicalName": "Thalictrum aquilegiifolium"
 }

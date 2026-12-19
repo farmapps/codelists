@@ -19,9 +19,12 @@
       {
         "content": "4030120",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATICH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Actinidia chinensis",
-  "eppoCode": "ATICH"
+  "botanicalName": "Actinidia chinensis"
 }

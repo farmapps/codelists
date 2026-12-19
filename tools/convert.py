@@ -31,8 +31,9 @@ Configuration per list (tools/codelists.json, "lists" -> "CLnnn"):
   listid_also  extra list ids accepted in the list id column (typos in the source)
   extra        record property -> {"col": spec, "map": {...}, "ref": list nsid,
                "type": "string"|"boolean"|"integer"}; see lexicon generation below. With
-               "scheme": a mapped value true adds the code to thirdPartyIds with that
-               schemeId instead of setting the property (CL020: unece-rec20)
+               "scheme": the value goes to thirdPartyIds with that schemeId instead of
+               setting a property: without "map" the cell value (CL263: eppo), with "map"
+               the code when the mapped value is true (CL020: unece-rec20)
   fixup        name of a Python fixup function in FIXUPS
   keys         code -> record key: readable record keys instead of the codes (CL363, CL020).
                Every code needs one, or the conversion stops. The code stays in thirdPartyIds.
@@ -457,6 +458,9 @@ def convert(cl, cfg, zf, units, overview, tmp):
                     if value is True:
                         entry.setdefault('thirdPartyIds', []).append({'content': code, 'schemeId': x['scheme']})
                     continue
+            elif x.get('scheme'):  # the cell value is the identifier in that scheme
+                entry.setdefault('thirdPartyIds', []).append({'content': raw, 'schemeId': x['scheme']})
+                continue
             elif x.get('ref'):
                 if x['ref'] == UNIT and raw not in units:
                     report['unknown_units'].add(raw)
@@ -529,6 +533,8 @@ def write_records(lexicon, records):
 def write_lexicon(cl, cfg):
     props = {'listEntry': {'type': 'ref', 'ref': f'{NSID_PREFIX}.defs#listEntry'}}
     for prop, x in cfg.get('extra', {}).items():
+        if x.get('scheme'):  # goes to thirdPartyIds, not a property
+            continue
         if x.get('ref') or (x.get('map') and any(isinstance(v, list) for v in x['map'].values())):
             p = {'type': 'ref', 'ref': f'{NSID_PREFIX}.defs#codeType'}
         elif x.get('type') in ('boolean', 'integer'):

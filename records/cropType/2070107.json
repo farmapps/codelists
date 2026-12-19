@@ -19,9 +19,12 @@
       {
         "content": "2070107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FOEVA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Foeniculum vulgare var. azoricum",
-  "eppoCode": "FOEVA"
+  "botanicalName": "Foeniculum vulgare var. azoricum"
 }

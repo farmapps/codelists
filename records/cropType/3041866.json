@@ -18,9 +18,12 @@
       {
         "content": "3041866",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASCIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Asclepias incarnata",
-  "eppoCode": "ASCIN"
+  "botanicalName": "Asclepias incarnata"
 }

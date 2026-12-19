@@ -20,9 +20,12 @@
       {
         "content": "1020103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SECCW",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Secale cereale",
-  "eppoCode": "SECCW"
+  "botanicalName": "Secale cereale"
 }

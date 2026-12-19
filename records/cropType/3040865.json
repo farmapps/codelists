@@ -18,9 +18,12 @@
       {
         "content": "3040865",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNIC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus incisa",
-  "eppoCode": "PRNIC"
+  "botanicalName": "Prunus incisa"
 }

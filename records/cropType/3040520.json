@@ -18,9 +18,12 @@
       {
         "content": "3040520",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEGCU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Begonia cucullata",
-  "eppoCode": "BEGCU"
+  "botanicalName": "Begonia cucullata"
 }

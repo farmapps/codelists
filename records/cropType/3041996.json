@@ -18,9 +18,12 @@
       {
         "content": "3041996",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THYSE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Thymus serpyllum",
-  "eppoCode": "THYSE"
+  "botanicalName": "Thymus serpyllum"
 }

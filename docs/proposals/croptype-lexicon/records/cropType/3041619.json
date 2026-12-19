@@ -18,6 +18,10 @@
       {
         "content": "3041619",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LQTSQ",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Cotula squalida",
-  "eppoCode": "LQTSQ"
+  "botanicalName": "Cotula squalida"
 }

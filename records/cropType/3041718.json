@@ -18,9 +18,12 @@
       {
         "content": "3041718",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TLUCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trollius chinensis",
-  "eppoCode": "TLUCH"
+  "botanicalName": "Trollius chinensis"
 }

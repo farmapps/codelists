@@ -18,9 +18,12 @@
       {
         "content": "3041690",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACSCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acorus calamus",
-  "eppoCode": "ACSCA"
+  "botanicalName": "Acorus calamus"
 }

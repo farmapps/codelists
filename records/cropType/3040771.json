@@ -18,9 +18,12 @@
       {
         "content": "3040771",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer mono",
-  "eppoCode": "ACRMO"
+  "botanicalName": "Acer mono"
 }

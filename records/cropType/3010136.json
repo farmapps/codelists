@@ -18,9 +18,12 @@
       {
         "content": "3010136",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CCMAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crocosmia aurea",
-  "eppoCode": "CCMAU"
+  "botanicalName": "Crocosmia aurea"
 }

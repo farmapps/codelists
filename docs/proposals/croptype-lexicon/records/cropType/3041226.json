@@ -18,6 +18,10 @@
       {
         "content": "3041226",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GLITR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Gleditsia triacanthos",
-  "eppoCode": "GLITR"
+  "botanicalName": "Gleditsia triacanthos"
 }

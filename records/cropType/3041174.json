@@ -18,9 +18,12 @@
       {
         "content": "3041174",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBTI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viburnum tinus",
-  "eppoCode": "VIBTI"
+  "botanicalName": "Viburnum tinus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040506",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZIIAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Zinnia angustifolia",
-  "eppoCode": "ZIIAN"
+  "botanicalName": "Zinnia angustifolia"
 }

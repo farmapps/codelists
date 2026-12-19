@@ -18,6 +18,10 @@
       {
         "content": "3042071",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SEPAR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "342"
   },
-  "botanicalName": "Sempervivum arachnoideum",
-  "eppoCode": "SEPAR"
+  "botanicalName": "Sempervivum arachnoideum"
 }

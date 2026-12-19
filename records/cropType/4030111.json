@@ -19,9 +19,12 @@
       {
         "content": "4030111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIDCL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Citrus clementina",
-  "eppoCode": "CIDCL"
+  "botanicalName": "Citrus clementina"
 }

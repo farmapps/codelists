@@ -18,9 +18,12 @@
       {
         "content": "3040827",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTTDA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cotoneaster dammeri",
-  "eppoCode": "CTTDA"
+  "botanicalName": "Cotoneaster dammeri"
 }

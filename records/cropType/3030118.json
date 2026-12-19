@@ -18,9 +18,12 @@
       {
         "content": "3030118",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus sylvestris",
-  "eppoCode": "PIUSI"
+  "botanicalName": "Pinus sylvestris"
 }

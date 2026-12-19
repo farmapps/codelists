@@ -18,6 +18,10 @@
       {
         "content": "3040153",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYSE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Glebionis segetum",
-  "eppoCode": "CHYSE"
+  "botanicalName": "Glebionis segetum"
 }

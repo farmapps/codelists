@@ -18,9 +18,12 @@
       {
         "content": "3040926",
         "schemeId": "cl263"
+      },
+      {
+        "content": "INDHT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Indigofera heterantha",
-  "eppoCode": "INDHT"
+  "botanicalName": "Indigofera heterantha"
 }

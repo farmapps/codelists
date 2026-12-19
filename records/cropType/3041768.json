@@ -18,9 +18,12 @@
       {
         "content": "3041768",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPPPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Epipactis palustris",
-  "eppoCode": "EPPPA"
+  "botanicalName": "Epipactis palustris"
 }

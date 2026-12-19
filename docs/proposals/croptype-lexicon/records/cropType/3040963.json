@@ -18,6 +18,10 @@
       {
         "content": "3040963",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEBTH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Berberis thunbergii",
-  "eppoCode": "BEBTH"
+  "botanicalName": "Berberis thunbergii"
 }

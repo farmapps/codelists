@@ -18,9 +18,12 @@
       {
         "content": "3041371",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SIOVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sciadopitys verticillata",
-  "eppoCode": "SIOVE"
+  "botanicalName": "Sciadopitys verticillata"
 }

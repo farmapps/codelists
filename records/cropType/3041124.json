@@ -18,9 +18,12 @@
       {
         "content": "3041124",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POPLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Populus lasiocarpa",
-  "eppoCode": "POPLA"
+  "botanicalName": "Populus lasiocarpa"
 }

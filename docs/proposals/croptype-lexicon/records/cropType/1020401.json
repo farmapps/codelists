@@ -22,6 +22,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ZEAMX",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006147",
         "schemeId": "gs1-gpc"
       }
@@ -39,6 +43,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "124"
   },
-  "botanicalName": "Zea mays",
-  "eppoCode": "ZEAMX"
+  "botanicalName": "Zea mays"
 }

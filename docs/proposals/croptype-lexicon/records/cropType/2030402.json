@@ -19,6 +19,10 @@
       {
         "content": "2030402",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHYIX",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "233"
   },
-  "botanicalName": "Physalis philadelphica",
-  "eppoCode": "PHYIX"
+  "botanicalName": "Physalis philadelphica"
 }

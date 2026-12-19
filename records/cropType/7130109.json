@@ -19,9 +19,12 @@
       {
         "content": "7130109",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LPSTNU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lepista nuda",
-  "eppoCode": "LPSTNU"
+  "botanicalName": "Lepista nuda"
 }

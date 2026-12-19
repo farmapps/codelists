@@ -18,6 +18,10 @@
       {
         "content": "3041408",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUPME",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Juniperus x media",
-  "eppoCode": "IUPME"
+  "botanicalName": "Juniperus x media"
 }

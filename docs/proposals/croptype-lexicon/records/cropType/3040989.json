@@ -18,6 +18,10 @@
       {
         "content": "3040989",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIPPO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Carpinus polyneura",
-  "eppoCode": "CIPPO"
+  "botanicalName": "Carpinus polyneura"
 }

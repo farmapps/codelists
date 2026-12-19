@@ -19,9 +19,12 @@
       {
         "content": "4020405",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUBCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rubus caesius",
-  "eppoCode": "RUBCA"
+  "botanicalName": "Rubus caesius"
 }

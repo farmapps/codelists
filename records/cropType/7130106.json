@@ -19,9 +19,12 @@
       {
         "content": "7130106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AURIAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Auricularia auricula-judae",
-  "eppoCode": "AURIAU"
+  "botanicalName": "Auricularia auricula-judae"
 }

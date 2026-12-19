@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "BOUSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006581",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Bougainvillea sp",
-  "eppoCode": "BOUSS"
+  "botanicalName": "Bougainvillea sp"
 }

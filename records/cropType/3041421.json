@@ -18,9 +18,12 @@
       {
         "content": "3041421",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEBLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Berberis x lologensis",
-  "eppoCode": "BEBLO"
+  "botanicalName": "Berberis x lologensis"
 }

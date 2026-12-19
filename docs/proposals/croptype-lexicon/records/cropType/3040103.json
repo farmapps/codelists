@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "PAOSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006682",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Paeonia sp",
-  "eppoCode": "PAOSS"
+  "botanicalName": "Paeonia sp"
 }

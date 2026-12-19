@@ -18,6 +18,10 @@
       {
         "content": "3041254",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MYRGA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Myrica gale",
-  "eppoCode": "MYRGA"
+  "botanicalName": "Myrica gale"
 }

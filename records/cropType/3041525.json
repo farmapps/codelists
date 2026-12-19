@@ -18,9 +18,12 @@
       {
         "content": "3041525",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPHCY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euphorbia cyparissias",
-  "eppoCode": "EPHCY"
+  "botanicalName": "Euphorbia cyparissias"
 }

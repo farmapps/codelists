@@ -19,9 +19,12 @@
       {
         "content": "2020108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIGSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vigna unguiculata subsp. cylindrica",
-  "eppoCode": "VIGSC"
+  "botanicalName": "Vigna unguiculata subsp. cylindrica"
 }

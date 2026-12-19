@@ -18,9 +18,12 @@
       {
         "content": "3010366",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PELGV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pelargonium graveolens",
-  "eppoCode": "PELGV"
+  "botanicalName": "Pelargonium graveolens"
 }

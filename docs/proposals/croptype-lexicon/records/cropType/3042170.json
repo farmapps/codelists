@@ -18,6 +18,10 @@
       {
         "content": "3042170",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ELYVI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Elymus virginicus",
-  "eppoCode": "ELYVI"
+  "botanicalName": "Elymus virginicus"
 }

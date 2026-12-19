@@ -18,9 +18,12 @@
       {
         "content": "3040690",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POPDE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Populus deltoides",
-  "eppoCode": "POPDE"
+  "botanicalName": "Populus deltoides"
 }

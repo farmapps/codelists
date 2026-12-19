@@ -18,9 +18,12 @@
       {
         "content": "3041133",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SWTPS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stewartia pseudocamellia",
-  "eppoCode": "SWTPS"
+  "botanicalName": "Stewartia pseudocamellia"
 }

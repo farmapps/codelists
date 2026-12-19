@@ -18,9 +18,12 @@
       {
         "content": "3010132",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMSY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anemone sylvestris",
-  "eppoCode": "ANMSY"
+  "botanicalName": "Anemone sylvestris"
 }

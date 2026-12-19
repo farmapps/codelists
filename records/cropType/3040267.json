@@ -18,9 +18,12 @@
       {
         "content": "3040267",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OSUFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Osmanthus fragrans",
-  "eppoCode": "OSUFR"
+  "botanicalName": "Osmanthus fragrans"
 }

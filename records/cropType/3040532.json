@@ -18,9 +18,12 @@
       {
         "content": "3040532",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BIDCN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bidens connata",
-  "eppoCode": "BIDCN"
+  "botanicalName": "Bidens connata"
 }

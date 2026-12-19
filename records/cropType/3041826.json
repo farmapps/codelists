@@ -18,9 +18,12 @@
       {
         "content": "3041826",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CARTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cardamine trifolia",
-  "eppoCode": "CARTR"
+  "botanicalName": "Cardamine trifolia"
 }

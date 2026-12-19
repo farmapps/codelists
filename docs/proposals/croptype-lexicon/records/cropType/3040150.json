@@ -18,6 +18,10 @@
       {
         "content": "3040150",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GALOD",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Galium odoratum",
-  "eppoCode": "GALOD"
+  "botanicalName": "Galium odoratum"
 }

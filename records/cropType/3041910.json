@@ -18,9 +18,12 @@
       {
         "content": "3041910",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYMGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Symphytum grandiflorum",
-  "eppoCode": "SYMGR"
+  "botanicalName": "Symphytum grandiflorum"
 }

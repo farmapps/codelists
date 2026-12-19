@@ -18,9 +18,12 @@
       {
         "content": "3040779",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIQFO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Liquidambar formosana",
-  "eppoCode": "LIQFO"
+  "botanicalName": "Liquidambar formosana"
 }

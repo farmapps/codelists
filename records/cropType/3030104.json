@@ -18,9 +18,12 @@
       {
         "content": "3030104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa glauca",
-  "eppoCode": "ROSGL"
+  "botanicalName": "Rosa glauca"
 }

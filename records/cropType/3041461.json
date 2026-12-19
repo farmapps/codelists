@@ -18,9 +18,12 @@
       {
         "content": "3041461",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ECPSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Echinops sphaerocephalus",
-  "eppoCode": "ECPSP"
+  "botanicalName": "Echinops sphaerocephalus"
 }

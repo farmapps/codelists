@@ -18,9 +18,12 @@
       {
         "content": "3041880",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEKAT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Perovskia atriplicifolia",
-  "eppoCode": "PEKAT"
+  "botanicalName": "Perovskia atriplicifolia"
 }

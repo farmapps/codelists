@@ -19,6 +19,10 @@
       {
         "content": "2020110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHSVN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "221"
   },
-  "botanicalName": "Phaseolus vulgaris subsp. nanus",
-  "eppoCode": "PHSVN"
+  "botanicalName": "Phaseolus vulgaris subsp. nanus"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040138",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EHISS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Echium sp",
-  "eppoCode": "EHISS"
+  "botanicalName": "Echium sp"
 }

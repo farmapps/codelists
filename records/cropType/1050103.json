@@ -19,9 +19,12 @@
       {
         "content": "1050103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LOLBO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lolium x boucheanum",
-  "eppoCode": "LOLBO"
+  "botanicalName": "Lolium x boucheanum"
 }

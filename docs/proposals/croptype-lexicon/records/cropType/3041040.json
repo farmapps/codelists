@@ -18,6 +18,10 @@
       {
         "content": "3041040",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOIKI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Sorbaria kirilowii",
-  "eppoCode": "SOIKI"
+  "botanicalName": "Sorbaria kirilowii"
 }

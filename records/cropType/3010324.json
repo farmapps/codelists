@@ -18,9 +18,12 @@
       {
         "content": "3010324",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TLDIO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tillandsia ionantha",
-  "eppoCode": "TLDIO"
+  "botanicalName": "Tillandsia ionantha"
 }

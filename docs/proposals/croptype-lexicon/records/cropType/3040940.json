@@ -18,6 +18,10 @@
       {
         "content": "3040940",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OSTJA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Ostrya japonica",
-  "eppoCode": "OSTJA"
+  "botanicalName": "Ostrya japonica"
 }

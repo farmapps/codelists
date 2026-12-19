@@ -19,9 +19,12 @@
       {
         "content": "1050406",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DECCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Deschampsia cespitosa",
-  "eppoCode": "DECCA"
+  "botanicalName": "Deschampsia cespitosa"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3010130",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anemone x hybrida",
-  "eppoCode": "ANMJA"
+  "botanicalName": "Anemone x hybrida"
 }

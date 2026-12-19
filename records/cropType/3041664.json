@@ -18,9 +18,12 @@
       {
         "content": "3041664",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DRBMU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Draba muralis",
-  "eppoCode": "DRBMU"
+  "botanicalName": "Draba muralis"
 }

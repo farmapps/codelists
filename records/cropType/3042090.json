@@ -18,9 +18,12 @@
       {
         "content": "3042090",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUNEN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Juncus ensifolius",
-  "eppoCode": "IUNEN"
+  "botanicalName": "Juncus ensifolius"
 }

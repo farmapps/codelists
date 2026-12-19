@@ -18,6 +18,10 @@
       {
         "content": "3040424",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CONTR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Convolvulus tricolor",
-  "eppoCode": "CONTR"
+  "botanicalName": "Convolvulus tricolor"
 }

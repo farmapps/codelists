@@ -18,6 +18,10 @@
       {
         "content": "3042169",
         "schemeId": "cl263"
+      },
+      {
+        "content": "WOOVI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Woodwardia virginica",
-  "eppoCode": "WOOVI"
+  "botanicalName": "Woodwardia virginica"
 }

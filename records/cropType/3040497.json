@@ -18,9 +18,12 @@
       {
         "content": "3040497",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NIOAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nicotiana alata",
-  "eppoCode": "NIOAL"
+  "botanicalName": "Nicotiana alata"
 }

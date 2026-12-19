@@ -18,9 +18,12 @@
       {
         "content": "3042095",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANOVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Andropogon virginicus",
-  "eppoCode": "ANOVI"
+  "botanicalName": "Andropogon virginicus"
 }

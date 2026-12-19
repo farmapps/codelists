@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "VIOPP",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006719",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Viola sororia",
-  "eppoCode": "VIOPP"
+  "botanicalName": "Viola sororia"
 }

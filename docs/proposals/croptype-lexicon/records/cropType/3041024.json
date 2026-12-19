@@ -18,6 +18,10 @@
       {
         "content": "3041024",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAEIN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Lagerstroemia indica",
-  "eppoCode": "LAEIN"
+  "botanicalName": "Lagerstroemia indica"
 }

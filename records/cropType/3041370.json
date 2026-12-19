@@ -18,9 +18,12 @@
       {
         "content": "3041370",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUKO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus koraiensis",
-  "eppoCode": "PIUKO"
+  "botanicalName": "Pinus koraiensis"
 }

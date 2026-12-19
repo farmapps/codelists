@@ -18,9 +18,12 @@
       {
         "content": "3010111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GLACA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gladiolus callianthus",
-  "eppoCode": "GLACA"
+  "botanicalName": "Gladiolus callianthus"
 }

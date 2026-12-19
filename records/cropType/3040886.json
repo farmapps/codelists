@@ -18,9 +18,12 @@
       {
         "content": "3040886",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ULMMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ulmus minor",
-  "eppoCode": "ULMMI"
+  "botanicalName": "Ulmus minor"
 }

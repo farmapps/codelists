@@ -18,9 +18,12 @@
       {
         "content": "3041953",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OMPCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Omphalodes cappadocica",
-  "eppoCode": "OMPCA"
+  "botanicalName": "Omphalodes cappadocica"
 }

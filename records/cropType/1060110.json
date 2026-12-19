@@ -19,9 +19,12 @@
       {
         "content": "1060110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CAUTI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carthamus tinctorius",
-  "eppoCode": "CAUTI"
+  "botanicalName": "Carthamus tinctorius"
 }

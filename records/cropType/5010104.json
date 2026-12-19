@@ -19,9 +19,12 @@
       {
         "content": "5010104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STIHO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Satureja hortensis",
-  "eppoCode": "STIHO"
+  "botanicalName": "Satureja hortensis"
 }

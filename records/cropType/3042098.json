@@ -18,9 +18,12 @@
       {
         "content": "3042098",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MIUGU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mimulus guttatus",
-  "eppoCode": "MIUGU"
+  "botanicalName": "Mimulus guttatus"
 }

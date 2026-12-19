@@ -18,6 +18,10 @@
       {
         "content": "3041641",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MEHMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Melianthus major",
-  "eppoCode": "MEHMA"
+  "botanicalName": "Melianthus major"
 }

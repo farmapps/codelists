@@ -18,9 +18,12 @@
       {
         "content": "3040437",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KRSGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pycnosorus globosus",
-  "eppoCode": "KRSGL"
+  "botanicalName": "Pycnosorus globosus"
 }

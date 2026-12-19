@@ -18,9 +18,12 @@
       {
         "content": "3040917",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUBCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Jubaea chilensis",
-  "eppoCode": "IUBCH"
+  "botanicalName": "Jubaea chilensis"
 }

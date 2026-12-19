@@ -18,9 +18,12 @@
       {
         "content": "3042012",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPHMY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euphorbia myrsinites",
-  "eppoCode": "EPHMY"
+  "botanicalName": "Euphorbia myrsinites"
 }

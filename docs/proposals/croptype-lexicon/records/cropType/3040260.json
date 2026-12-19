@@ -18,6 +18,10 @@
       {
         "content": "3040260",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANPSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Anaphalis sp",
-  "eppoCode": "ANPSS"
+  "botanicalName": "Anaphalis sp"
 }

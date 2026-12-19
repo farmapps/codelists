@@ -18,9 +18,12 @@
       {
         "content": "3040767",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMECA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amelanchier canadensis",
-  "eppoCode": "AMECA"
+  "botanicalName": "Amelanchier canadensis"
 }

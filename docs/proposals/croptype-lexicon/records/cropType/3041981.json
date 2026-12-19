@@ -18,6 +18,10 @@
       {
         "content": "3041981",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DCMAL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Dictamnus albus",
-  "eppoCode": "DCMAL"
+  "botanicalName": "Dictamnus albus"
 }

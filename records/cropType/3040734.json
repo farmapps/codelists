@@ -18,9 +18,12 @@
       {
         "content": "3040734",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ILEMS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ilex x meserveae",
-  "eppoCode": "ILEMS"
+  "botanicalName": "Ilex x meserveae"
 }

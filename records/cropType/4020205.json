@@ -20,9 +20,12 @@
       {
         "content": "4020205",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VACOX",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vaccinium oxycoccos",
-  "eppoCode": "VACOX"
+  "botanicalName": "Vaccinium oxycoccos"
 }

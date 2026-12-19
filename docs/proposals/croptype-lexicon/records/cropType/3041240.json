@@ -18,6 +18,10 @@
       {
         "content": "3041240",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CQAUN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Chamelaucium uncinatum",
-  "eppoCode": "CQAUN"
+  "botanicalName": "Chamelaucium uncinatum"
 }

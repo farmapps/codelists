@@ -18,6 +18,10 @@
       {
         "content": "3041571",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HSJPA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Hystrix patula",
-  "eppoCode": "HSJPA"
+  "botanicalName": "Hystrix patula"
 }

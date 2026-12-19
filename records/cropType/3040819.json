@@ -18,9 +18,12 @@
       {
         "content": "3040819",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BOUSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bougainvillea spectabilis",
-  "eppoCode": "BOUSP"
+  "botanicalName": "Bougainvillea spectabilis"
 }

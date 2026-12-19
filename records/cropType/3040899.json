@@ -18,9 +18,12 @@
       {
         "content": "3040899",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRWNU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cornus nuttallii",
-  "eppoCode": "CRWNU"
+  "botanicalName": "Cornus nuttallii"
 }

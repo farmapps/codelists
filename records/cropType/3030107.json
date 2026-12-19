@@ -18,9 +18,12 @@
       {
         "content": "3030107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSPP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa pimpinellifolia",
-  "eppoCode": "ROSPP"
+  "botanicalName": "Rosa pimpinellifolia"
 }

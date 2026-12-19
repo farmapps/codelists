@@ -18,9 +18,12 @@
       {
         "content": "3041054",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VACVM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vaccinium vitis-idaea subsp. minus",
-  "eppoCode": "VACVM"
+  "botanicalName": "Vaccinium vitis-idaea subsp. minus"
 }

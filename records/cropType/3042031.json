@@ -18,9 +18,12 @@
       {
         "content": "3042031",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula cochleariifolia",
-  "eppoCode": "CMPCO"
+  "botanicalName": "Campanula cochleariifolia"
 }

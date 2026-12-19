@@ -18,9 +18,12 @@
       {
         "content": "3041881",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PGTCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Polygonatum commutatum",
-  "eppoCode": "PGTCO"
+  "botanicalName": "Polygonatum commutatum"
 }

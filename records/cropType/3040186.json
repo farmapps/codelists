@@ -18,9 +18,12 @@
       {
         "content": "3040186",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula glomerata",
-  "eppoCode": "CMPGL"
+  "botanicalName": "Campanula glomerata"
 }

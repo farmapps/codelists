@@ -18,9 +18,12 @@
       {
         "content": "3041227",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRNE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer negundo",
-  "eppoCode": "ACRNE"
+  "botanicalName": "Acer negundo"
 }

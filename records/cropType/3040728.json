@@ -18,9 +18,12 @@
       {
         "content": "3040728",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYAAQ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carya aquatica",
-  "eppoCode": "CYAAQ"
+  "botanicalName": "Carya aquatica"
 }

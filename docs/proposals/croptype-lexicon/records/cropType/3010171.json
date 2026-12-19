@@ -18,6 +18,10 @@
       {
         "content": "3010171",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AAPPY",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Anacamptis pyramidalis",
-  "eppoCode": "AAPPY"
+  "botanicalName": "Anacamptis pyramidalis"
 }

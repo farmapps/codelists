@@ -18,9 +18,12 @@
       {
         "content": "3041356",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRSH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer shirasawanum",
-  "eppoCode": "ACRSH"
+  "botanicalName": "Acer shirasawanum"
 }

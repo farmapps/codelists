@@ -18,9 +18,12 @@
       {
         "content": "3041828",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AIUPY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ajuga pyramidalis",
-  "eppoCode": "AIUPY"
+  "botanicalName": "Ajuga pyramidalis"
 }

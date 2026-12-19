@@ -18,9 +18,12 @@
       {
         "content": "3040967",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSDU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa x dumalis",
-  "eppoCode": "ROSDU"
+  "botanicalName": "Rosa x dumalis"
 }

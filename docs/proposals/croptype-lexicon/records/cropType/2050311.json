@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "SIUSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006112",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "253"
   },
-  "botanicalName": "Sium sp",
-  "eppoCode": "SIUSS"
+  "botanicalName": "Sium sp"
 }

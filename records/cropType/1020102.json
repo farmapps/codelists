@@ -20,9 +20,12 @@
       {
         "content": "1020102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HORVW",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hordeum vulgare",
-  "eppoCode": "HORVW"
+  "botanicalName": "Hordeum vulgare"
 }

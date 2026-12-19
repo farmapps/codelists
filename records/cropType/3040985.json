@@ -18,9 +18,12 @@
       {
         "content": "3040985",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOLAE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Solanum aethiopicum",
-  "eppoCode": "SOLAE"
+  "botanicalName": "Solanum aethiopicum"
 }

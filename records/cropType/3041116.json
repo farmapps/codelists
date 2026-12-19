@@ -18,9 +18,12 @@
       {
         "content": "3041116",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EIAHE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Erica carnea",
-  "eppoCode": "EIAHE"
+  "botanicalName": "Erica carnea"
 }

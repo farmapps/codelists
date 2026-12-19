@@ -18,6 +18,10 @@
       {
         "content": "3010132",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMSY",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Anemone sylvestris",
-  "eppoCode": "ANMSY"
+  "botanicalName": "Anemone sylvestris"
 }

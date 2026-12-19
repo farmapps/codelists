@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CMPSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006621",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Campanula sp",
-  "eppoCode": "CMPSS"
+  "botanicalName": "Campanula sp"
 }

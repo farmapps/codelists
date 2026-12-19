@@ -18,9 +18,12 @@
       {
         "content": "3041074",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECHI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aesculus hippocastanum",
-  "eppoCode": "AECHI"
+  "botanicalName": "Aesculus hippocastanum"
 }

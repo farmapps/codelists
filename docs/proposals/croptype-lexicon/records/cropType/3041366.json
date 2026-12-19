@@ -18,6 +18,10 @@
       {
         "content": "3041366",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIEOR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Picea orientalis",
-  "eppoCode": "PIEOR"
+  "botanicalName": "Picea orientalis"
 }

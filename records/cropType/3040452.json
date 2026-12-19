@@ -18,9 +18,12 @@
       {
         "content": "3040452",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANGMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anagallis monelli",
-  "eppoCode": "ANGMO"
+  "botanicalName": "Anagallis monelli"
 }

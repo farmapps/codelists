@@ -18,6 +18,10 @@
       {
         "content": "3042013",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ERVSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Eriophorum sp",
-  "eppoCode": "ERVSS"
+  "botanicalName": "Eriophorum sp"
 }

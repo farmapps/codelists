@@ -18,9 +18,12 @@
       {
         "content": "3040161",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOOCS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Solidago caesia",
-  "eppoCode": "SOOCS"
+  "botanicalName": "Solidago caesia"
 }

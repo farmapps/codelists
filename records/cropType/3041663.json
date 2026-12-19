@@ -18,9 +18,12 @@
       {
         "content": "3041663",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGRCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Elymus caninus",
-  "eppoCode": "AGRCA"
+  "botanicalName": "Elymus caninus"
 }

@@ -19,9 +19,12 @@
       {
         "content": "2050304",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STASB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stachys affinis",
-  "eppoCode": "STASB"
+  "botanicalName": "Stachys affinis"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3042175",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUPPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Eupatorium perfoliatum",
-  "eppoCode": "EUPPE"
+  "botanicalName": "Eupatorium perfoliatum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3010120",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GAXNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Galanthus nivalis",
-  "eppoCode": "GAXNI"
+  "botanicalName": "Galanthus nivalis"
 }

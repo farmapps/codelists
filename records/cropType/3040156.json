@@ -18,9 +18,12 @@
       {
         "content": "3040156",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GEBSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gerbera sp",
-  "eppoCode": "GEBSS"
+  "botanicalName": "Gerbera sp"
 }

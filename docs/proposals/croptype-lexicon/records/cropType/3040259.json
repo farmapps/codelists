@@ -18,6 +18,10 @@
       {
         "content": "3040259",
         "schemeId": "cl263"
+      },
+      {
+        "content": "WSTSI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Wisteria sinensis",
-  "eppoCode": "WSTSI"
+  "botanicalName": "Wisteria sinensis"
 }

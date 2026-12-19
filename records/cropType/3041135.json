@@ -18,9 +18,12 @@
       {
         "content": "3041135",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSSK",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa subcollina",
-  "eppoCode": "ROSSK"
+  "botanicalName": "Rosa subcollina"
 }

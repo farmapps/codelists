@@ -18,9 +18,12 @@
       {
         "content": "3040269",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SEPTE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sempervivum tectorum",
-  "eppoCode": "SEPTE"
+  "botanicalName": "Sempervivum tectorum"
 }

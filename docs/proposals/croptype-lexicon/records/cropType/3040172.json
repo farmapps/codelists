@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ILEAQ",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006493",
         "schemeId": "gs1-gpc"
       },
@@ -41,6 +45,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Ilex aquifolium",
-  "eppoCode": "ILEAQ"
+  "botanicalName": "Ilex aquifolium"
 }

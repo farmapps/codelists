@@ -18,6 +18,10 @@
       {
         "content": "3041856",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CPIAL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Cephalaria alpina",
-  "eppoCode": "CPIAL"
+  "botanicalName": "Cephalaria alpina"
 }

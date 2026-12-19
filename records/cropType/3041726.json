@@ -18,9 +18,12 @@
       {
         "content": "3041726",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SKSLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stokesia laevis",
-  "eppoCode": "SKSLA"
+  "botanicalName": "Stokesia laevis"
 }

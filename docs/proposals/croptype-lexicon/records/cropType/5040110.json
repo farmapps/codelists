@@ -19,6 +19,10 @@
       {
         "content": "5040110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLUR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "53"
   },
-  "botanicalName": "Allium ursinum",
-  "eppoCode": "ALLUR"
+  "botanicalName": "Allium ursinum"
 }

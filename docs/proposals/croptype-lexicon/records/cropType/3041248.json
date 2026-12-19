@@ -18,6 +18,10 @@
       {
         "content": "3041248",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LTHOD",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Lathyrus odoratus",
-  "eppoCode": "LTHOD"
+  "botanicalName": "Lathyrus odoratus"
 }

@@ -19,9 +19,12 @@
       {
         "content": "2010301",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPQOL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Spinacia oleracea",
-  "eppoCode": "SPQOL"
+  "botanicalName": "Spinacia oleracea"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041477",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HPTTR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Hepatica transsilvanica",
-  "eppoCode": "HPTTR"
+  "botanicalName": "Hepatica transsilvanica"
 }

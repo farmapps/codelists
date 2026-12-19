@@ -18,9 +18,12 @@
       {
         "content": "3010206",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYRRA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lycoris radiata",
-  "eppoCode": "LYRRA"
+  "botanicalName": "Lycoris radiata"
 }

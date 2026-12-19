@@ -18,9 +18,12 @@
       {
         "content": "3041260",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEPH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus phellos",
-  "eppoCode": "QUEPH"
+  "botanicalName": "Quercus phellos"
 }

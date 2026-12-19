@@ -19,6 +19,10 @@
       {
         "content": "1050402",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYXCR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "154"
   },
-  "botanicalName": "Cynosurus cristatus",
-  "eppoCode": "CYXCR"
+  "botanicalName": "Cynosurus cristatus"
 }

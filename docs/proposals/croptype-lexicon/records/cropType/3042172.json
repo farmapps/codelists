@@ -18,6 +18,10 @@
       {
         "content": "3042172",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PETVI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Peltandra virginica",
-  "eppoCode": "PETVI"
+  "botanicalName": "Peltandra virginica"
 }

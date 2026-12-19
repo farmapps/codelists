@@ -19,9 +19,12 @@
       {
         "content": "1050202",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FESOV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Festuca ovina",
-  "eppoCode": "FESOV"
+  "botanicalName": "Festuca ovina"
 }

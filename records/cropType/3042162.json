@@ -18,9 +18,12 @@
       {
         "content": "3042162",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANGTE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anagallis tenella",
-  "eppoCode": "ANGTE"
+  "botanicalName": "Anagallis tenella"
 }

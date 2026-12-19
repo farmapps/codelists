@@ -18,9 +18,12 @@
       {
         "content": "3041837",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MISSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Miscanthus sinensis",
-  "eppoCode": "MISSI"
+  "botanicalName": "Miscanthus sinensis"
 }

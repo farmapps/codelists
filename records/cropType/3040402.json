@@ -18,9 +18,12 @@
       {
         "content": "3040402",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TAHCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trachymene caerulea",
-  "eppoCode": "TAHCO"
+  "botanicalName": "Trachymene caerulea"
 }

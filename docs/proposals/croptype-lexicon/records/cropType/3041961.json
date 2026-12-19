@@ -18,6 +18,10 @@
       {
         "content": "3041961",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VEEAT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Verbesina alternifolia",
-  "eppoCode": "VEEAT"
+  "botanicalName": "Verbesina alternifolia"
 }

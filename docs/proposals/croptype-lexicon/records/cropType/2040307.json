@@ -19,6 +19,10 @@
       {
         "content": "2040307",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSNO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "243"
   },
-  "botanicalName": "Brassica japonica",
-  "eppoCode": "BRSNO"
+  "botanicalName": "Brassica japonica"
 }

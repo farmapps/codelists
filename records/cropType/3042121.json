@@ -18,9 +18,12 @@
       {
         "content": "3042121",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DYOCT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dryopteris cristata",
-  "eppoCode": "DYOCT"
+  "botanicalName": "Dryopteris cristata"
 }

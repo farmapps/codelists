@@ -18,9 +18,12 @@
       {
         "content": "3041730",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LRISP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Liriope spicata",
-  "eppoCode": "LRISP"
+  "botanicalName": "Liriope spicata"
 }

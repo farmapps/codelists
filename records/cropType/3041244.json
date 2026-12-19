@@ -18,9 +18,12 @@
       {
         "content": "3041244",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUENI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus nigra",
-  "eppoCode": "QUENI"
+  "botanicalName": "Quercus nigra"
 }

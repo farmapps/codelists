@@ -18,9 +18,12 @@
       {
         "content": "3041230",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus velutina",
-  "eppoCode": "QUEVE"
+  "botanicalName": "Quercus velutina"
 }

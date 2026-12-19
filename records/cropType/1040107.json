@@ -19,9 +19,12 @@
       {
         "content": "1040107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSRO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica rapa subsp. oleifera",
-  "eppoCode": "BRSRO"
+  "botanicalName": "Brassica rapa subsp. oleifera"
 }

@@ -20,6 +20,10 @@
       {
         "content": "1030401",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUPAN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -35,6 +39,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "134"
   },
-  "botanicalName": "Lupinus angustifolius",
-  "eppoCode": "LUPAN"
+  "botanicalName": "Lupinus angustifolius"
 }

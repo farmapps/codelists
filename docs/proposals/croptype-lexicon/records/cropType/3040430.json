@@ -18,6 +18,10 @@
       {
         "content": "3040430",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POXDR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Phlox drummondii",
-  "eppoCode": "POXDR"
+  "botanicalName": "Phlox drummondii"
 }

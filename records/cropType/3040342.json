@@ -18,9 +18,12 @@
       {
         "content": "3040342",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALTAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alstroemeria aurea",
-  "eppoCode": "ALTAU"
+  "botanicalName": "Alstroemeria aurea"
 }

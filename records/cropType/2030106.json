@@ -19,9 +19,12 @@
       {
         "content": "2030106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CUUPG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cucurbitaceae",
-  "eppoCode": "CUUPG"
+  "botanicalName": "Cucurbitaceae"
 }

@@ -19,6 +19,10 @@
       {
         "content": "5040104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIMAN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "51"
   },
-  "botanicalName": "Pimpinella anisum",
-  "eppoCode": "PIMAN"
+  "botanicalName": "Pimpinella anisum"
 }

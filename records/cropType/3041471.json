@@ -18,9 +18,12 @@
       {
         "content": "3041471",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LWSCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lewisia cotyledon",
-  "eppoCode": "LWSCO"
+  "botanicalName": "Lewisia cotyledon"
 }

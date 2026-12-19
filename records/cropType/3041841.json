@@ -18,9 +18,12 @@
       {
         "content": "3041841",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SDLMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sidalcea malviflora",
-  "eppoCode": "SDLMA"
+  "botanicalName": "Sidalcea malviflora"
 }

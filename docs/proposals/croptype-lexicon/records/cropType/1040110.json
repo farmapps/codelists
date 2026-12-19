@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "BRSCA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006342",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "14"
   },
-  "botanicalName": "Brassica carinata",
-  "eppoCode": "BRSCA"
+  "botanicalName": "Brassica carinata"
 }

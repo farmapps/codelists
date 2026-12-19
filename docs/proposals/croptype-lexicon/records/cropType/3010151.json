@@ -18,6 +18,10 @@
       {
         "content": "3010151",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TULKA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Tulipa kaufmanniana",
-  "eppoCode": "TULKA"
+  "botanicalName": "Tulipa kaufmanniana"
 }

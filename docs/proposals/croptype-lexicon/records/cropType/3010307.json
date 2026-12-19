@@ -18,6 +18,10 @@
       {
         "content": "3010307",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ADFOB",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Adenium obesum",
-  "eppoCode": "ADFOB"
+  "botanicalName": "Adenium obesum"
 }

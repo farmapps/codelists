@@ -18,6 +18,10 @@
       {
         "content": "3041718",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TLUCH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Trollius chinensis",
-  "eppoCode": "TLUCH"
+  "botanicalName": "Trollius chinensis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041235",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EIADA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Erica x darleyensis",
-  "eppoCode": "EIADA"
+  "botanicalName": "Erica x darleyensis"
 }

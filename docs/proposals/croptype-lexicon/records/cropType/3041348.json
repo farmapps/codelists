@@ -18,6 +18,10 @@
       {
         "content": "3041348",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BUXSE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Buxus sempervirens",
-  "eppoCode": "BUXSE"
+  "botanicalName": "Buxus sempervirens"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040749",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HIOSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hippophae salicifolia",
-  "eppoCode": "HIOSA"
+  "botanicalName": "Hippophae salicifolia"
 }

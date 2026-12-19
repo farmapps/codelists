@@ -19,9 +19,12 @@
       {
         "content": "8000028",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSRR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica rapa",
-  "eppoCode": "BRSRR"
+  "botanicalName": "Brassica rapa"
 }

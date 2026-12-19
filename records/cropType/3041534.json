@@ -18,9 +18,12 @@
       {
         "content": "3041534",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GERDA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geranium dalmaticum",
-  "eppoCode": "GERDA"
+  "botanicalName": "Geranium dalmaticum"
 }

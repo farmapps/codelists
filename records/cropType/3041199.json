@@ -18,9 +18,12 @@
       {
         "content": "3041199",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BETLE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Betula lenta",
-  "eppoCode": "BETLE"
+  "botanicalName": "Betula lenta"
 }

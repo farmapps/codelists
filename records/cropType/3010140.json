@@ -18,9 +18,12 @@
       {
         "content": "3010140",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRICA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fritillaria camtschatcensis",
-  "eppoCode": "FRICA"
+  "botanicalName": "Fritillaria camtschatcensis"
 }

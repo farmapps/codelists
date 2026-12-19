@@ -18,9 +18,12 @@
       {
         "content": "3010208",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HBNRA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Habenaria radiata",
-  "eppoCode": "HBNRA"
+  "botanicalName": "Habenaria radiata"
 }

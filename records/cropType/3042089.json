@@ -18,9 +18,12 @@
       {
         "content": "3042089",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXPS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carex pseudocyperus",
-  "eppoCode": "CRXPS"
+  "botanicalName": "Carex pseudocyperus"
 }

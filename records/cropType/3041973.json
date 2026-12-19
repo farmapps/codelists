@@ -18,9 +18,12 @@
       {
         "content": "3041973",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carex ornithopoda",
-  "eppoCode": "CRXOR"
+  "botanicalName": "Carex ornithopoda"
 }

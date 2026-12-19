@@ -18,6 +18,10 @@
       {
         "content": "3041733",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPPO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Campanula poscharskyana",
-  "eppoCode": "CMPPO"
+  "botanicalName": "Campanula poscharskyana"
 }

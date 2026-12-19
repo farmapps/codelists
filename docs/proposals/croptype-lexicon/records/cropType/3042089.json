@@ -18,6 +18,10 @@
       {
         "content": "3042089",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXPS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Carex pseudocyperus",
-  "eppoCode": "CRXPS"
+  "botanicalName": "Carex pseudocyperus"
 }

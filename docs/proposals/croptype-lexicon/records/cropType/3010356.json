@@ -18,6 +18,10 @@
       {
         "content": "3010356",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASLNI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Asplenium nidus",
-  "eppoCode": "ASLNI"
+  "botanicalName": "Asplenium nidus"
 }

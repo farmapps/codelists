@@ -18,6 +18,10 @@
       {
         "content": "3041826",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CARTR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Cardamine trifolia",
-  "eppoCode": "CARTR"
+  "botanicalName": "Cardamine trifolia"
 }

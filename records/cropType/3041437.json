@@ -18,9 +18,12 @@
       {
         "content": "3041437",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYHAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lychnis alpina",
-  "eppoCode": "LYHAL"
+  "botanicalName": "Lychnis alpina"
 }

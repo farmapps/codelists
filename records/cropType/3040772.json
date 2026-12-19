@@ -18,9 +18,12 @@
       {
         "content": "3040772",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUPSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Juniperus scopulorum",
-  "eppoCode": "IUPSC"
+  "botanicalName": "Juniperus scopulorum"
 }

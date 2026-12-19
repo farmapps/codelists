@@ -18,6 +18,10 @@
       {
         "content": "3040531",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GYPEL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Gypsophila elegans",
-  "eppoCode": "GYPEL"
+  "botanicalName": "Gypsophila elegans"
 }

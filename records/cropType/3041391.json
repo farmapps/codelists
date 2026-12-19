@@ -18,9 +18,12 @@
       {
         "content": "3041391",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THUPL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Thuja plicata",
-  "eppoCode": "THUPL"
+  "botanicalName": "Thuja plicata"
 }

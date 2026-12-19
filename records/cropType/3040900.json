@@ -18,9 +18,12 @@
       {
         "content": "3040900",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTLSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Catalpa speciosa",
-  "eppoCode": "CTLSP"
+  "botanicalName": "Catalpa speciosa"
 }

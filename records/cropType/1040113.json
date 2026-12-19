@@ -19,9 +19,12 @@
       {
         "content": "1040113",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSNN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sinapis arvensis",
-  "eppoCode": "BRSNN"
+  "botanicalName": "Sinapis arvensis"
 }

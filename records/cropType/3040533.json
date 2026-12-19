@@ -18,9 +18,12 @@
       {
         "content": "3040533",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NIGPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nigella papillosa",
-  "eppoCode": "NIGPA"
+  "botanicalName": "Nigella papillosa"
 }

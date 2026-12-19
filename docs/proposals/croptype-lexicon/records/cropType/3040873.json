@@ -18,6 +18,10 @@
       {
         "content": "3040873",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXAU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Salix aurita",
-  "eppoCode": "SAXAU"
+  "botanicalName": "Salix aurita"
 }

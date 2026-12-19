@@ -18,9 +18,12 @@
       {
         "content": "3040789",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PDCSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chaenomeles sinensis",
-  "eppoCode": "PDCSI"
+  "botanicalName": "Chaenomeles sinensis"
 }

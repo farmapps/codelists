@@ -18,6 +18,10 @@
       {
         "content": "3041773",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MUEAX",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Muehlenbeckia axillaris",
-  "eppoCode": "MUEAX"
+  "botanicalName": "Muehlenbeckia axillaris"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3010334",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSXST",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Cleistocactus strausii",
-  "eppoCode": "CSXST"
+  "botanicalName": "Cleistocactus strausii"
 }

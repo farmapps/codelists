@@ -18,9 +18,12 @@
       {
         "content": "3041220",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYRHC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Syringa Hyacinthiflora",
-  "eppoCode": "SYRHC"
+  "botanicalName": "Syringa Hyacinthiflora"
 }

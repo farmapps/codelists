@@ -18,9 +18,12 @@
       {
         "content": "3040964",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CCSSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cercis siliquastrum",
-  "eppoCode": "CCSSI"
+  "botanicalName": "Cercis siliquastrum"
 }

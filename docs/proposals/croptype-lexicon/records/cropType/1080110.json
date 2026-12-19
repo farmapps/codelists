@@ -19,6 +19,10 @@
       {
         "content": "1080110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOLSI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "18"
   },
-  "botanicalName": "Solanum sisymbriifolium",
-  "eppoCode": "SOLSI"
+  "botanicalName": "Solanum sisymbriifolium"
 }

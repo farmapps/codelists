@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "VIGSC",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006158",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "221"
   },
-  "botanicalName": "Vigna unguiculata subsp. cylindrica",
-  "eppoCode": "VIGSC"
+  "botanicalName": "Vigna unguiculata subsp. cylindrica"
 }

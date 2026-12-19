@@ -18,6 +18,10 @@
       {
         "content": "3041618",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLLAR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Phyllostachys aurea",
-  "eppoCode": "PLLAR"
+  "botanicalName": "Phyllostachys aurea"
 }

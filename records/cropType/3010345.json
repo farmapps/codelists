@@ -18,9 +18,12 @@
       {
         "content": "3010345",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAGTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Magnolia tripetala",
-  "eppoCode": "MAGTR"
+  "botanicalName": "Magnolia tripetala"
 }

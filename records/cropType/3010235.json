@@ -18,9 +18,12 @@
       {
         "content": "3010235",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PINPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinellia pedatisecta",
-  "eppoCode": "PINPE"
+  "botanicalName": "Pinellia pedatisecta"
 }

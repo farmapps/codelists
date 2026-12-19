@@ -18,9 +18,12 @@
       {
         "content": "3041415",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUPL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus pinaster",
-  "eppoCode": "PIUPL"
+  "botanicalName": "Pinus pinaster"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040838",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABIPR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Abies procera",
-  "eppoCode": "ABIPR"
+  "botanicalName": "Abies procera"
 }

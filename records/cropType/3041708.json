@@ -18,9 +18,12 @@
       {
         "content": "3041708",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IOVSO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Jovibarba globifera",
-  "eppoCode": "IOVSO"
+  "botanicalName": "Jovibarba globifera"
 }

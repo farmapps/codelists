@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "LOTCO",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006660",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "133"
   },
-  "botanicalName": "Lotus corniculatus",
-  "eppoCode": "LOTCO"
+  "botanicalName": "Lotus corniculatus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041301",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POPNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Populus nigra",
-  "eppoCode": "POPNI"
+  "botanicalName": "Populus nigra"
 }

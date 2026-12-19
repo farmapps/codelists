@@ -18,9 +18,12 @@
       {
         "content": "3041130",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NOFOB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nothofagus obliqua",
-  "eppoCode": "NOFOB"
+  "botanicalName": "Nothofagus obliqua"
 }

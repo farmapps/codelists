@@ -18,9 +18,12 @@
       {
         "content": "3041822",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula persicifolia",
-  "eppoCode": "CMPPE"
+  "botanicalName": "Campanula persicifolia"
 }

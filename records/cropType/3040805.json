@@ -18,9 +18,12 @@
       {
         "content": "3040805",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZELSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Zelkova sinica",
-  "eppoCode": "ZELSI"
+  "botanicalName": "Zelkova sinica"
 }

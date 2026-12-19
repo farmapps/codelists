@@ -19,9 +19,12 @@
       {
         "content": "5030104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MATCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Matricaria chamomilla",
-  "eppoCode": "MATCH"
+  "botanicalName": "Matricaria chamomilla"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040868",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLQLU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cladrastis lutea",
-  "eppoCode": "CLQLU"
+  "botanicalName": "Cladrastis lutea"
 }

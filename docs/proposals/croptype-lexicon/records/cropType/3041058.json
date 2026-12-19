@@ -18,6 +18,10 @@
       {
         "content": "3041058",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUECE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Quercus cerris",
-  "eppoCode": "QUECE"
+  "botanicalName": "Quercus cerris"
 }

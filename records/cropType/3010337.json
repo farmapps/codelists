@@ -18,9 +18,12 @@
       {
         "content": "3010337",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DIFSE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dieffenbachia seguine",
-  "eppoCode": "DIFSE"
+  "botanicalName": "Dieffenbachia seguine"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041489",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIRRI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cirsium rivulare",
-  "eppoCode": "CIRRI"
+  "botanicalName": "Cirsium rivulare"
 }

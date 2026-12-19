@@ -18,9 +18,12 @@
       {
         "content": "3042172",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PETVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Peltandra virginica",
-  "eppoCode": "PETVI"
+  "botanicalName": "Peltandra virginica"
 }

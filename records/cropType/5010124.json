@@ -19,9 +19,12 @@
       {
         "content": "5010124",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RMSOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosmarinus officinalis",
-  "eppoCode": "RMSOF"
+  "botanicalName": "Rosmarinus officinalis"
 }

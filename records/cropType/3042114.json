@@ -18,9 +18,12 @@
       {
         "content": "3042114",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALSPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alisma plantago-aquatica",
-  "eppoCode": "ALSPA"
+  "botanicalName": "Alisma plantago-aquatica"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3030108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSRG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa rugosa",
-  "eppoCode": "ROSRG"
+  "botanicalName": "Rosa rugosa"
 }

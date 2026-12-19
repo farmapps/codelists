@@ -18,9 +18,12 @@
       {
         "content": "3040807",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUCGU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eucalyptus gunnii",
-  "eppoCode": "EUCGU"
+  "botanicalName": "Eucalyptus gunnii"
 }

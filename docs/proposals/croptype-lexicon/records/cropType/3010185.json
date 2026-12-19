@@ -18,6 +18,10 @@
       {
         "content": "3010185",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLOL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Allium oleraceum",
-  "eppoCode": "ALLOL"
+  "botanicalName": "Allium oleraceum"
 }

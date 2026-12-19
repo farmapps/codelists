@@ -18,9 +18,12 @@
       {
         "content": "3040569",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARIGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arenaria grandiflora",
-  "eppoCode": "ARIGR"
+  "botanicalName": "Arenaria grandiflora"
 }

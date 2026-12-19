@@ -18,9 +18,12 @@
       {
         "content": "3041023",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUCN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus contorta",
-  "eppoCode": "PIUCN"
+  "botanicalName": "Pinus contorta"
 }

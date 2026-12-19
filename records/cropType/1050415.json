@@ -19,9 +19,12 @@
       {
         "content": "1050415",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KOLPY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Koeleria pyramidata",
-  "eppoCode": "KOLPY"
+  "botanicalName": "Koeleria pyramidata"
 }

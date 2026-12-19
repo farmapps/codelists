@@ -18,9 +18,12 @@
       {
         "content": "3041428",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AQICA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aquilegia caerulea",
-  "eppoCode": "AQICA"
+  "botanicalName": "Aquilegia caerulea"
 }

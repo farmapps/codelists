@@ -18,9 +18,12 @@
       {
         "content": "3010143",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HDTTU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hermodactylus tuberosus",
-  "eppoCode": "HDTTU"
+  "botanicalName": "Hermodactylus tuberosus"
 }

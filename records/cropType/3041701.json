@@ -18,9 +18,12 @@
       {
         "content": "3041701",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VINMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Vinca minor",
-  "eppoCode": "VINMI"
+  "botanicalName": "Vinca minor"
 }

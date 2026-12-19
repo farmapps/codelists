@@ -18,9 +18,12 @@
       {
         "content": "3040866",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ULEEU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ulex europaeus",
-  "eppoCode": "ULEEU"
+  "botanicalName": "Ulex europaeus"
 }

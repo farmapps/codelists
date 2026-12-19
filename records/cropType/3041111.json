@@ -18,9 +18,12 @@
       {
         "content": "3041111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRWSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cornus sanguinea",
-  "eppoCode": "CRWSA"
+  "botanicalName": "Cornus sanguinea"
 }

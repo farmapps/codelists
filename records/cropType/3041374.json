@@ -18,9 +18,12 @@
       {
         "content": "3041374",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUPPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Juniperus procumbens",
-  "eppoCode": "IUPPR"
+  "botanicalName": "Juniperus procumbens"
 }

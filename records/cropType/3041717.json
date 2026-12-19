@@ -18,9 +18,12 @@
       {
         "content": "3041717",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TLUEU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trollius europaeus",
-  "eppoCode": "TLUEU"
+  "botanicalName": "Trollius europaeus"
 }

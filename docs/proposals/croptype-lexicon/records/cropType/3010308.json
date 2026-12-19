@@ -18,6 +18,10 @@
       {
         "content": "3010308",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CBACR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Calathea crocata",
-  "eppoCode": "CBACR"
+  "botanicalName": "Calathea crocata"
 }

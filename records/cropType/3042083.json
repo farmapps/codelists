@@ -18,9 +18,12 @@
       {
         "content": "3042083",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IRIKA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Iris kaempferi",
-  "eppoCode": "IRIKA"
+  "botanicalName": "Iris kaempferi"
 }

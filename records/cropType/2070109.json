@@ -19,9 +19,12 @@
       {
         "content": "2070109",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYUSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cynara scolymus",
-  "eppoCode": "CYUSC"
+  "botanicalName": "Cynara scolymus"
 }

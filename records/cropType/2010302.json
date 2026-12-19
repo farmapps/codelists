@@ -19,9 +19,12 @@
       {
         "content": "2010302",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TEATE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tetragonia tetragonioides",
-  "eppoCode": "TEATE"
+  "botanicalName": "Tetragonia tetragonioides"
 }

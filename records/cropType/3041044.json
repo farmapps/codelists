@@ -18,9 +18,12 @@
       {
         "content": "3041044",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MABMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Malus x magdeburgensis",
-  "eppoCode": "MABMA"
+  "botanicalName": "Malus x magdeburgensis"
 }

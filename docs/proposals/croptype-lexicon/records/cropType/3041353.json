@@ -18,6 +18,10 @@
       {
         "content": "3041353",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CVBSE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cupressus sempervirens",
-  "eppoCode": "CVBSE"
+  "botanicalName": "Cupressus sempervirens"
 }

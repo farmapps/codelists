@@ -19,9 +19,12 @@
       {
         "content": "5040106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THYCI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Thymus x citriodorus",
-  "eppoCode": "THYCI"
+  "botanicalName": "Thymus x citriodorus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCDGA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Scutellaria galericulata",
-  "eppoCode": "SCDGA"
+  "botanicalName": "Scutellaria galericulata"
 }

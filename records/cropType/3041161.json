@@ -18,9 +18,12 @@
       {
         "content": "3041161",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRXAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fraxinus angustifolia",
-  "eppoCode": "FRXAN"
+  "botanicalName": "Fraxinus angustifolia"
 }

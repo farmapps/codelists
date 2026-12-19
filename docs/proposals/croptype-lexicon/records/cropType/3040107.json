@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "AODHY",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006570",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Anisodontea x hypomandarum",
-  "eppoCode": "AODHY"
+  "botanicalName": "Anisodontea x hypomandarum"
 }

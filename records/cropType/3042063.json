@@ -18,9 +18,12 @@
       {
         "content": "3042063",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGVSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Agave salmiana",
-  "eppoCode": "AGVSA"
+  "botanicalName": "Agave salmiana"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041520",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CJOSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Chionochloa sp",
-  "eppoCode": "CJOSS"
+  "botanicalName": "Chionochloa sp"
 }

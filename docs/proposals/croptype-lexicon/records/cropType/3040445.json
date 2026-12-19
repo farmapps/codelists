@@ -18,6 +18,10 @@
       {
         "content": "3040445",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMAVI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Amaranthus viridis",
-  "eppoCode": "AMAVI"
+  "botanicalName": "Amaranthus viridis"
 }

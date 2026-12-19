@@ -19,6 +19,10 @@
       {
         "content": "5040106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THYCI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "51"
   },
-  "botanicalName": "Thymus x citriodorus",
-  "eppoCode": "THYCI"
+  "botanicalName": "Thymus x citriodorus"
 }

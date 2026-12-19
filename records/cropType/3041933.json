@@ -18,9 +18,12 @@
       {
         "content": "3041933",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VESCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Verbascum chaixii",
-  "eppoCode": "VESCH"
+  "botanicalName": "Verbascum chaixii"
 }

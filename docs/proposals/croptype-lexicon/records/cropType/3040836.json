@@ -18,6 +18,10 @@
       {
         "content": "3040836",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXHA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Salix hastata",
-  "eppoCode": "SAXHA"
+  "botanicalName": "Salix hastata"
 }

@@ -19,9 +19,12 @@
       {
         "content": "2030308",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOLME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Solanum melongena",
-  "eppoCode": "SOLME"
+  "botanicalName": "Solanum melongena"
 }

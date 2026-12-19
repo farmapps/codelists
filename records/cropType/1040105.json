@@ -19,9 +19,12 @@
       {
         "content": "1040105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica nigra",
-  "eppoCode": "BRSNI"
+  "botanicalName": "Brassica nigra"
 }

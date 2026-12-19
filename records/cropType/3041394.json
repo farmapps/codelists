@@ -18,9 +18,12 @@
       {
         "content": "3041394",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLIBO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Callicarpa bodinieri",
-  "eppoCode": "CLIBO"
+  "botanicalName": "Callicarpa bodinieri"
 }

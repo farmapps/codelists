@@ -18,6 +18,10 @@
       {
         "content": "3041111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRWSA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cornus sanguinea",
-  "eppoCode": "CRWSA"
+  "botanicalName": "Cornus sanguinea"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3010179",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EMUHI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eremurus himalaicus",
-  "eppoCode": "EMUHI"
+  "botanicalName": "Eremurus himalaicus"
 }

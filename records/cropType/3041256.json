@@ -18,9 +18,12 @@
       {
         "content": "3041256",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUOEU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euonymus europaeus",
-  "eppoCode": "EUOEU"
+  "botanicalName": "Euonymus europaeus"
 }

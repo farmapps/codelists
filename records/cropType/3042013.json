@@ -18,9 +18,12 @@
       {
         "content": "3042013",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ERVSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eriophorum sp",
-  "eppoCode": "ERVSS"
+  "botanicalName": "Eriophorum sp"
 }

@@ -19,9 +19,12 @@
       {
         "content": "5040107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SANOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sanguisorba officinalis",
-  "eppoCode": "SANOF"
+  "botanicalName": "Sanguisorba officinalis"
 }

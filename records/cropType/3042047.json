@@ -18,9 +18,12 @@
       {
         "content": "3042047",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GEBJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gerbera jamesonii",
-  "eppoCode": "GEBJA"
+  "botanicalName": "Gerbera jamesonii"
 }

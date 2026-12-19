@@ -19,9 +19,12 @@
       {
         "content": "4020401",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUBFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rubus fruticosus",
-  "eppoCode": "RUBFR"
+  "botanicalName": "Rubus fruticosus"
 }

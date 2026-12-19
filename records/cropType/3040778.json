@@ -18,9 +18,12 @@
       {
         "content": "3040778",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FOSOV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Forsythia ovata",
-  "eppoCode": "FOSOV"
+  "botanicalName": "Forsythia ovata"
 }

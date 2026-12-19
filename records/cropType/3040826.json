@@ -18,9 +18,12 @@
       {
         "content": "3040826",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEIF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus ilicifolia",
-  "eppoCode": "QUEIF"
+  "botanicalName": "Quercus ilicifolia"
 }

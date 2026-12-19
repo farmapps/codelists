@@ -18,6 +18,10 @@
       {
         "content": "3041108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYLMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Corylus maxima",
-  "eppoCode": "CYLMA"
+  "botanicalName": "Corylus maxima"
 }

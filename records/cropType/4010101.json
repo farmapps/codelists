@@ -19,9 +19,12 @@
       {
         "content": "4010101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MABSD",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Malus domestica",
-  "eppoCode": "MABSD"
+  "botanicalName": "Malus domestica"
 }

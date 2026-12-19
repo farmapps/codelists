@@ -18,9 +18,12 @@
       {
         "content": "3010121",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HCJHI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hyacinthoides hispanica",
-  "eppoCode": "HCJHI"
+  "botanicalName": "Hyacinthoides hispanica"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041043",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DOSLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Diospyros lotus",
-  "eppoCode": "DOSLO"
+  "botanicalName": "Diospyros lotus"
 }

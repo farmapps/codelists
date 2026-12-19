@@ -18,9 +18,12 @@
       {
         "content": "3042084",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCPTA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Schoenoplectus tabernaemontani",
-  "eppoCode": "SCPTA"
+  "botanicalName": "Schoenoplectus tabernaemontani"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040411",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SALVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salvia viridis",
-  "eppoCode": "SALVI"
+  "botanicalName": "Salvia viridis"
 }

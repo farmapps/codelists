@@ -18,9 +18,12 @@
       {
         "content": "3010137",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EMUHY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eremurus hybrids",
-  "eppoCode": "EMUHY"
+  "botanicalName": "Eremurus hybrids"
 }

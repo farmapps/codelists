@@ -19,9 +19,12 @@
       {
         "content": "4030124",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CCNNU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cocos nucifera",
-  "eppoCode": "CCNNU"
+  "botanicalName": "Cocos nucifera"
 }

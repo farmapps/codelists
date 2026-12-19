@@ -19,9 +19,12 @@
       {
         "content": "5040108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SANMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sanguisorba minor",
-  "eppoCode": "SANMI"
+  "botanicalName": "Sanguisorba minor"
 }

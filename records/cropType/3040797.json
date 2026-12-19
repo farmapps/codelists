@@ -18,9 +18,12 @@
       {
         "content": "3040797",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HAMMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hamamelis mollis",
-  "eppoCode": "HAMMO"
+  "botanicalName": "Hamamelis mollis"
 }

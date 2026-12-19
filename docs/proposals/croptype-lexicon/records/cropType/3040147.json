@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "KANSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006651",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "342"
   },
-  "botanicalName": "Kalanchoe sp",
-  "eppoCode": "KANSS"
+  "botanicalName": "Kalanchoe sp"
 }

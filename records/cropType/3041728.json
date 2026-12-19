@@ -18,9 +18,12 @@
       {
         "content": "3041728",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SALVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salvia verticillata",
-  "eppoCode": "SALVE"
+  "botanicalName": "Salvia verticillata"
 }

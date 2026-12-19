@@ -18,9 +18,12 @@
       {
         "content": "3040163",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEOAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Celosia argentea",
-  "eppoCode": "CEOAR"
+  "botanicalName": "Celosia argentea"
 }

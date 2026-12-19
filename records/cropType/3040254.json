@@ -18,9 +18,12 @@
       {
         "content": "3040254",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FATJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fatsia japonica",
-  "eppoCode": "FATJA"
+  "botanicalName": "Fatsia japonica"
 }

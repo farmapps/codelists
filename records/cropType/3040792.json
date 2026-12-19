@@ -18,9 +18,12 @@
       {
         "content": "3040792",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TOOSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Toona sinensis",
-  "eppoCode": "TOOSI"
+  "botanicalName": "Toona sinensis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040154",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GETSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gentiana sp",
-  "eppoCode": "GETSS"
+  "botanicalName": "Gentiana sp"
 }

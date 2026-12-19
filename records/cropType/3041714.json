@@ -18,9 +18,12 @@
       {
         "content": "3041714",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BPTSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Buphthalmum salicifolium",
-  "eppoCode": "BPTSA"
+  "botanicalName": "Buphthalmum salicifolium"
 }

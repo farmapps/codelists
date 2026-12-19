@@ -18,9 +18,12 @@
       {
         "content": "3010356",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASLNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Asplenium nidus",
-  "eppoCode": "ASLNI"
+  "botanicalName": "Asplenium nidus"
 }

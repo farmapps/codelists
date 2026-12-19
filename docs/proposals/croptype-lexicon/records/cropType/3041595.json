@@ -18,6 +18,10 @@
       {
         "content": "3041595",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEANU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Helianthemum nummularium",
-  "eppoCode": "HEANU"
+  "botanicalName": "Helianthemum nummularium"
 }

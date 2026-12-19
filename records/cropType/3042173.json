@@ -18,9 +18,12 @@
       {
         "content": "3042173",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ELOPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eleocharis palustris",
-  "eppoCode": "ELOPA"
+  "botanicalName": "Eleocharis palustris"
 }

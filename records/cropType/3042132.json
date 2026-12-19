@@ -18,9 +18,12 @@
       {
         "content": "3042132",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STAPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stachys palustris",
-  "eppoCode": "STAPA"
+  "botanicalName": "Stachys palustris"
 }

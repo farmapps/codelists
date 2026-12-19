@@ -18,9 +18,12 @@
       {
         "content": "3040781",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FAUEN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fagus engleriana",
-  "eppoCode": "FAUEN"
+  "botanicalName": "Fagus engleriana"
 }

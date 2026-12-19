@@ -18,9 +18,12 @@
       {
         "content": "3040467",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLEHA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cleome hassleriana",
-  "eppoCode": "CLEHA"
+  "botanicalName": "Cleome hassleriana"
 }

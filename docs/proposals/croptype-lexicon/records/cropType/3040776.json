@@ -18,6 +18,10 @@
       {
         "content": "3040776",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NOFDO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Nothofagus dombeyi",
-  "eppoCode": "NOFDO"
+  "botanicalName": "Nothofagus dombeyi"
 }

@@ -19,6 +19,10 @@
       {
         "content": "1020307",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRZDU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "123"
   },
-  "botanicalName": "Triticum durum",
-  "eppoCode": "TRZDU"
+  "botanicalName": "Triticum durum"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041778",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ERYSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Erysimum sp",
-  "eppoCode": "ERYSS"
+  "botanicalName": "Erysimum sp"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040998",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AAISC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Maurandya scandens",
-  "eppoCode": "AAISC"
+  "botanicalName": "Maurandya scandens"
 }

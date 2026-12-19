@@ -18,6 +18,10 @@
       {
         "content": "3041211",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXSC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Salix sepulcralis",
-  "eppoCode": "SAXSC"
+  "botanicalName": "Salix sepulcralis"
 }

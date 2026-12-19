@@ -18,6 +18,10 @@
       {
         "content": "3010143",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HDTTU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Hermodactylus tuberosus",
-  "eppoCode": "HDTTU"
+  "botanicalName": "Hermodactylus tuberosus"
 }

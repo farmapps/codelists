@@ -18,9 +18,12 @@
       {
         "content": "3010192",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIXSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chionodoxa sp",
-  "eppoCode": "CIXSS"
+  "botanicalName": "Chionodoxa sp"
 }

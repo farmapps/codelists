@@ -18,9 +18,12 @@
       {
         "content": "3041884",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARCPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arabis procurrens",
-  "eppoCode": "ARCPR"
+  "botanicalName": "Arabis procurrens"
 }

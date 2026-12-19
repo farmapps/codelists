@@ -18,9 +18,12 @@
       {
         "content": "3010313",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PBDAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phlebodium aureum",
-  "eppoCode": "PBDAU"
+  "botanicalName": "Phlebodium aureum"
 }

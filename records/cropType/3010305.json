@@ -18,9 +18,12 @@
       {
         "content": "3010305",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPHML",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euphorbia milii",
-  "eppoCode": "EPHML"
+  "botanicalName": "Euphorbia milii"
 }

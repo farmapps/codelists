@@ -18,6 +18,10 @@
       {
         "content": "3040540",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANVCR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Anoda cristata",
-  "eppoCode": "ANVCR"
+  "botanicalName": "Anoda cristata"
 }

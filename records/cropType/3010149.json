@@ -18,9 +18,12 @@
       {
         "content": "3010149",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TULBK",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tulipa bakeri",
-  "eppoCode": "TULBK"
+  "botanicalName": "Tulipa bakeri"
 }

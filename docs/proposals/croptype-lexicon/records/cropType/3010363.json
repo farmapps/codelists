@@ -18,6 +18,10 @@
       {
         "content": "3010363",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VUYHY",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Vuylstekeara hybrids",
-  "eppoCode": "VUYHY"
+  "botanicalName": "Vuylstekeara hybrids"
 }

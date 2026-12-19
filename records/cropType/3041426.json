@@ -18,9 +18,12 @@
       {
         "content": "3041426",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PTEAQ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pteridium aquilinum",
-  "eppoCode": "PTEAQ"
+  "botanicalName": "Pteridium aquilinum"
 }

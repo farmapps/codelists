@@ -21,9 +21,12 @@
       {
         "content": "4020404",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUBPH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rubus phoenicolasius",
-  "eppoCode": "RUBPH"
+  "botanicalName": "Rubus phoenicolasius"
 }

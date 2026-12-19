@@ -18,9 +18,12 @@
       {
         "content": "3040936",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALUJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alnus japonica",
-  "eppoCode": "ALUJA"
+  "botanicalName": "Alnus japonica"
 }

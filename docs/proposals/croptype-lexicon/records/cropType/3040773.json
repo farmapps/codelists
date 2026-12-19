@@ -18,6 +18,10 @@
       {
         "content": "3040773",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEMSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cestrum sp",
-  "eppoCode": "CEMSS"
+  "botanicalName": "Cestrum sp"
 }

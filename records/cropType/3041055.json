@@ -18,9 +18,12 @@
       {
         "content": "3041055",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus palustris",
-  "eppoCode": "QUEPA"
+  "botanicalName": "Quercus palustris"
 }

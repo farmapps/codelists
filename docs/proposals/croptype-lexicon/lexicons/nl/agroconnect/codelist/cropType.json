@@ -38,11 +38,6 @@
             "maxLength": 1000,
             "description": "Botanical (Latin) name"
           },
-          "eppoCode": {
-            "type": "string",
-            "maxLength": 1000,
-            "description": "EPPO code of the crop"
-          },
           "provisional": {
             "type": "boolean",
             "description": "True for a provisional code (Voorlopige code), which is not yet placed in the groups: until it is, its crop group is 91 (niet gespecificeerd). Default false."

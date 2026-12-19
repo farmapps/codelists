@@ -19,6 +19,10 @@
       {
         "content": "2040108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSOS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "241"
   },
-  "botanicalName": "Brassica oleracea convar. capitata var. sabauda",
-  "eppoCode": "BRSOS"
+  "botanicalName": "Brassica oleracea convar. capitata var. sabauda"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040902",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIPBE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carpinus betulus",
-  "eppoCode": "CIPBE"
+  "botanicalName": "Carpinus betulus"
 }

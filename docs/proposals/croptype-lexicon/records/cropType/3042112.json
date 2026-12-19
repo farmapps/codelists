@@ -18,6 +18,10 @@
       {
         "content": "3042112",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPGER",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Sparganium erectum",
-  "eppoCode": "SPGER"
+  "botanicalName": "Sparganium erectum"
 }

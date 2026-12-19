@@ -18,6 +18,10 @@
       {
         "content": "3042144",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MYPBR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Myriophyllum aquaticum",
-  "eppoCode": "MYPBR"
+  "botanicalName": "Myriophyllum aquaticum"
 }

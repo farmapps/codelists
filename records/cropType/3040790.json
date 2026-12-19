@@ -18,9 +18,12 @@
       {
         "content": "3040790",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABUST",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Abutilon pictum",
-  "eppoCode": "ABUST"
+  "botanicalName": "Abutilon pictum"
 }

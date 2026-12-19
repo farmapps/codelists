@@ -18,9 +18,12 @@
       {
         "content": "3041320",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAXGM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Larix gmelinii",
-  "eppoCode": "LAXGM"
+  "botanicalName": "Larix gmelinii"
 }

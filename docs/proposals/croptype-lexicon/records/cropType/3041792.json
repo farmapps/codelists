@@ -18,6 +18,10 @@
       {
         "content": "3041792",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GERVE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Geranium versicolor",
-  "eppoCode": "GERVE"
+  "botanicalName": "Geranium versicolor"
 }

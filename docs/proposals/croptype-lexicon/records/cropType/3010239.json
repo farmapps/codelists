@@ -18,6 +18,10 @@
       {
         "content": "3010239",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROACA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Roscoea cautleoides",
-  "eppoCode": "ROACA"
+  "botanicalName": "Roscoea cautleoides"
 }

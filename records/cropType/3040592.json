@@ -18,9 +18,12 @@
       {
         "content": "3040592",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANKSY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Angelica sylvestris",
-  "eppoCode": "ANKSY"
+  "botanicalName": "Angelica sylvestris"
 }

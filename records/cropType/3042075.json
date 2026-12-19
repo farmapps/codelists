@@ -18,9 +18,12 @@
       {
         "content": "3042075",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MYPSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Myriophyllum spicatum",
-  "eppoCode": "MYPSP"
+  "botanicalName": "Myriophyllum spicatum"
 }

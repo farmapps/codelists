@@ -18,9 +18,12 @@
       {
         "content": "3040517",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUDHI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rudbeckia hirta",
-  "eppoCode": "RUDHI"
+  "botanicalName": "Rudbeckia hirta"
 }

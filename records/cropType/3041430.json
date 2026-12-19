@@ -18,9 +18,12 @@
       {
         "content": "3041430",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THCAQ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Thalictrum aquilegiifolium",
-  "eppoCode": "THCAQ"
+  "botanicalName": "Thalictrum aquilegiifolium"
 }

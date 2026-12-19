@@ -18,9 +18,12 @@
       {
         "content": "3030130",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THUSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Thuja sp",
-  "eppoCode": "THUSS"
+  "botanicalName": "Thuja sp"
 }

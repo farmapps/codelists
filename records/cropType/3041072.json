@@ -18,9 +18,12 @@
       {
         "content": "3041072",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLTOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Platanus orientalis",
-  "eppoCode": "PLTOR"
+  "botanicalName": "Platanus orientalis"
 }

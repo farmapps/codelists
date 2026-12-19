@@ -18,9 +18,12 @@
       {
         "content": "3041183",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QAMLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ipomoea lobata",
-  "eppoCode": "QAMLO"
+  "botanicalName": "Ipomoea lobata"
 }

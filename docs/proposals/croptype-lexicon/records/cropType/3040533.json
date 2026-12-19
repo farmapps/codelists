@@ -18,6 +18,10 @@
       {
         "content": "3040533",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NIGPA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Nigella papillosa",
-  "eppoCode": "NIGPA"
+  "botanicalName": "Nigella papillosa"
 }

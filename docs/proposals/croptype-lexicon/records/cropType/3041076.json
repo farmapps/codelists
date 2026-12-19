@@ -18,6 +18,10 @@
       {
         "content": "3041076",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRGS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Acer griseum",
-  "eppoCode": "ACRGS"
+  "botanicalName": "Acer griseum"
 }

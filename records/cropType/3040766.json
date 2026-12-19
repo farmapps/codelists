@@ -18,9 +18,12 @@
       {
         "content": "3040766",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CAHSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Camellia sp",
-  "eppoCode": "CAHSS"
+  "botanicalName": "Camellia sp"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041541",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HOIPY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Horminum pyrenaicum",
-  "eppoCode": "HOIPY"
+  "botanicalName": "Horminum pyrenaicum"
 }

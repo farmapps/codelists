@@ -18,9 +18,12 @@
       {
         "content": "3040393",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MTLLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Matthiola longipetala",
-  "eppoCode": "MTLLO"
+  "botanicalName": "Matthiola longipetala"
 }

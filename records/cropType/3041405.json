@@ -18,9 +18,12 @@
       {
         "content": "3041405",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAGGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Magnolia grandiflora",
-  "eppoCode": "MAGGR"
+  "botanicalName": "Magnolia grandiflora"
 }

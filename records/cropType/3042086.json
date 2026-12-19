@@ -18,9 +18,12 @@
       {
         "content": "3042086",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCPCY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Scirpus cyperinus",
-  "eppoCode": "SCPCY"
+  "botanicalName": "Scirpus cyperinus"
 }

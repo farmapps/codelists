@@ -19,9 +19,12 @@
       {
         "content": "5010107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARTDR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Artemisia dracunculus",
-  "eppoCode": "ARTDR"
+  "botanicalName": "Artemisia dracunculus"
 }

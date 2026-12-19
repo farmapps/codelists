@@ -18,6 +18,10 @@
       {
         "content": "3042087",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DAKMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Dactylorhiza majalis",
-  "eppoCode": "DAKMA"
+  "botanicalName": "Dactylorhiza majalis"
 }

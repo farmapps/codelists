@@ -18,9 +18,12 @@
       {
         "content": "3041232",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSTO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa tomentosa",
-  "eppoCode": "ROSTO"
+  "botanicalName": "Rosa tomentosa"
 }

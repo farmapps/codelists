@@ -18,9 +18,12 @@
       {
         "content": "3040414",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HIBCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hibiscus cannabinus",
-  "eppoCode": "HIBCA"
+  "botanicalName": "Hibiscus cannabinus"
 }

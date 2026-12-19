@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "OCIBA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006041",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "51"
   },
-  "botanicalName": "Ocimum basilicum",
-  "eppoCode": "OCIBA"
+  "botanicalName": "Ocimum basilicum"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040146",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ERISS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Erigeron sp",
-  "eppoCode": "ERISS"
+  "botanicalName": "Erigeron sp"
 }

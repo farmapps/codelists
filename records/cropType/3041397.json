@@ -18,9 +18,12 @@
       {
         "content": "3041397",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIESI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Picea sitchensis",
-  "eppoCode": "PIESI"
+  "botanicalName": "Picea sitchensis"
 }

@@ -20,9 +20,12 @@
       {
         "content": "1020301",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AVESG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Avena strigosa",
-  "eppoCode": "AVESG"
+  "botanicalName": "Avena strigosa"
 }

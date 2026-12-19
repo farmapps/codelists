@@ -18,9 +18,12 @@
       {
         "content": "3040153",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYSE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Glebionis segetum",
-  "eppoCode": "CHYSE"
+  "botanicalName": "Glebionis segetum"
 }

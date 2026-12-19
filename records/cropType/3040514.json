@@ -18,9 +18,12 @@
       {
         "content": "3040514",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANGAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anagallis arvensis",
-  "eppoCode": "ANGAR"
+  "botanicalName": "Anagallis arvensis"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040693",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIRTU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Liriodendron tulipifera",
-  "eppoCode": "LIRTU"
+  "botanicalName": "Liriodendron tulipifera"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040177",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MOULA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Moluccella laevis",
-  "eppoCode": "MOULA"
+  "botanicalName": "Moluccella laevis"
 }

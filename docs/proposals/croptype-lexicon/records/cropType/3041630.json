@@ -18,6 +18,10 @@
       {
         "content": "3041630",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SNTRO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Santolina rosmarinifolia",
-  "eppoCode": "SNTRO"
+  "botanicalName": "Santolina rosmarinifolia"
 }

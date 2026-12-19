@@ -18,6 +18,10 @@
       {
         "content": "3041283",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBLA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Viburnum lantana",
-  "eppoCode": "VIBLA"
+  "botanicalName": "Viburnum lantana"
 }

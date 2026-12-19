@@ -19,9 +19,12 @@
       {
         "content": "1040108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSOM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica oleracea var. acephala subvar. medullosa",
-  "eppoCode": "BRSOM"
+  "botanicalName": "Brassica oleracea var. acephala subvar. medullosa"
 }

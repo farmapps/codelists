@@ -19,9 +19,12 @@
       {
         "content": "1070101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "URTSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Urtica sp",
-  "eppoCode": "URTSS"
+  "botanicalName": "Urtica sp"
 }

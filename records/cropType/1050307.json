@@ -19,9 +19,12 @@
       {
         "content": "1050307",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POAAG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Poa angustifolia",
-  "eppoCode": "POAAG"
+  "botanicalName": "Poa angustifolia"
 }

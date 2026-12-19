@@ -18,9 +18,12 @@
       {
         "content": "3040677",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FAUGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fagus grandifolia",
-  "eppoCode": "FAUGR"
+  "botanicalName": "Fagus grandifolia"
 }

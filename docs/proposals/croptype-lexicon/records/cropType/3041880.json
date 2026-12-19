@@ -18,6 +18,10 @@
       {
         "content": "3041880",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEKAT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Perovskia atriplicifolia",
-  "eppoCode": "PEKAT"
+  "botanicalName": "Perovskia atriplicifolia"
 }

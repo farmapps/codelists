@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "SQFWA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006711",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Spathiphyllum wallisii",
-  "eppoCode": "SQFWA"
+  "botanicalName": "Spathiphyllum wallisii"
 }

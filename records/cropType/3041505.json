@@ -18,9 +18,12 @@
       {
         "content": "3041505",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIORI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viola riviniana",
-  "eppoCode": "VIORI"
+  "botanicalName": "Viola riviniana"
 }

@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "THYVU",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006075",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "51"
   },
-  "botanicalName": "Thymus vulgaris",
-  "eppoCode": "THYVU"
+  "botanicalName": "Thymus vulgaris"
 }

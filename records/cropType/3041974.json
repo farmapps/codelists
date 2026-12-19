@@ -18,9 +18,12 @@
       {
         "content": "3041974",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carex caryophyllea",
-  "eppoCode": "CRXCA"
+  "botanicalName": "Carex caryophyllea"
 }

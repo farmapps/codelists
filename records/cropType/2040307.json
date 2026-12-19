@@ -19,9 +19,12 @@
       {
         "content": "2040307",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSNO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica japonica",
-  "eppoCode": "BRSNO"
+  "botanicalName": "Brassica japonica"
 }

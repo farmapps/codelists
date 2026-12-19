@@ -18,9 +18,12 @@
       {
         "content": "3041635",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEDHY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Petasites hybridus",
-  "eppoCode": "PEDHY"
+  "botanicalName": "Petasites hybridus"
 }

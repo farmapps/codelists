@@ -18,9 +18,12 @@
       {
         "content": "3040952",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECTU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aesculus turbinata",
-  "eppoCode": "AECTU"
+  "botanicalName": "Aesculus turbinata"
 }

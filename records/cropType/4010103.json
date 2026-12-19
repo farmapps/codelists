@@ -19,9 +19,12 @@
       {
         "content": "4010103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYUPC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pyrus pyrifolia var. culta",
-  "eppoCode": "PYUPC"
+  "botanicalName": "Pyrus pyrifolia var. culta"
 }

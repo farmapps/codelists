@@ -18,6 +18,10 @@
       {
         "content": "3042161",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLMCD",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Calamagrostis canadensis",
-  "eppoCode": "CLMCD"
+  "botanicalName": "Calamagrostis canadensis"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041999",
         "schemeId": "cl263"
+      },
+      {
+        "content": "WODSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Woodsia sp",
-  "eppoCode": "WODSS"
+  "botanicalName": "Woodsia sp"
 }

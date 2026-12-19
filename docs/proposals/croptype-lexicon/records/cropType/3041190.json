@@ -18,6 +18,10 @@
       {
         "content": "3041190",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAGST",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Magnolia stellata",
-  "eppoCode": "MAGST"
+  "botanicalName": "Magnolia stellata"
 }

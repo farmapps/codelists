@@ -18,6 +18,10 @@
       {
         "content": "3041956",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STDPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Stipa pennata",
-  "eppoCode": "STDPE"
+  "botanicalName": "Stipa pennata"
 }

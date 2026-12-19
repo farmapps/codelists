@@ -18,9 +18,12 @@
       {
         "content": "3041546",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BLEPM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Blechnum penna-marina",
-  "eppoCode": "BLEPM"
+  "botanicalName": "Blechnum penna-marina"
 }

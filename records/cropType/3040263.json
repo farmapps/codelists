@@ -18,9 +18,12 @@
       {
         "content": "3040263",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAWOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Saponaria officinalis",
-  "eppoCode": "SAWOF"
+  "botanicalName": "Saponaria officinalis"
 }

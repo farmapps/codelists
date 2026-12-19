@@ -18,6 +18,10 @@
       {
         "content": "3041530",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYPGB",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Cyperus glaber",
-  "eppoCode": "CYPGB"
+  "botanicalName": "Cyperus glaber"
 }

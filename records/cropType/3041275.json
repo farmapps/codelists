@@ -18,9 +18,12 @@
       {
         "content": "3041275",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYAOV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carya ovata",
-  "eppoCode": "CYAOV"
+  "botanicalName": "Carya ovata"
 }

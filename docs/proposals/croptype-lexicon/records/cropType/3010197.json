@@ -18,6 +18,10 @@
       {
         "content": "3010197",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IXAMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Ixia maculata",
-  "eppoCode": "IXAMA"
+  "botanicalName": "Ixia maculata"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040976",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXAC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix acutifolia",
-  "eppoCode": "SAXAC"
+  "botanicalName": "Salix acutifolia"
 }

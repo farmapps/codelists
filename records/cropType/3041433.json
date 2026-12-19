@@ -18,9 +18,12 @@
       {
         "content": "3041433",
         "schemeId": "cl263"
+      },
+      {
+        "content": "INUMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Inula magnifica",
-  "eppoCode": "INUMA"
+  "botanicalName": "Inula magnifica"
 }

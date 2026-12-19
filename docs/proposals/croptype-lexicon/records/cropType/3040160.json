@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "LCASS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006653",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Leucanthemum sp",
-  "eppoCode": "LCASS"
+  "botanicalName": "Leucanthemum sp"
 }

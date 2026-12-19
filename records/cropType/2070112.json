@@ -19,9 +19,12 @@
       {
         "content": "2070112",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAAEU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salicornia europaea",
-  "eppoCode": "SAAEU"
+  "botanicalName": "Salicornia europaea"
 }

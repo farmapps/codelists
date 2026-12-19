@@ -18,9 +18,12 @@
       {
         "content": "3040889",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa nitida",
-  "eppoCode": "ROSNI"
+  "botanicalName": "Rosa nitida"
 }

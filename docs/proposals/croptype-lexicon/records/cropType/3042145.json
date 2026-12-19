@@ -18,6 +18,10 @@
       {
         "content": "3042145",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANPMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Anaphalis margaritacea",
-  "eppoCode": "ANPMA"
+  "botanicalName": "Anaphalis margaritacea"
 }

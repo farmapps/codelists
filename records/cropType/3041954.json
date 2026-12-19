@@ -18,9 +18,12 @@
       {
         "content": "3041954",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUNRE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lunaria rediviva",
-  "eppoCode": "LUNRE"
+  "botanicalName": "Lunaria rediviva"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040474",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMALI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amaranthus lividus",
-  "eppoCode": "AMALI"
+  "botanicalName": "Amaranthus lividus"
 }

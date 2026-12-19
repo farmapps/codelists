@@ -18,9 +18,12 @@
       {
         "content": "3041719",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SIPLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Silphium laciniatum",
-  "eppoCode": "SIPLA"
+  "botanicalName": "Silphium laciniatum"
 }

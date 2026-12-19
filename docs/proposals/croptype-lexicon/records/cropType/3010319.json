@@ -18,6 +18,10 @@
       {
         "content": "3010319",
         "schemeId": "cl263"
+      },
+      {
+        "content": "COFAR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Coffea arabica",
-  "eppoCode": "COFAR"
+  "botanicalName": "Coffea arabica"
 }

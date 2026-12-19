@@ -18,9 +18,12 @@
       {
         "content": "3041659",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GERME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geranium himalayense",
-  "eppoCode": "GERME"
+  "botanicalName": "Geranium himalayense"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041273",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNGO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Prunus x gondouinii",
-  "eppoCode": "PRNGO"
+  "botanicalName": "Prunus x gondouinii"
 }

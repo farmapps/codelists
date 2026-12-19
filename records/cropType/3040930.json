@@ -18,9 +18,12 @@
       {
         "content": "3040930",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUECF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus castaneifolia",
-  "eppoCode": "QUECF"
+  "botanicalName": "Quercus castaneifolia"
 }

@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "POPSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10003714",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Populus sp",
-  "eppoCode": "POPSS"
+  "botanicalName": "Populus sp"
 }

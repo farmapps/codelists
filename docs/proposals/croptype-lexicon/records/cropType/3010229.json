@@ -18,6 +18,10 @@
       {
         "content": "3010229",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMSAT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Cosmos atrosanguineus",
-  "eppoCode": "CMSAT"
+  "botanicalName": "Cosmos atrosanguineus"
 }

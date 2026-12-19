@@ -19,9 +19,12 @@
       {
         "content": "1060105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRYVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carum verticillatum",
-  "eppoCode": "CRYVE"
+  "botanicalName": "Carum verticillatum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041039",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOISO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorbaria sorbifolia",
-  "eppoCode": "SOISO"
+  "botanicalName": "Sorbaria sorbifolia"
 }

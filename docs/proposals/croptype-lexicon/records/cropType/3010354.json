@@ -18,6 +18,10 @@
       {
         "content": "3010354",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CFYCO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Chlorophytum comosum",
-  "eppoCode": "CFYCO"
+  "botanicalName": "Chlorophytum comosum"
 }

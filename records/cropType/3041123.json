@@ -18,9 +18,12 @@
       {
         "content": "3041123",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSSU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa x scabriuscula",
-  "eppoCode": "ROSSU"
+  "botanicalName": "Rosa x scabriuscula"
 }

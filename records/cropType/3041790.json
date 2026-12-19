@@ -18,9 +18,12 @@
       {
         "content": "3041790",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GEROX",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geranium x oxonianum",
-  "eppoCode": "GEROX"
+  "botanicalName": "Geranium x oxonianum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040823",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXDC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix x dasyclados",
-  "eppoCode": "SAXDC"
+  "botanicalName": "Salix x dasyclados"
 }

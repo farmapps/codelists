@@ -18,9 +18,12 @@
       {
         "content": "3010170",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLCN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium carinatum",
-  "eppoCode": "ALLCN"
+  "botanicalName": "Allium carinatum"
 }

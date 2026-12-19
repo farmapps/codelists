@@ -18,9 +18,12 @@
       {
         "content": "3041089",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYEPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hydrangea paniculata",
-  "eppoCode": "HYEPA"
+  "botanicalName": "Hydrangea paniculata"
 }

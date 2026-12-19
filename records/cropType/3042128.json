@@ -18,9 +18,12 @@
       {
         "content": "3042128",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SUACE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Saururus cernuus",
-  "eppoCode": "SUACE"
+  "botanicalName": "Saururus cernuus"
 }

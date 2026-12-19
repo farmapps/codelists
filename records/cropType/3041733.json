@@ -18,9 +18,12 @@
       {
         "content": "3041733",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPPO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula poscharskyana",
-  "eppoCode": "CMPPO"
+  "botanicalName": "Campanula poscharskyana"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041692",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula carpatica",
-  "eppoCode": "CMPCA"
+  "botanicalName": "Campanula carpatica"
 }

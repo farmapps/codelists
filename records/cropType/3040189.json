@@ -18,9 +18,12 @@
       {
         "content": "3040189",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AEMFA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aechmea fasciata",
-  "eppoCode": "AEMFA"
+  "botanicalName": "Aechmea fasciata"
 }

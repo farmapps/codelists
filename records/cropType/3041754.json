@@ -18,9 +18,12 @@
       {
         "content": "3041754",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KNAMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Knautia macedonica",
-  "eppoCode": "KNAMA"
+  "botanicalName": "Knautia macedonica"
 }

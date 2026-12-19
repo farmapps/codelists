@@ -20,6 +20,10 @@
       {
         "content": "1080118",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHSVX",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -35,6 +39,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "132"
   },
-  "botanicalName": "Phaseolus vulgaris",
-  "eppoCode": "PHSVX"
+  "botanicalName": "Phaseolus vulgaris"
 }

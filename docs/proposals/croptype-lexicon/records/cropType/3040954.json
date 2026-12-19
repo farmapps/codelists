@@ -18,6 +18,10 @@
       {
         "content": "3040954",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNSL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Prunus serrulata",
-  "eppoCode": "PRNSL"
+  "botanicalName": "Prunus serrulata"
 }

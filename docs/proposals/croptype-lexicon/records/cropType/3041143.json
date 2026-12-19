@@ -18,6 +18,10 @@
       {
         "content": "3041143",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUESH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Quercus shumardii",
-  "eppoCode": "QUESH"
+  "botanicalName": "Quercus shumardii"
 }

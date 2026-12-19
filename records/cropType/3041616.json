@@ -18,9 +18,12 @@
       {
         "content": "3041616",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCDIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Scutellaria incana",
-  "eppoCode": "SCDIN"
+  "botanicalName": "Scutellaria incana"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040737",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHBPU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Ipomoea purpurea",
-  "eppoCode": "PHBPU"
+  "botanicalName": "Ipomoea purpurea"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042187",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASTTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tripolium pannonicum",
-  "eppoCode": "ASTTR"
+  "botanicalName": "Tripolium pannonicum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041761",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STDTN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stipa tenuissima",
-  "eppoCode": "STDTN"
+  "botanicalName": "Stipa tenuissima"
 }

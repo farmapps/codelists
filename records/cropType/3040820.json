@@ -18,9 +18,12 @@
       {
         "content": "3040820",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUTFO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Leucothoe fontanesiana",
-  "eppoCode": "LUTFO"
+  "botanicalName": "Leucothoe fontanesiana"
 }

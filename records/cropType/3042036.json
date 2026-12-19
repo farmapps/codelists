@@ -18,9 +18,12 @@
       {
         "content": "3042036",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEFHE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Heliopsis helianthoides",
-  "eppoCode": "HEFHE"
+  "botanicalName": "Heliopsis helianthoides"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041493",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUMSN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rumex sanguineus",
-  "eppoCode": "RUMSN"
+  "botanicalName": "Rumex sanguineus"
 }

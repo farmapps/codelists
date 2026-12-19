@@ -18,9 +18,12 @@
       {
         "content": "3040785",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUTPL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euptelea pleiosperma",
-  "eppoCode": "EUTPL"
+  "botanicalName": "Euptelea pleiosperma"
 }

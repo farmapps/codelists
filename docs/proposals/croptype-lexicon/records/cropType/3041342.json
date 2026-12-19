@@ -18,6 +18,10 @@
       {
         "content": "3041342",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CNMSU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Chaenomeles x superba",
-  "eppoCode": "CNMSU"
+  "botanicalName": "Chaenomeles x superba"
 }

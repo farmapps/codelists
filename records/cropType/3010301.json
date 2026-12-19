@@ -18,9 +18,12 @@
       {
         "content": "3010301",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CWCLU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dypsis lutescens",
-  "eppoCode": "CWCLU"
+  "botanicalName": "Dypsis lutescens"
 }

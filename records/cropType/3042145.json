@@ -18,9 +18,12 @@
       {
         "content": "3042145",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANPMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anaphalis margaritacea",
-  "eppoCode": "ANPMA"
+  "botanicalName": "Anaphalis margaritacea"
 }

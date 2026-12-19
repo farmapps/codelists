@@ -18,9 +18,12 @@
       {
         "content": "3040890",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BETER",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Betula ermanii",
-  "eppoCode": "BETER"
+  "botanicalName": "Betula ermanii"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041639",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CENSC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Centaurea scabiosa",
-  "eppoCode": "CENSC"
+  "botanicalName": "Centaurea scabiosa"
 }

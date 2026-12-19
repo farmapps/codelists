@@ -18,9 +18,12 @@
       {
         "content": "3010246",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OXADP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Oxalis deppei",
-  "eppoCode": "OXADP"
+  "botanicalName": "Oxalis deppei"
 }

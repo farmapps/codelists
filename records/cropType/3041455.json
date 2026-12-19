@@ -18,9 +18,12 @@
       {
         "content": "3041455",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SIIMU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fargesia murielae",
-  "eppoCode": "SIIMU"
+  "botanicalName": "Fargesia murielae"
 }

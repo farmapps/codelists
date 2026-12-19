@@ -19,6 +19,10 @@
       {
         "content": "1040106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSNN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "14"
   },
-  "botanicalName": "Sinapis arvensis",
-  "eppoCode": "BRSNN"
+  "botanicalName": "Sinapis arvensis"
 }

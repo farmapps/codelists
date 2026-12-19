@@ -18,9 +18,12 @@
       {
         "content": "3010161",
         "schemeId": "cl263"
+      },
+      {
+        "content": "COYSO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Corydalis solida",
-  "eppoCode": "COYSO"
+  "botanicalName": "Corydalis solida"
 }

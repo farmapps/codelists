@@ -18,9 +18,12 @@
       {
         "content": "3041846",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYSPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lysimachia punctata",
-  "eppoCode": "LYSPU"
+  "botanicalName": "Lysimachia punctata"
 }

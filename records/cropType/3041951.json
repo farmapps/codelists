@@ -18,9 +18,12 @@
       {
         "content": "3041951",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABHPY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pleioblastus pygmaeus",
-  "eppoCode": "ABHPY"
+  "botanicalName": "Pleioblastus pygmaeus"
 }

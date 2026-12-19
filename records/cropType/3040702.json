@@ -18,9 +18,12 @@
       {
         "content": "3040702",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GAHSH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gaultheria shallon",
-  "eppoCode": "GAHSH"
+  "botanicalName": "Gaultheria shallon"
 }

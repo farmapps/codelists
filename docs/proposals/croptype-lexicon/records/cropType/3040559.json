@@ -18,6 +18,10 @@
       {
         "content": "3040559",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SALSP",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Salvia splendens",
-  "eppoCode": "SALSP"
+  "botanicalName": "Salvia splendens"
 }

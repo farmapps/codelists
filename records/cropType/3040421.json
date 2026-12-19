@@ -18,9 +18,12 @@
       {
         "content": "3040421",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CNFSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cineraria sp",
-  "eppoCode": "CNFSS"
+  "botanicalName": "Cineraria sp"
 }

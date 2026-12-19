@@ -18,9 +18,12 @@
       {
         "content": "3040431",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SENEG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Senecio elegans",
-  "eppoCode": "SENEG"
+  "botanicalName": "Senecio elegans"
 }

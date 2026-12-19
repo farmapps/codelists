@@ -18,9 +18,12 @@
       {
         "content": "3041017",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MIMPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mimosa pudica",
-  "eppoCode": "MIMPU"
+  "botanicalName": "Mimosa pudica"
 }

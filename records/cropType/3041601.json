@@ -18,9 +18,12 @@
       {
         "content": "3041601",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OPGVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ophioglossum vulgatum",
-  "eppoCode": "OPGVU"
+  "botanicalName": "Ophioglossum vulgatum"
 }

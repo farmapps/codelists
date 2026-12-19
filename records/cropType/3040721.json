@@ -18,9 +18,12 @@
       {
         "content": "3040721",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSSH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa sherardii",
-  "eppoCode": "ROSSH"
+  "botanicalName": "Rosa sherardii"
 }

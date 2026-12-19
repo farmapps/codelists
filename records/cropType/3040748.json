@@ -18,9 +18,12 @@
       {
         "content": "3040748",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXIG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix integra",
-  "eppoCode": "SAXIG"
+  "botanicalName": "Salix integra"
 }

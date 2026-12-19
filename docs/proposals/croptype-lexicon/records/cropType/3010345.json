@@ -18,6 +18,10 @@
       {
         "content": "3010345",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAGTR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Magnolia tripetala",
-  "eppoCode": "MAGTR"
+  "botanicalName": "Magnolia tripetala"
 }

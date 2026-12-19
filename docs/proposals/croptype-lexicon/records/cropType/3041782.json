@@ -18,6 +18,10 @@
       {
         "content": "3041782",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZALOV",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Zaluzianskya ovata",
-  "eppoCode": "ZALOV"
+  "botanicalName": "Zaluzianskya ovata"
 }

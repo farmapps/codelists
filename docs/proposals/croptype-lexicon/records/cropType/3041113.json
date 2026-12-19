@@ -18,6 +18,10 @@
       {
         "content": "3041113",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSCMI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Crataegus x media",
-  "eppoCode": "CSCMI"
+  "botanicalName": "Crataegus x media"
 }

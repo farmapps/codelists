@@ -18,9 +18,12 @@
       {
         "content": "3040439",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PAPRH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Papaver rhoeas",
-  "eppoCode": "PAPRH"
+  "botanicalName": "Papaver rhoeas"
 }

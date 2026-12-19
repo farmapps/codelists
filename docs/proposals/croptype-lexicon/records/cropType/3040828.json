@@ -18,6 +18,10 @@
       {
         "content": "3040828",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTTPS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cotoneaster prostratus",
-  "eppoCode": "CTTPS"
+  "botanicalName": "Cotoneaster prostratus"
 }

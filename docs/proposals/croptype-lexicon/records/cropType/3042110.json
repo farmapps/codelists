@@ -18,6 +18,10 @@
       {
         "content": "3042110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "APUNO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Apium nodiflorum",
-  "eppoCode": "APUNO"
+  "botanicalName": "Apium nodiflorum"
 }

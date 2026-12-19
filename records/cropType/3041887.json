@@ -18,9 +18,12 @@
       {
         "content": "3041887",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THRMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Thermopsis montana",
-  "eppoCode": "THRMO"
+  "botanicalName": "Thermopsis montana"
 }

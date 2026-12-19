@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "IPAWA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006649",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Impatiens walleriana",
-  "eppoCode": "IPAWA"
+  "botanicalName": "Impatiens walleriana"
 }

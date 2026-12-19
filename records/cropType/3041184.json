@@ -18,9 +18,12 @@
       {
         "content": "3041184",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CALFL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Calycanthus floridus",
-  "eppoCode": "CALFL"
+  "botanicalName": "Calycanthus floridus"
 }

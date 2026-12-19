@@ -18,9 +18,12 @@
       {
         "content": "3030106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa sp",
-  "eppoCode": "ROSSS"
+  "botanicalName": "Rosa sp"
 }

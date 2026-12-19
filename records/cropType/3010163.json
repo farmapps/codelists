@@ -18,9 +18,12 @@
       {
         "content": "3010163",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EVCAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eucomis autumnalis",
-  "eppoCode": "EVCAU"
+  "botanicalName": "Eucomis autumnalis"
 }

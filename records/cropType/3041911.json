@@ -18,9 +18,12 @@
       {
         "content": "3041911",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUUNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Luzula nivea",
-  "eppoCode": "LUUNI"
+  "botanicalName": "Luzula nivea"
 }

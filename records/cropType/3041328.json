@@ -18,9 +18,12 @@
       {
         "content": "3041328",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIEBW",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Picea breweriana",
-  "eppoCode": "PIEBW"
+  "botanicalName": "Picea breweriana"
 }

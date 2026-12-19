@@ -18,6 +18,10 @@
       {
         "content": "3041739",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIILA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Limonium latifolium",
-  "eppoCode": "LIILA"
+  "botanicalName": "Limonium latifolium"
 }

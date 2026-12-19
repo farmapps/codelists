@@ -18,6 +18,10 @@
       {
         "content": "3040261",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OXAAC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Oxalis acetosella",
-  "eppoCode": "OXAAC"
+  "botanicalName": "Oxalis acetosella"
 }

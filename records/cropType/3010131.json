@@ -18,9 +18,12 @@
       {
         "content": "3010131",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMNE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anemone nemorosa",
-  "eppoCode": "ANMNE"
+  "botanicalName": "Anemone nemorosa"
 }

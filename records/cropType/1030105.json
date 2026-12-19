@@ -19,9 +19,12 @@
       {
         "content": "1030105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIEAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cicer arietinum",
-  "eppoCode": "CIEAR"
+  "botanicalName": "Cicer arietinum"
 }

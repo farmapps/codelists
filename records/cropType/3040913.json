@@ -18,9 +18,12 @@
       {
         "content": "3040913",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus frainetto",
-  "eppoCode": "QUEFR"
+  "botanicalName": "Quercus frainetto"
 }

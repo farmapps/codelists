@@ -18,9 +18,12 @@
       {
         "content": "3040842",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEEL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus ellipsoidalis",
-  "eppoCode": "QUEEL"
+  "botanicalName": "Quercus ellipsoidalis"
 }

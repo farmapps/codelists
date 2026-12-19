@@ -18,9 +18,12 @@
       {
         "content": "3041087",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARPCL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aristolochia clematitis",
-  "eppoCode": "ARPCL"
+  "botanicalName": "Aristolochia clematitis"
 }

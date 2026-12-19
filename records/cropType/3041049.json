@@ -18,9 +18,12 @@
       {
         "content": "3041049",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUGMN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Juglans mandshurica",
-  "eppoCode": "IUGMN"
+  "botanicalName": "Juglans mandshurica"
 }

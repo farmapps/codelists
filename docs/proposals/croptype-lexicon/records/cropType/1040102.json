@@ -19,6 +19,10 @@
       {
         "content": "1040102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RAPSO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "14"
   },
-  "botanicalName": "Raphanus sativus subsp. oleiferus",
-  "eppoCode": "RAPSO"
+  "botanicalName": "Raphanus sativus subsp. oleiferus"
 }

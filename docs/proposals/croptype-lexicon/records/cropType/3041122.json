@@ -18,6 +18,10 @@
       {
         "content": "3041122",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ULMGL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Ulmus glabra",
-  "eppoCode": "ULMGL"
+  "botanicalName": "Ulmus glabra"
 }

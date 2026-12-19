@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "FIUSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006635",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Ficus sp",
-  "eppoCode": "FIUSS"
+  "botanicalName": "Ficus sp"
 }

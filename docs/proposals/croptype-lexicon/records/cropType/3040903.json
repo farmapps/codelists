@@ -18,6 +18,10 @@
       {
         "content": "3040903",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRCR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Acer carpinifolium",
-  "eppoCode": "ACRCR"
+  "botanicalName": "Acer carpinifolium"
 }

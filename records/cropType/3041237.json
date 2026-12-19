@@ -18,9 +18,12 @@
       {
         "content": "3041237",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RHAFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Frangula alnus",
-  "eppoCode": "RHAFR"
+  "botanicalName": "Frangula alnus"
 }

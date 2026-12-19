@@ -18,6 +18,10 @@
       {
         "content": "3040571",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRDAR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Cardaminopsis arenosa",
-  "eppoCode": "CRDAR"
+  "botanicalName": "Cardaminopsis arenosa"
 }

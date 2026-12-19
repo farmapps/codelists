@@ -18,9 +18,12 @@
       {
         "content": "3041590",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LMPAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lampranthus aureus",
-  "eppoCode": "LMPAU"
+  "botanicalName": "Lampranthus aureus"
 }

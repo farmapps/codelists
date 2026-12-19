@@ -18,6 +18,10 @@
       {
         "content": "3041136",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OSABU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Osmanthus x burkwoodii",
-  "eppoCode": "OSABU"
+  "botanicalName": "Osmanthus x burkwoodii"
 }

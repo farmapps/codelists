@@ -18,9 +18,12 @@
       {
         "content": "3041617",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOSNU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorghastrum nutans",
-  "eppoCode": "SOSNU"
+  "botanicalName": "Sorghastrum nutans"
 }

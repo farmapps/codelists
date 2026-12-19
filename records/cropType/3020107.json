@@ -18,9 +18,12 @@
       {
         "content": "3020107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DINSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dianthus sp",
-  "eppoCode": "DINSS"
+  "botanicalName": "Dianthus sp"
 }

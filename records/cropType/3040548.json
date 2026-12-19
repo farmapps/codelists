@@ -18,9 +18,12 @@
       {
         "content": "3040548",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HELPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Helianthus praecox",
-  "eppoCode": "HELPR"
+  "botanicalName": "Helianthus praecox"
 }

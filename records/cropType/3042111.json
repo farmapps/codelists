@@ -18,9 +18,12 @@
       {
         "content": "3042111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RANLI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ranunculus lingua",
-  "eppoCode": "RANLI"
+  "botanicalName": "Ranunculus lingua"
 }

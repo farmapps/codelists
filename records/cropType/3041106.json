@@ -18,9 +18,12 @@
       {
         "content": "3041106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALURB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alnus rubra",
-  "eppoCode": "ALURB"
+  "botanicalName": "Alnus rubra"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040736",
         "schemeId": "cl263"
+      },
+      {
+        "content": "WSTFO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Wisteria formosa",
-  "eppoCode": "WSTFO"
+  "botanicalName": "Wisteria formosa"
 }

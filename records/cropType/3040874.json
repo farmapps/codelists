@@ -18,9 +18,12 @@
       {
         "content": "3040874",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRCS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer cissifolium",
-  "eppoCode": "ACRCS"
+  "botanicalName": "Acer cissifolium"
 }

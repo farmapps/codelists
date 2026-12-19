@@ -18,9 +18,12 @@
       {
         "content": "3010114",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CDSCU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Camassia cusickii",
-  "eppoCode": "CDSCU"
+  "botanicalName": "Camassia cusickii"
 }

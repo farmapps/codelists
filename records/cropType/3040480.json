@@ -18,9 +18,12 @@
       {
         "content": "3040480",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SENCR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Senecio hybridus",
-  "eppoCode": "SENCR"
+  "botanicalName": "Senecio hybridus"
 }

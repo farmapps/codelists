@@ -18,9 +18,12 @@
       {
         "content": "3042046",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VERGE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Veronica gentianoides",
-  "eppoCode": "VERGE"
+  "botanicalName": "Veronica gentianoides"
 }

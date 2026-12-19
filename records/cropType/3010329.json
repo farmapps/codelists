@@ -18,9 +18,12 @@
       {
         "content": "3010329",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FECSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ferocactus sp",
-  "eppoCode": "FECSS"
+  "botanicalName": "Ferocactus sp"
 }

@@ -19,9 +19,12 @@
       {
         "content": "4030132",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANUMU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Annona muricata",
-  "eppoCode": "ANUMU"
+  "botanicalName": "Annona muricata"
 }

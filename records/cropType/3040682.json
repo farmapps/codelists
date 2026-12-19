@@ -18,9 +18,12 @@
       {
         "content": "3040682",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIPCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Carpinus caroliniana",
-  "eppoCode": "CIPCA"
+  "botanicalName": "Carpinus caroliniana"
 }

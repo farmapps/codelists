@@ -18,9 +18,12 @@
       {
         "content": "3042037",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEASS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Helianthemum sp",
-  "eppoCode": "HEASS"
+  "botanicalName": "Helianthemum sp"
 }

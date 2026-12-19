@@ -20,9 +20,12 @@
       {
         "content": "1020106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHACA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phalaris canariensis",
-  "eppoCode": "PHACA"
+  "botanicalName": "Phalaris canariensis"
 }

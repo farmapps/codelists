@@ -18,9 +18,12 @@
       {
         "content": "3041935",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DCTFO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dicentra formosa",
-  "eppoCode": "DCTFO"
+  "botanicalName": "Dicentra formosa"
 }

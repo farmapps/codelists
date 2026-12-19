@@ -19,9 +19,12 @@
       {
         "content": "1020105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRZSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Triticum spelta",
-  "eppoCode": "TRZSP"
+  "botanicalName": "Triticum spelta"
 }

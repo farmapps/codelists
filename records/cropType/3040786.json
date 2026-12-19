@@ -18,9 +18,12 @@
       {
         "content": "3040786",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ULMPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ulmus parvifolia",
-  "eppoCode": "ULMPA"
+  "botanicalName": "Ulmus parvifolia"
 }

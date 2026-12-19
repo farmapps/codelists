@@ -18,9 +18,12 @@
       {
         "content": "3040724",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAGLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Magnolia x loebneri",
-  "eppoCode": "MAGLO"
+  "botanicalName": "Magnolia x loebneri"
 }

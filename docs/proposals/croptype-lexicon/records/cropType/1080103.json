@@ -19,6 +19,10 @@
       {
         "content": "1080103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FAGES",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "18"
   },
-  "botanicalName": "Fagopyrum esculentum",
-  "eppoCode": "FAGES"
+  "botanicalName": "Fagopyrum esculentum"
 }

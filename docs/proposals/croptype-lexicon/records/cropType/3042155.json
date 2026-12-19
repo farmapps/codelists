@@ -18,6 +18,10 @@
       {
         "content": "3042155",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPTPA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Spartina patens",
-  "eppoCode": "SPTPA"
+  "botanicalName": "Spartina patens"
 }

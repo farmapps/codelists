@@ -18,9 +18,12 @@
       {
         "content": "3010352",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dendranthema indicum",
-  "eppoCode": "CHYIN"
+  "botanicalName": "Dendranthema indicum"
 }

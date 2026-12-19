@@ -18,6 +18,10 @@
       {
         "content": "3040728",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYAAQ",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Carya aquatica",
-  "eppoCode": "CYAAQ"
+  "botanicalName": "Carya aquatica"
 }

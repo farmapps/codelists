@@ -18,9 +18,12 @@
       {
         "content": "3010172",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMRA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anemone ranunculoides",
-  "eppoCode": "ANMRA"
+  "botanicalName": "Anemone ranunculoides"
 }

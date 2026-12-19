@@ -18,9 +18,12 @@
       {
         "content": "3040528",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NIOSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nicotiana sylvestris",
-  "eppoCode": "NIOSI"
+  "botanicalName": "Nicotiana sylvestris"
 }

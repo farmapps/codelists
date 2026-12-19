@@ -18,9 +18,12 @@
       {
         "content": "3040477",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARZMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arnoseris minima",
-  "eppoCode": "ARZMI"
+  "botanicalName": "Arnoseris minima"
 }

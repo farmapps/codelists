@@ -18,9 +18,12 @@
       {
         "content": "3041522",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CQNSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chloranthus sp",
-  "eppoCode": "CQNSS"
+  "botanicalName": "Chloranthus sp"
 }

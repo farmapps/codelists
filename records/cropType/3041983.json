@@ -18,9 +18,12 @@
       {
         "content": "3041983",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANXPL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Antennaria plantaginifolia",
-  "eppoCode": "ANXPL"
+  "botanicalName": "Antennaria plantaginifolia"
 }

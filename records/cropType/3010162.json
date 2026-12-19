@@ -18,9 +18,12 @@
       {
         "content": "3010162",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYZCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cyclamen coum",
-  "eppoCode": "CYZCO"
+  "botanicalName": "Cyclamen coum"
 }

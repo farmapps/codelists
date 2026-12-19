@@ -18,9 +18,12 @@
       {
         "content": "3042097",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IRIPS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Limniris pseudacorus",
-  "eppoCode": "IRIPS"
+  "botanicalName": "Limniris pseudacorus"
 }

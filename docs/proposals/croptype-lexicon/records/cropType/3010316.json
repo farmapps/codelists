@@ -18,6 +18,10 @@
       {
         "content": "3010316",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEURE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Beaucarnea recurvata",
-  "eppoCode": "BEURE"
+  "botanicalName": "Beaucarnea recurvata"
 }

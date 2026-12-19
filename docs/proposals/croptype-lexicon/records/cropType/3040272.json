@@ -18,6 +18,10 @@
       {
         "content": "3040272",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHEBH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "18"
   },
-  "botanicalName": "Chenopodium bonus-henricus",
-  "eppoCode": "CHEBH"
+  "botanicalName": "Chenopodium bonus-henricus"
 }

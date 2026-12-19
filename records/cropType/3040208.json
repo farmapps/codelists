@@ -18,9 +18,12 @@
       {
         "content": "3040208",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAHSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mahonia sp",
-  "eppoCode": "MAHSS"
+  "botanicalName": "Mahonia sp"
 }

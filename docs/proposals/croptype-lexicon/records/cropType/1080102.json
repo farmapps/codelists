@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CICIS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006093",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "18"
   },
-  "botanicalName": "Cichorium intybus var. sativum",
-  "eppoCode": "CICIS"
+  "botanicalName": "Cichorium intybus var. sativum"
 }

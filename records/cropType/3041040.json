@@ -18,9 +18,12 @@
       {
         "content": "3041040",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOIKI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sorbaria kirilowii",
-  "eppoCode": "SOIKI"
+  "botanicalName": "Sorbaria kirilowii"
 }

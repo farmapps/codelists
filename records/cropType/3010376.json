@@ -18,9 +18,12 @@
       {
         "content": "3010376",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEBSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Heliconia sp",
-  "eppoCode": "HEBSS"
+  "botanicalName": "Heliconia sp"
 }

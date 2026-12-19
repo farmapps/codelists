@@ -18,6 +18,10 @@
       {
         "content": "3040761",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DEZLE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Deutzia x lemoinei",
-  "eppoCode": "DEZLE"
+  "botanicalName": "Deutzia x lemoinei"
 }

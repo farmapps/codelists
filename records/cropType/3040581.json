@@ -18,9 +18,12 @@
       {
         "content": "3040581",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HELAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Helianthus annuus",
-  "eppoCode": "HELAN"
+  "botanicalName": "Helianthus annuus"
 }

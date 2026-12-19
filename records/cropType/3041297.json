@@ -18,9 +18,12 @@
       {
         "content": "3041297",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BETNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Betula nigra",
-  "eppoCode": "BETNI"
+  "botanicalName": "Betula nigra"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040839",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSCMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crataegus monogyna",
-  "eppoCode": "CSCMO"
+  "botanicalName": "Crataegus monogyna"
 }

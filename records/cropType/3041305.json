@@ -18,9 +18,12 @@
       {
         "content": "3041305",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTTSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cotoneaster x suecicus",
-  "eppoCode": "CTTSC"
+  "botanicalName": "Cotoneaster x suecicus"
 }

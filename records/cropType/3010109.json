@@ -18,9 +18,12 @@
       {
         "content": "3010109",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CVOSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crocus speciosus",
-  "eppoCode": "CVOSP"
+  "botanicalName": "Crocus speciosus"
 }

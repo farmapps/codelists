@@ -18,9 +18,12 @@
       {
         "content": "3040190",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CENCY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Centaurea cyanus",
-  "eppoCode": "CENCY"
+  "botanicalName": "Centaurea cyanus"
 }

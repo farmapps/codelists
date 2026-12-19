@@ -18,6 +18,10 @@
       {
         "content": "3041478",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FESGL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Festuca glauca",
-  "eppoCode": "FESGL"
+  "botanicalName": "Festuca glauca"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3010233",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IXAPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ixia paniculata",
-  "eppoCode": "IXAPA"
+  "botanicalName": "Ixia paniculata"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3010140",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRICA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Fritillaria camtschatcensis",
-  "eppoCode": "FRICA"
+  "botanicalName": "Fritillaria camtschatcensis"
 }

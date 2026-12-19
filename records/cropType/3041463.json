@@ -18,9 +18,12 @@
       {
         "content": "3041463",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASTAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aster amellus",
-  "eppoCode": "ASTAM"
+  "botanicalName": "Aster amellus"
 }

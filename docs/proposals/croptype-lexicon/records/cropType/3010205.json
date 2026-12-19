@@ -18,6 +18,10 @@
       {
         "content": "3010205",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NRIBO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Nerine bowdenii",
-  "eppoCode": "NRIBO"
+  "botanicalName": "Nerine bowdenii"
 }

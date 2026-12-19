@@ -18,9 +18,12 @@
       {
         "content": "3010186",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium vineale",
-  "eppoCode": "ALLVI"
+  "botanicalName": "Allium vineale"
 }

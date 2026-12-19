@@ -18,6 +18,10 @@
       {
         "content": "3010340",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CBAZE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Calathea zebrina",
-  "eppoCode": "CBAZE"
+  "botanicalName": "Calathea zebrina"
 }

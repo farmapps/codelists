@@ -18,6 +18,10 @@
       {
         "content": "3042079",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIOCU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Viola obliqua",
-  "eppoCode": "VIOCU"
+  "botanicalName": "Viola obliqua"
 }

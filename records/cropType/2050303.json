@@ -19,9 +19,12 @@
       {
         "content": "2050303",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HELTU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Helianthus tuberosus",
-  "eppoCode": "HELTU"
+  "botanicalName": "Helianthus tuberosus"
 }

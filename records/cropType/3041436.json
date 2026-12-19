@@ -18,9 +18,12 @@
       {
         "content": "3041436",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CJIAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Circaea alpina",
-  "eppoCode": "CJIAL"
+  "botanicalName": "Circaea alpina"
 }

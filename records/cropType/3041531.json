@@ -18,9 +18,12 @@
       {
         "content": "3041531",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MELRU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Silene dioica",
-  "eppoCode": "MELRU"
+  "botanicalName": "Silene dioica"
 }

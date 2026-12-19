@@ -19,9 +19,12 @@
       {
         "content": "2070110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRMMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crambe maritima",
-  "eppoCode": "CRMMA"
+  "botanicalName": "Crambe maritima"
 }

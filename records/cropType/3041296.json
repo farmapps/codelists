@@ -18,9 +18,12 @@
       {
         "content": "3041296",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABOME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Photinia melanocarpa",
-  "eppoCode": "ABOME"
+  "botanicalName": "Photinia melanocarpa"
 }

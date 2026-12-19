@@ -18,6 +18,10 @@
       {
         "content": "3040734",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ILEMS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Ilex x meserveae",
-  "eppoCode": "ILEMS"
+  "botanicalName": "Ilex x meserveae"
 }

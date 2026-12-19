@@ -18,6 +18,10 @@
       {
         "content": "3040902",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIPBE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Carpinus betulus",
-  "eppoCode": "CIPBE"
+  "botanicalName": "Carpinus betulus"
 }

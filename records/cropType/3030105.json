@@ -18,9 +18,12 @@
       {
         "content": "3030105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSMJ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa majalis",
-  "eppoCode": "ROSMJ"
+  "botanicalName": "Rosa majalis"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040676",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMELM",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Amelanchier lamarckii",
-  "eppoCode": "AMELM"
+  "botanicalName": "Amelanchier lamarckii"
 }

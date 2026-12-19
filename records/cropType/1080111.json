@@ -19,9 +19,12 @@
       {
         "content": "1080111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TAGMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tagetes minuta",
-  "eppoCode": "TAGMI"
+  "botanicalName": "Tagetes minuta"
 }

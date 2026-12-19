@@ -18,9 +18,12 @@
       {
         "content": "3040205",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYSCL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lysimachia clethroides",
-  "eppoCode": "LYSCL"
+  "botanicalName": "Lysimachia clethroides"
 }

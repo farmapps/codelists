@@ -18,6 +18,10 @@
       {
         "content": "3041953",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OMPCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Omphalodes cappadocica",
-  "eppoCode": "OMPCA"
+  "botanicalName": "Omphalodes cappadocica"
 }

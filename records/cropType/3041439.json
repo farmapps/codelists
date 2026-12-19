@@ -18,9 +18,12 @@
       {
         "content": "3041439",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OMPVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Omphalodes verna",
-  "eppoCode": "OMPVE"
+  "botanicalName": "Omphalodes verna"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041791",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GERPS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geranium psilostemon",
-  "eppoCode": "GERPS"
+  "botanicalName": "Geranium psilostemon"
 }

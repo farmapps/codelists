@@ -18,6 +18,10 @@
       {
         "content": "3041169",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBCL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Viburnum carlesii",
-  "eppoCode": "VIBCL"
+  "botanicalName": "Viburnum carlesii"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040831",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTTBU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cotoneaster bullatus",
-  "eppoCode": "CTTBU"
+  "botanicalName": "Cotoneaster bullatus"
 }

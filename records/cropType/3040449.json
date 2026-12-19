@@ -18,9 +18,12 @@
       {
         "content": "3040449",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATHMM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Antirrhinum majus",
-  "eppoCode": "ATHMM"
+  "botanicalName": "Antirrhinum majus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041999",
         "schemeId": "cl263"
+      },
+      {
+        "content": "WODSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Woodsia sp",
-  "eppoCode": "WODSS"
+  "botanicalName": "Woodsia sp"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041807",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MENGE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mentha gentilis",
-  "eppoCode": "MENGE"
+  "botanicalName": "Mentha gentilis"
 }

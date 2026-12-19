@@ -18,9 +18,12 @@
       {
         "content": "3041671",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABGIT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arum italicum",
-  "eppoCode": "ABGIT"
+  "botanicalName": "Arum italicum"
 }

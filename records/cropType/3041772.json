@@ -18,9 +18,12 @@
       {
         "content": "3041772",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VESBL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Verbascum blattaria",
-  "eppoCode": "VESBL"
+  "botanicalName": "Verbascum blattaria"
 }

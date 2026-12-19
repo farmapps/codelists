@@ -18,9 +18,12 @@
       {
         "content": "3041440",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OEOMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Oenothera macrocarpa",
-  "eppoCode": "OEOMA"
+  "botanicalName": "Oenothera macrocarpa"
 }

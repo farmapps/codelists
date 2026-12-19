@@ -19,9 +19,12 @@
       {
         "content": "5010130",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMASS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amaranthus sp",
-  "eppoCode": "AMASS"
+  "botanicalName": "Amaranthus sp"
 }

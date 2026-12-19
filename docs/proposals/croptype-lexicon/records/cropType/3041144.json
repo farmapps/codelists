@@ -18,6 +18,10 @@
       {
         "content": "3041144",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POPBE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Populus x berolinensis",
-  "eppoCode": "POPBE"
+  "botanicalName": "Populus x berolinensis"
 }

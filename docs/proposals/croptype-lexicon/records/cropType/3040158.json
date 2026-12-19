@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "RIBSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10005932",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Ribes sp",
-  "eppoCode": "RIBSS"
+  "botanicalName": "Ribes sp"
 }

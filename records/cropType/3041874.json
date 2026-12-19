@@ -18,9 +18,12 @@
       {
         "content": "3041874",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GEREN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geranium endressii",
-  "eppoCode": "GEREN"
+  "botanicalName": "Geranium endressii"
 }

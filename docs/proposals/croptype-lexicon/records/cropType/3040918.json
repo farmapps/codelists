@@ -18,6 +18,10 @@
       {
         "content": "3040918",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DOLLA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Lablab purpureus",
-  "eppoCode": "DOLLA"
+  "botanicalName": "Lablab purpureus"
 }

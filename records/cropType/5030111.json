@@ -19,9 +19,12 @@
       {
         "content": "5030111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TAROF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Taraxacum officinale",
-  "eppoCode": "TAROF"
+  "botanicalName": "Taraxacum officinale"
 }

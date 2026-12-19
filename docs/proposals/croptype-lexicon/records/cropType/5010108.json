@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ARTDR",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006051",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "51"
   },
-  "botanicalName": "Artemisia dracunculoides",
-  "eppoCode": "ARTDR"
+  "botanicalName": "Artemisia dracunculoides"
 }

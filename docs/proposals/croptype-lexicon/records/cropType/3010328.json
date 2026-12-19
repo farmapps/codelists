@@ -18,6 +18,10 @@
       {
         "content": "3010328",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ECVAG",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Echeveria agavoides",
-  "eppoCode": "ECVAG"
+  "botanicalName": "Echeveria agavoides"
 }

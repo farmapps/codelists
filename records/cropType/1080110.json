@@ -19,9 +19,12 @@
       {
         "content": "1080110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOLSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Solanum sisymbriifolium",
-  "eppoCode": "SOLSI"
+  "botanicalName": "Solanum sisymbriifolium"
 }

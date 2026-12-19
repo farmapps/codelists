@@ -18,6 +18,10 @@
       {
         "content": "3041371",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SIOVE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Sciadopitys verticillata",
-  "eppoCode": "SIOVE"
+  "botanicalName": "Sciadopitys verticillata"
 }

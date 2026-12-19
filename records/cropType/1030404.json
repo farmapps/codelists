@@ -20,9 +20,12 @@
       {
         "content": "1030404",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUPAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lupinus albus",
-  "eppoCode": "LUPAL"
+  "botanicalName": "Lupinus albus"
 }

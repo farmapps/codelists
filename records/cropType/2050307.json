@@ -19,9 +19,12 @@
       {
         "content": "2050307",
         "schemeId": "cl263"
+      },
+      {
+        "content": "APUGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Apium graveolens var. rapaceum",
-  "eppoCode": "APUGR"
+  "botanicalName": "Apium graveolens var. rapaceum"
 }

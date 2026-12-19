@@ -18,9 +18,12 @@
       {
         "content": "3041823",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PUOST",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phuopsis stylosa",
-  "eppoCode": "PUOST"
+  "botanicalName": "Phuopsis stylosa"
 }

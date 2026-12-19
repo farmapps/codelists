@@ -18,9 +18,12 @@
       {
         "content": "3041216",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DATSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Datura sp",
-  "eppoCode": "DATSS"
+  "botanicalName": "Datura sp"
 }

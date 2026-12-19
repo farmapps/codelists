@@ -19,9 +19,12 @@
       {
         "content": "7120104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLEUOS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pleurotus ostreatus",
-  "eppoCode": "PLEUOS"
+  "botanicalName": "Pleurotus ostreatus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041767",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MYOPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Myosotis scorpioides",
-  "eppoCode": "MYOPA"
+  "botanicalName": "Myosotis scorpioides"
 }

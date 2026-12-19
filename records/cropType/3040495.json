@@ -18,9 +18,12 @@
       {
         "content": "3040495",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MIBJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mirabilis jalapa",
-  "eppoCode": "MIBJA"
+  "botanicalName": "Mirabilis jalapa"
 }

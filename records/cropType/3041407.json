@@ -18,9 +18,12 @@
       {
         "content": "3041407",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LANCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lantana camara",
-  "eppoCode": "LANCA"
+  "botanicalName": "Lantana camara"
 }

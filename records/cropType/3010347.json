@@ -18,9 +18,12 @@
       {
         "content": "3010347",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TLDUS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tillandsia usneoides",
-  "eppoCode": "TLDUS"
+  "botanicalName": "Tillandsia usneoides"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040509",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PORGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Portulaca grandiflora",
-  "eppoCode": "PORGR"
+  "botanicalName": "Portulaca grandiflora"
 }

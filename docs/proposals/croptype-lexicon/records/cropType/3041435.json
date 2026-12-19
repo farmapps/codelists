@@ -18,6 +18,10 @@
       {
         "content": "3041435",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASTAL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Aster alpinus",
-  "eppoCode": "ASTAL"
+  "botanicalName": "Aster alpinus"
 }

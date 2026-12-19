@@ -18,9 +18,12 @@
       {
         "content": "3041514",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MOICO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Molinia caerulea",
-  "eppoCode": "MOICO"
+  "botanicalName": "Molinia caerulea"
 }

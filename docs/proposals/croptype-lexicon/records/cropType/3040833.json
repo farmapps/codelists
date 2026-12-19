@@ -18,6 +18,10 @@
       {
         "content": "3040833",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECMU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Aesculus x mutabilis",
-  "eppoCode": "AECMU"
+  "botanicalName": "Aesculus x mutabilis"
 }

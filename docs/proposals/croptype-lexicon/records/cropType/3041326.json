@@ -18,6 +18,10 @@
       {
         "content": "3041326",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYJCO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cyphomandra corymbiflora",
-  "eppoCode": "CYJCO"
+  "botanicalName": "Cyphomandra corymbiflora"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041779",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CBYMU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Cymbalaria muralis",
-  "eppoCode": "CBYMU"
+  "botanicalName": "Cymbalaria muralis"
 }

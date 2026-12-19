@@ -19,6 +19,10 @@
       {
         "content": "5010103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLTU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "51"
   },
-  "botanicalName": "Allium tuberosum",
-  "eppoCode": "ALLTU"
+  "botanicalName": "Allium tuberosum"
 }

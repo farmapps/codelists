@@ -18,9 +18,12 @@
       {
         "content": "3040529",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NIOSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nicotiana x sanderae",
-  "eppoCode": "NIOSA"
+  "botanicalName": "Nicotiana x sanderae"
 }

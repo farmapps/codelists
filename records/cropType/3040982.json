@@ -18,9 +18,12 @@
       {
         "content": "3040982",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZELCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Zelkova carpinifolia",
-  "eppoCode": "ZELCA"
+  "botanicalName": "Zelkova carpinifolia"
 }

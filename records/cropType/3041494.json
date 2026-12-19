@@ -18,9 +18,12 @@
       {
         "content": "3041494",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HIEMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hieracium maculatum",
-  "eppoCode": "HIEMA"
+  "botanicalName": "Hieracium maculatum"
 }

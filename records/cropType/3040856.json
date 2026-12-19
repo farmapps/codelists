@@ -18,9 +18,12 @@
       {
         "content": "3040856",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIEAB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Picea abies",
-  "eppoCode": "PIEAB"
+  "botanicalName": "Picea abies"
 }

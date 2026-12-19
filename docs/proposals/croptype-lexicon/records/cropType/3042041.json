@@ -18,6 +18,10 @@
       {
         "content": "3042041",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VEANI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Veratrum nigrum",
-  "eppoCode": "VEANI"
+  "botanicalName": "Veratrum nigrum"
 }

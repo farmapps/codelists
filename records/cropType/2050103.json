@@ -19,9 +19,12 @@
       {
         "content": "2050103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RAPSN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Raphanus sativus var. niger",
-  "eppoCode": "RAPSN"
+  "botanicalName": "Raphanus sativus var. niger"
 }

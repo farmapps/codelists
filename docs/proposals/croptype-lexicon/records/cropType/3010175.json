@@ -18,6 +18,10 @@
       {
         "content": "3010175",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BUIBU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Bunium bulbocastanum",
-  "eppoCode": "BUIBU"
+  "botanicalName": "Bunium bulbocastanum"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041053",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSCLV",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Crataegus x lavallei",
-  "eppoCode": "CSCLV"
+  "botanicalName": "Crataegus x lavallei"
 }

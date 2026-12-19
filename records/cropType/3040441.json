@@ -18,9 +18,12 @@
       {
         "content": "3040441",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EHIVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Echium vulgare",
-  "eppoCode": "EHIVU"
+  "botanicalName": "Echium vulgare"
 }

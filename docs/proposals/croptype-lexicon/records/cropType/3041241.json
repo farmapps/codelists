@@ -18,6 +18,10 @@
       {
         "content": "3041241",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MYRPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Morella pensylvanica",
-  "eppoCode": "MYRPE"
+  "botanicalName": "Morella pensylvanica"
 }

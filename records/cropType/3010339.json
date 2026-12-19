@@ -18,9 +18,12 @@
       {
         "content": "3010339",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KANTE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Kalanchoe tetraphylla",
-  "eppoCode": "KANTE"
+  "botanicalName": "Kalanchoe tetraphylla"
 }

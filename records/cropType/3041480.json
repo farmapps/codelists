@@ -18,9 +18,12 @@
       {
         "content": "3041480",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SUCPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Succisa pratensis",
-  "eppoCode": "SUCPR"
+  "botanicalName": "Succisa pratensis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3030101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa arvensis",
-  "eppoCode": "ROSAR"
+  "botanicalName": "Rosa arvensis"
 }

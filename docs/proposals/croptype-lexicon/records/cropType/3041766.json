@@ -18,6 +18,10 @@
       {
         "content": "3041766",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THEPL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Thelypteris palustris",
-  "eppoCode": "THEPL"
+  "botanicalName": "Thelypteris palustris"
 }

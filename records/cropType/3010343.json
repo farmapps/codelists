@@ -18,9 +18,12 @@
       {
         "content": "3010343",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DRNMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dracaena marginata",
-  "eppoCode": "DRNMA"
+  "botanicalName": "Dracaena marginata"
 }

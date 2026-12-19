@@ -18,6 +18,10 @@
       {
         "content": "3041991",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AQIVU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Aquilegia vulgaris",
-  "eppoCode": "AQIVU"
+  "botanicalName": "Aquilegia vulgaris"
 }

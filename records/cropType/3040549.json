@@ -18,9 +18,12 @@
       {
         "content": "3040549",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PELZO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pelargonium x hortorum",
-  "eppoCode": "PELZO"
+  "botanicalName": "Pelargonium x hortorum"
 }

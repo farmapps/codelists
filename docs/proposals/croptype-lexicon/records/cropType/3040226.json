@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "POXSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006689",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Phlox sp",
-  "eppoCode": "POXSS"
+  "botanicalName": "Phlox sp"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040455",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PEUHP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Petunia pendula hybrids",
-  "eppoCode": "PEUHP"
+  "botanicalName": "Petunia pendula hybrids"
 }

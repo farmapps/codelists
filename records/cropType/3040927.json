@@ -18,9 +18,12 @@
       {
         "content": "3040927",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aesculus indica",
-  "eppoCode": "AECIN"
+  "botanicalName": "Aesculus indica"
 }

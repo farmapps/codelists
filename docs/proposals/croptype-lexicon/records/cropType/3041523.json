@@ -18,6 +18,10 @@
       {
         "content": "3041523",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BERLY",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Berlandiera lyrata",
-  "eppoCode": "BERLY"
+  "botanicalName": "Berlandiera lyrata"
 }

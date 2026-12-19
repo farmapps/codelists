@@ -18,9 +18,12 @@
       {
         "content": "3040119",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEADE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ceanothus x delilianus",
-  "eppoCode": "CEADE"
+  "botanicalName": "Ceanothus x delilianus"
 }

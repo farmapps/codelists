@@ -18,6 +18,10 @@
       {
         "content": "3010342",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RADSI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Radermachera sinica",
-  "eppoCode": "RADSI"
+  "botanicalName": "Radermachera sinica"
 }

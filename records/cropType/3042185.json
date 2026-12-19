@@ -18,9 +18,12 @@
       {
         "content": "3042185",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYAEU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lycopus europaeus",
-  "eppoCode": "LYAEU"
+  "botanicalName": "Lycopus europaeus"
 }

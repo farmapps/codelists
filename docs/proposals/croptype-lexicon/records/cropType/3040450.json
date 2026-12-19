@@ -18,6 +18,10 @@
       {
         "content": "3040450",
         "schemeId": "cl263"
+      },
+      {
+        "content": "APHAR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Aphanes arvensis",
-  "eppoCode": "APHAR"
+  "botanicalName": "Aphanes arvensis"
 }

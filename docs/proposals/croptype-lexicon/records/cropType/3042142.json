@@ -18,6 +18,10 @@
       {
         "content": "3042142",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYPPA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Cyperus papyrus",
-  "eppoCode": "CYPPA"
+  "botanicalName": "Cyperus papyrus"
 }

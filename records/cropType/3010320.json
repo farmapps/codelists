@@ -18,9 +18,12 @@
       {
         "content": "3010320",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SNDAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Epipremnum pinnatum",
-  "eppoCode": "SNDAU"
+  "botanicalName": "Epipremnum pinnatum"
 }

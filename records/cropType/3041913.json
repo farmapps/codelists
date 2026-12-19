@@ -18,9 +18,12 @@
       {
         "content": "3041913",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FICVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ranunculus ficaria",
-  "eppoCode": "FICVE"
+  "botanicalName": "Ranunculus ficaria"
 }

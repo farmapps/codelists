@@ -18,9 +18,12 @@
       {
         "content": "3040727",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix purpurea",
-  "eppoCode": "SAXPU"
+  "botanicalName": "Salix purpurea"
 }

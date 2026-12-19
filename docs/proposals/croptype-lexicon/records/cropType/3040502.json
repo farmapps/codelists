@@ -18,6 +18,10 @@
       {
         "content": "3040502",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CAZIN",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Calceolaria integrifolia",
-  "eppoCode": "CAZIN"
+  "botanicalName": "Calceolaria integrifolia"
 }

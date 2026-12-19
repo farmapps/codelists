@@ -18,9 +18,12 @@
       {
         "content": "3040674",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix triandra",
-  "eppoCode": "SAXTR"
+  "botanicalName": "Salix triandra"
 }

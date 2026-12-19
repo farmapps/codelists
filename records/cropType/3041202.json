@@ -18,9 +18,12 @@
       {
         "content": "3041202",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSNSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Castanea sativa",
-  "eppoCode": "CSNSA"
+  "botanicalName": "Castanea sativa"
 }

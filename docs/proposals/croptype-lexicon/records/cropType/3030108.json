@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ROSRG",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10003715",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Rosa rugosa",
-  "eppoCode": "ROSRG"
+  "botanicalName": "Rosa rugosa"
 }

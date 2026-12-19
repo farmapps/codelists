@@ -18,9 +18,12 @@
       {
         "content": "3040511",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMATR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amaranthus tricolor",
-  "eppoCode": "AMATR"
+  "botanicalName": "Amaranthus tricolor"
 }

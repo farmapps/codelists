@@ -18,9 +18,12 @@
       {
         "content": "3010105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LILSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lilium sp",
-  "eppoCode": "LILSS"
+  "botanicalName": "Lilium sp"
 }

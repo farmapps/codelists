@@ -18,6 +18,10 @@
       {
         "content": "3041132",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NOFPR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Nothofagus alpina",
-  "eppoCode": "NOFPR"
+  "botanicalName": "Nothofagus alpina"
 }

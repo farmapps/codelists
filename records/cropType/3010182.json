@@ -18,9 +18,12 @@
       {
         "content": "3010182",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium sphaerocephalon",
-  "eppoCode": "ALLSP"
+  "botanicalName": "Allium sphaerocephalon"
 }

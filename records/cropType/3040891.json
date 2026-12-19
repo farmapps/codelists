@@ -18,9 +18,12 @@
       {
         "content": "3040891",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLVTA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Clematis tangutica",
-  "eppoCode": "CLVTA"
+  "botanicalName": "Clematis tangutica"
 }

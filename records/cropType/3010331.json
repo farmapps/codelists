@@ -18,9 +18,12 @@
       {
         "content": "3010331",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPOLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Espostoa lanata",
-  "eppoCode": "EPOLA"
+  "botanicalName": "Espostoa lanata"
 }

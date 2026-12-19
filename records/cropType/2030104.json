@@ -19,9 +19,12 @@
       {
         "content": "2030104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CUMSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cucumis sativus",
-  "eppoCode": "CUMSA"
+  "botanicalName": "Cucumis sativus"
 }

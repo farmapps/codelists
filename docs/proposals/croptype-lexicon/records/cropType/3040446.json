@@ -18,6 +18,10 @@
       {
         "content": "3040446",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMIMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Ammi majus",
-  "eppoCode": "AMIMA"
+  "botanicalName": "Ammi majus"
 }

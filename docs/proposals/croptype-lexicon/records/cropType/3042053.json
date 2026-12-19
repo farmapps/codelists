@@ -18,6 +18,10 @@
       {
         "content": "3042053",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAWOC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Saponaria ocymoides",
-  "eppoCode": "SAWOC"
+  "botanicalName": "Saponaria ocymoides"
 }

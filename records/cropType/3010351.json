@@ -18,9 +18,12 @@
       {
         "content": "3010351",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KANBL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Kalanchoe blossfeldiana",
-  "eppoCode": "KANBL"
+  "botanicalName": "Kalanchoe blossfeldiana"
 }

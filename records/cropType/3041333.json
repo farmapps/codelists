@@ -18,9 +18,12 @@
       {
         "content": "3041333",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECNE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aesculus x neglecta",
-  "eppoCode": "AECNE"
+  "botanicalName": "Aesculus x neglecta"
 }

@@ -19,9 +19,12 @@
       {
         "content": "1030309",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRFRE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trifolium repens",
-  "eppoCode": "TRFRE"
+  "botanicalName": "Trifolium repens"
 }

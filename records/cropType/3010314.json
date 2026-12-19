@@ -18,9 +18,12 @@
       {
         "content": "3010314",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAHTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sansevieria trifasciata",
-  "eppoCode": "SAHTR"
+  "botanicalName": "Sansevieria trifasciata"
 }

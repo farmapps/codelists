@@ -18,9 +18,12 @@
       {
         "content": "3041774",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MUHCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Muhlenbergia capillaris",
-  "eppoCode": "MUHCA"
+  "botanicalName": "Muhlenbergia capillaris"
 }

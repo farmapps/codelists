@@ -18,9 +18,12 @@
       {
         "content": "3040852",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUCSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eucalyptus sp",
-  "eppoCode": "EUCSS"
+  "botanicalName": "Eucalyptus sp"
 }

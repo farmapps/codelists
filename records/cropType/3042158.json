@@ -18,9 +18,12 @@
       {
         "content": "3042158",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POFCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pontederia cordata",
-  "eppoCode": "POFCO"
+  "botanicalName": "Pontederia cordata"
 }

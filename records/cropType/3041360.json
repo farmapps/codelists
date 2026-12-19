@@ -18,9 +18,12 @@
       {
         "content": "3041360",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUDE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus densiflora",
-  "eppoCode": "PIUDE"
+  "botanicalName": "Pinus densiflora"
 }

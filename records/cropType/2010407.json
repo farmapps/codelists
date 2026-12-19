@@ -19,9 +19,12 @@
       {
         "content": "2010407",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIIVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Limonium vulgare",
-  "eppoCode": "LIIVU"
+  "botanicalName": "Limonium vulgare"
 }

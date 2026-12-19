@@ -18,9 +18,12 @@
       {
         "content": "3041645",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYSVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lysimachia vulgaris",
-  "eppoCode": "LYSVU"
+  "botanicalName": "Lysimachia vulgaris"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040909",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NANDO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Nandina domestica",
-  "eppoCode": "NANDO"
+  "botanicalName": "Nandina domestica"
 }

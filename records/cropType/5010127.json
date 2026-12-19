@@ -19,9 +19,12 @@
       {
         "content": "5010127",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FOEVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Foeniculum vulgare",
-  "eppoCode": "FOEVU"
+  "botanicalName": "Foeniculum vulgare"
 }

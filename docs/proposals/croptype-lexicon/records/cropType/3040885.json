@@ -18,6 +18,10 @@
       {
         "content": "3040885",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEAS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Quercus acutissima",
-  "eppoCode": "QUEAS"
+  "botanicalName": "Quercus acutissima"
 }

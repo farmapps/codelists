@@ -18,6 +18,10 @@
       {
         "content": "3041059",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSXU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Rosa Hybrid Musk",
-  "eppoCode": "ROSXU"
+  "botanicalName": "Rosa Hybrid Musk"
 }

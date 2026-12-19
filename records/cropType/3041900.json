@@ -18,9 +18,12 @@
       {
         "content": "3041900",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANPTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anaphalis triplinervis",
-  "eppoCode": "ANPTR"
+  "botanicalName": "Anaphalis triplinervis"
 }

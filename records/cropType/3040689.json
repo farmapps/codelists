@@ -18,9 +18,12 @@
       {
         "content": "3040689",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DOSVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Diospyros virginiana",
-  "eppoCode": "DOSVI"
+  "botanicalName": "Diospyros virginiana"
 }

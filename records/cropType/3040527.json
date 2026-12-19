@@ -18,9 +18,12 @@
       {
         "content": "3040527",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NIOLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nicotiana langsdorffii",
-  "eppoCode": "NIOLA"
+  "botanicalName": "Nicotiana langsdorffii"
 }

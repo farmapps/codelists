@@ -18,6 +18,10 @@
       {
         "content": "3040959",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STXJA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Styrax japonicus",
-  "eppoCode": "STXJA"
+  "botanicalName": "Styrax japonicus"
 }

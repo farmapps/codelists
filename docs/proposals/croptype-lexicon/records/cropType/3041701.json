@@ -18,6 +18,10 @@
       {
         "content": "3041701",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VINMI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Vinca minor",
-  "eppoCode": "VINMI"
+  "botanicalName": "Vinca minor"
 }

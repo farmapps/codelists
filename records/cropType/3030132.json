@@ -18,9 +18,12 @@
       {
         "content": "3030132",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROBPS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Robinia pseudacacia",
-  "eppoCode": "ROBPS"
+  "botanicalName": "Robinia pseudacacia"
 }

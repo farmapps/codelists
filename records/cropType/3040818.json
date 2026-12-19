@@ -18,9 +18,12 @@
       {
         "content": "3040818",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IPOTO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ipomoea tricolor",
-  "eppoCode": "IPOTO"
+  "botanicalName": "Ipomoea tricolor"
 }

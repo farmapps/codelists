@@ -18,6 +18,10 @@
       {
         "content": "3042028",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DYAOC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Dryas octopetala",
-  "eppoCode": "DYAOC"
+  "botanicalName": "Dryas octopetala"
 }

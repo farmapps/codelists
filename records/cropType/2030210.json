@@ -19,9 +19,12 @@
       {
         "content": "2030210",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CUUPM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cucurbita pepo var. melopepo",
-  "eppoCode": "CUUPM"
+  "botanicalName": "Cucurbita pepo var. melopepo"
 }

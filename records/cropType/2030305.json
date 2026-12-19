@@ -19,9 +19,12 @@
       {
         "content": "2030305",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CPSFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Capsicum frutescens",
-  "eppoCode": "CPSFR"
+  "botanicalName": "Capsicum frutescens"
 }

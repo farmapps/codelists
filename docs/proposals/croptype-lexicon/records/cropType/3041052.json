@@ -18,6 +18,10 @@
       {
         "content": "3041052",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SOUAI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Sorbus aria",
-  "eppoCode": "SOUAI"
+  "botanicalName": "Sorbus aria"
 }

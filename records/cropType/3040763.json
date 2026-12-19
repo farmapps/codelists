@@ -18,9 +18,12 @@
       {
         "content": "3040763",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DEZRO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Deutzia x rosea",
-  "eppoCode": "DEZRO"
+  "botanicalName": "Deutzia x rosea"
 }

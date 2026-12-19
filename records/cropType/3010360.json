@@ -18,9 +18,12 @@
       {
         "content": "3010360",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZMCZA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Zamioculcas zamiifolia",
-  "eppoCode": "ZMCZA"
+  "botanicalName": "Zamioculcas zamiifolia"
 }

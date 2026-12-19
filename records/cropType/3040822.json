@@ -18,9 +18,12 @@
       {
         "content": "3040822",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CAGSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Calystegia sp",
-  "eppoCode": "CAGSS"
+  "botanicalName": "Calystegia sp"
 }

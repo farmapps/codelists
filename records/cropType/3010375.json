@@ -18,9 +18,12 @@
       {
         "content": "3010375",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PELGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pelargonium x domesticum",
-  "eppoCode": "PELGR"
+  "botanicalName": "Pelargonium x domesticum"
 }

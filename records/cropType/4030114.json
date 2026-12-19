@@ -19,9 +19,12 @@
       {
         "content": "4030114",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIDSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Citrus sinensis",
-  "eppoCode": "CIDSI"
+  "botanicalName": "Citrus sinensis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041307",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EIAVA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Erica vagans",
-  "eppoCode": "EIAVA"
+  "botanicalName": "Erica vagans"
 }

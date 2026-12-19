@@ -18,9 +18,12 @@
       {
         "content": "3041814",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPZHE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sporobolus heterolepis",
-  "eppoCode": "SPZHE"
+  "botanicalName": "Sporobolus heterolepis"
 }

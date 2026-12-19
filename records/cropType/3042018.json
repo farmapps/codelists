@@ -18,9 +18,12 @@
       {
         "content": "3042018",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IAILA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Jasione laevis",
-  "eppoCode": "IAILA"
+  "botanicalName": "Jasione laevis"
 }

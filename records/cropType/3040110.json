@@ -18,9 +18,12 @@
       {
         "content": "3040110",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FUCSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fuchsia sp",
-  "eppoCode": "FUCSS"
+  "botanicalName": "Fuchsia sp"
 }

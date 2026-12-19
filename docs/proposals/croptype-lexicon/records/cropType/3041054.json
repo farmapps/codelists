@@ -18,6 +18,10 @@
       {
         "content": "3041054",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VACVM",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Vaccinium vitis-idaea subsp. minus",
-  "eppoCode": "VACVM"
+  "botanicalName": "Vaccinium vitis-idaea subsp. minus"
 }

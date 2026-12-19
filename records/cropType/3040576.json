@@ -18,9 +18,12 @@
       {
         "content": "3040576",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LOUMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lobularia maritima",
-  "eppoCode": "LOUMA"
+  "botanicalName": "Lobularia maritima"
 }

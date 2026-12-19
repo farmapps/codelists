@@ -18,9 +18,12 @@
       {
         "content": "3041502",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRCSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brachypodium sylvaticum",
-  "eppoCode": "BRCSI"
+  "botanicalName": "Brachypodium sylvaticum"
 }

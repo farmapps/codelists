@@ -19,9 +19,12 @@
       {
         "content": "1030305",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRFRS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trifolium resupinatum",
-  "eppoCode": "TRFRS"
+  "botanicalName": "Trifolium resupinatum"
 }

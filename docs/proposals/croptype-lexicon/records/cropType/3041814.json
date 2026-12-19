@@ -18,6 +18,10 @@
       {
         "content": "3041814",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPZHE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Sporobolus heterolepis",
-  "eppoCode": "SPZHE"
+  "botanicalName": "Sporobolus heterolepis"
 }

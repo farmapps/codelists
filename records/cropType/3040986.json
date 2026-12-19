@@ -18,9 +18,12 @@
       {
         "content": "3040986",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROBVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Robinia viscosa",
-  "eppoCode": "ROBVI"
+  "botanicalName": "Robinia viscosa"
 }

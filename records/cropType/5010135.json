@@ -19,9 +19,12 @@
       {
         "content": "5010135",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRJFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Perilla frutescens",
-  "eppoCode": "PRJFR"
+  "botanicalName": "Perilla frutescens"
 }

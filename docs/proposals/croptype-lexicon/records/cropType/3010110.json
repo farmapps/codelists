@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "FRESS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006482",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Freesia sp",
-  "eppoCode": "FRESS"
+  "botanicalName": "Freesia sp"
 }

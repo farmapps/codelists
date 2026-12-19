@@ -18,9 +18,12 @@
       {
         "content": "3040499",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POLOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Persicaria orientalis",
-  "eppoCode": "POLOR"
+  "botanicalName": "Persicaria orientalis"
 }

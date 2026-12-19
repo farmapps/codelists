@@ -18,9 +18,12 @@
       {
         "content": "3010156",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLRO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium roseum",
-  "eppoCode": "ALLRO"
+  "botanicalName": "Allium roseum"
 }

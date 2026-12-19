@@ -18,9 +18,12 @@
       {
         "content": "3040556",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CNSRE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Consolida regalis",
-  "eppoCode": "CNSRE"
+  "botanicalName": "Consolida regalis"
 }

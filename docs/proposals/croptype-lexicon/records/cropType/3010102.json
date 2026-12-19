@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "DAHSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006609",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Dahlia sp",
-  "eppoCode": "DAHSS"
+  "botanicalName": "Dahlia sp"
 }

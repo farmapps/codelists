@@ -18,9 +18,12 @@
       {
         "content": "3041201",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TAAPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tamarix ramosissima",
-  "eppoCode": "TAAPE"
+  "botanicalName": "Tamarix ramosissima"
 }

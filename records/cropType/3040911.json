@@ -18,9 +18,12 @@
       {
         "content": "3040911",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ULMHO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ulmus x hollandica",
-  "eppoCode": "ULMHO"
+  "botanicalName": "Ulmus x hollandica"
 }

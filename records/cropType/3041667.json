@@ -18,9 +18,12 @@
       {
         "content": "3041667",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DEPCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Delosperma cooperi",
-  "eppoCode": "DEPCO"
+  "botanicalName": "Delosperma cooperi"
 }

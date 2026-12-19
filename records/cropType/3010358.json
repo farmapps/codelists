@@ -18,9 +18,12 @@
       {
         "content": "3010358",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGLCM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aglaonema commutatum",
-  "eppoCode": "AGLCM"
+  "botanicalName": "Aglaonema commutatum"
 }

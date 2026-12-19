@@ -18,9 +18,12 @@
       {
         "content": "3040194",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LANSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lantana sp",
-  "eppoCode": "LANSS"
+  "botanicalName": "Lantana sp"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041236",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TAATE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tamarix tetrandra",
-  "eppoCode": "TAATE"
+  "botanicalName": "Tamarix tetrandra"
 }

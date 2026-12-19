@@ -18,9 +18,12 @@
       {
         "content": "3040148",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AURSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anthurium scherzerianum",
-  "eppoCode": "AURSC"
+  "botanicalName": "Anthurium scherzerianum"
 }

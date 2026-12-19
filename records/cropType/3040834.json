@@ -18,9 +18,12 @@
       {
         "content": "3040834",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYRME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Syringa meyeri",
-  "eppoCode": "SYRME"
+  "botanicalName": "Syringa meyeri"
 }

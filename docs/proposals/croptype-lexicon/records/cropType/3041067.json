@@ -18,6 +18,10 @@
       {
         "content": "3041067",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ELGEB",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Elaeagnus x submacrophylla",
-  "eppoCode": "ELGEB"
+  "botanicalName": "Elaeagnus x submacrophylla"
 }

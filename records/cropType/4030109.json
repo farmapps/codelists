@@ -19,9 +19,12 @@
       {
         "content": "4030109",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MNGIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mangifera indica",
-  "eppoCode": "MNGIN"
+  "botanicalName": "Mangifera indica"
 }

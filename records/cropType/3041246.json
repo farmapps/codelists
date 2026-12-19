@@ -18,9 +18,12 @@
       {
         "content": "3041246",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNMH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus mahaleb",
-  "eppoCode": "PRNMH"
+  "botanicalName": "Prunus mahaleb"
 }

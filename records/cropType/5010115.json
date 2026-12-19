@@ -19,9 +19,12 @@
       {
         "content": "5010115",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PARCR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Petroselinum crispum",
-  "eppoCode": "PARCR"
+  "botanicalName": "Petroselinum crispum"
 }

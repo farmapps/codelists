@@ -18,9 +18,12 @@
       {
         "content": "3041114",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MORRU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Morus rubra",
-  "eppoCode": "MORRU"
+  "botanicalName": "Morus rubra"
 }

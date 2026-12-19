@@ -18,6 +18,10 @@
       {
         "content": "3041278",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRSA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Acer saccharinum",
-  "eppoCode": "ACRSA"
+  "botanicalName": "Acer saccharinum"
 }

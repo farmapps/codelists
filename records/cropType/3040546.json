@@ -18,9 +18,12 @@
       {
         "content": "3040546",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THNAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Thunbergia alata",
-  "eppoCode": "THNAL"
+  "botanicalName": "Thunbergia alata"
 }

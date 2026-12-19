@@ -18,9 +18,12 @@
       {
         "content": "3041257",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIGVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ligustrum vulgare",
-  "eppoCode": "LIGVU"
+  "botanicalName": "Ligustrum vulgare"
 }

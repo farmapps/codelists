@@ -18,6 +18,10 @@
       {
         "content": "3040914",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYRJO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Syringa josikaea",
-  "eppoCode": "SYRJO"
+  "botanicalName": "Syringa josikaea"
 }

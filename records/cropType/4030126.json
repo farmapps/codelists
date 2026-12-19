@@ -19,9 +19,12 @@
       {
         "content": "4030126",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIHCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Litchi chinensis",
-  "eppoCode": "LIHCH"
+  "botanicalName": "Litchi chinensis"
 }

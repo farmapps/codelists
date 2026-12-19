@@ -18,9 +18,12 @@
       {
         "content": "3041168",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIBCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viburnum carlcephalum",
-  "eppoCode": "VIBCA"
+  "botanicalName": "Viburnum carlcephalum"
 }

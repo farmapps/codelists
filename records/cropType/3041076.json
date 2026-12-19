@@ -18,9 +18,12 @@
       {
         "content": "3041076",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRGS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer griseum",
-  "eppoCode": "ACRGS"
+  "botanicalName": "Acer griseum"
 }

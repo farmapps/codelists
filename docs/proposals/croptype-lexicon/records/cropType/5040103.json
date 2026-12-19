@@ -19,6 +19,10 @@
       {
         "content": "5040103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZINOF",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "51"
   },
-  "botanicalName": "Zingiber officinale",
-  "eppoCode": "ZINOF"
+  "botanicalName": "Zingiber officinale"
 }

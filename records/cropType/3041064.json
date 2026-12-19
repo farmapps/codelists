@@ -18,9 +18,12 @@
       {
         "content": "3041064",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABINO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Abies nordmanniana",
-  "eppoCode": "ABINO"
+  "botanicalName": "Abies nordmanniana"
 }

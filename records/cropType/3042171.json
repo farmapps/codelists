@@ -18,9 +18,12 @@
       {
         "content": "3042171",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAIAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Malvaviscus arboreus",
-  "eppoCode": "MAIAR"
+  "botanicalName": "Malvaviscus arboreus"
 }

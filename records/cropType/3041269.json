@@ -18,9 +18,12 @@
       {
         "content": "3041269",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lonicera fragrantissima",
-  "eppoCode": "LONFR"
+  "botanicalName": "Lonicera fragrantissima"
 }

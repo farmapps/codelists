@@ -18,9 +18,12 @@
       {
         "content": "3040519",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SALCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salvia coccinea",
-  "eppoCode": "SALCO"
+  "botanicalName": "Salvia coccinea"
 }

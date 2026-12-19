@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "CITLA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006037",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "232"
   },
-  "botanicalName": "Citrullus lanatus",
-  "eppoCode": "CITLA"
+  "botanicalName": "Citrullus lanatus"
 }

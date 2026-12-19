@@ -19,9 +19,12 @@
       {
         "content": "2030209",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TTHCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trichosanthes cucumerina var. anguina",
-  "eppoCode": "TTHCA"
+  "botanicalName": "Trichosanthes cucumerina var. anguina"
 }

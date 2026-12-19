@@ -18,9 +18,12 @@
       {
         "content": "3040972",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLZTR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Clerodendrum trichotomum",
-  "eppoCode": "CLZTR"
+  "botanicalName": "Clerodendrum trichotomum"
 }

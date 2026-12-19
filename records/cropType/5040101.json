@@ -19,9 +19,12 @@
       {
         "content": "5040101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VALOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Valeriana officinalis",
-  "eppoCode": "VALOF"
+  "botanicalName": "Valeriana officinalis"
 }

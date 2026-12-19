@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "PEUSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006687",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Petunia sp",
-  "eppoCode": "PEUSS"
+  "botanicalName": "Petunia sp"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041736",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LTSPY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Liatris pycnostachya",
-  "eppoCode": "LTSPY"
+  "botanicalName": "Liatris pycnostachya"
 }

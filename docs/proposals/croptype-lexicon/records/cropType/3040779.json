@@ -18,6 +18,10 @@
       {
         "content": "3040779",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIQFO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Liquidambar formosana",
-  "eppoCode": "LIQFO"
+  "botanicalName": "Liquidambar formosana"
 }

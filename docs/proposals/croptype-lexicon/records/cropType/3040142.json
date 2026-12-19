@@ -18,6 +18,10 @@
       {
         "content": "3040142",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPHSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Euphorbia sp",
-  "eppoCode": "EPHSS"
+  "botanicalName": "Euphorbia sp"
 }

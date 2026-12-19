@@ -20,6 +20,10 @@
       {
         "content": "1030207",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VICFX",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -35,6 +39,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "132"
   },
-  "botanicalName": "Vicia faba",
-  "eppoCode": "VICFX"
+  "botanicalName": "Vicia faba"
 }

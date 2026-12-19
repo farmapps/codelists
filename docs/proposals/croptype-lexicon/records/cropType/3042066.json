@@ -18,6 +18,10 @@
       {
         "content": "3042066",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGVLE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "342"
   },
-  "botanicalName": "Agave lechuguilla",
-  "eppoCode": "AGVLE"
+  "botanicalName": "Agave lechuguilla"
 }

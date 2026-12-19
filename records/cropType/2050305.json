@@ -19,9 +19,12 @@
       {
         "content": "2050305",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IPOBA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ipomoea batatas",
-  "eppoCode": "IPOBA"
+  "botanicalName": "Ipomoea batatas"
 }

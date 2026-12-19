@@ -19,9 +19,12 @@
       {
         "content": "1050404",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DACGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dactylis glomerata",
-  "eppoCode": "DACGL"
+  "botanicalName": "Dactylis glomerata"
 }

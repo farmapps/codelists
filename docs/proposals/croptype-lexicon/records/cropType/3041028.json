@@ -18,6 +18,10 @@
       {
         "content": "3041028",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Salix pentandra",
-  "eppoCode": "SAXPE"
+  "botanicalName": "Salix pentandra"
 }

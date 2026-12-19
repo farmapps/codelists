@@ -19,9 +19,12 @@
       {
         "content": "5040104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIMAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pimpinella anisum",
-  "eppoCode": "PIMAN"
+  "botanicalName": "Pimpinella anisum"
 }

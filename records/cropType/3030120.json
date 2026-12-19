@@ -18,9 +18,12 @@
       {
         "content": "3030120",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALUSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alnus sp",
-  "eppoCode": "ALUSS"
+  "botanicalName": "Alnus sp"
 }

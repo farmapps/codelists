@@ -6,7 +6,8 @@ Status: draft, for discussion. Nothing here is published or used by the converte
 
 The CL263 spreadsheet (v2026p02, 2,660 rows, 2,657 crop types) places every crop in a
 three-level hierarchy, and some crops have a GS1 GPC code. The converter keeps the code,
-the names, the dates, the botanical name and the EPPO code. It drops everything else:
+the names, the dates, the botanical name and the EPPO code (in `thirdPartyIds`, scheme
+`eppo`). It drops everything else:
 
 | Columns | Content | Filled |
 |---|---|---|
@@ -37,6 +38,7 @@ from the code; they have to be in the record.
     "name": "Kale",
     "thirdPartyIds": [
       { "content": "2040401", "schemeId": "cl263" },
+      { "content": "BRSOG", "schemeId": "eppo" },
       { "content": "10006144", "schemeId": "gs1-gpc" },
       { "content": "10006146", "schemeId": "gs1-gpc" }
     ]
@@ -44,8 +46,7 @@ from the code; they have to be in the record.
   "cultivationGroup": { "listId": "nl.agroconnect.codelist.cultivationGroup", "content": "2" },
   "cropGroup": { "listId": "nl.agroconnect.codelist.cropGroup", "content": "24" },
   "cropSubgroup": { "listId": "nl.agroconnect.codelist.cropSubgroup", "content": "244" },
-  "botanicalName": "Brassica oleracea var. gongylodes",
-  "eppoCode": "BRSOG"
+  "botanicalName": "Brassica oleracea var. gongylodes"
 }
 ```
 

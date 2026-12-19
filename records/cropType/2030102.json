@@ -19,9 +19,12 @@
       {
         "content": "2030102",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CUUPG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cucurbita pepo var. giromontiina",
-  "eppoCode": "CUUPG"
+  "botanicalName": "Cucurbita pepo var. giromontiina"
 }

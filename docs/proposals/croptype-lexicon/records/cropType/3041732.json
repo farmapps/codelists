@@ -18,6 +18,10 @@
       {
         "content": "3041732",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIPNO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Phyla nodiflora",
-  "eppoCode": "LIPNO"
+  "botanicalName": "Phyla nodiflora"
 }

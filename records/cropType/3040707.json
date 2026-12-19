@@ -18,9 +18,12 @@
       {
         "content": "3040707",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BETPL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Betula platyphylla",
-  "eppoCode": "BETPL"
+  "botanicalName": "Betula platyphylla"
 }

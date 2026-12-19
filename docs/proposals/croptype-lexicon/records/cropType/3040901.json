@@ -18,6 +18,10 @@
       {
         "content": "3040901",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HOYCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Hoya carnosa",
-  "eppoCode": "HOYCA"
+  "botanicalName": "Hoya carnosa"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041612",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALCVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alchemilla xanthochlora",
-  "eppoCode": "ALCVU"
+  "botanicalName": "Alchemilla xanthochlora"
 }

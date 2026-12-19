@@ -18,6 +18,10 @@
       {
         "content": "3010129",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMHU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Anemone hupehensis",
-  "eppoCode": "ANMHU"
+  "botanicalName": "Anemone hupehensis"
 }

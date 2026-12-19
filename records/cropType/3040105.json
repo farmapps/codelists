@@ -18,9 +18,12 @@
       {
         "content": "3040105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AAOCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aconitum carmichaelii",
-  "eppoCode": "AAOCA"
+  "botanicalName": "Aconitum carmichaelii"
 }

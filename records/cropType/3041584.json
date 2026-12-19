@@ -18,9 +18,12 @@
       {
         "content": "3041584",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AUNDI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aruncus dioicus",
-  "eppoCode": "AUNDI"
+  "botanicalName": "Aruncus dioicus"
 }

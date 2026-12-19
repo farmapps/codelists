@@ -18,9 +18,12 @@
       {
         "content": "3041264",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ILEVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ilex verticillata",
-  "eppoCode": "ILEVE"
+  "botanicalName": "Ilex verticillata"
 }

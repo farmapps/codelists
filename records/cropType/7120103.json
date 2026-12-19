@@ -19,9 +19,12 @@
       {
         "content": "7120103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLEUDJ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pleurotus djamor",
-  "eppoCode": "PLEUDJ"
+  "botanicalName": "Pleurotus djamor"
 }

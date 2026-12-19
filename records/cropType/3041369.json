@@ -18,9 +18,12 @@
       {
         "content": "3041369",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRCP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer cappadocicum",
-  "eppoCode": "ACRCP"
+  "botanicalName": "Acer cappadocicum"
 }

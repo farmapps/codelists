@@ -19,9 +19,12 @@
       {
         "content": "4030135",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUBHY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rubus ursinus var. loganobaccus",
-  "eppoCode": "RUBHY"
+  "botanicalName": "Rubus ursinus var. loganobaccus"
 }

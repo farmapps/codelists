@@ -18,6 +18,10 @@
       {
         "content": "3041264",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ILEVE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Ilex verticillata",
-  "eppoCode": "ILEVE"
+  "botanicalName": "Ilex verticillata"
 }

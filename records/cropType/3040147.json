@@ -18,9 +18,12 @@
       {
         "content": "3040147",
         "schemeId": "cl263"
+      },
+      {
+        "content": "KANSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Kalanchoe sp",
-  "eppoCode": "KANSS"
+  "botanicalName": "Kalanchoe sp"
 }

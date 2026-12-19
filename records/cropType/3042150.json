@@ -18,9 +18,12 @@
       {
         "content": "3042150",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLTHE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Callitriche hermaphroditica",
-  "eppoCode": "CLTHE"
+  "botanicalName": "Callitriche hermaphroditica"
 }

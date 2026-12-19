@@ -18,6 +18,10 @@
       {
         "content": "3040764",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BIKAU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Fallopia aubertii",
-  "eppoCode": "BIKAU"
+  "botanicalName": "Fallopia aubertii"
 }

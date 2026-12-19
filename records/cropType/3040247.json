@@ -18,9 +18,12 @@
       {
         "content": "3040247",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HBESS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hebe sp",
-  "eppoCode": "HBESS"
+  "botanicalName": "Hebe sp"
 }

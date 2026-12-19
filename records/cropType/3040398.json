@@ -18,9 +18,12 @@
       {
         "content": "3040398",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATBST",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arctotis stoechadifolia",
-  "eppoCode": "ATBST"
+  "botanicalName": "Arctotis stoechadifolia"
 }

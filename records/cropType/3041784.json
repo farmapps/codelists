@@ -18,9 +18,12 @@
       {
         "content": "3041784",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GEUCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geum chiloense",
-  "eppoCode": "GEUCH"
+  "botanicalName": "Geum chiloense"
 }

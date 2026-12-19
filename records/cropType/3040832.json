@@ -18,9 +18,12 @@
       {
         "content": "3040832",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECPD",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aesculus pavia var. Discolor",
-  "eppoCode": "AECPD"
+  "botanicalName": "Aesculus pavia var. Discolor"
 }

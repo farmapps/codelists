@@ -18,6 +18,10 @@
       {
         "content": "3041775",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BOBGR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Bouteloua gracilis",
-  "eppoCode": "BOBGR"
+  "botanicalName": "Bouteloua gracilis"
 }

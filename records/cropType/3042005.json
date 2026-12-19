@@ -18,9 +18,12 @@
       {
         "content": "3042005",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RANAF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ranunculus aconitifolius",
-  "eppoCode": "RANAF"
+  "botanicalName": "Ranunculus aconitifolius"
 }

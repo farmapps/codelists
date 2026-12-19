@@ -18,9 +18,12 @@
       {
         "content": "3010103",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GLASS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gladiolus sp",
-  "eppoCode": "GLASS"
+  "botanicalName": "Gladiolus sp"
 }

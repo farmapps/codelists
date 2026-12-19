@@ -18,9 +18,12 @@
       {
         "content": "3042030",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STDBB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Stipa barbata",
-  "eppoCode": "STDBB"
+  "botanicalName": "Stipa barbata"
 }

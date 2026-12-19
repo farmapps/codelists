@@ -18,6 +18,10 @@
       {
         "content": "3010331",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPOLA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Espostoa lanata",
-  "eppoCode": "EPOLA"
+  "botanicalName": "Espostoa lanata"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3010166",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NARPO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Narcissus poeticus",
-  "eppoCode": "NARPO"
+  "botanicalName": "Narcissus poeticus"
 }

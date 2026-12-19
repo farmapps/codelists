@@ -18,9 +18,12 @@
       {
         "content": "3040451",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEHMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cerinthe major",
-  "eppoCode": "CEHMA"
+  "botanicalName": "Cerinthe major"
 }

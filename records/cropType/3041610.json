@@ -18,9 +18,12 @@
       {
         "content": "3041610",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRIVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Primula veris",
-  "eppoCode": "PRIVE"
+  "botanicalName": "Primula veris"
 }

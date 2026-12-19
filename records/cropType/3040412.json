@@ -18,9 +18,12 @@
       {
         "content": "3040412",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MYOSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Myosotis sylvatica",
-  "eppoCode": "MYOSI"
+  "botanicalName": "Myosotis sylvatica"
 }

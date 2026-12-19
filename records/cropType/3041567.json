@@ -18,9 +18,12 @@
       {
         "content": "3041567",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARVMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Armeria maritima",
-  "eppoCode": "ARVMA"
+  "botanicalName": "Armeria maritima"
 }

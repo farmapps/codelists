@@ -18,9 +18,12 @@
       {
         "content": "3041656",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SXFCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Saxifraga cotyledon",
-  "eppoCode": "SXFCO"
+  "botanicalName": "Saxifraga cotyledon"
 }

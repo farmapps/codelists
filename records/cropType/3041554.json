@@ -18,9 +18,12 @@
       {
         "content": "3041554",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRWCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cornus canadensis",
-  "eppoCode": "CRWCA"
+  "botanicalName": "Cornus canadensis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040260",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANPSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anaphalis sp",
-  "eppoCode": "ANPSS"
+  "botanicalName": "Anaphalis sp"
 }

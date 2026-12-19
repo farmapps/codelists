@@ -18,6 +18,10 @@
       {
         "content": "3041647",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Carex pendula",
-  "eppoCode": "CRXPE"
+  "botanicalName": "Carex pendula"
 }

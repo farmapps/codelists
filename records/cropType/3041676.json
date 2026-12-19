@@ -18,9 +18,12 @@
       {
         "content": "3041676",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POLCU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fallopia japonica",
-  "eppoCode": "POLCU"
+  "botanicalName": "Fallopia japonica"
 }

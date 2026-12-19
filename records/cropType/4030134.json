@@ -19,9 +19,12 @@
       {
         "content": "4030134",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABOSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aronia sp",
-  "eppoCode": "ABOSS"
+  "botanicalName": "Aronia sp"
 }

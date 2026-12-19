@@ -18,9 +18,12 @@
       {
         "content": "3042160",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYLFO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Symplocarpus foetidus",
-  "eppoCode": "SYLFO"
+  "botanicalName": "Symplocarpus foetidus"
 }

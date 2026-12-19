@@ -19,6 +19,10 @@
       {
         "content": "1080119",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AVENU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "122"
   },
-  "botanicalName": "Avena nuda",
-  "eppoCode": "AVENU"
+  "botanicalName": "Avena nuda"
 }

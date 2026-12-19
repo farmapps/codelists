@@ -18,9 +18,12 @@
       {
         "content": "3041213",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMIRA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campsis radicans",
-  "eppoCode": "CMIRA"
+  "botanicalName": "Campsis radicans"
 }

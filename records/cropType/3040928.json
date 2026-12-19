@@ -18,9 +18,12 @@
       {
         "content": "3040928",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MEIAZ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Melia azedarach",
-  "eppoCode": "MEIAZ"
+  "botanicalName": "Melia azedarach"
 }

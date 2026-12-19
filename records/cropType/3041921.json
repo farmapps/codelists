@@ -18,9 +18,12 @@
       {
         "content": "3041921",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SILAC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Silene acaulis",
-  "eppoCode": "SILAC"
+  "botanicalName": "Silene acaulis"
 }

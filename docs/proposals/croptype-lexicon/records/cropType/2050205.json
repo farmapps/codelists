@@ -19,6 +19,10 @@
       {
         "content": "2050205",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DAUCS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "252"
   },
-  "botanicalName": "Daucus carota subsp. sativus",
-  "eppoCode": "DAUCS"
+  "botanicalName": "Daucus carota subsp. sativus"
 }

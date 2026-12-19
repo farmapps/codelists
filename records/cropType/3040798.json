@@ -18,9 +18,12 @@
       {
         "content": "3040798",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNPQ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus pendula f. pendula",
-  "eppoCode": "PRNPQ"
+  "botanicalName": "Prunus pendula f. pendula"
 }

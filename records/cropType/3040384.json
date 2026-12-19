@@ -18,9 +18,12 @@
       {
         "content": "3040384",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VEDFA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Venidium fastuosum",
-  "eppoCode": "VEDFA"
+  "botanicalName": "Venidium fastuosum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040200",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LTSSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Liatris spicata",
-  "eppoCode": "LTSSP"
+  "botanicalName": "Liatris spicata"
 }

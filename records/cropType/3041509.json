@@ -18,9 +18,12 @@
       {
         "content": "3041509",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPPHE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Epipactis helleborine",
-  "eppoCode": "EPPHE"
+  "botanicalName": "Epipactis helleborine"
 }

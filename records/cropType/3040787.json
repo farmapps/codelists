@@ -18,9 +18,12 @@
       {
         "content": "3040787",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUPCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Juniperus chinensis",
-  "eppoCode": "IUPCH"
+  "botanicalName": "Juniperus chinensis"
 }

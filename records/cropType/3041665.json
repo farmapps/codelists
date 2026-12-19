@@ -18,9 +18,12 @@
       {
         "content": "3041665",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VIOCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Viola cornuta",
-  "eppoCode": "VIOCO"
+  "botanicalName": "Viola cornuta"
 }

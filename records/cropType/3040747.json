@@ -18,9 +18,12 @@
       {
         "content": "3040747",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNEN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus x eminens",
-  "eppoCode": "PRNEN"
+  "botanicalName": "Prunus x eminens"
 }

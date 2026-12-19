@@ -18,9 +18,12 @@
       {
         "content": "3041145",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ULMPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ulmus pumila",
-  "eppoCode": "ULMPU"
+  "botanicalName": "Ulmus pumila"
 }

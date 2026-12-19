@@ -18,9 +18,12 @@
       {
         "content": "3041605",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARFMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arctium minus",
-  "eppoCode": "ARFMI"
+  "botanicalName": "Arctium minus"
 }

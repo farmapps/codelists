@@ -18,9 +18,12 @@
       {
         "content": "3040960",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PTFRH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pterocarya rhoifolia",
-  "eppoCode": "PTFRH"
+  "botanicalName": "Pterocarya rhoifolia"
 }

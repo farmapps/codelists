@@ -18,9 +18,12 @@
       {
         "content": "3010341",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALFMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aloe mitriformis",
-  "eppoCode": "ALFMI"
+  "botanicalName": "Aloe mitriformis"
 }

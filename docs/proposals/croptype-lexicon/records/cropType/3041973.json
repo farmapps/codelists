@@ -18,6 +18,10 @@
       {
         "content": "3041973",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRXOR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Carex ornithopoda",
-  "eppoCode": "CRXOR"
+  "botanicalName": "Carex ornithopoda"
 }

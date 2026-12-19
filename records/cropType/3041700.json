@@ -18,9 +18,12 @@
       {
         "content": "3041700",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACEMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acaena microphylla",
-  "eppoCode": "ACEMI"
+  "botanicalName": "Acaena microphylla"
 }

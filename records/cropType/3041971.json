@@ -18,9 +18,12 @@
       {
         "content": "3041971",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POGMY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Polygala myrtifolia",
-  "eppoCode": "POGMY"
+  "botanicalName": "Polygala myrtifolia"
 }

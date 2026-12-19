@@ -18,9 +18,12 @@
       {
         "content": "3040178",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEESS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hedera sp",
-  "eppoCode": "HEESS"
+  "botanicalName": "Hedera sp"
 }

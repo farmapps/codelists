@@ -18,6 +18,10 @@
       {
         "content": "3041339",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Pinus sp",
-  "eppoCode": "PIUSS"
+  "botanicalName": "Pinus sp"
 }

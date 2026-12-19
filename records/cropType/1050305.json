@@ -19,9 +19,12 @@
       {
         "content": "1050305",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POATR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Poa trivialis",
-  "eppoCode": "POATR"
+  "botanicalName": "Poa trivialis"
 }

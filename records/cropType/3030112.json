@@ -18,9 +18,12 @@
       {
         "content": "3030112",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNSO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus serotina",
-  "eppoCode": "PRNSO"
+  "botanicalName": "Prunus serotina"
 }

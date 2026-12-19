@@ -18,9 +18,12 @@
       {
         "content": "3041196",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONPI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lonicera pileata",
-  "eppoCode": "LONPI"
+  "botanicalName": "Lonicera pileata"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3042185",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYAEU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Lycopus europaeus",
-  "eppoCode": "LYAEU"
+  "botanicalName": "Lycopus europaeus"
 }

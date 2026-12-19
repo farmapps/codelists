@@ -18,9 +18,12 @@
       {
         "content": "3041321",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus peuce",
-  "eppoCode": "PIUPE"
+  "botanicalName": "Pinus peuce"
 }

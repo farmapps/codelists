@@ -18,9 +18,12 @@
       {
         "content": "3041482",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AMVTA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Amsonia tabernaemontana",
-  "eppoCode": "AMVTA"
+  "botanicalName": "Amsonia tabernaemontana"
 }

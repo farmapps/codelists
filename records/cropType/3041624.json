@@ -18,9 +18,12 @@
       {
         "content": "3041624",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATELI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anthericum liliago",
-  "eppoCode": "ATELI"
+  "botanicalName": "Anthericum liliago"
 }

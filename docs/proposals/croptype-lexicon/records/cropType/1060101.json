@@ -19,6 +19,10 @@
       {
         "content": "1060101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PAPSO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -30,6 +34,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "16"
   },
-  "botanicalName": "Papaver somniferum",
-  "eppoCode": "PAPSO"
+  "botanicalName": "Papaver somniferum"
 }

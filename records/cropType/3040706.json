@@ -18,9 +18,12 @@
       {
         "content": "3040706",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MCKAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Maackia amurensis",
-  "eppoCode": "MCKAM"
+  "botanicalName": "Maackia amurensis"
 }

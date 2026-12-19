@@ -18,9 +18,12 @@
       {
         "content": "3041818",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PAYSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Paronychia sp",
-  "eppoCode": "PAYSS"
+  "botanicalName": "Paronychia sp"
 }

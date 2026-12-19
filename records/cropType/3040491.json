@@ -18,9 +18,12 @@
       {
         "content": "3040491",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GAZRI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gazania rigens",
-  "eppoCode": "GAZRI"
+  "botanicalName": "Gazania rigens"
 }

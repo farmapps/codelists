@@ -18,9 +18,12 @@
       {
         "content": "3030113",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BETSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Betula sp",
-  "eppoCode": "BETSS"
+  "botanicalName": "Betula sp"
 }

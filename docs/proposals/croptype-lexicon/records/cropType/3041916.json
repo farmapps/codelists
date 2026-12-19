@@ -18,6 +18,10 @@
       {
         "content": "3041916",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASLTR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Asplenium trichomanes",
-  "eppoCode": "ASLTR"
+  "botanicalName": "Asplenium trichomanes"
 }

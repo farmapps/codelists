@@ -18,6 +18,10 @@
       {
         "content": "3040473",
         "schemeId": "cl263"
+      },
+      {
+        "content": "APHAU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Aphanes australis",
-  "eppoCode": "APHAU"
+  "botanicalName": "Aphanes australis"
 }

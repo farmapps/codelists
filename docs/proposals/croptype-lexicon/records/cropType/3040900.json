@@ -18,6 +18,10 @@
       {
         "content": "3040900",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTLSP",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Catalpa speciosa",
-  "eppoCode": "CTLSP"
+  "botanicalName": "Catalpa speciosa"
 }

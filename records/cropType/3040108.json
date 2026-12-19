@@ -18,9 +18,12 @@
       {
         "content": "3040108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ATLJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Astilbe japonica",
-  "eppoCode": "ATLJA"
+  "botanicalName": "Astilbe japonica"
 }

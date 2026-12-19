@@ -18,9 +18,12 @@
       {
         "content": "3040246",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HECBR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Xerochrysum bracteatum",
-  "eppoCode": "HECBR"
+  "botanicalName": "Xerochrysum bracteatum"
 }

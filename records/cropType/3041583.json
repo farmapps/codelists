@@ -18,9 +18,12 @@
       {
         "content": "3041583",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIUFL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Linum flavum",
-  "eppoCode": "LIUFL"
+  "botanicalName": "Linum flavum"
 }

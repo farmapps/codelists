@@ -19,8 +19,11 @@
       {
         "content": "5010123",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SANMI",
+        "schemeId": "eppo"
       }
     ]
-  },
-  "eppoCode": "SANMI"
+  }
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041322",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABIBA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Abies balsamea",
-  "eppoCode": "ABIBA"
+  "botanicalName": "Abies balsamea"
 }

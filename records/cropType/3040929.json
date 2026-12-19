@@ -18,9 +18,12 @@
       {
         "content": "3040929",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CONSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ipomea sp",
-  "eppoCode": "CONSC"
+  "botanicalName": "Ipomea sp"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040795",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYRCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Syringa chinensis",
-  "eppoCode": "SYRCH"
+  "botanicalName": "Syringa chinensis"
 }

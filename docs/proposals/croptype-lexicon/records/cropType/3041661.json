@@ -18,6 +18,10 @@
       {
         "content": "3041661",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGVAM",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Agave americana",
-  "eppoCode": "AGVAM"
+  "botanicalName": "Agave americana"
 }

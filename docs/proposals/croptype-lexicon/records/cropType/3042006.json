@@ -18,6 +18,10 @@
       {
         "content": "3042006",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LAMAL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Lamium album",
-  "eppoCode": "LAMAL"
+  "botanicalName": "Lamium album"
 }

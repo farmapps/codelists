@@ -18,9 +18,12 @@
       {
         "content": "3040981",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PTFFR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pterocarya fraxinifolia",
-  "eppoCode": "PTFFR"
+  "botanicalName": "Pterocarya fraxinifolia"
 }

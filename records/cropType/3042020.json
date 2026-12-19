@@ -18,9 +18,12 @@
       {
         "content": "3042020",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARIMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Arenaria montana",
-  "eppoCode": "ARIMO"
+  "botanicalName": "Arenaria montana"
 }

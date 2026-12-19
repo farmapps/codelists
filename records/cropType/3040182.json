@@ -18,9 +18,12 @@
       {
         "content": "3040182",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HLLNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Helleborus niger",
-  "eppoCode": "HLLNI"
+  "botanicalName": "Helleborus niger"
 }

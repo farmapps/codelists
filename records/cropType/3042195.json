@@ -18,9 +18,12 @@
       {
         "content": "3042195",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LNPAL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Leontopodium alpinum",
-  "eppoCode": "LNPAL"
+  "botanicalName": "Leontopodium alpinum"
 }

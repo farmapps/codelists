@@ -18,6 +18,10 @@
       {
         "content": "3010166",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NARPO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Narcissus poeticus",
-  "eppoCode": "NARPO"
+  "botanicalName": "Narcissus poeticus"
 }

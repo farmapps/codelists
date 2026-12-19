@@ -18,9 +18,12 @@
       {
         "content": "3010309",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PQAAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Phalaenopsis amabilis",
-  "eppoCode": "PQAAM"
+  "botanicalName": "Phalaenopsis amabilis"
 }

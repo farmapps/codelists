@@ -18,6 +18,10 @@
       {
         "content": "3041558",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYHFC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Lychnis flos-cuculi",
-  "eppoCode": "LYHFC"
+  "botanicalName": "Lychnis flos-cuculi"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3042088",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAGLT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Sagittaria latifolia",
-  "eppoCode": "SAGLT"
+  "botanicalName": "Sagittaria latifolia"
 }

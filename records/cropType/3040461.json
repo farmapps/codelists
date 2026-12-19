@@ -18,9 +18,12 @@
       {
         "content": "3040461",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SNVPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sanvitalia procumbens",
-  "eppoCode": "SNVPR"
+  "botanicalName": "Sanvitalia procumbens"
 }

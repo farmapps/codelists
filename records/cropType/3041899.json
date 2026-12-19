@@ -18,9 +18,12 @@
       {
         "content": "3041899",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRRSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brunnera sibirica",
-  "eppoCode": "BRRSI"
+  "botanicalName": "Brunnera sibirica"
 }

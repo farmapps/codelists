@@ -18,6 +18,10 @@
       {
         "content": "3010167",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TIELA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Triteleia laxa",
-  "eppoCode": "TIELA"
+  "botanicalName": "Triteleia laxa"
 }

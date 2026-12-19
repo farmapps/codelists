@@ -22,6 +22,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "BRSOG",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006144",
         "schemeId": "gs1-gpc"
       },
@@ -43,6 +47,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "244"
   },
-  "botanicalName": "Brassica oleracea var. gongylodes",
-  "eppoCode": "BRSOG"
+  "botanicalName": "Brassica oleracea var. gongylodes"
 }

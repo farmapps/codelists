@@ -19,9 +19,12 @@
       {
         "content": "5040109",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LURNO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Laurus nobilis",
-  "eppoCode": "LURNO"
+  "botanicalName": "Laurus nobilis"
 }

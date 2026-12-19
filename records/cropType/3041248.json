@@ -18,9 +18,12 @@
       {
         "content": "3041248",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LTHOD",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lathyrus odoratus",
-  "eppoCode": "LTHOD"
+  "botanicalName": "Lathyrus odoratus"
 }

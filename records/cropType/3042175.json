@@ -18,9 +18,12 @@
       {
         "content": "3042175",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EUPPE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Eupatorium perfoliatum",
-  "eppoCode": "EUPPE"
+  "botanicalName": "Eupatorium perfoliatum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040829",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTTRA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cotoneaster radicans",
-  "eppoCode": "CTTRA"
+  "botanicalName": "Cotoneaster radicans"
 }

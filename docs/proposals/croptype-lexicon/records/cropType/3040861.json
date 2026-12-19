@@ -18,6 +18,10 @@
       {
         "content": "3040861",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRMS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Acer monspessulanum",
-  "eppoCode": "ACRMS"
+  "botanicalName": "Acer monspessulanum"
 }

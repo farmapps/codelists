@@ -18,9 +18,12 @@
       {
         "content": "3040585",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEOAP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Celosia plumosa",
-  "eppoCode": "CEOAP"
+  "botanicalName": "Celosia plumosa"
 }

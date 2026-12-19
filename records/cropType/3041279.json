@@ -18,9 +18,12 @@
       {
         "content": "3041279",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABLDI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Abeliophyllum distichum",
-  "eppoCode": "ABLDI"
+  "botanicalName": "Abeliophyllum distichum"
 }

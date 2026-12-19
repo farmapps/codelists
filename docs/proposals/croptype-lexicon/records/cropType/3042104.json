@@ -18,6 +18,10 @@
       {
         "content": "3042104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLTST",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Callitriche stagnalis",
-  "eppoCode": "CLTST"
+  "botanicalName": "Callitriche stagnalis"
 }

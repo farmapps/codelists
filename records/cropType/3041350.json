@@ -18,9 +18,12 @@
       {
         "content": "3041350",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEAPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ceanothus x pallidus",
-  "eppoCode": "CEAPA"
+  "botanicalName": "Ceanothus x pallidus"
 }

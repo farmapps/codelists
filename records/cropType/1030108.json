@@ -19,9 +19,12 @@
       {
         "content": "1030108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIEAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pisum sativum",
-  "eppoCode": "CIEAR"
+  "botanicalName": "Pisum sativum"
 }

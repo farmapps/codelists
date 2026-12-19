@@ -18,9 +18,12 @@
       {
         "content": "3040136",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DINBA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dianthus barbatus",
-  "eppoCode": "DINBA"
+  "botanicalName": "Dianthus barbatus"
 }

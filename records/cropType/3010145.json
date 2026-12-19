@@ -18,9 +18,12 @@
       {
         "content": "3010145",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IPHUN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ipheion uniflorum",
-  "eppoCode": "IPHUN"
+  "botanicalName": "Ipheion uniflorum"
 }

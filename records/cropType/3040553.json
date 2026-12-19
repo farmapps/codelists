@@ -18,9 +18,12 @@
       {
         "content": "3040553",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CNSAJ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Consolida ajacis",
-  "eppoCode": "CNSAJ"
+  "botanicalName": "Consolida ajacis"
 }

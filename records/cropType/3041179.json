@@ -18,9 +18,12 @@
       {
         "content": "3041179",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PYUNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pyrus nivalis",
-  "eppoCode": "PYUNI"
+  "botanicalName": "Pyrus nivalis"
 }

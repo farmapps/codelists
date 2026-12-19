@@ -18,6 +18,10 @@
       {
         "content": "3041038",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIGQU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Ligustrum quihoui",
-  "eppoCode": "LIGQU"
+  "botanicalName": "Ligustrum quihoui"
 }

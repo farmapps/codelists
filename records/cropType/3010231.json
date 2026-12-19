@@ -18,9 +18,12 @@
       {
         "content": "3010231",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EYRDC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Erythronium dens-canis",
-  "eppoCode": "EYRDC"
+  "botanicalName": "Erythronium dens-canis"
 }

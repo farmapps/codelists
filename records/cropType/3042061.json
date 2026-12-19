@@ -18,9 +18,12 @@
       {
         "content": "3042061",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALFAR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aloe arborescens",
-  "eppoCode": "ALFAR"
+  "botanicalName": "Aloe arborescens"
 }

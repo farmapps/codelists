@@ -18,9 +18,12 @@
       {
         "content": "3040510",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EMISO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Emilia sonchifolia",
-  "eppoCode": "EMISO"
+  "botanicalName": "Emilia sonchifolia"
 }

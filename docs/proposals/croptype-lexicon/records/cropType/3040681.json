@@ -18,6 +18,10 @@
       {
         "content": "3040681",
         "schemeId": "cl263"
+      },
+      {
+        "content": "APOAM",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Apios americana",
-  "eppoCode": "APOAM"
+  "botanicalName": "Apios americana"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040484",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LINMA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Linaria maroccana",
-  "eppoCode": "LINMA"
+  "botanicalName": "Linaria maroccana"
 }

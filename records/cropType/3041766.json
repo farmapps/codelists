@@ -18,9 +18,12 @@
       {
         "content": "3041766",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THEPL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Thelypteris palustris",
-  "eppoCode": "THEPL"
+  "botanicalName": "Thelypteris palustris"
 }

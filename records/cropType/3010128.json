@@ -18,9 +18,12 @@
       {
         "content": "3010128",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANMCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anemone coronaria",
-  "eppoCode": "ANMCO"
+  "botanicalName": "Anemone coronaria"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041976",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALOSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alopecurus sp",
-  "eppoCode": "ALOSS"
+  "botanicalName": "Alopecurus sp"
 }

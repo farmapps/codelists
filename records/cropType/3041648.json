@@ -18,9 +18,12 @@
       {
         "content": "3041648",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AIUGE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ajuga genevensis",
-  "eppoCode": "AIUGE"
+  "botanicalName": "Ajuga genevensis"
 }

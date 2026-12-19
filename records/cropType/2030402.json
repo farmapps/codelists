@@ -19,9 +19,12 @@
       {
         "content": "2030402",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PHYIX",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Physalis philadelphica",
-  "eppoCode": "PHYIX"
+  "botanicalName": "Physalis philadelphica"
 }

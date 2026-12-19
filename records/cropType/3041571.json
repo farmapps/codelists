@@ -18,9 +18,12 @@
       {
         "content": "3041571",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HSJPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hystrix patula",
-  "eppoCode": "HSJPA"
+  "botanicalName": "Hystrix patula"
 }

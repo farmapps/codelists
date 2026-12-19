@@ -18,6 +18,10 @@
       {
         "content": "3041843",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LYHCO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Lychnis coronaria",
-  "eppoCode": "LYHCO"
+  "botanicalName": "Lychnis coronaria"
 }

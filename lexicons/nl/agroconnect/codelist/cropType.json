@@ -20,11 +20,6 @@
             "type": "string",
             "maxLength": 1000,
             "description": "Botanical (Latin) name"
-          },
-          "eppoCode": {
-            "type": "string",
-            "maxLength": 1000,
-            "description": "EPPO code of the crop"
           }
         }
       }

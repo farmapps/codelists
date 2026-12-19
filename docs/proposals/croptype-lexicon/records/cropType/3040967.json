@@ -18,6 +18,10 @@
       {
         "content": "3040967",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSDU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Rosa x dumalis",
-  "eppoCode": "ROSDU"
+  "botanicalName": "Rosa x dumalis"
 }

@@ -19,9 +19,12 @@
       {
         "content": "5010111",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANRCE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anthriscus cerefolium",
-  "eppoCode": "ANRCE"
+  "botanicalName": "Anthriscus cerefolium"
 }

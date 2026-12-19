@@ -18,6 +18,10 @@
       {
         "content": "3010246",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OXADP",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Oxalis deppei",
-  "eppoCode": "OXADP"
+  "botanicalName": "Oxalis deppei"
 }

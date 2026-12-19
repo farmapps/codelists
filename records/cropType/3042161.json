@@ -18,9 +18,12 @@
       {
         "content": "3042161",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CLMCD",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Calamagrostis canadensis",
-  "eppoCode": "CLMCD"
+  "botanicalName": "Calamagrostis canadensis"
 }

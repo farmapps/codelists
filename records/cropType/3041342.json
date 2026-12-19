@@ -18,9 +18,12 @@
       {
         "content": "3041342",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CNMSU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Chaenomeles x superba",
-  "eppoCode": "CNMSU"
+  "botanicalName": "Chaenomeles x superba"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042057",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYLE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Leucanthemum vulgare",
-  "eppoCode": "CHYLE"
+  "botanicalName": "Leucanthemum vulgare"
 }

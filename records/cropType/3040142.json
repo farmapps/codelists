@@ -18,9 +18,12 @@
       {
         "content": "3040142",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPHSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Euphorbia sp",
-  "eppoCode": "EPHSS"
+  "botanicalName": "Euphorbia sp"
 }

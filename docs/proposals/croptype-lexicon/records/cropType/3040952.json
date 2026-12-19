@@ -18,6 +18,10 @@
       {
         "content": "3040952",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECTU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Aesculus turbinata",
-  "eppoCode": "AECTU"
+  "botanicalName": "Aesculus turbinata"
 }

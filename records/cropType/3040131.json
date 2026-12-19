@@ -18,9 +18,12 @@
       {
         "content": "3040131",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYCI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tanacetum cinerariifolium",
-  "eppoCode": "CHYCI"
+  "botanicalName": "Tanacetum cinerariifolium"
 }

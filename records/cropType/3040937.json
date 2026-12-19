@@ -18,9 +18,12 @@
       {
         "content": "3040937",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer palmatum",
-  "eppoCode": "ACRPA"
+  "botanicalName": "Acer palmatum"
 }

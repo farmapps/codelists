@@ -18,6 +18,10 @@
       {
         "content": "3010320",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SNDAU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Epipremnum pinnatum",
-  "eppoCode": "SNDAU"
+  "botanicalName": "Epipremnum pinnatum"
 }

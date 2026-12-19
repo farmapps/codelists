@@ -18,6 +18,10 @@
       {
         "content": "3040965",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AODCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Anisodontea capensis",
-  "eppoCode": "AODCA"
+  "botanicalName": "Anisodontea capensis"
 }

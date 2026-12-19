@@ -18,6 +18,10 @@
       {
         "content": "3041228",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSMU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Rosa multiflora",
-  "eppoCode": "ROSMU"
+  "botanicalName": "Rosa multiflora"
 }

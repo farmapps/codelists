@@ -18,9 +18,12 @@
       {
         "content": "3010220",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OXATG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Oxalis triangularis",
-  "eppoCode": "OXATG"
+  "botanicalName": "Oxalis triangularis"
 }

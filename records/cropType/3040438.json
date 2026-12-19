@@ -18,9 +18,12 @@
       {
         "content": "3040438",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PROLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Proboscidea louisianica",
-  "eppoCode": "PROLO"
+  "botanicalName": "Proboscidea louisianica"
 }

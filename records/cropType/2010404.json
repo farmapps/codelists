@@ -19,9 +19,12 @@
       {
         "content": "2010404",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VLLLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Valerianella locusta",
-  "eppoCode": "VLLLO"
+  "botanicalName": "Valerianella locusta"
 }

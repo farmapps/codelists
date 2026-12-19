@@ -18,9 +18,12 @@
       {
         "content": "3041585",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GAGOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Galega officinalis",
-  "eppoCode": "GAGOF"
+  "botanicalName": "Galega officinalis"
 }

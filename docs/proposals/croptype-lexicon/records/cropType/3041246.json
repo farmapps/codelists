@@ -18,6 +18,10 @@
       {
         "content": "3041246",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNMH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Prunus mahaleb",
-  "eppoCode": "PRNMH"
+  "botanicalName": "Prunus mahaleb"
 }

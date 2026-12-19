@@ -18,6 +18,10 @@
       {
         "content": "3041502",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRCSI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Brachypodium sylvaticum",
-  "eppoCode": "BRCSI"
+  "botanicalName": "Brachypodium sylvaticum"
 }

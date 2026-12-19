@@ -18,6 +18,10 @@
       {
         "content": "3041425",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POLBI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Bistorta officinalis",
-  "eppoCode": "POLBI"
+  "botanicalName": "Bistorta officinalis"
 }

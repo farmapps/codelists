@@ -18,9 +18,12 @@
       {
         "content": "3040427",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BUPRO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bupleurum rotundifolium",
-  "eppoCode": "BUPRO"
+  "botanicalName": "Bupleurum rotundifolium"
 }

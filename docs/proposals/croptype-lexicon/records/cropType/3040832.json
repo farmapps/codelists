@@ -18,6 +18,10 @@
       {
         "content": "3040832",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECPD",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Aesculus pavia var. Discolor",
-  "eppoCode": "AECPD"
+  "botanicalName": "Aesculus pavia var. Discolor"
 }

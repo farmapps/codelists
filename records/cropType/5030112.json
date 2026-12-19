@@ -19,9 +19,12 @@
       {
         "content": "5030112",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PLASS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Plantago sp",
-  "eppoCode": "PLASS"
+  "botanicalName": "Plantago sp"
 }

@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "RAPSN",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006115",
         "schemeId": "gs1-gpc"
       }
@@ -38,6 +42,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "251"
   },
-  "botanicalName": "Raphanus sativus var. niger",
-  "eppoCode": "RAPSN"
+  "botanicalName": "Raphanus sativus var. niger"
 }

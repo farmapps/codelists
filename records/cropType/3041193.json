@@ -18,9 +18,12 @@
       {
         "content": "3041193",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STXOB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Styrax obassia",
-  "eppoCode": "STXOB"
+  "botanicalName": "Styrax obassia"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041312",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUHA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Pinus halepensis",
-  "eppoCode": "PIUHA"
+  "botanicalName": "Pinus halepensis"
 }

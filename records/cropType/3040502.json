@@ -18,9 +18,12 @@
       {
         "content": "3040502",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CAZIN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Calceolaria integrifolia",
-  "eppoCode": "CAZIN"
+  "botanicalName": "Calceolaria integrifolia"
 }

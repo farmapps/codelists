@@ -18,6 +18,10 @@
       {
         "content": "3040123",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CIRJA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Cirsium japonicum",
-  "eppoCode": "CIRJA"
+  "botanicalName": "Cirsium japonicum"
 }

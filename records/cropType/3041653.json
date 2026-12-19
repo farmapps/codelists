@@ -18,9 +18,12 @@
       {
         "content": "3041653",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASTDU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Symphyotrichum dumosum",
-  "eppoCode": "ASTDU"
+  "botanicalName": "Symphyotrichum dumosum"
 }

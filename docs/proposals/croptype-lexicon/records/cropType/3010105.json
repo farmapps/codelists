@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "LILSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006655",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Lilium sp",
-  "eppoCode": "LILSS"
+  "botanicalName": "Lilium sp"
 }

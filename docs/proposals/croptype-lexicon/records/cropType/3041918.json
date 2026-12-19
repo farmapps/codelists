@@ -18,6 +18,10 @@
       {
         "content": "3041918",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYFSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Symphyandra sp",
-  "eppoCode": "SYFSS"
+  "botanicalName": "Symphyandra sp"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041383",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THUOR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Platycladus orientalis",
-  "eppoCode": "THUOR"
+  "botanicalName": "Platycladus orientalis"
 }

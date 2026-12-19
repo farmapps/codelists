@@ -18,6 +18,10 @@
       {
         "content": "3040990",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYRMI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Syringa microphylla",
-  "eppoCode": "SYRMI"
+  "botanicalName": "Syringa microphylla"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041941",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PUMSA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pulmonaria saccharata",
-  "eppoCode": "PUMSA"
+  "botanicalName": "Pulmonaria saccharata"
 }

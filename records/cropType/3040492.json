@@ -18,9 +18,12 @@
       {
         "content": "3040492",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MPSLU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Monopsis lutea",
-  "eppoCode": "MPSLU"
+  "botanicalName": "Monopsis lutea"
 }

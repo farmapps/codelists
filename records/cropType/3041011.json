@@ -18,9 +18,12 @@
       {
         "content": "3041011",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EMPHI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Empetrum nigrum",
-  "eppoCode": "EMPHI"
+  "botanicalName": "Empetrum nigrum"
 }

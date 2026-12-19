@@ -19,9 +19,12 @@
       {
         "content": "4030108",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNDT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus domestica subsp. insititia",
-  "eppoCode": "PRNDT"
+  "botanicalName": "Prunus domestica subsp. insititia"
 }

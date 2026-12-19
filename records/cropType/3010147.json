@@ -18,9 +18,12 @@
       {
         "content": "3010147",
         "schemeId": "cl263"
+      },
+      {
+        "content": "NCSSI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Nectaroscordum siculum",
-  "eppoCode": "NCSSI"
+  "botanicalName": "Nectaroscordum siculum"
 }

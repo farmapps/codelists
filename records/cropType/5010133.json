@@ -19,9 +19,12 @@
       {
         "content": "5010133",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRKFG",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trigonella foenum-graecum",
-  "eppoCode": "TRKFG"
+  "botanicalName": "Trigonella foenum-graecum"
 }

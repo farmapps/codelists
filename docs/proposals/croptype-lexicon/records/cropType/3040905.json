@@ -18,6 +18,10 @@
       {
         "content": "3040905",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSCCG",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Crataegus crus-galli",
-  "eppoCode": "CSCCG"
+  "botanicalName": "Crataegus crus-galli"
 }

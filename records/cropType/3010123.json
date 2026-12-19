@@ -18,9 +18,12 @@
       {
         "content": "3010123",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZPRFO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sprekelia formosissima",
-  "eppoCode": "ZPRFO"
+  "botanicalName": "Sprekelia formosissima"
 }

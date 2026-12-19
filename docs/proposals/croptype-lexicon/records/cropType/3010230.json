@@ -18,6 +18,10 @@
       {
         "content": "3010230",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMSSS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Cosmos sp",
-  "eppoCode": "CMSSS"
+  "botanicalName": "Cosmos sp"
 }

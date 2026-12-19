@@ -18,9 +18,12 @@
       {
         "content": "3040475",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CHYPD",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mauranthemum paludosum",
-  "eppoCode": "CHYPD"
+  "botanicalName": "Mauranthemum paludosum"
 }

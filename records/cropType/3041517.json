@@ -18,9 +18,12 @@
       {
         "content": "3041517",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CMPLA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Campanula lactiflora",
-  "eppoCode": "CMPLA"
+  "botanicalName": "Campanula lactiflora"
 }

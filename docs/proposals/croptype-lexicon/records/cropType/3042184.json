@@ -18,6 +18,10 @@
       {
         "content": "3042184",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LSYCA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Lysichiton camtschatcense",
-  "eppoCode": "LSYCA"
+  "botanicalName": "Lysichiton camtschatcense"
 }

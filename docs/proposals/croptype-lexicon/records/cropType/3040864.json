@@ -18,6 +18,10 @@
       {
         "content": "3040864",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FUCMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Fuchsia magellanica",
-  "eppoCode": "FUCMA"
+  "botanicalName": "Fuchsia magellanica"
 }

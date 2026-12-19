@@ -18,6 +18,10 @@
       {
         "content": "3042153",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALSLA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Alisma lanceolatum",
-  "eppoCode": "ALSLA"
+  "botanicalName": "Alisma lanceolatum"
 }

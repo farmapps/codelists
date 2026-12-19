@@ -18,9 +18,12 @@
       {
         "content": "3040993",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSMN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa micrantha",
-  "eppoCode": "ROSMN"
+  "botanicalName": "Rosa micrantha"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041564",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EPMGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Epimedium grandiflorum",
-  "eppoCode": "EPMGR"
+  "botanicalName": "Epimedium grandiflorum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040668",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUECN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus canariensis",
-  "eppoCode": "QUECN"
+  "botanicalName": "Quercus canariensis"
 }

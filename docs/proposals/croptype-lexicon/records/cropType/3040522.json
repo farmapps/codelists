@@ -18,6 +18,10 @@
       {
         "content": "3040522",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CKAPU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Clarkia pulchella",
-  "eppoCode": "CKAPU"
+  "botanicalName": "Clarkia pulchella"
 }

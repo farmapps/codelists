@@ -18,9 +18,12 @@
       {
         "content": "3040687",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CSCPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crataegus punctata",
-  "eppoCode": "CSCPU"
+  "botanicalName": "Crataegus punctata"
 }

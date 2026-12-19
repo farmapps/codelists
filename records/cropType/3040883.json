@@ -18,9 +18,12 @@
       {
         "content": "3040883",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAMNI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sambucus nigra",
-  "eppoCode": "SAMNI"
+  "botanicalName": "Sambucus nigra"
 }

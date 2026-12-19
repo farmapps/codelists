@@ -18,9 +18,12 @@
       {
         "content": "3041445",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BNMLE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anemanthele lessoniana",
-  "eppoCode": "BNMLE"
+  "botanicalName": "Anemanthele lessoniana"
 }

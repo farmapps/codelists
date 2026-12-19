@@ -18,6 +18,10 @@
       {
         "content": "3041809",
         "schemeId": "cl263"
+      },
+      {
+        "content": "UCCGC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Yucca glauca",
-  "eppoCode": "UCCGC"
+  "botanicalName": "Yucca glauca"
 }

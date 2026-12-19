@@ -18,6 +18,10 @@
       {
         "content": "3041244",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUENI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Quercus nigra",
-  "eppoCode": "QUENI"
+  "botanicalName": "Quercus nigra"
 }

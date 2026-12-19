@@ -18,9 +18,12 @@
       {
         "content": "3040476",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GOMGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gomphrena globosa",
-  "eppoCode": "GOMGL"
+  "botanicalName": "Gomphrena globosa"
 }

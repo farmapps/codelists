@@ -18,6 +18,10 @@
       {
         "content": "3040697",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXEC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Salix eriocephala",
-  "eppoCode": "SAXEC"
+  "botanicalName": "Salix eriocephala"
 }

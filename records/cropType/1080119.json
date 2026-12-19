@@ -19,9 +19,12 @@
       {
         "content": "1080119",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AVENU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Avena nuda",
-  "eppoCode": "AVENU"
+  "botanicalName": "Avena nuda"
 }

@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ATLSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006576",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Astilbe sp",
-  "eppoCode": "ATLSS"
+  "botanicalName": "Astilbe sp"
 }

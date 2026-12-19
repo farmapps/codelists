@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ZNTSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006725",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Zantedeschia sp",
-  "eppoCode": "ZNTSS"
+  "botanicalName": "Zantedeschia sp"
 }

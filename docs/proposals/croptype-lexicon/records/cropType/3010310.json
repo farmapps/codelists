@@ -18,6 +18,10 @@
       {
         "content": "3010310",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PQAHY",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "322"
   },
-  "botanicalName": "Phalaenopsis hybrids",
-  "eppoCode": "PQAHY"
+  "botanicalName": "Phalaenopsis hybrids"
 }

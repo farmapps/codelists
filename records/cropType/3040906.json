@@ -18,9 +18,12 @@
       {
         "content": "3040906",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ROSCF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rosa corymbifera",
-  "eppoCode": "ROSCF"
+  "botanicalName": "Rosa corymbifera"
 }

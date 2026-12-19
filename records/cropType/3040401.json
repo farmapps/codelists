@@ -18,9 +18,12 @@
       {
         "content": "3040401",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANGCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anagallis foemina",
-  "eppoCode": "ANGCO"
+  "botanicalName": "Anagallis foemina"
 }

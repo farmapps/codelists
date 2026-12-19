@@ -18,9 +18,12 @@
       {
         "content": "3040949",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAHJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Mahonia japonica",
-  "eppoCode": "MAHJA"
+  "botanicalName": "Mahonia japonica"
 }

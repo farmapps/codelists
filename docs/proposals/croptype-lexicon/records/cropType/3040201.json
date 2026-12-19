@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "LJSSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006481",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Lisianthus sp",
-  "eppoCode": "LJSSS"
+  "botanicalName": "Lisianthus sp"
 }

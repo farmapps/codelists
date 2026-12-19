@@ -19,9 +19,12 @@
       {
         "content": "1010201",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BEAVA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Beta vulgaris subsp. vulgaris var. altissima",
-  "eppoCode": "BEAVA"
+  "botanicalName": "Beta vulgaris subsp. vulgaris var. altissima"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042021",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CRMCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Crambe cordifolia",
-  "eppoCode": "CRMCO"
+  "botanicalName": "Crambe cordifolia"
 }

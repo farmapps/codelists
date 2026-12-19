@@ -19,9 +19,12 @@
       {
         "content": "5010106",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AFEGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anethum graveolens",
-  "eppoCode": "AFEGR"
+  "botanicalName": "Anethum graveolens"
 }

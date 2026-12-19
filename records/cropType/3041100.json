@@ -18,9 +18,12 @@
       {
         "content": "3041100",
         "schemeId": "cl263"
+      },
+      {
+        "content": "QUEPN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Quercus pyrenaica",
-  "eppoCode": "QUEPN"
+  "botanicalName": "Quercus pyrenaica"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041098",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus glandulosa",
-  "eppoCode": "PRNGL"
+  "botanicalName": "Prunus glandulosa"
 }

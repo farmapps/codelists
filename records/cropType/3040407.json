@@ -18,9 +18,12 @@
       {
         "content": "3040407",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SZTPI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Schizanthus pinnatus",
-  "eppoCode": "SZTPI"
+  "botanicalName": "Schizanthus pinnatus"
 }

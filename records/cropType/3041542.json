@@ -18,9 +18,12 @@
       {
         "content": "3041542",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TLISS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Trillium sp",
-  "eppoCode": "TLISS"
+  "botanicalName": "Trillium sp"
 }

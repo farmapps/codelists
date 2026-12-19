@@ -19,9 +19,12 @@
       {
         "content": "4030107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PRNSC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Prunus salicina",
-  "eppoCode": "PRNSC"
+  "botanicalName": "Prunus salicina"
 }

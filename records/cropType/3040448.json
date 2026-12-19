@@ -18,9 +18,12 @@
       {
         "content": "3040448",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIUGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Linum grandiflorum",
-  "eppoCode": "LIUGR"
+  "botanicalName": "Linum grandiflorum"
 }

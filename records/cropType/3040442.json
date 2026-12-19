@@ -18,9 +18,12 @@
       {
         "content": "3040442",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DIKPU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Digitalis purpurea",
-  "eppoCode": "DIKPU"
+  "botanicalName": "Digitalis purpurea"
 }

@@ -19,9 +19,12 @@
       {
         "content": "1050306",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POANE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Poa nemoralis",
-  "eppoCode": "POANE"
+  "botanicalName": "Poa nemoralis"
 }

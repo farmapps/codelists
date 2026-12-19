@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "ATIDE",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10005937",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Actinidia deliciosa",
-  "eppoCode": "ATIDE"
+  "botanicalName": "Actinidia deliciosa"
 }

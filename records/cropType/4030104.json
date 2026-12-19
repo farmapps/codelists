@@ -19,9 +19,12 @@
       {
         "content": "4030104",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYLAV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Corylus avellana",
-  "eppoCode": "CYLAV"
+  "botanicalName": "Corylus avellana"
 }

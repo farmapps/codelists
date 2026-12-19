@@ -19,9 +19,12 @@
       {
         "content": "1080113",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RESLT",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Reseda luteola",
-  "eppoCode": "RESLT"
+  "botanicalName": "Reseda luteola"
 }

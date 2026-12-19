@@ -18,9 +18,12 @@
       {
         "content": "3040794",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BETAS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Betula albo-sinensis",
-  "eppoCode": "BETAS"
+  "botanicalName": "Betula albo-sinensis"
 }

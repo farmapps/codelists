@@ -19,6 +19,10 @@
       {
         "content": "2050202",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SIUSI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "252"
   },
-  "botanicalName": "Sium sisarum",
-  "eppoCode": "SIUSI"
+  "botanicalName": "Sium sisarum"
 }

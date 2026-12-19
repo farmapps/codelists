@@ -18,9 +18,12 @@
       {
         "content": "3041178",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HASCM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Halesia carolina var. monticola",
-  "eppoCode": "HASCM"
+  "botanicalName": "Halesia carolina var. monticola"
 }

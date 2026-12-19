@@ -18,9 +18,12 @@
       {
         "content": "3042184",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LSYCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lysichiton camtschatcense",
-  "eppoCode": "LSYCA"
+  "botanicalName": "Lysichiton camtschatcense"
 }

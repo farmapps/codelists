@@ -18,9 +18,12 @@
       {
         "content": "3042179",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OENAQ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Oenanthe aquatica",
-  "eppoCode": "OENAQ"
+  "botanicalName": "Oenanthe aquatica"
 }

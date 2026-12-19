@@ -18,6 +18,10 @@
       {
         "content": "3040863",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRFE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Acer x freemanii",
-  "eppoCode": "ACRFE"
+  "botanicalName": "Acer x freemanii"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040850",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ENKCA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Enkianthus campanulatus",
-  "eppoCode": "ENKCA"
+  "botanicalName": "Enkianthus campanulatus"
 }

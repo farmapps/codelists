@@ -18,6 +18,10 @@
       {
         "content": "3040848",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DATME",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Datura metel",
-  "eppoCode": "DATME"
+  "botanicalName": "Datura metel"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041765",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FIIRU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Filipendula rubra",
-  "eppoCode": "FIIRU"
+  "botanicalName": "Filipendula rubra"
 }

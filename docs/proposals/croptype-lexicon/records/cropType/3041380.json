@@ -18,6 +18,10 @@
       {
         "content": "3041380",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CVBMC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Cupressus macrocarpa",
-  "eppoCode": "CVBMC"
+  "botanicalName": "Cupressus macrocarpa"
 }

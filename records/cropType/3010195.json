@@ -18,9 +18,12 @@
       {
         "content": "3010195",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALTSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alstroemeria sp",
-  "eppoCode": "ALTSS"
+  "botanicalName": "Alstroemeria sp"
 }

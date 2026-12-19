@@ -18,9 +18,12 @@
       {
         "content": "3040813",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DIVSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Diervilla splendens",
-  "eppoCode": "DIVSP"
+  "botanicalName": "Diervilla splendens"
 }

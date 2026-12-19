@@ -18,9 +18,12 @@
       {
         "content": "3040726",
         "schemeId": "cl263"
+      },
+      {
+        "content": "EVDDA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tetradium daniellii",
-  "eppoCode": "EVDDA"
+  "botanicalName": "Tetradium daniellii"
 }

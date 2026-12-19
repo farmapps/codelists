@@ -18,9 +18,12 @@
       {
         "content": "3041107",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRRB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Acer rubrum",
-  "eppoCode": "ACRRB"
+  "botanicalName": "Acer rubrum"
 }

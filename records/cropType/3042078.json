@@ -18,9 +18,12 @@
       {
         "content": "3042078",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VERBE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Veronica beccabunga",
-  "eppoCode": "VERBE"
+  "botanicalName": "Veronica beccabunga"
 }

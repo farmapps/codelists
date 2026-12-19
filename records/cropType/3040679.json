@@ -18,9 +18,12 @@
       {
         "content": "3040679",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRXAM",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fraxinus americana",
-  "eppoCode": "FRXAM"
+  "botanicalName": "Fraxinus americana"
 }

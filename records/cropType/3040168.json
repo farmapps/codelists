@@ -18,9 +18,12 @@
       {
         "content": "3040168",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ASTNA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aster novae-angliae",
-  "eppoCode": "ASTNA"
+  "botanicalName": "Aster novae-angliae"
 }

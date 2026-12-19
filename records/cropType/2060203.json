@@ -19,9 +19,12 @@
       {
         "content": "2060203",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLAS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Allium cepa var. aggregatum",
-  "eppoCode": "ALLAS"
+  "botanicalName": "Allium cepa var. aggregatum"
 }

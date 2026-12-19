@@ -18,9 +18,12 @@
       {
         "content": "3040978",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAXVI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Salix viminalis",
-  "eppoCode": "SAXVI"
+  "botanicalName": "Salix viminalis"
 }

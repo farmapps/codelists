@@ -18,6 +18,10 @@
       {
         "content": "3042188",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCPMA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -29,6 +33,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "35"
   },
-  "botanicalName": "Bolboschoenus maritimus",
-  "eppoCode": "SCPMA"
+  "botanicalName": "Bolboschoenus maritimus"
 }

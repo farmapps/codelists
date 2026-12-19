@@ -18,6 +18,10 @@
       {
         "content": "3040733",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONCO",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Lonicera caerulea",
-  "eppoCode": "LONCO"
+  "botanicalName": "Lonicera caerulea"
 }

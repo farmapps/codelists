@@ -18,9 +18,12 @@
       {
         "content": "3010207",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HEYGA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hedychium gardnerianum",
-  "eppoCode": "HEYGA"
+  "botanicalName": "Hedychium gardnerianum"
 }

@@ -19,9 +19,12 @@
       {
         "content": "8000026",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SACOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Saccharum officinarum",
-  "eppoCode": "SACOF"
+  "botanicalName": "Saccharum officinarum"
 }

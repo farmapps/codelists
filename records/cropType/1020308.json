@@ -19,9 +19,12 @@
       {
         "content": "1020308",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TRZMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Triticum monococcum",
-  "eppoCode": "TRZMO"
+  "botanicalName": "Triticum monococcum"
 }

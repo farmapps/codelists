@@ -18,9 +18,12 @@
       {
         "content": "3041868",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ANTNO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Anthemis nobilis",
-  "eppoCode": "ANTNO"
+  "botanicalName": "Anthemis nobilis"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042029",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RAOAU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Raoulia australis",
-  "eppoCode": "RAOAU"
+  "botanicalName": "Raoulia australis"
 }

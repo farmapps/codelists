@@ -18,9 +18,12 @@
       {
         "content": "3010335",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CUFRO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Clusia rosea",
-  "eppoCode": "CUFRO"
+  "botanicalName": "Clusia rosea"
 }

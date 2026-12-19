@@ -18,9 +18,12 @@
       {
         "content": "3040783",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZIPJU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ziziphus jujuba",
-  "eppoCode": "ZIPJU"
+  "botanicalName": "Ziziphus jujuba"
 }

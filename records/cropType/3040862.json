@@ -18,9 +18,12 @@
       {
         "content": "3040862",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TAAGA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Tamarix gallica",
-  "eppoCode": "TAAGA"
+  "botanicalName": "Tamarix gallica"
 }

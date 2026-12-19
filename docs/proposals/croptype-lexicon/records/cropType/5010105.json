@@ -21,6 +21,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "MLSOF",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006061",
         "schemeId": "gs1-gpc"
       }
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "51"
   },
-  "botanicalName": "Melissa officinalis",
-  "eppoCode": "MLSOF"
+  "botanicalName": "Melissa officinalis"
 }

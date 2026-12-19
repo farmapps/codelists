@@ -18,9 +18,12 @@
       {
         "content": "3041203",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LONTA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lonicera tatarica",
-  "eppoCode": "LONTA"
+  "botanicalName": "Lonicera tatarica"
 }

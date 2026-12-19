@@ -18,6 +18,10 @@
       {
         "content": "3041860",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POLAP",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Bistorta amplexicaulis",
-  "eppoCode": "POLAP"
+  "botanicalName": "Bistorta amplexicaulis"
 }

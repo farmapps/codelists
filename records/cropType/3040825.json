@@ -18,9 +18,12 @@
       {
         "content": "3040825",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ARLEL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aralia elata",
-  "eppoCode": "ARLEL"
+  "botanicalName": "Aralia elata"
 }

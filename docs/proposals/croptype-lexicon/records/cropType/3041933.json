@@ -18,6 +18,10 @@
       {
         "content": "3041933",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VESCH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Verbascum chaixii",
-  "eppoCode": "VESCH"
+  "botanicalName": "Verbascum chaixii"
 }

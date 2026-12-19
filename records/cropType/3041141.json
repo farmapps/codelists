@@ -18,9 +18,12 @@
       {
         "content": "3041141",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYRVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Syringa vulgaris",
-  "eppoCode": "SYRVU"
+  "botanicalName": "Syringa vulgaris"
 }

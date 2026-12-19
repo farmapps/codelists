@@ -18,6 +18,10 @@
       {
         "content": "3041671",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABGIT",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Arum italicum",
-  "eppoCode": "ABGIT"
+  "botanicalName": "Arum italicum"
 }

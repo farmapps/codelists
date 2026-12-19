@@ -18,9 +18,12 @@
       {
         "content": "3040552",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LOBER",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Lobelia erinus",
-  "eppoCode": "LOBER"
+  "botanicalName": "Lobelia erinus"
 }

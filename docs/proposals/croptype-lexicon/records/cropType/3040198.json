@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "LEJSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10003290",
         "schemeId": "gs1-gpc"
       }
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropGroup",
     "content": "34"
   },
-  "botanicalName": "Leucojum sp",
-  "eppoCode": "LEJSS"
+  "botanicalName": "Leucojum sp"
 }

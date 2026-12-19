@@ -18,9 +18,12 @@
       {
         "content": "3010193",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRIME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fritillaria meleagris",
-  "eppoCode": "FRIME"
+  "botanicalName": "Fritillaria meleagris"
 }

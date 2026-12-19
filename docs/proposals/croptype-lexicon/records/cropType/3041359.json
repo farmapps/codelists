@@ -18,6 +18,10 @@
       {
         "content": "3041359",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CNMJA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Chaenomeles japonica",
-  "eppoCode": "CNMJA"
+  "botanicalName": "Chaenomeles japonica"
 }

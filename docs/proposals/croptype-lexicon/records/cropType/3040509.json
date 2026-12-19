@@ -18,6 +18,10 @@
       {
         "content": "3040509",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PORGR",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "321"
   },
-  "botanicalName": "Portulaca grandiflora",
-  "eppoCode": "PORGR"
+  "botanicalName": "Portulaca grandiflora"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3041970",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LINPU",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Linaria purpurea",
-  "eppoCode": "LINPU"
+  "botanicalName": "Linaria purpurea"
 }

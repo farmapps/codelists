@@ -18,6 +18,10 @@
       {
         "content": "3041007",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ACRPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Acer pensylvanicum",
-  "eppoCode": "ACRPE"
+  "botanicalName": "Acer pensylvanicum"
 }

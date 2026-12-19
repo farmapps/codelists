@@ -18,6 +18,10 @@
       {
         "content": "3040917",
         "schemeId": "cl263"
+      },
+      {
+        "content": "IUBCH",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Jubaea chilensis",
-  "eppoCode": "IUBCH"
+  "botanicalName": "Jubaea chilensis"
 }

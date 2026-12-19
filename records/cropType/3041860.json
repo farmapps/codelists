@@ -18,9 +18,12 @@
       {
         "content": "3041860",
         "schemeId": "cl263"
+      },
+      {
+        "content": "POLAP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Bistorta amplexicaulis",
-  "eppoCode": "POLAP"
+  "botanicalName": "Bistorta amplexicaulis"
 }

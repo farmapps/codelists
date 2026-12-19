@@ -18,9 +18,12 @@
       {
         "content": "3041580",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DCTSP",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dicentra spectabilis",
-  "eppoCode": "DCTSP"
+  "botanicalName": "Dicentra spectabilis"
 }

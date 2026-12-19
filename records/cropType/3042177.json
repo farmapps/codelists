@@ -18,9 +18,12 @@
       {
         "content": "3042177",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HYDVU",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Hydrocotyle vulgaris",
-  "eppoCode": "HYDVU"
+  "botanicalName": "Hydrocotyle vulgaris"
 }

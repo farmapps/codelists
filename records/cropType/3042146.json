@@ -18,9 +18,12 @@
       {
         "content": "3042146",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GUATI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gunnera tinctoria",
-  "eppoCode": "GUATI"
+  "botanicalName": "Gunnera tinctoria"
 }

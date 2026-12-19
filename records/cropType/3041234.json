@@ -18,9 +18,12 @@
       {
         "content": "3041234",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CTTHO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cotoneaster horizontalis",
-  "eppoCode": "CTTHO"
+  "botanicalName": "Cotoneaster horizontalis"
 }

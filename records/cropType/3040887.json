@@ -18,9 +18,12 @@
       {
         "content": "3040887",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AECPV",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Aesculus pavia",
-  "eppoCode": "AECPV"
+  "botanicalName": "Aesculus pavia"
 }

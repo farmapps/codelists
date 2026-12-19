@@ -18,9 +18,12 @@
       {
         "content": "3040939",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HUMJA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Humulus scandens",
-  "eppoCode": "HUMJA"
+  "botanicalName": "Humulus scandens"
 }

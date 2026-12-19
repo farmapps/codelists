@@ -18,9 +18,12 @@
       {
         "content": "3041362",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PIUPF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Pinus parviflora",
-  "eppoCode": "PIUPF"
+  "botanicalName": "Pinus parviflora"
 }

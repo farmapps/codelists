@@ -18,6 +18,10 @@
       {
         "content": "3041600",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RANAC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Ranunculus acris",
-  "eppoCode": "RANAC"
+  "botanicalName": "Ranunculus acris"
 }

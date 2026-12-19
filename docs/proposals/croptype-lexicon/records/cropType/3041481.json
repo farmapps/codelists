@@ -18,6 +18,10 @@
       {
         "content": "3041481",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AAONA",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Aconitum napellus",
-  "eppoCode": "AAONA"
+  "botanicalName": "Aconitum napellus"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3041752",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CEGPL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ceratostigma plumbaginoides",
-  "eppoCode": "CEGPL"
+  "botanicalName": "Ceratostigma plumbaginoides"
 }

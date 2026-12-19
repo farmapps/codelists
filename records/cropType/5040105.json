@@ -19,9 +19,12 @@
       {
         "content": "5040105",
         "schemeId": "cl263"
+      },
+      {
+        "content": "STIMO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Satureja montana",
-  "eppoCode": "STIMO"
+  "botanicalName": "Satureja montana"
 }

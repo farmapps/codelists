@@ -18,9 +18,12 @@
       {
         "content": "3010236",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ISOAX",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Isotoma axillaris",
-  "eppoCode": "ISOAX"
+  "botanicalName": "Isotoma axillaris"
 }

@@ -18,6 +18,10 @@
       {
         "content": "3040796",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SYRPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Syringa pekinensis",
-  "eppoCode": "SYRPE"
+  "botanicalName": "Syringa pekinensis"
 }

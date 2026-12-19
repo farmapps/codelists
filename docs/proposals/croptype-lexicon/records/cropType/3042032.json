@@ -18,6 +18,10 @@
       {
         "content": "3042032",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GYCGL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Glycyrrhiza glabra",
-  "eppoCode": "GYCGL"
+  "botanicalName": "Glycyrrhiza glabra"
 }

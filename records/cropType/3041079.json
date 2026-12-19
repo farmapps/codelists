@@ -18,9 +18,12 @@
       {
         "content": "3041079",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PAQED",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Passiflora edulis",
-  "eppoCode": "PAQED"
+  "botanicalName": "Passiflora edulis"
 }

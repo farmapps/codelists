@@ -18,9 +18,12 @@
       {
         "content": "3042092",
         "schemeId": "cl263"
+      },
+      {
+        "content": "TYHMI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Typha minima",
-  "eppoCode": "TYHMI"
+  "botanicalName": "Typha minima"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3042073",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SCZCO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Schizostylis coccinea",
-  "eppoCode": "SCZCO"
+  "botanicalName": "Schizostylis coccinea"
 }

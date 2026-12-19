@@ -18,6 +18,10 @@
       {
         "content": "3041759",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MAZRE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Mazus reptans",
-  "eppoCode": "MAZRE"
+  "botanicalName": "Mazus reptans"
 }

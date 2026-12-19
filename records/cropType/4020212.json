@@ -19,9 +19,12 @@
       {
         "content": "4020212",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SAMSS",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Sambucus sp",
-  "eppoCode": "SAMSS"
+  "botanicalName": "Sambucus sp"
 }

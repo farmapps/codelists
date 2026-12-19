@@ -19,9 +19,12 @@
       {
         "content": "4030125",
         "schemeId": "cl263"
+      },
+      {
+        "content": "DMCLO",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Dimocarpus longan",
-  "eppoCode": "DMCLO"
+  "botanicalName": "Dimocarpus longan"
 }

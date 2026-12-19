@@ -19,9 +19,12 @@
       {
         "content": "4020101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRAAN",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fragaria sp",
-  "eppoCode": "FRAAN"
+  "botanicalName": "Fragaria sp"
 }

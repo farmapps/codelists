@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "FATJA",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006539",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Fatsia japonica",
-  "eppoCode": "FATJA"
+  "botanicalName": "Fatsia japonica"
 }

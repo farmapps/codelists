@@ -18,9 +18,12 @@
       {
         "content": "3042181",
         "schemeId": "cl263"
+      },
+      {
+        "content": "RUMHY",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Rumex hydrolapathum",
-  "eppoCode": "RUMHY"
+  "botanicalName": "Rumex hydrolapathum"
 }

@@ -18,9 +18,12 @@
       {
         "content": "3040715",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ABUME",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Abutilon megapotamicum",
-  "eppoCode": "ABUME"
+  "botanicalName": "Abutilon megapotamicum"
 }

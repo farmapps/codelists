@@ -18,9 +18,12 @@
       {
         "content": "3041657",
         "schemeId": "cl263"
+      },
+      {
+        "content": "PCIBI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Platycerium bifurcatum",
-  "eppoCode": "PCIBI"
+  "botanicalName": "Platycerium bifurcatum"
 }

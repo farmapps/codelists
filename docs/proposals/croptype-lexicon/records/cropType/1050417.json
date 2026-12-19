@@ -19,6 +19,10 @@
       {
         "content": "1050417",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MLISC",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "154"
   },
-  "botanicalName": "Milium vernale",
-  "eppoCode": "MLISC"
+  "botanicalName": "Milium vernale"
 }

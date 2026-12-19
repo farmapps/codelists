@@ -18,9 +18,12 @@
       {
         "content": "3041450",
         "schemeId": "cl263"
+      },
+      {
+        "content": "OPGAZ",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Ophioglossum azoricum",
-  "eppoCode": "OPGAZ"
+  "botanicalName": "Ophioglossum azoricum"
 }

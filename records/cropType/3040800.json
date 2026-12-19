@@ -18,9 +18,12 @@
       {
         "content": "3040800",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LIRCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Liriodendron chinense",
-  "eppoCode": "LIRCH"
+  "botanicalName": "Liriodendron chinense"
 }

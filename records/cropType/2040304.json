@@ -19,9 +19,12 @@
       {
         "content": "2040304",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BRSCH",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brassica chinensis",
-  "eppoCode": "BRSCH"
+  "botanicalName": "Brassica chinensis"
 }

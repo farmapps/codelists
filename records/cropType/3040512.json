@@ -18,9 +18,12 @@
       {
         "content": "3040512",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ZIIPA",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Zinnia peruviana",
-  "eppoCode": "ZIIPA"
+  "botanicalName": "Zinnia peruviana"
 }

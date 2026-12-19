@@ -18,9 +18,12 @@
       {
         "content": "3041243",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MEQGL",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Metasequoia glyptostroboides",
-  "eppoCode": "MEQGL"
+  "botanicalName": "Metasequoia glyptostroboides"
 }

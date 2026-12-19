@@ -19,6 +19,10 @@
       {
         "content": "2060202",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALLAS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -34,6 +38,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "262"
   },
-  "botanicalName": "Allium cepa var. aggregatum",
-  "eppoCode": "ALLAS"
+  "botanicalName": "Allium cepa var. aggregatum"
 }

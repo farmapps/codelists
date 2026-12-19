@@ -18,9 +18,12 @@
       {
         "content": "3042157",
         "schemeId": "cl263"
+      },
+      {
+        "content": "ALSGR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Alisma gramineum",
-  "eppoCode": "ALSGR"
+  "botanicalName": "Alisma gramineum"
 }

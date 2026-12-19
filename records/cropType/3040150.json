@@ -18,9 +18,12 @@
       {
         "content": "3040150",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GALOD",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Galium odoratum",
-  "eppoCode": "GALOD"
+  "botanicalName": "Galium odoratum"
 }

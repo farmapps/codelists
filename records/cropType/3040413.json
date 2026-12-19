@@ -18,9 +18,12 @@
       {
         "content": "3040413",
         "schemeId": "cl263"
+      },
+      {
+        "content": "BCHIB",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Brachyscome iberidifolia",
-  "eppoCode": "BCHIB"
+  "botanicalName": "Brachyscome iberidifolia"
 }

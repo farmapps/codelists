@@ -18,9 +18,12 @@
       {
         "content": "3041805",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VESPC",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Verbascum phoeniceum",
-  "eppoCode": "VESPC"
+  "botanicalName": "Verbascum phoeniceum"
 }

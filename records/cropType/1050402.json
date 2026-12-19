@@ -19,9 +19,12 @@
       {
         "content": "1050402",
         "schemeId": "cl263"
+      },
+      {
+        "content": "CYXCR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Cynosurus cristatus",
-  "eppoCode": "CYXCR"
+  "botanicalName": "Cynosurus cristatus"
 }

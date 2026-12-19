@@ -18,6 +18,10 @@
       {
         "content": "3010224",
         "schemeId": "cl263"
+      },
+      {
+        "content": "HCJNS",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Hyacinthoides non-scripta",
-  "eppoCode": "HCJNS"
+  "botanicalName": "Hyacinthoides non-scripta"
 }

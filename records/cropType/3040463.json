@@ -18,9 +18,12 @@
       {
         "content": "3040463",
         "schemeId": "cl263"
+      },
+      {
+        "content": "VEBRI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Verbena rigida",
-  "eppoCode": "VEBRI"
+  "botanicalName": "Verbena rigida"
 }

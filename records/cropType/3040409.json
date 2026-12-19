@@ -18,9 +18,12 @@
       {
         "content": "3040409",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AGOGI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Agrostemma githago",
-  "eppoCode": "AGOGI"
+  "botanicalName": "Agrostemma githago"
 }

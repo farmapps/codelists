@@ -18,9 +18,12 @@
       {
         "content": "3041501",
         "schemeId": "cl263"
+      },
+      {
+        "content": "FRAVE",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Fragaria vesca",
-  "eppoCode": "FRAVE"
+  "botanicalName": "Fragaria vesca"
 }

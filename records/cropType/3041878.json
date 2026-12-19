@@ -18,9 +18,12 @@
       {
         "content": "3041878",
         "schemeId": "cl263"
+      },
+      {
+        "content": "LUUPI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Luzula pilosa",
-  "eppoCode": "LUUPI"
+  "botanicalName": "Luzula pilosa"
 }

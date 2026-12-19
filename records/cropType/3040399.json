@@ -18,9 +18,12 @@
       {
         "content": "3040399",
         "schemeId": "cl263"
+      },
+      {
+        "content": "MOACI",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Monarda citriodora",
-  "eppoCode": "MOACI"
+  "botanicalName": "Monarda citriodora"
 }

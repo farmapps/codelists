@@ -18,6 +18,10 @@
       {
         "content": "3041907",
         "schemeId": "cl263"
+      },
+      {
+        "content": "SPTPE",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Spartina pectinata",
-  "eppoCode": "SPTPE"
+  "botanicalName": "Spartina pectinata"
 }

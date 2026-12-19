@@ -18,6 +18,10 @@
       {
         "content": "3041703",
         "schemeId": "cl263"
+      },
+      {
+        "content": "THCMI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "341"
   },
-  "botanicalName": "Thalictrum minus",
-  "eppoCode": "THCMI"
+  "botanicalName": "Thalictrum minus"
 }

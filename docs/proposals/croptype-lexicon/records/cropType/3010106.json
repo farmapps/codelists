@@ -20,6 +20,10 @@
         "schemeId": "cl263"
       },
       {
+        "content": "NARSS",
+        "schemeId": "eppo"
+      },
+      {
         "content": "10006667",
         "schemeId": "gs1-gpc"
       }
@@ -37,6 +41,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Narcissus sp",
-  "eppoCode": "NARSS"
+  "botanicalName": "Narcissus sp"
 }

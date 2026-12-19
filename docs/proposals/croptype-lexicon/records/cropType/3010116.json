@@ -18,6 +18,10 @@
       {
         "content": "3010116",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GLOSI",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "311"
   },
-  "botanicalName": "Gloriosa superba",
-  "eppoCode": "GLOSI"
+  "botanicalName": "Gloriosa superba"
 }

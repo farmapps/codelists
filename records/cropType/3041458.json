@@ -18,9 +18,12 @@
       {
         "content": "3041458",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GERPR",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Geranium pratense",
-  "eppoCode": "GERPR"
+  "botanicalName": "Geranium pratense"
 }

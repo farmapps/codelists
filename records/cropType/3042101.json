@@ -18,9 +18,12 @@
       {
         "content": "3042101",
         "schemeId": "cl263"
+      },
+      {
+        "content": "GRIOF",
+        "schemeId": "eppo"
       }
     ]
   },
-  "botanicalName": "Gratiola officinalis",
-  "eppoCode": "GRIOF"
+  "botanicalName": "Gratiola officinalis"
 }

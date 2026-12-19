@@ -18,6 +18,10 @@
       {
         "content": "3040908",
         "schemeId": "cl263"
+      },
+      {
+        "content": "AILAL",
+        "schemeId": "eppo"
       }
     ]
   },
@@ -33,6 +37,5 @@
     "listId": "nl.agroconnect.codelist.cropSubgroup",
     "content": "331"
   },
-  "botanicalName": "Ailanthus altissima",
-  "eppoCode": "AILAL"
+  "botanicalName": "Ailanthus altissima"
 }
