@@ -1304,7 +1304,9 @@
    "lexicon": "cropTypeVariety",
    "title": "Crop type and variety",
    "file": "CL264.GewassenRassen.v2026p14.xlsx",
-   "key": "{Code gewas (EDI-Teelt), CL263}_{Code ras (EDI-Teelt), CL232}",
+   "integer_key": [["Code gewas (EDI-Teelt), CL263", 7], ["Code ras (EDI-Teelt), CL232", 5]],
+   "localized": false,
+   "third_party_ids": false,
    "extra": {
     "cropType": {
      "col": "Code gewas (EDI-Teelt), CL263",

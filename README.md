@@ -245,7 +245,11 @@ The tests run `spacepub` against an in-memory fake PDS, with both publish method
 For now both are limited to the collections of the code lists in `docs/min clset.txt`.
 That list also names mapping tables (CL290, CL296, CL421, CL510, CL889). They are not
 converted, so they have no collection. CL264 (crop type × variety) is converted, as
-`cropTypeVariety`: one record per pair, keyed `<crop type>_<variety>`, with references to both. When a list is added to the set, add its
+`cropTypeVariety`: one record per pair, with references to both. It is only there to limit
+the varieties an app offers for a crop; records refer to the variety itself (`cropVariety`),
+never to a pair. So a pair has no code of its own: its record key is an integer made of the
+crop type and the variety code (8000028 and 17983 give `800002817983`), which doesn't change
+when rows are added, and it has no `thirdPartyIds`, translations or description. When a list is added to the set, add its
 collection to both files.
 
 ## Publishing

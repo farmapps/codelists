@@ -1,0 +1,16 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "104010415097",
+    "name": "Lotus",
+    "added": "2020-09-28T00:00:00Z"
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1040104"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "15097"
+  }
+}

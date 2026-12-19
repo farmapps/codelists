@@ -1,0 +1,17 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "102030110000",
+    "name": "Ras onbekend",
+    "added": "2012-12-13T00:00:00Z",
+    "modified": "2020-09-18T00:00:00Z"
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1020301"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "10000"
+  }
+}

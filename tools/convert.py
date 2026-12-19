@@ -26,6 +26,14 @@ Configuration per list (tools/codelists.json, "lists" -> "CLnnn"):
   duplicates   "current" (default: identical repeats are merged; on conflict an entry
                that is not deleted wins, else the first; conflicts are reported) or "error"
   key          may reference mapped extra properties as {@property}
+  integer_key  [[column spec, digits], ...]: the record key is an integer made of these
+               columns, each zero-padded to its number of digits (CL264: crop type 7 and
+               variety 5, so 8000028 and 17983 give 800002817983). It doesn't change when
+               rows are added or reordered. A value that isn't a number or has more digits
+               stops the conversion. Replaces key.
+  localized    false: no localized names (the name is the first of en, nl, de, fr)
+  third_party_ids  false: no thirdPartyIds, for lists whose entries have no code of their
+               own, such as mapping tables (CL264)
   listid       false when the sheet has no list id column (default: rows are only taken
                when their list id matches the list)
   listid_also  extra list ids accepted in the list id column (typos in the source)
@@ -134,6 +142,17 @@ def normalise_code(code):
     if re.fullmatch(r'\d+\.0', code):
         code = code[:-2]
     return code
+
+
+def integer_key(cl, sheet, r, parts):
+    """The integer record key of row r: the columns of parts, each zero-padded to its digits."""
+    key = ''
+    for spec, digits in parts:
+        v = sheet.value(r, spec)
+        if not re.fullmatch(r'\d+', v) or len(v.lstrip('0') or '0') > digits:
+            raise ValueError(f'{cl}: {v!r} in {spec!r} is not a number of at most {digits} digits')
+        key += v.lstrip('0').rjust(digits, '0')
+    return str(int(key))
 
 
 def to_rkey(code):
@@ -383,6 +402,8 @@ def convert(cl, cfg, zf, units, overview, tmp):
             raw_key = keys[code]
             if to_rkey(raw_key) != raw_key or re.fullmatch(r'\d+', raw_key):
                 raise ValueError(f'{cl}: {raw_key!r} (code {code!r}) is not a readable record key')
+        elif cfg.get('integer_key'):
+            raw_key = integer_key(cl, sheet, r, cfg['integer_key'])
         elif cfg.get('key'):
             key_spec = cfg['key']
             for prop, x in extra.items():  # {@prop}: mapped value of an extra property
@@ -433,12 +454,12 @@ def convert(cl, cfg, zf, units, overview, tmp):
                 if lang == notes_lang and f['notes']:
                     loc['description'] = truncate(f['notes'], 300)
                 localized.append(loc)
-        if localized:
+        if localized and cfg.get('localized', True):
             entry['localized'] = localized
         source_code = code
         if f.get('added_entry') and keys:
             source_code = cfg['add'][code].get('code')  # None until the code is assigned
-        if source_code:
+        if source_code and cfg.get('third_party_ids', True):
             entry['thirdPartyIds'] = [{'content': source_code.replace('|', ''), 'schemeId': cl.lower()}]
         record = {'$type': f"{NSID_PREFIX}.{cfg['lexicon']}", 'listEntry': entry}
 
@@ -498,6 +519,8 @@ def convert(cl, cfg, zf, units, overview, tmp):
         used.update(composition_columns(sheet, composition))
     if cfg.get('key'):
         used.update(sheet.used(re.sub(r'\{@[^}]+\}', '', cfg['key'])))
+    for spec, _ in cfg.get('integer_key', []):
+        used.update(sheet.used(spec))
     unused = [h for i, h in enumerate(sheet.rows[sheet.header_row]) if h.strip() and i not in used]
     report['unused'] = unused
     report['sheet'] = sheet
@@ -592,6 +615,13 @@ def write_report(results, skipped_lists, config):
             notes.append(f"rows marked with list id {', '.join(cfg['listid_also'])} included (typo in the source)")
         if rep['keyed']:
             notes.append(f"readable record keys (keys), the code is in thirdPartyIds")
+        if cfg.get('integer_key'):
+            notes.append('integer record keys: ' + ' + '.join(f"{re.sub(r'[,(].*', '', c).strip()} ({n} digits)"
+                                                             for c, n in cfg['integer_key']))
+        if cfg.get('third_party_ids') is False:
+            notes.append('no thirdPartyIds')
+        if cfg.get('localized') is False:
+            notes.append('no localized names')
         if rep['rkey_changed']:
             notes.append(f"{rep['rkey_changed']} codes changed to fit the record key syntax")
         if rep['fallback_added']:

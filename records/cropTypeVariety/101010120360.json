@@ -1,0 +1,17 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "101010120360",
+    "name": "Beyonce",
+    "added": "2020-08-11T00:00:00Z",
+    "modified": "2025-03-12T00:00:00Z"
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20360"
+  }
+}

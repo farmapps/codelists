@@ -1,0 +1,17 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "402010120071",
+    "name": "Charger",
+    "added": "2018-08-24T00:00:00Z",
+    "deleted": "2018-08-31T00:00:00Z"
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "4020101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "20071"
+  }
+}

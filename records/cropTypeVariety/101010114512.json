@@ -1,0 +1,17 @@
+{
+  "$type": "nl.agroconnect.codelist.cropTypeVariety",
+  "listEntry": {
+    "entryId": "101010114512",
+    "name": "Kelly",
+    "added": "2019-07-14T00:00:00Z",
+    "modified": "2025-05-22T00:00:00Z"
+  },
+  "cropType": {
+    "listId": "nl.agroconnect.codelist.cropType",
+    "content": "1010101"
+  },
+  "cropVariety": {
+    "listId": "nl.agroconnect.codelist.cropVariety",
+    "content": "14512"
+  }
+}
