@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPNELE",
-    "name": "NEL ELOS prd",
+    "name": "NEL ELOS product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NEL ELOS prd"
+      },
+      {
+        "lang": "de",
+        "name": "NEL ELOS Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "ENL ELOS produit"
       }
     ],
     "thirdPartyIds": [

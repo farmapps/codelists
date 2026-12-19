@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "979",
-    "name": "Lelie, overige bloemkwekerijgewassen",
+    "name": "Lily, other floriculture crops",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Lelie, overige bloemkwekerijgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Lilie, sonstige Blumenkulturen"
+      },
+      {
+        "lang": "fr",
+        "name": "Lis, autres cultures florales"
       }
     ],
     "thirdPartyIds": [

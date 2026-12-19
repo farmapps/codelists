@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoUseTitle",
   "listEntry": {
     "entryId": "12",
-    "name": "Geliberaliseerde pacht, langer dan 6 jaar",
+    "name": "Liberalised lease, longer than 6 years",
     "added": "2014-11-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Geliberaliseerde pacht, langer dan 6 jaar"
+      },
+      {
+        "lang": "de",
+        "name": "Liberalisierte Pacht, länger als 6 Jahre"
+      },
+      {
+        "lang": "fr",
+        "name": "Bail libéralisé, plus de 6 ans"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1921",
-    "name": "Graszoden",
+    "name": "Turf",
     "added": "2005-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Graszoden"
+      },
+      {
+        "lang": "de",
+        "name": "Rollrasen"
+      },
+      {
+        "lang": "fr",
+        "name": "Gazon en plaques"
       }
     ],
     "thirdPartyIds": [

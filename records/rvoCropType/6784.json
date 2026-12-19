@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6784",
-    "name": "Roodzwenkgras, graszaad",
+    "name": "Red fescue, grass seed",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Roodzwenkgras, graszaad"
+      },
+      {
+        "lang": "de",
+        "name": "Rotschwingel, Grassamen"
+      },
+      {
+        "lang": "fr",
+        "name": "Fétuque rouge, semences de graminées"
       }
     ],
     "thirdPartyIds": [

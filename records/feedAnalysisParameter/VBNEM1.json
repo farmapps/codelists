@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNEM1",
-    "name": "NEMaint 1x USA DS",
+    "name": "NEMaint 1x USA DM",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NEMaint 1x USA DS"
+      },
+      {
+        "lang": "de",
+        "name": "NEMaint 1x USA TS"
+      },
+      {
+        "lang": "fr",
+        "name": "ENentretien 1x USA MS"
       }
     ],
     "thirdPartyIds": [

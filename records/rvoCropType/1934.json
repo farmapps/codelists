@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1934",
-    "name": "Sjalotten",
+    "name": "Shallots",
     "added": "2019-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Sjalotten"
+      },
+      {
+        "lang": "de",
+        "name": "Schalotten"
+      },
+      {
+        "lang": "fr",
+        "name": "Échalotes"
       }
     ],
     "thirdPartyIds": [

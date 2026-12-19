@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "374",
-    "name": "Schimmel/bacterie-ratio",
+    "name": "Fungi/bacteria ratio",
     "added": "2020-07-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Schimmel/bacterie-ratio"
+      },
+      {
+        "lang": "de",
+        "name": "Pilz/Bakterien-Verhältnis"
+      },
+      {
+        "lang": "fr",
+        "name": "Rapport champignons/bactéries"
       }
     ],
     "thirdPartyIds": [

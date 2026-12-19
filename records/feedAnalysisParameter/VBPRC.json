@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPRC",
-    "name": "Ruwe celstof in %",
+    "name": "Crude fibre in %",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruwe celstof in %"
+      },
+      {
+        "lang": "de",
+        "name": "Rohfaser in %"
+      },
+      {
+        "lang": "fr",
+        "name": "Cellulose brute en %"
       }
     ],
     "thirdPartyIds": [

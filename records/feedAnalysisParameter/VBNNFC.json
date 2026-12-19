@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNNFC",
-    "name": "Non Fiber Carbohydrates NFC",
+    "name": "Non-fibre carbohydrates NFC",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Non Fiber Carbohydrates NFC"
+      },
+      {
+        "lang": "de",
+        "name": "Nicht-Faser-Kohlenhydrate NFC"
+      },
+      {
+        "lang": "fr",
+        "name": "Glucides non fibreux NFC"
       }
     ],
     "thirdPartyIds": [

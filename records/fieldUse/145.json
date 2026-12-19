@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "145",
-    "name": "Vermeerdering fijnbollige cultivars",
+    "name": "Propagation of small-bulb cultivars",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vermeerdering fijnbollige cultivars"
+      },
+      {
+        "lang": "de",
+        "name": "Vermehrung kleinzwiebeliger Sorten"
+      },
+      {
+        "lang": "fr",
+        "name": "Multiplication de cultivars à petits bulbes"
       }
     ],
     "thirdPartyIds": [

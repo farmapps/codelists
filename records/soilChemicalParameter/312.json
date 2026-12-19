@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "312",
-    "name": "IJzer (Fe)",
+    "name": "Iron (Fe)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "IJzer (Fe)"
+      },
+      {
+        "lang": "de",
+        "name": "Eisen (Fe)"
+      },
+      {
+        "lang": "fr",
+        "name": "Fer (Fe)"
       }
     ],
     "thirdPartyIds": [

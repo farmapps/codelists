@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPFOS7",
-    "name": "FOSp prd",
+    "name": "FOSp product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "FOSp prd"
+      },
+      {
+        "lang": "de",
+        "name": "FOSp Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "FOSp produit"
       }
     ],
     "thirdPartyIds": [

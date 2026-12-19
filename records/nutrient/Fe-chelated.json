@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "Fe-chelated",
-    "name": "Fe-totaal gecheleerd",
+    "name": "Fe-total chelated",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fe-totaal gecheleerd"
+      },
+      {
+        "lang": "de",
+        "name": "Fe-gesamt chelatiert"
+      },
+      {
+        "lang": "fr",
+        "name": "Fe total chélaté"
       }
     ],
     "thirdPartyIds": [

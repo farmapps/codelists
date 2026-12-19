@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "605",
-    "name": "Pb-totaal",
+    "name": "Pb-total",
     "added": "2024-11-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Pb-totaal"
+      },
+      {
+        "lang": "de",
+        "name": "Pb-gesamt"
+      },
+      {
+        "lang": "fr",
+        "name": "Pb total"
       }
     ],
     "thirdPartyIds": [

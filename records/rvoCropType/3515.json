@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3515",
-    "name": "Klaver, Perzische",
+    "name": "Clover, Persian",
     "added": "2015-01-01T00:00:00Z",
     "deleted": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Klaver, Perzische"
+      },
+      {
+        "lang": "de",
+        "name": "Klee, Persischer"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle de Perse"
       }
     ],
     "thirdPartyIds": [

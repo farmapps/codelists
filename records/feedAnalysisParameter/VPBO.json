@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPBO",
-    "name": "Borium product",
+    "name": "Boron product",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Borium product"
+      },
+      {
+        "lang": "de",
+        "name": "Bor Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Bore produit"
       }
     ],
     "thirdPartyIds": [

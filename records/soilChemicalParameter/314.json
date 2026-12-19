@@ -2,11 +2,19 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "314",
-    "name": "Silicium (Si)",
+    "name": "Silicon (Si)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
+        "name": "Silicium (Si)"
+      },
+      {
+        "lang": "de",
+        "name": "Silizium (Si)"
+      },
+      {
+        "lang": "fr",
         "name": "Silicium (Si)"
       }
     ],

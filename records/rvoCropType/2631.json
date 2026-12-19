@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2631",
-    "name": "Griendje",
+    "name": "Small osier bed",
     "added": "2009-05-15T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Griendje"
+      },
+      {
+        "lang": "de",
+        "name": "Kleine Weidenpflanzung"
+      },
+      {
+        "lang": "fr",
+        "name": "Petite oseraie"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860600",
-    "name": "Plaatsaanduiding behandeling",
+    "name": "Treatment location",
     "added": "2021-06-02T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Plaatsaanduiding behandeling"
+      },
+      {
+        "lang": "de",
+        "name": "Ortsangabe der Behandlung"
+      },
+      {
+        "lang": "fr",
+        "name": "Emplacement du traitement"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMZ",
-    "name": "Kuilkenner: Melkzuur (berekend)",
+    "name": "Kuilkenner: Lactic acid (calculated)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kuilkenner: Melkzuur (berekend)"
+      },
+      {
+        "lang": "de",
+        "name": "Kuilkenner: Milchsäure (berechnet)"
+      },
+      {
+        "lang": "fr",
+        "name": "Kuilkenner: Acide lactique (calculé)"
       }
     ],
     "thirdPartyIds": [

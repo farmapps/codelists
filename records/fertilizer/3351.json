@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fertilizer",
   "listEntry": {
     "entryId": "3351",
-    "name": "Caviar manure",
+    "name": "Guinea pig manure",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Caviamest"
+      },
+      {
+        "lang": "de",
+        "name": "Meerschweinchenmist"
+      },
+      {
+        "lang": "fr",
+        "name": "Fumier de cochon d'Inde"
       }
     ],
     "thirdPartyIds": [

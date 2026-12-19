@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "794",
-    "name": "Woudbomen met korte omlooptijd (excl. Wilgenhakhout)",
+    "name": "Short rotation forestry (excl. willow coppice)",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Woudbomen met korte omlooptijd (excl. Wilgenhakhout)"
+      },
+      {
+        "lang": "de",
+        "name": "Kurzumtriebsplantagen (ohne Weidenniederwald)"
+      },
+      {
+        "lang": "fr",
+        "name": "Taillis à courte rotation (hors taillis de saules)"
       }
     ],
     "thirdPartyIds": [

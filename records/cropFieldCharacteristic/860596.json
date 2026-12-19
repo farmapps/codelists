@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860596",
-    "name": "Interne naam ruwvoer kuil.",
+    "name": "Internal name of forage silage clamp",
     "added": "2021-01-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Interne naam ruwvoer kuil."
+      },
+      {
+        "lang": "de",
+        "name": "Interner Name des Grundfuttersilos"
+      },
+      {
+        "lang": "fr",
+        "name": "Nom interne du silo de fourrage"
       }
     ],
     "thirdPartyIds": [

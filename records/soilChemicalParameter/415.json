@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "415",
-    "name": "Cl-plantbeschikbaar",
+    "name": "Cl-plant-available",
     "added": "2020-10-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Cl-plantbeschikbaar"
+      },
+      {
+        "lang": "de",
+        "name": "Cl-pflanzenverfügbar"
+      },
+      {
+        "lang": "fr",
+        "name": "Cl assimilable"
       }
     ],
     "thirdPartyIds": [

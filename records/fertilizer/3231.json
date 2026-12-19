@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fertilizer",
   "listEntry": {
     "entryId": "3231",
-    "name": "Gips",
+    "name": "Gypsum",
     "added": "2016-10-19T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gips"
+      },
+      {
+        "lang": "de",
+        "name": "Gips"
+      },
+      {
+        "lang": "fr",
+        "name": "Gypse"
       }
     ],
     "thirdPartyIds": [

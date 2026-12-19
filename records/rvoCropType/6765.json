@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6765",
-    "name": "Klaver, witte, klaverzaad",
+    "name": "Clover, white, clover seed",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Klaver, witte, klaverzaad"
+      },
+      {
+        "lang": "de",
+        "name": "Klee, Weiß-, Kleesamen"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle blanc, semences de trèfle"
       }
     ],
     "thirdPartyIds": [

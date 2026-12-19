@@ -4,10 +4,19 @@
     "entryId": "S-ws",
     "name": "S-ws",
     "added": "2013-01-08T00:00:00Z",
+    "modified": "2026-12-09T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "S-oplosbaar in water"
+      },
+      {
+        "lang": "de",
+        "name": "S-wasserlöslich"
+      },
+      {
+        "lang": "fr",
+        "name": "S soluble dans l'eau"
       }
     ],
     "thirdPartyIds": [
@@ -15,8 +24,7 @@
         "content": "22",
         "schemeId": "cl363"
       }
-    ],
-    "modified": "2026-12-09T00:00:00Z"
+    ]
   },
   "unit": {
     "listId": "nl.agroconnect.codelist.unit",

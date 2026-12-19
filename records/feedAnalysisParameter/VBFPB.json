@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBFPB",
-    "name": "Ned rund: Fermenteerbare P balans",
+    "name": "NL cattle: Fermentable P balance",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: Fermenteerbare P balans"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: Fermentierbare P-Bilanz"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: Bilan P fermentescible"
       }
     ],
     "thirdPartyIds": [

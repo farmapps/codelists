@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "248",
-    "name": "Blijvend grasland",
+    "name": "Permanent grassland",
     "added": "2024-03-25T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Blijvend grasland"
+      },
+      {
+        "lang": "de",
+        "name": "Dauergrünland"
+      },
+      {
+        "lang": "fr",
+        "name": "Prairie permanente"
       }
     ],
     "thirdPartyIds": [

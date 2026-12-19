@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDS",
-    "name": "Drogestof uit Lds+Vocht (standaard)",
+    "name": "Dry matter from air-dry matter + moisture (standard)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Drogestof uit Lds+Vocht (standaard)"
+      },
+      {
+        "lang": "de",
+        "name": "Trockensubstanz aus Lufttrockensubstanz + Feuchte (Standard)"
+      },
+      {
+        "lang": "fr",
+        "name": "Matière sèche à partir de la MS à l'air + humidité (standard)"
       }
     ],
     "thirdPartyIds": [

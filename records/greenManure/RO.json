@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "RO",
-    "name": "Rogge",
+    "name": "Rye",
     "added": "2025-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rogge"
+      },
+      {
+        "lang": "de",
+        "name": "Roggen"
+      },
+      {
+        "lang": "fr",
+        "name": "Seigle"
       }
     ],
     "thirdPartyIds": [

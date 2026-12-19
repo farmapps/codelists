@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2723",
-    "name": "Courgette, productie",
+    "name": "Courgette, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Courgette, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Zucchini, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Courgette, production"
       }
     ],
     "thirdPartyIds": [

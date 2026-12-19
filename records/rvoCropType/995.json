@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "995",
-    "name": "Amaryllis, droogbloemen",
+    "name": "Amaryllis, dried flowers",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Amaryllis, droogbloemen"
+      },
+      {
+        "lang": "de",
+        "name": "Amaryllis, Trockenblumen"
+      },
+      {
+        "lang": "fr",
+        "name": "Amaryllis, fleurs séchées"
       }
     ],
     "thirdPartyIds": [

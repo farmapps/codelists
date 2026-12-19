@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1073",
-    "name": "Rozenstruiken (incl, zaailingen en onderstammen), open grond",
+    "name": "Rose bushes (incl. seedlings and rootstocks), open field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rozenstruiken (incl, zaailingen en onderstammen), open grond"
+      },
+      {
+        "lang": "de",
+        "name": "Rosensträucher (inkl. Sämlinge und Unterlagen), Freiland"
+      },
+      {
+        "lang": "fr",
+        "name": "Rosiers (y compris semis et porte-greffes), plein champ"
       }
     ],
     "thirdPartyIds": [

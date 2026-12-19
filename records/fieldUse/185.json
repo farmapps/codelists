@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "185",
-    "name": "Bosui",
+    "name": "Bunching onion",
     "added": "2014-10-16T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bosui"
+      },
+      {
+        "lang": "de",
+        "name": "Bundzwiebel"
+      },
+      {
+        "lang": "fr",
+        "name": "Ciboule"
       }
     ],
     "thirdPartyIds": [

@@ -3,12 +3,23 @@
   "listEntry": {
     "entryId": "2339",
     "name": "Laying hen manure, dry (32)",
+    "description": "Source: Eurofins Agro",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Legkippenmest drog. (32)",
         "description": "Bron: Eurofins Agro"
+      },
+      {
+        "lang": "de",
+        "name": "Legehennenmist, trocken (32)",
+        "description": "Quelle: Eurofins Agro"
+      },
+      {
+        "lang": "fr",
+        "name": "Fientes de poules pondeuses, sèches (32)",
+        "description": "Source : Eurofins Agro"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "136",
-    "name": "Vermeerdering-TBM",
+    "name": "Propagation TBM",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vermeerdering-TBM"
+      },
+      {
+        "lang": "de",
+        "name": "Vermehrung TBM"
+      },
+      {
+        "lang": "fr",
+        "name": "Multiplication TBM"
       }
     ],
     "thirdPartyIds": [

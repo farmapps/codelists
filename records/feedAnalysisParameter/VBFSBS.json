@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBFSBS",
-    "name": "Schothorst: Ferm.tr.br. S Balans",
+    "name": "Schothorst: Fermentable S balance",
     "added": "2021-03-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Schothorst: Ferm.tr.br. S Balans"
+      },
+      {
+        "lang": "de",
+        "name": "Schothorst: Fermentierbare S-Bilanz"
+      },
+      {
+        "lang": "fr",
+        "name": "Schothorst: Bilan S fermentescible"
       }
     ],
     "thirdPartyIds": [

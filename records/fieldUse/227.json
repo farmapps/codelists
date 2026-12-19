@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "227",
-    "name": "Natuurlijk. Hoofdfunctie natuur",
+    "name": "Natural, main function nature",
     "added": "2016-03-03T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Natuurlijk. Hoofdfunctie natuur"
+      },
+      {
+        "lang": "de",
+        "name": "Natürlich, Hauptfunktion Natur"
+      },
+      {
+        "lang": "fr",
+        "name": "Naturel, fonction principale nature"
       }
     ],
     "thirdPartyIds": [

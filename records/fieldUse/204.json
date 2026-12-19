@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "204",
-    "name": "Vruchtbomen en -struiken",
+    "name": "Fruit trees and shrubs",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vruchtbomen en -struiken"
+      },
+      {
+        "lang": "de",
+        "name": "Obstbäume und -sträucher"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbres et arbustes fruitiers"
       }
     ],
     "thirdPartyIds": [

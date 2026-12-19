@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "306",
-    "name": "Fosfor (P)",
+    "name": "Phosphorus (P)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fosfor (P)"
+      },
+      {
+        "lang": "de",
+        "name": "Phosphor (P)"
+      },
+      {
+        "lang": "fr",
+        "name": "Phosphore (P)"
       }
     ],
     "thirdPartyIds": [

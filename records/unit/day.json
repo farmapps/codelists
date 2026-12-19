@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "day",
-    "name": "dag",
+    "name": "day",
     "added": "2020-02-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "dag"
+      },
+      {
+        "lang": "de",
+        "name": "Tag"
+      },
+      {
+        "lang": "fr",
+        "name": "jour"
       }
     ],
     "thirdPartyIds": [

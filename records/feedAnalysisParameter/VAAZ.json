@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAAZ",
-    "name": "Azijnzuur product",
+    "name": "Acetic acid product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Azijnzuur product"
+      },
+      {
+        "lang": "de",
+        "name": "Essigsäure Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide acétique produit"
       }
     ],
     "thirdPartyIds": [

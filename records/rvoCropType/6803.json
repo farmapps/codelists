@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6803",
-    "name": "Sneeuwklokje, bloembollen en -knollen",
+    "name": "Snowdrop, flower bulbs and tubers",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Sneeuwklokje, bloembollen en -knollen"
+      },
+      {
+        "lang": "de",
+        "name": "Schneeglöckchen, Blumenzwiebeln und -knollen"
+      },
+      {
+        "lang": "fr",
+        "name": "Perce-neige, bulbes et tubercules à fleurs"
       }
     ],
     "thirdPartyIds": [

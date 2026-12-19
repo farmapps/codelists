@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "378",
-    "name": "Stuifgevoeligheid",
+    "name": "Wind erosion susceptibility",
     "added": "2020-07-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stuifgevoeligheid"
+      },
+      {
+        "lang": "de",
+        "name": "Winderosionsanfälligkeit"
+      },
+      {
+        "lang": "fr",
+        "name": "Sensibilité à l'érosion éolienne"
       }
     ],
     "thirdPartyIds": [

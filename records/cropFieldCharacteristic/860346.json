@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860346",
-    "name": "Plantaantal per ha in 4-bladstadium",
+    "name": "Plant count per ha at 4-leaf stage",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Plantaantal per ha in 4-bladstadium"
+      },
+      {
+        "lang": "de",
+        "name": "Pflanzenzahl pro ha im 4-Blatt-Stadium"
+      },
+      {
+        "lang": "fr",
+        "name": "Nombre de plantes par ha au stade 4 feuilles"
       }
     ],
     "thirdPartyIds": [

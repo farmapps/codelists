@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VA_W_E",
-    "name": "BLGG %WRE (meting)",
+    "name": "BLGG %WRE (measurement)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "BLGG %WRE (meting)"
+      },
+      {
+        "lang": "de",
+        "name": "BLGG %WRE (Messung)"
+      },
+      {
+        "lang": "fr",
+        "name": "BLGG %WRE (mesure)"
       }
     ],
     "thirdPartyIds": [

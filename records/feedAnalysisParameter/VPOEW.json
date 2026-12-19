@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPOEW",
-    "name": "Buffer oplosbr eiwit",
+    "name": "Buffer-soluble protein",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Buffer oplosbr eiwit"
+      },
+      {
+        "lang": "de",
+        "name": "Pufferlösliches Protein"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines solubles dans le tampon"
       }
     ],
     "thirdPartyIds": [

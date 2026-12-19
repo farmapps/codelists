@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "RI",
-    "name": "Rietzenkgras",
+    "name": "Tall fescue",
     "added": "2024-01-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rietzenkgras"
+      },
+      {
+        "lang": "de",
+        "name": "Rohrschwingel"
+      },
+      {
+        "lang": "fr",
+        "name": "Fétuque élevée"
       }
     ],
     "thirdPartyIds": [

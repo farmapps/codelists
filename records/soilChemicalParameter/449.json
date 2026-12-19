@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "449",
-    "name": "P-buffering",
+    "name": "P buffering",
     "added": "2022-02-21T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "P-buffering"
+      },
+      {
+        "lang": "de",
+        "name": "P-Pufferung"
+      },
+      {
+        "lang": "fr",
+        "name": "Pouvoir tampon en P"
       }
     ],
     "thirdPartyIds": [

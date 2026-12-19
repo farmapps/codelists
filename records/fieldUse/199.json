@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "199",
-    "name": "Trekheesterproductie",
+    "name": "Forcing shrub production",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Trekheesterproductie"
+      },
+      {
+        "lang": "de",
+        "name": "Treibgehölzproduktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Production d'arbustes à forcer"
       }
     ],
     "thirdPartyIds": [

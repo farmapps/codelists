@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860270",
-    "name": "Datum bemonstering vrijlevende alen",
+    "name": "Date of free-living nematode sampling",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Datum bemonstering vrijlevende alen"
+      },
+      {
+        "lang": "de",
+        "name": "Datum der Probenahme freilebender Nematoden"
+      },
+      {
+        "lang": "fr",
+        "name": "Date d'échantillonnage des nématodes libres"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "243",
-    "name": "Op stellingen, zaden en opkweekmateriaal",
+    "name": "On benches, seeds and propagation material",
     "added": "2015-07-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Op stellingen, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Auf Tischen, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Sur tablettes, semences et matériel d'élevage"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1100",
-    "name": "Overige pit- en steenvruchten (zoals perziken, tafeldruiven)",
+    "name": "Other pome and stone fruit (such as peaches, table grapes)",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Overige pit- en steenvruchten (zoals perziken, tafeldruiven)"
+      },
+      {
+        "lang": "de",
+        "name": "Sonstiges Kern- und Steinobst (wie Pfirsiche, Tafeltrauben)"
+      },
+      {
+        "lang": "fr",
+        "name": "Autres fruits à pépins et à noyau (comme pêches, raisins de table)"
       }
     ],
     "thirdPartyIds": [

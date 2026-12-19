@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "501486",
-    "name": "Voorvrucht, gewascode",
+    "name": "Previous crop, crop code",
     "added": "2016-05-27T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Voorvrucht, gewascode"
+      },
+      {
+        "lang": "de",
+        "name": "Vorfrucht, Kulturcode"
+      },
+      {
+        "lang": "fr",
+        "name": "Précédent cultural, code de culture"
       }
     ],
     "thirdPartyIds": [

@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VLREI2",
-    "name": "Norfor: Ruw eiwit + NH3in lds",
+    "name": "Norfor: Crude protein + NH3 in air-dry matter",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Norfor: Ruw eiwit + NH3in lds"
+      },
+      {
+        "lang": "de",
+        "name": "Norfor: Rohprotein + NH3 in Lufttrockensubstanz"
+      },
+      {
+        "lang": "fr",
+        "name": "Norfor: Protéines brutes + NH3 dans la MS à l'air"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "Co-ws",
-    "name": "Co-oplosbaar in water",
+    "name": "Co-ws",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Co-oplosbaar in water"
+      },
+      {
+        "lang": "de",
+        "name": "Co-wasserlöslich"
+      },
+      {
+        "lang": "fr",
+        "name": "Co soluble dans l'eau"
       }
     ],
     "thirdPartyIds": [

@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPBYM3",
-    "name": "Partijber: Bijpr.inhoud",
+    "name": "Batch calculation: By-product volume",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Partijber: Bijpr.inhoud"
+      },
+      {
+        "lang": "de",
+        "name": "Partieberechnung: Nebenprodukt Inhalt"
+      },
+      {
+        "lang": "fr",
+        "name": "Calcul du lot: Volume du coproduit"
       }
     ],
     "thirdPartyIds": [

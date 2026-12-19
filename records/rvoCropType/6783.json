@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6783",
-    "name": "Rietzwenkgras, groenbemesting, vanggewas",
+    "name": "Tall fescue, green manure, catch crop",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rietzwenkgras, groenbemesting, vanggewas"
+      },
+      {
+        "lang": "de",
+        "name": "Rohrschwingel, Gründüngung, Zwischenfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Fétuque élevée, engrais vert, culture intermédiaire"
       }
     ],
     "thirdPartyIds": [

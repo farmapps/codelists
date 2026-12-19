@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "190",
-    "name": "Met schil",
+    "name": "With peel",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Met schil"
+      },
+      {
+        "lang": "de",
+        "name": "Mit Schale"
       },
       {
         "lang": "fr",

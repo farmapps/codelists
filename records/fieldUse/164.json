@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "164",
-    "name": "Zwarte braak",
+    "name": "Black fallow",
     "added": "2012-10-30T00:00:00Z",
     "deleted": "2015-01-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zwarte braak"
+      },
+      {
+        "lang": "de",
+        "name": "Schwarzbrache"
+      },
+      {
+        "lang": "fr",
+        "name": "Jachère nue"
       }
     ],
     "thirdPartyIds": [

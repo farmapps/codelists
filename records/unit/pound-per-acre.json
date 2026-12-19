@@ -4,6 +4,16 @@
     "entryId": "pound-per-acre",
     "name": "pound per acre",
     "added": "2020-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "de",
+        "name": "Pfund pro Acre"
+      },
+      {
+        "lang": "fr",
+        "name": "livre par acre"
+      }
+    ],
     "thirdPartyIds": [
       {
         "content": "LBRACR",

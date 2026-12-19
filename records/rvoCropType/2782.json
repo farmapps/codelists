@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2782",
-    "name": "Stoksnijbonen en stokslabonen, zaden en opkweekmateriaal",
+    "name": "Climbing beans, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stoksnijbonen en stokslabonen, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Stangenbohnen, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Haricots à rames, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

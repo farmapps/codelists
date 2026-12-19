@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPCDGW",
-    "name": "Partijber: gewascode bijgemengd product",
+    "name": "Batch calculation: crop code of mixed-in product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Partijber: gewascode bijgemengd product"
+      },
+      {
+        "lang": "de",
+        "name": "Partieberechnung: Kulturcode beigemischtes Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Calcul du lot: code culture du produit ajouté"
       }
     ],
     "thirdPartyIds": [

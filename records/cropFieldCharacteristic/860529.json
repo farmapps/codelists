@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860529",
-    "name": "Percentage klaver",
+    "name": "Clover percentage",
     "added": "2016-01-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Percentage klaver"
+      },
+      {
+        "lang": "de",
+        "name": "Kleeanteil"
+      },
+      {
+        "lang": "fr",
+        "name": "Pourcentage de trèfle"
       }
     ],
     "thirdPartyIds": [

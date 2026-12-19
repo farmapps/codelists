@@ -3,12 +3,23 @@
   "listEntry": {
     "entryId": "7850",
     "name": "Chicken (80%)-fish (20%) manure mixture",
+    "description": "Only N was determined",
     "added": "2025-11-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kip (80%)-vismest (20%) mengsel",
         "description": "alleen N is bepaald"
+      },
+      {
+        "lang": "de",
+        "name": "Mischung Hühnermist (80 %) / Fisch (20 %)",
+        "description": "Nur N wurde bestimmt"
+      },
+      {
+        "lang": "fr",
+        "name": "Mélange fientes de poules (80 %) - poisson (20 %)",
+        "description": "Seul N a été déterminé"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "7138",
-    "name": "Palmkool",
+    "name": "Black kale (cavolo nero)",
     "added": "2025-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Palmkool"
+      },
+      {
+        "lang": "de",
+        "name": "Palmkohl"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou palmier"
       }
     ],
     "thirdPartyIds": [

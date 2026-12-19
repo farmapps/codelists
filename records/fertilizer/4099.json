@@ -3,12 +3,23 @@
   "listEntry": {
     "entryId": "4099",
     "name": "Dairy cattle manure 8%",
+    "description": "N availability coefficient = 50%",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Milchviehgülle 8%",
         "description": "werkingscoeffficient N = 50%"
+      },
+      {
+        "lang": "de",
+        "name": "Milchviehmist 8 %",
+        "description": "N-Wirkungsgrad = 50 %"
+      },
+      {
+        "lang": "fr",
+        "name": "Fumier de vaches laitières 8 %",
+        "description": "Coefficient d'efficacité N = 50 %"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "141",
-    "name": "Snijmaïs",
+    "name": "Silage maize",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Snijmaïs"
+      },
+      {
+        "lang": "de",
+        "name": "Silomais"
+      },
+      {
+        "lang": "fr",
+        "name": "Maïs ensilage"
       }
     ],
     "thirdPartyIds": [

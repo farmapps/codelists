@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNFA4",
-    "name": "A4: Sugar (als % NFC)",
+    "name": "A4: Sugar (as % of NFC)",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "A4: Sugar (als % NFC)"
+      },
+      {
+        "lang": "de",
+        "name": "A4: Zucker (in % NFC)"
+      },
+      {
+        "lang": "fr",
+        "name": "A4 : Sucres (en % des NFC)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBP_K",
-    "name": "Kalium (% DM)",
+    "name": "Potassium (% DM)",
     "added": "2023-02-23T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kalium (% DM)"
+      },
+      {
+        "lang": "de",
+        "name": "Kalium (% TS)"
+      },
+      {
+        "lang": "fr",
+        "name": "Potassium (% MS)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "244",
-    "name": "Open grond, vermeerdering",
+    "name": "Open field, propagation",
     "added": "2015-07-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Open grond, vermeerdering"
+      },
+      {
+        "lang": "de",
+        "name": "Freiland, Vermehrung"
+      },
+      {
+        "lang": "fr",
+        "name": "Plein champ, multiplication"
       }
     ],
     "thirdPartyIds": [

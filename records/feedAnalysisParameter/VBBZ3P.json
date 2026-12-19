@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBZ3P",
-    "name": "Bestendigheid zetmeel (%) 3 mnd",
+    "name": "Starch resistance (%) 3 months",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bestendigheid zetmeel (%) 3 mnd"
+      },
+      {
+        "lang": "de",
+        "name": "Stärkebeständigkeit (%) 3 Monate"
+      },
+      {
+        "lang": "fr",
+        "name": "Résistance de l'amidon (%) 3 mois"
       }
     ],
     "thirdPartyIds": [

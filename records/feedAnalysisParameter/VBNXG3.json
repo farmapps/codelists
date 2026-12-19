@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNXG3",
-    "name": "Dld rund: SIDP GfE 2023",
+    "name": "DE cattle: SIDP GfE 2023",
     "added": "2025-12-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld rund: SIDP GfE 2023"
+      },
+      {
+        "lang": "de",
+        "name": "DE Rind: SIDP GfE 2023"
+      },
+      {
+        "lang": "fr",
+        "name": "DE bovins: SIDP GfE 2023"
       }
     ],
     "thirdPartyIds": [

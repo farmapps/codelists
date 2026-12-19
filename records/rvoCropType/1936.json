@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1936",
-    "name": "Bos, blijvend, met herplantplicht",
+    "name": "Forest, permanent, with replanting obligation",
     "added": "2005-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bos, blijvend, met herplantplicht"
+      },
+      {
+        "lang": "de",
+        "name": "Wald, dauerhaft, mit Wiederaufforstungspflicht"
+      },
+      {
+        "lang": "fr",
+        "name": "Forêt permanente, avec obligation de replantation"
       }
     ],
     "thirdPartyIds": [

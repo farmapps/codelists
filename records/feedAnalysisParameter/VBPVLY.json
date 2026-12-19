@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPVLY",
-    "name": "Ned kip: verteerbaar lysine",
+    "name": "NL poultry: digestible lysine",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned kip: verteerbaar lysine"
+      },
+      {
+        "lang": "de",
+        "name": "NL Geflügel: verdauliches Lysin"
+      },
+      {
+        "lang": "fr",
+        "name": "NL volailles: lysine digestible"
       }
     ],
     "thirdPartyIds": [

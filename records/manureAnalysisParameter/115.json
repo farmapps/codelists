@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "115",
-    "name": "Natrium",
+    "name": "Sodium",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Natrium"
+      },
+      {
+        "lang": "de",
+        "name": "Natrium"
+      },
+      {
+        "lang": "fr",
+        "name": "Sodium"
       }
     ],
     "thirdPartyIds": [

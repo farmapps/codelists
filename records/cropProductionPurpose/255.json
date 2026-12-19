@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "255",
-    "name": "Kuilen",
+    "name": "Ensiling",
     "added": "2021-01-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kuilen"
+      },
+      {
+        "lang": "de",
+        "name": "Silieren"
       },
       {
         "lang": "fr",

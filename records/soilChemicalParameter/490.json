@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "490",
-    "name": "POX-C bodemvoorraad",
+    "name": "POX-C soil reserve",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "POX-C bodemvoorraad"
+      },
+      {
+        "lang": "de",
+        "name": "POX-C-Bodenvorrat"
+      },
+      {
+        "lang": "fr",
+        "name": "Réserve du sol en POX-C"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860247",
-    "name": "Aantasting fusarium",
+    "name": "Fusarium infestation",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantasting fusarium"
+      },
+      {
+        "lang": "de",
+        "name": "Befall Fusarium"
+      },
+      {
+        "lang": "fr",
+        "name": "Attaque de fusariose"
       }
     ],
     "thirdPartyIds": [

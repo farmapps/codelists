@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPZET",
-    "name": "Zetmeel product",
+    "name": "Starch product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zetmeel product"
+      },
+      {
+        "lang": "de",
+        "name": "Stärke Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Amidon produit"
       }
     ],
     "thirdPartyIds": [

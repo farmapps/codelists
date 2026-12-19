@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDIER",
-    "name": "Code diersoort (mycotoxinen)",
+    "name": "Animal species code (mycotoxins)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Code diersoort (mycotoxinen)"
+      },
+      {
+        "lang": "de",
+        "name": "Tierartcode (Mykotoxine)"
+      },
+      {
+        "lang": "fr",
+        "name": "Code espèce animale (mycotoxines)"
       }
     ],
     "thirdPartyIds": [

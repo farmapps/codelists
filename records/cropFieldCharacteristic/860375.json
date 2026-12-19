@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860375",
-    "name": "Kosten loonwerk bemesting",
+    "name": "Contractor costs, fertilizing",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kosten loonwerk bemesting"
+      },
+      {
+        "lang": "de",
+        "name": "Lohnunternehmerkosten Düngung"
+      },
+      {
+        "lang": "fr",
+        "name": "Coût des travaux par entreprise, fertilisation"
       }
     ],
     "thirdPartyIds": [

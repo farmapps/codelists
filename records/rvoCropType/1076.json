@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1076",
-    "name": "Trek- en besheesters, open grond",
+    "name": "Forcing and berry shrubs, open field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Trek- en besheesters, open grond"
+      },
+      {
+        "lang": "de",
+        "name": "Treib- und Beerensträucher, Freiland"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbustes à forcer et à baies, plein champ"
       }
     ],
     "thirdPartyIds": [

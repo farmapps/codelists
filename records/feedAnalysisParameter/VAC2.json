@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAC2",
-    "name": "Gasproductietechniek: C2",
+    "name": "Gas production technique: C2",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gasproductietechniek: C2"
+      },
+      {
+        "lang": "de",
+        "name": "Gasproduktionstechnik: C2"
+      },
+      {
+        "lang": "fr",
+        "name": "Technique de production de gaz : C2"
       }
     ],
     "thirdPartyIds": [

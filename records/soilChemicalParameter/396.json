@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "396",
-    "name": "N-totaal oplosbaar",
+    "name": "N-total soluble",
     "added": "2020-10-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "N-totaal oplosbaar"
+      },
+      {
+        "lang": "de",
+        "name": "N-gesamt löslich"
+      },
+      {
+        "lang": "fr",
+        "name": "N total soluble"
       }
     ],
     "thirdPartyIds": [

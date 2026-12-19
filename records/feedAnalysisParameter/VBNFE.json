@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNFE",
-    "name": "N-freie Extraktstoffe",
+    "name": "Nitrogen-free extract",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "N-freie Extraktstoffe"
+      },
+      {
+        "lang": "de",
+        "name": "N-freie Extraktstoffe"
+      },
+      {
+        "lang": "fr",
+        "name": "Extractif non azoté"
       }
     ],
     "thirdPartyIds": [

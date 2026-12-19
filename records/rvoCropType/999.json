@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "999",
-    "name": "Hyacint, bloembollen en - knollen",
+    "name": "Hyacinth, flower bulbs and tubers",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Hyacint, bloembollen en - knollen"
+      },
+      {
+        "lang": "de",
+        "name": "Hyazinthe, Blumenzwiebeln und -knollen"
+      },
+      {
+        "lang": "fr",
+        "name": "Jacinthe, bulbes et tubercules à fleurs"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "465",
-    "name": "Na-adsorptie ratio",
+    "name": "Sodium adsorption ratio",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Na-adsorptie ratio"
+      },
+      {
+        "lang": "de",
+        "name": "Natrium-Adsorptionsverhältnis"
+      },
+      {
+        "lang": "fr",
+        "name": "Rapport d'adsorption du sodium"
       }
     ],
     "thirdPartyIds": [

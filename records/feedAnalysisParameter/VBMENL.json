@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMENL",
-    "name": "Ned rund: Metaboliseerbare Energie",
+    "name": "NL cattle: Metabolisable energy",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: Metaboliseerbare Energie"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: Umsetzbare Energie"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: Énergie métabolisable"
       }
     ],
     "thirdPartyIds": [

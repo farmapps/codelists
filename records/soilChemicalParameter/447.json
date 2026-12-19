@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "447",
-    "name": "Bulkdichtheid",
+    "name": "Bulk density",
     "added": "2021-07-29T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bulkdichtheid"
+      },
+      {
+        "lang": "de",
+        "name": "Lagerungsdichte"
+      },
+      {
+        "lang": "fr",
+        "name": "Densité apparente"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.allocationType",
   "listEntry": {
     "entryId": "BIOLOG",
-    "name": "Biologische bestrijders",
+    "name": "Biological control agents",
     "added": "2017-11-17T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Biologische bestrijders"
+      },
+      {
+        "lang": "de",
+        "name": "Nützlinge"
+      },
+      {
+        "lang": "fr",
+        "name": "Auxiliaires de lutte biologique"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860362",
-    "name": "Aantasting roest",
+    "name": "Rust infestation",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantasting roest"
+      },
+      {
+        "lang": "de",
+        "name": "Befall Rost"
+      },
+      {
+        "lang": "fr",
+        "name": "Attaque de rouille"
       }
     ],
     "thirdPartyIds": [

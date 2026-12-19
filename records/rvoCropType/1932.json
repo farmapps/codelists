@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1932",
-    "name": "Uien, poot en plant, 1e jaars",
+    "name": "Onions, sets and transplants, first year",
     "added": "2019-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Uien, poot en plant, 1e jaars"
+      },
+      {
+        "lang": "de",
+        "name": "Zwiebeln, Steck- und Pflanz-, 1. Jahr"
+      },
+      {
+        "lang": "fr",
+        "name": "Oignons, bulbilles et plants, première année"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPRVT",
-    "name": "Ruw vet in %",
+    "name": "Crude fat in %",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruw vet in %"
+      },
+      {
+        "lang": "de",
+        "name": "Rohfett in %"
+      },
+      {
+        "lang": "fr",
+        "name": "Matières grasses brutes en %"
       }
     ],
     "thirdPartyIds": [

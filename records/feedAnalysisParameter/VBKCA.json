@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBKCA",
-    "name": "K/Ca-verhouding",
+    "name": "K/Ca ratio",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "K/Ca-verhouding"
+      },
+      {
+        "lang": "de",
+        "name": "K/Ca-Verhältnis"
+      },
+      {
+        "lang": "fr",
+        "name": "Rapport K/Ca"
       }
     ],
     "thirdPartyIds": [

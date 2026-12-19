@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "7129",
-    "name": "Rogge, groenvoedergewas",
+    "name": "Rye, green forage crop",
     "added": "2024-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rogge, groenvoedergewas"
+      },
+      {
+        "lang": "de",
+        "name": "Roggen, Grünfutter"
+      },
+      {
+        "lang": "fr",
+        "name": "Seigle, fourrage vert"
       }
     ],
     "thirdPartyIds": [

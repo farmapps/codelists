@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.operationMainCategory",
   "listEntry": {
     "entryId": "12",
-    "name": "Opslaan product",
+    "name": "Product storage",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Opslaan product"
+      },
+      {
+        "lang": "de",
+        "name": "Lagerung des Produkts"
+      },
+      {
+        "lang": "fr",
+        "name": "Stockage du produit"
       }
     ],
     "thirdPartyIds": [

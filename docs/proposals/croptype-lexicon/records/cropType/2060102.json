@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "2060102",
     "name": "Bulb onion",
+    "description": "An onion crop planted as sets, not sown.",
     "added": "2017-12-20T00:00:00Z",
     "modified": "2024-12-09T00:00:00Z",
     "localized": [
@@ -12,8 +13,14 @@
         "description": "betreft een gewas waarvan de uien als platuitjes geplant zijn en niet gezaaid zijn."
       },
       {
+        "lang": "de",
+        "name": "Speisezwiebel",
+        "description": "Zwiebelkultur aus Steckzwiebeln gepflanzt, nicht gesät."
+      },
+      {
         "lang": "fr",
-        "name": "Sets d'oignons"
+        "name": "Sets d'oignons",
+        "description": "Culture d'oignons plantée à partir de bulbilles, et non semée."
       }
     ],
     "thirdPartyIds": [

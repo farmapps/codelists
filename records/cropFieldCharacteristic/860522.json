@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860522",
-    "name": "Vrijlevende aaltjes",
+    "name": "Free-living nematodes",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vrijlevende aaltjes"
+      },
+      {
+        "lang": "de",
+        "name": "Freilebende Nematoden"
+      },
+      {
+        "lang": "fr",
+        "name": "Nématodes libres"
       }
     ],
     "thirdPartyIds": [

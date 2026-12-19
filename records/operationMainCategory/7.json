@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.operationMainCategory",
   "listEntry": {
     "entryId": "7",
-    "name": "Bemesten",
+    "name": "Fertilizing",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bemesten"
+      },
+      {
+        "lang": "de",
+        "name": "Düngen"
+      },
+      {
+        "lang": "fr",
+        "name": "Fertilisation"
       }
     ],
     "thirdPartyIds": [

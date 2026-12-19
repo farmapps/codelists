@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "968",
-    "name": "Gladiool, droogbloemen",
+    "name": "Gladiolus, dried flowers",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gladiool, droogbloemen"
+      },
+      {
+        "lang": "de",
+        "name": "Gladiole, Trockenblumen"
+      },
+      {
+        "lang": "fr",
+        "name": "Glaïeul, fleurs séchées"
       }
     ],
     "thirdPartyIds": [

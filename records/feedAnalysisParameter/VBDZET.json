@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDZET",
-    "name": "Ned rund: verteerbaar zetmeel",
+    "name": "NL cattle: digestible starch",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: verteerbaar zetmeel"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: verdauliche Stärke"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: amidon digestible"
       }
     ],
     "thirdPartyIds": [

@@ -2,7 +2,8 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBZC",
-    "name": "Boterzuur tbv Samplinq",
+    "name": "Butyric acid for Samplinq",
+    "description": "Description changed",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2019-11-25T00:00:00Z",
     "localized": [
@@ -10,6 +11,16 @@
         "lang": "nl",
         "name": "Boterzuur tbv Samplinq",
         "description": "Omschrijving aangepast"
+      },
+      {
+        "lang": "de",
+        "name": "Buttersäure für Samplinq",
+        "description": "Beschreibung geändert"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide butyrique pour Samplinq",
+        "description": "Description modifiée"
       }
     ],
     "thirdPartyIds": [

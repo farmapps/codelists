@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2617",
-    "name": "Boomgroep",
+    "name": "Group of trees",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Boomgroep"
+      },
+      {
+        "lang": "de",
+        "name": "Baumgruppe"
+      },
+      {
+        "lang": "fr",
+        "name": "Groupe d'arbres"
       }
     ],
     "thirdPartyIds": [

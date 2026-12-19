@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAC3_N",
-    "name": "Gasproductietechniek: C3 (NIRS)",
+    "name": "Gas production technique: C3 (NIRS)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gasproductietechniek: C3 (NIRS)"
+      },
+      {
+        "lang": "de",
+        "name": "Gasproduktionstechnik: C3 (NIRS)"
+      },
+      {
+        "lang": "fr",
+        "name": "Technique de production de gaz : C3 (NIRS)"
       }
     ],
     "thirdPartyIds": [

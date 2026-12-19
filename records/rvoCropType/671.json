@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "671",
-    "name": "Raketblad (aaltjesvanggewas)",
+    "name": "Litchi tomato (nematode trap crop)",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Raketblad (aaltjesvanggewas)"
+      },
+      {
+        "lang": "de",
+        "name": "Litschitomate (Nematodenfangpflanze)"
+      },
+      {
+        "lang": "fr",
+        "name": "Morelle de Balbis (plante piège à nématodes)"
       }
     ],
     "thirdPartyIds": [

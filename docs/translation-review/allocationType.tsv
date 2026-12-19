@@ -1,0 +1,47 @@
+key	field	lang	source (nl)	generated
+ADDITIVE	name	de	Toevoeging, hulpstof	Zusatz, Hilfsstoff
+ADDITIVE	name	en	Toevoeging, hulpstof	Additive, auxiliary substance
+ADDITIVE	name	fr	Toevoeging, hulpstof	Additif, auxiliaire
+BIOCID	name	de	Biocide (los, staat nu bij RUB-lijst)	Biozid (separat, jetzt in der RUB-Liste)
+BIOCID	name	en	Biocide (los, staat nu bij RUB-lijst)	Biocide (separate, now in the RUB list)
+BIOCID	name	fr	Biocide (los, staat nu bij RUB-lijst)	Biocide (séparé, figure maintenant dans la liste RUB)
+BIOLOG	name	de	Biologische bestrijders	Nützlinge
+BIOLOG	name	en	Biologische bestrijders	Biological control agents
+BIOLOG	name	fr	Biologische bestrijders	Auxiliaires de lutte biologique
+BIOSTIM	name	de	Biostimulant	Biostimulans
+BIOSTIM	name	fr	Biostimulant	Biostimulant
+ENERG	name	de	Energie	Energie
+ENERG	name	en	Energie	Energy
+ENERG	name	fr	Energie	Énergie
+FEROM	name	de	Feromonen	Pheromone
+FEROM	name	en	Feromonen	Pheromones
+FEROM	name	fr	Feromonen	Phéromones
+FERTIL	name	de	Kunstmest	Mineraldünger
+FERTIL	name	en	Kunstmest	Mineral fertilizer
+FERTIL	name	fr	Kunstmest	Engrais minéral
+ORGANIC	name	de	Organische mest	Organischer Dünger
+ORGANIC	name	en	Organische mest	Organic fertilizer
+ORGANIC	name	fr	Organische mest	Engrais organique
+PLANT	name	de	Plantmateriaal	Pflanzenmaterial
+PLANT	name	en	Plantmateriaal	Plant material
+PLANT	name	fr	Plantmateriaal	Matériel végétal
+PRDCE	name	de	Geoogst product	Erntegut
+PRDCE	name	en	Geoogst product	Harvested product
+PRDCE	name	fr	Geoogst product	Produit récolté
+PROPAGATION	name	de	Zaaizaad, pootgoed, plantmateriaal	Saatgut, Pflanzkartoffeln, Pflanzenmaterial
+PROPAGATION	name	en	Zaaizaad, pootgoed, plantmateriaal	Seed, seed potatoes, plant material
+PROPAGATION	name	fr	Zaaizaad, pootgoed, plantmateriaal	Semences, plants de pomme de terre, matériel végétal
+PROTEC	name	de	Gewasbeschermingsmiddel	Pflanzenschutzmittel
+PROTEC	name	en	Gewasbeschermingsmiddel	Plant protection product
+PROTEC	name	fr	Gewasbeschermingsmiddel	Produit phytopharmaceutique
+PROTECT_NA	name	de	Gewasbeschermingsmiddelen zonder toelating	Pflanzenschutzmittel ohne Zulassung
+PROTECT_NA	name	en	Gewasbeschermingsmiddelen zonder toelating	Plant protection products without authorisation
+PROTECT_NA	name	fr	Gewasbeschermingsmiddelen zonder toelating	Produits phytopharmaceutiques sans autorisation
+RUB	name	de	RUB-gewasbeschermingsmiddel, biocide	RUB-Pflanzenschutzmittel, Biozid
+RUB	name	en	RUB-gewasbeschermingsmiddel, biocide	RUB plant protection product, biocide
+RUB	name	fr	RUB-gewasbeschermingsmiddel, biocide	Produit phytopharmaceutique RUB, biocide
+SEED	name	de	Zaaizaad, pootgoed	Saatgut, Pflanzkartoffeln
+SEED	name	en	Zaaizaad, pootgoed	Seed, seed potatoes
+SEED	name	fr	Zaaizaad, pootgoed	Semences, plants de pomme de terre
+WATER	name	de	Water	Wasser
+WATER	name	fr	Water	Eau

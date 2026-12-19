@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VHK",
-    "name": "K2O/ton",
+    "name": "K2O/t",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "K2O/ton"
+      },
+      {
+        "lang": "de",
+        "name": "K2O/t"
+      },
+      {
+        "lang": "fr",
+        "name": "K2O/t"
       }
     ],
     "thirdPartyIds": [

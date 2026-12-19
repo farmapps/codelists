@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPA2",
-    "name": "A2: CP Soluble - NPN (als % ds)",
+    "name": "A2: Soluble CP - NPN (as % of DM)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "A2: CP Soluble - NPN (als % ds)"
+      },
+      {
+        "lang": "de",
+        "name": "A2: Lösliches Rp - NPN (in % der TS)"
+      },
+      {
+        "lang": "fr",
+        "name": "A2 : MAT solubles - NPN (en % de la MS)"
       }
     ],
     "thirdPartyIds": [

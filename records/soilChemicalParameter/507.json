@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "507",
-    "name": "Mg/K-ratio",
+    "name": "Mg/K ratio",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Mg/K-ratio"
+      },
+      {
+        "lang": "de",
+        "name": "Mg/K-Verhältnis"
+      },
+      {
+        "lang": "fr",
+        "name": "Rapport Mg/K"
       }
     ],
     "thirdPartyIds": [

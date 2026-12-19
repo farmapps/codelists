@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860389",
-    "name": "Oogstopbrengst in euro",
+    "name": "Harvest revenue in euro",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Oogstopbrengst in euro"
+      },
+      {
+        "lang": "de",
+        "name": "Ernteerlös in Euro"
+      },
+      {
+        "lang": "fr",
+        "name": "Revenu de la récolte en euros"
       }
     ],
     "thirdPartyIds": [

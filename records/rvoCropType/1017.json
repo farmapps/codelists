@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1017",
-    "name": "Kuifhyacint, droogbloemen",
+    "name": "Tassel hyacinth, dried flowers",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kuifhyacint, droogbloemen"
+      },
+      {
+        "lang": "de",
+        "name": "Schopfige Traubenhyazinthe, Trockenblumen"
+      },
+      {
+        "lang": "fr",
+        "name": "Muscari à toupet, fleurs séchées"
       }
     ],
     "thirdPartyIds": [

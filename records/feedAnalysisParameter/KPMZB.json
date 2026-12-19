@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KPMZB",
-    "name": "Melkzuurbacterien",
+    "name": "Lactic acid bacteria",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Melkzuurbacterien"
+      },
+      {
+        "lang": "de",
+        "name": "Milchsäurebakterien"
+      },
+      {
+        "lang": "fr",
+        "name": "Bactéries lactiques"
       }
     ],
     "thirdPartyIds": [

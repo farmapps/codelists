@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1025",
-    "name": "Pioenroos, overige bloemkwekerijgewassen",
+    "name": "Peony, other floriculture crops",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Pioenroos, overige bloemkwekerijgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Pfingstrose, sonstige Blumenkulturen"
+      },
+      {
+        "lang": "fr",
+        "name": "Pivoine, autres cultures florales"
       }
     ],
     "thirdPartyIds": [

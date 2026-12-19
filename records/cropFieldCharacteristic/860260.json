@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860260",
-    "name": "Stro of Bietenblad ondergewerkt",
+    "name": "Straw or beet leaves incorporated",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stro of Bietenblad ondergewerkt"
+      },
+      {
+        "lang": "de",
+        "name": "Stroh oder Rübenblatt eingearbeitet"
+      },
+      {
+        "lang": "fr",
+        "name": "Paille ou feuilles de betterave enfouies"
       }
     ],
     "thirdPartyIds": [

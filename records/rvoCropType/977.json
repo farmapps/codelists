@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "977",
-    "name": "Krokus, droogbloemen",
+    "name": "Crocus, dried flowers",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Krokus, droogbloemen"
+      },
+      {
+        "lang": "de",
+        "name": "Krokus, Trockenblumen"
+      },
+      {
+        "lang": "fr",
+        "name": "Crocus, fleurs séchées"
       }
     ],
     "thirdPartyIds": [

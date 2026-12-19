@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "331",
-    "name": "Grasland, natuurlijk. Met landbouwactiviteiten.",
+    "name": "Grassland, natural. With agricultural activities.",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Grasland, natuurlijk. Met landbouwactiviteiten."
+      },
+      {
+        "lang": "de",
+        "name": "Grünland, natürlich. Mit landwirtschaftlichen Tätigkeiten."
+      },
+      {
+        "lang": "fr",
+        "name": "Prairie naturelle. Avec activités agricoles."
       }
     ],
     "thirdPartyIds": [

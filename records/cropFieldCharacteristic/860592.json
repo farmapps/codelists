@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860592",
-    "name": "Interne code toevoegmiddel ruwvoer.",
+    "name": "Internal code of forage additive",
     "added": "2021-01-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Interne code toevoegmiddel ruwvoer."
+      },
+      {
+        "lang": "de",
+        "name": "Interner Code des Grundfutterzusatzes"
+      },
+      {
+        "lang": "fr",
+        "name": "Code interne de l'additif pour fourrage"
       }
     ],
     "thirdPartyIds": [

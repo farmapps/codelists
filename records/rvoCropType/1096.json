@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1096",
-    "name": "Appels. Aangeplant voorafgaande aan lopende seizoen.",
+    "name": "Apples. Planted before the current season.",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Appels. Aangeplant voorafgaande aan lopende seizoen."
+      },
+      {
+        "lang": "de",
+        "name": "Äpfel. Vor der laufenden Saison gepflanzt."
+      },
+      {
+        "lang": "fr",
+        "name": "Pommes. Plantées avant la saison en cours."
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.operationMainCategory",
   "listEntry": {
     "entryId": "11",
-    "name": "Overige teeltmaatregelen",
+    "name": "Other crop measures",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Overige teeltmaatregelen"
+      },
+      {
+        "lang": "de",
+        "name": "Sonstige Kulturmaßnahmen"
+      },
+      {
+        "lang": "fr",
+        "name": "Autres mesures culturales"
       }
     ],
     "thirdPartyIds": [

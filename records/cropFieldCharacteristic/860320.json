@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860320",
-    "name": "Spuitsporen en wendakkers meegerekend",
+    "name": "Tramlines and headlands included",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Spuitsporen en wendakkers meegerekend"
+      },
+      {
+        "lang": "de",
+        "name": "Fahrgassen und Vorgewende eingerechnet"
+      },
+      {
+        "lang": "fr",
+        "name": "Passages de pulvérisation et tournières inclus"
       }
     ],
     "thirdPartyIds": [

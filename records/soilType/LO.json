@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilType",
   "listEntry": {
     "entryId": "LO",
-    "name": "Loss",
+    "name": "Loess",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Loss"
+      },
+      {
+        "lang": "de",
+        "name": "Löss"
+      },
+      {
+        "lang": "fr",
+        "name": "Lœss"
       }
     ],
     "thirdPartyIds": [

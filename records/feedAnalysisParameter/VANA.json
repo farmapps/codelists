@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VANA",
-    "name": "Natrium",
+    "name": "Sodium",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Natrium"
+      },
+      {
+        "lang": "de",
+        "name": "Natrium"
+      },
+      {
+        "lang": "fr",
+        "name": "Sodium"
       }
     ],
     "thirdPartyIds": [

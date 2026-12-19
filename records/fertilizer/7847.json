@@ -3,12 +3,23 @@
   "listEntry": {
     "entryId": "7847",
     "name": "Microbial enriched compost 2",
+    "description": "Only N was determined",
     "added": "2025-11-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Microbieel verrijkte compost 2",
         "description": "alleen N is bepaald"
+      },
+      {
+        "lang": "de",
+        "name": "Mikrobiell angereicherter Kompost 2",
+        "description": "Nur N wurde bestimmt"
+      },
+      {
+        "lang": "fr",
+        "name": "Compost enrichi en microbes 2",
+        "description": "Seul N a été déterminé"
       }
     ],
     "thirdPartyIds": [

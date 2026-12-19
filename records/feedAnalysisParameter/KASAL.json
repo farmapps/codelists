@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KASAL",
-    "name": "Salmonella grens",
+    "name": "Salmonella limit",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Salmonella grens"
+      },
+      {
+        "lang": "de",
+        "name": "Salmonellen-Grenzwert"
+      },
+      {
+        "lang": "fr",
+        "name": "Limite salmonelles"
       }
     ],
     "thirdPartyIds": [

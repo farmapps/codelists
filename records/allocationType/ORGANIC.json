@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.allocationType",
   "listEntry": {
     "entryId": "ORGANIC",
-    "name": "Organische mest",
+    "name": "Organic fertilizer",
     "added": "2013-09-09T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Organische mest"
+      },
+      {
+        "lang": "de",
+        "name": "Organischer Dünger"
+      },
+      {
+        "lang": "fr",
+        "name": "Engrais organique"
       }
     ],
     "thirdPartyIds": [

@@ -2,11 +2,19 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBINDF",
-    "name": "NorFor: iNDF (formule Herman Vedder)",
+    "name": "NorFor: iNDF (formula Herman Vedder)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
+        "name": "NorFor: iNDF (formule Herman Vedder)"
+      },
+      {
+        "lang": "de",
+        "name": "NorFor: iNDF (Formel Herman Vedder)"
+      },
+      {
+        "lang": "fr",
         "name": "NorFor: iNDF (formule Herman Vedder)"
       }
     ],

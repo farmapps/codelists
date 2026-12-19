@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KANIH",
-    "name": "Nikkel (microgram/kg)",
+    "name": "Nickel (microgram/kg)",
     "added": "2026-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Nikkel (microgram/kg)"
+      },
+      {
+        "lang": "de",
+        "name": "Nickel (Mikrogramm/kg)"
+      },
+      {
+        "lang": "fr",
+        "name": "Nickel (microgramme/kg)"
       }
     ],
     "thirdPartyIds": [

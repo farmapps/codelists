@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KV202A",
-    "name": "C20:2 Eicosadieenzuur",
+    "name": "C20:2 Eicosadienoic acid",
     "added": "2015-12-05T00:00:00Z",
     "deleted": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C20:2 Eicosadieenzuur"
+      },
+      {
+        "lang": "de",
+        "name": "C20:2 Eicosadiensäure"
+      },
+      {
+        "lang": "fr",
+        "name": "C20:2 Acide eicosadiénoïque"
       }
     ],
     "thirdPartyIds": [

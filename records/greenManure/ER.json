@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "ER",
-    "name": "Engels raaigras",
+    "name": "Perennial ryegrass",
     "added": "2017-07-19T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Engels raaigras"
+      },
+      {
+        "lang": "de",
+        "name": "Deutsches Weidelgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Ray-grass anglais"
       }
     ],
     "thirdPartyIds": [

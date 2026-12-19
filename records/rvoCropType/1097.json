@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1097",
-    "name": "Peren. Aangeplant lopende seizoen.",
+    "name": "Pears. Planted in the current season.",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Peren. Aangeplant lopende seizoen."
+      },
+      {
+        "lang": "de",
+        "name": "Birnen. In der laufenden Saison gepflanzt."
+      },
+      {
+        "lang": "fr",
+        "name": "Poires. Plantées pendant la saison en cours."
       }
     ],
     "thirdPartyIds": [

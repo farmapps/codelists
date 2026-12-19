@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "123",
-    "name": "Stikstof",
+    "name": "Nitrogen",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stikstof"
+      },
+      {
+        "lang": "de",
+        "name": "Stickstoff"
+      },
+      {
+        "lang": "fr",
+        "name": "Azote"
       }
     ],
     "thirdPartyIds": [

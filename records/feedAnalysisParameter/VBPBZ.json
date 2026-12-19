@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPBZ",
-    "name": "Boterzuur (%)",
+    "name": "Butyric acid (%)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Boterzuur (%)"
+      },
+      {
+        "lang": "de",
+        "name": "Buttersäure (%)"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide butyrique (%)"
       }
     ],
     "thirdPartyIds": [

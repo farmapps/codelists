@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "GR",
-    "name": "Grasgroenbemester",
+    "name": "Grass green manure",
     "added": "2025-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Grasgroenbemester"
+      },
+      {
+        "lang": "de",
+        "name": "Gras-Gründüngung"
+      },
+      {
+        "lang": "fr",
+        "name": "Engrais vert de graminées"
       }
     ],
     "thirdPartyIds": [

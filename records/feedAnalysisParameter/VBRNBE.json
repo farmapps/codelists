@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBRNBE",
-    "name": "RNB ELOS ds",
+    "name": "RNB ELOS DM",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "RNB ELOS ds"
+      },
+      {
+        "lang": "de",
+        "name": "RNB ELOS TS"
+      },
+      {
+        "lang": "fr",
+        "name": "RNB ELOS MS"
       }
     ],
     "thirdPartyIds": [

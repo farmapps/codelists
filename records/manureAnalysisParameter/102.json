@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "102",
-    "name": "C/N-ratio",
+    "name": "C/N ratio",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C/N-ratio"
+      },
+      {
+        "lang": "de",
+        "name": "C/N-Verhältnis"
+      },
+      {
+        "lang": "fr",
+        "name": "Rapport C/N"
       }
     ],
     "thirdPartyIds": [

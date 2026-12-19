@@ -2,13 +2,24 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "195",
-    "name": "Kruiden gedroogd",
+    "name": "Herbs, dried",
+    "description": "Is this harvested dry?",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kruiden gedroogd",
         "description": "Is Droog te oogsten?"
+      },
+      {
+        "lang": "de",
+        "name": "Kräuter, getrocknet",
+        "description": "Ist das trocken zu ernten?"
+      },
+      {
+        "lang": "fr",
+        "name": "Herbes séchées",
+        "description": "S'agit-il d'une récolte sèche ?"
       }
     ],
     "thirdPartyIds": [

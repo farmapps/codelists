@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "149",
-    "name": "Vermeerdering pitten",
+    "name": "Propagation from cores",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vermeerdering pitten"
+      },
+      {
+        "lang": "de",
+        "name": "Vermehrung aus Kernen"
+      },
+      {
+        "lang": "fr",
+        "name": "Multiplication à partir de noyaux"
       }
     ],
     "thirdPartyIds": [

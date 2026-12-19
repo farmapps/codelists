@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "283",
-    "name": "Zwavel-totaal",
+    "name": "Sulphur-total",
     "added": "2026-01-01T00:00:00Z",
     "modified": "2015-11-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zwavel-totaal"
+      },
+      {
+        "lang": "de",
+        "name": "Schwefel-gesamt"
+      },
+      {
+        "lang": "fr",
+        "name": "Soufre total"
       }
     ],
     "thirdPartyIds": [

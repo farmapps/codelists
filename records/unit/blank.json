@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "blank",
-    "name": "blanco",
+    "name": "blank",
     "added": "2015-07-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "blanco"
+      },
+      {
+        "lang": "de",
+        "name": "leer"
+      },
+      {
+        "lang": "fr",
+        "name": "vide"
       }
     ],
     "thirdPartyIds": [

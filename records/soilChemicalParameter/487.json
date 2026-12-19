@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "487",
-    "name": "P-Bindend Vermogen vrd",
+    "name": "P-binding capacity vrd",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "P-Bindend Vermogen vrd"
+      },
+      {
+        "lang": "de",
+        "name": "P-Bindungsvermögen vrd"
+      },
+      {
+        "lang": "fr",
+        "name": "Capacité de fixation du P vrd"
       }
     ],
     "thirdPartyIds": [

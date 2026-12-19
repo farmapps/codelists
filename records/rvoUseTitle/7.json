@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoUseTitle",
   "listEntry": {
     "entryId": "7",
-    "name": "Overige exploitatievormen",
+    "name": "Other forms of use",
     "added": "2014-11-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Overige exploitatievormen"
+      },
+      {
+        "lang": "de",
+        "name": "Sonstige Nutzungsformen"
+      },
+      {
+        "lang": "fr",
+        "name": "Autres formes d'exploitation"
       }
     ],
     "thirdPartyIds": [

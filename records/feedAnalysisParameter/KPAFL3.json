@@ -2,11 +2,19 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KPAFL3",
-    "name": "Aflatoxine G1 (µg)",
+    "name": "Aflatoxin G1 (µg)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
+        "name": "Aflatoxine G1 (µg)"
+      },
+      {
+        "lang": "de",
+        "name": "Aflatoxin G1 (µg)"
+      },
+      {
+        "lang": "fr",
         "name": "Aflatoxine G1 (µg)"
       }
     ],

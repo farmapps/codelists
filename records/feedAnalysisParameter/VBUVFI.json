@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBUVFI",
-    "name": "Voeder Eenheden varkens (Finland)",
+    "name": "Feed units pigs (Finland)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Voeder Eenheden varkens (Finland)"
+      },
+      {
+        "lang": "de",
+        "name": "Futtereinheiten Schweine (Finnland)"
+      },
+      {
+        "lang": "fr",
+        "name": "Unités fourragères porcs (Finlande)"
       }
     ],
     "thirdPartyIds": [

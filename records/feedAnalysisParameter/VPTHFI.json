@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPTHFI",
-    "name": "Darmvert. Threonine varkens (Fin) in product",
+    "name": "Intestinal digestible threonine pigs (FI) in product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Darmvert. Threonine varkens (Fin) in product"
+      },
+      {
+        "lang": "de",
+        "name": "Darmverdauliches Threonin Schweine (FI) im Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Thréonine digestible porcs (FI) dans le produit"
       }
     ],
     "thirdPartyIds": [

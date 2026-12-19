@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMZC",
-    "name": "Melkzuur tbv Samplinq",
+    "name": "Lactic acid for Samplinq",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Melkzuur tbv Samplinq"
+      },
+      {
+        "lang": "de",
+        "name": "Milchsäure für Samplinq"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide lactique pour Samplinq"
       }
     ],
     "thirdPartyIds": [

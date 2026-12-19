@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2798",
-    "name": "Bloemkool, zomer, zaden en opkweekmateriaal",
+    "name": "Cauliflower, summer, seeds and propagation material",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bloemkool, zomer, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Blumenkohl, Sommer, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou-fleur, été, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

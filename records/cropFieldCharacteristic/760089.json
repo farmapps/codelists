@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "760089",
-    "name": "Percentage legering",
+    "name": "Lodging percentage",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Percentage legering"
+      },
+      {
+        "lang": "de",
+        "name": "Lagerprozent"
+      },
+      {
+        "lang": "fr",
+        "name": "Pourcentage de verse"
       }
     ],
     "thirdPartyIds": [

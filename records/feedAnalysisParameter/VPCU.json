@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPCU",
-    "name": "Koper product",
+    "name": "Copper product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Koper product"
+      },
+      {
+        "lang": "de",
+        "name": "Kupfer Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Cuivre produit"
       }
     ],
     "thirdPartyIds": [

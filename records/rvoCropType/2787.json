@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2787",
-    "name": "Witlofwortel, productie",
+    "name": "Chicory root, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Witlofwortel, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Chicoréewurzel, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Racine d'endive, production"
       }
     ],
     "thirdPartyIds": [

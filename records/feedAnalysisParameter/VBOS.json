@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBOS",
-    "name": "Organische stof (g)",
+    "name": "Organic matter (g)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Organische stof (g)"
+      },
+      {
+        "lang": "de",
+        "name": "Organische Substanz (g)"
+      },
+      {
+        "lang": "fr",
+        "name": "Matière organique (g)"
       }
     ],
     "thirdPartyIds": [

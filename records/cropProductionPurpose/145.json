@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "145",
-    "name": "Vermeerdering-fijnbollige cultivars",
+    "name": "Propagation, small-bulb cultivars",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vermeerdering-fijnbollige cultivars"
+      },
+      {
+        "lang": "de",
+        "name": "Vermehrung, kleinzwiebelige Sorten"
       },
       {
         "lang": "fr",

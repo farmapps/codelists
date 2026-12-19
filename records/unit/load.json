@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "load",
-    "name": "vracht",
+    "name": "load",
     "added": "2020-02-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "vracht"
+      },
+      {
+        "lang": "de",
+        "name": "Fuhre"
+      },
+      {
+        "lang": "fr",
+        "name": "chargement"
       }
     ],
     "thirdPartyIds": [

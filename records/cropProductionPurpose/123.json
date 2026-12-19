@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "123",
-    "name": "Lijnzaad",
+    "name": "Linseed",
     "added": "2020-07-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Lijnzaad"
+      },
+      {
+        "lang": "de",
+        "name": "Leinsamen"
       },
       {
         "lang": "fr",

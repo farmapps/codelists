@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBCLV",
-    "name": "Chloor vers berekend",
+    "name": "Chlorine fresh calculated",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Chloor vers berekend"
+      },
+      {
+        "lang": "de",
+        "name": "Chlor frisch berechnet"
+      },
+      {
+        "lang": "fr",
+        "name": "Chlore frais calculé"
       }
     ],
     "thirdPartyIds": [

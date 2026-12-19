@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPBYDS",
-    "name": "Bijpr.ds (defaultwaarde)",
+    "name": "By-product DM (default value)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bijpr.ds (defaultwaarde)"
+      },
+      {
+        "lang": "de",
+        "name": "Nebenprodukt TS (Standardwert)"
+      },
+      {
+        "lang": "fr",
+        "name": "Coproduit MS (valeur par défaut)"
       }
     ],
     "thirdPartyIds": [

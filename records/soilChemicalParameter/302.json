@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "302",
-    "name": "Lutum",
+    "name": "Clay fraction (lutum)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Lutum"
+      },
+      {
+        "lang": "de",
+        "name": "Tonfraktion (Lutum)"
+      },
+      {
+        "lang": "fr",
+        "name": "Fraction argileuse (lutum)"
       }
     ],
     "thirdPartyIds": [

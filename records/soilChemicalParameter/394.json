@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "394",
-    "name": "M50 mediaan",
+    "name": "M50 median",
     "added": "2020-10-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "M50 mediaan"
+      },
+      {
+        "lang": "de",
+        "name": "M50 Median"
+      },
+      {
+        "lang": "fr",
+        "name": "Médiane M50"
       }
     ],
     "thirdPartyIds": [

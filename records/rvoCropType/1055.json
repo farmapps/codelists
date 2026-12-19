@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1055",
-    "name": "Chrysant, vermeerdering",
+    "name": "Chrysanthemum, propagation",
     "added": "2018-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Chrysant, vermeerdering"
+      },
+      {
+        "lang": "de",
+        "name": "Chrysantheme, Vermehrung"
+      },
+      {
+        "lang": "fr",
+        "name": "Chrysanthème, multiplication"
       }
     ],
     "thirdPartyIds": [

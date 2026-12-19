@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPVM22",
-    "name": "Ned rund: Voeder Eenheid Melk 2022 in product",
+    "name": "NL cattle: Feed unit milk 2022 in product",
     "added": "2023-07-11T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: Voeder Eenheid Melk 2022 in product"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: Futtereinheit Milch 2022 im Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: Unité fourragère lait 2022 dans le produit"
       }
     ],
     "thirdPartyIds": [

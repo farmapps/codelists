@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "459",
-    "name": "Pb-plantbeschikbaar",
+    "name": "Pb-plant-available",
     "added": "2024-11-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Pb-plantbeschikbaar"
+      },
+      {
+        "lang": "de",
+        "name": "Pb-pflanzenverfügbar"
+      },
+      {
+        "lang": "fr",
+        "name": "Pb assimilable"
       }
     ],
     "thirdPartyIds": [

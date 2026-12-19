@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "B-ws",
-    "name": "B-oplosbaar in water",
+    "name": "B-ws",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "B-oplosbaar in water"
+      },
+      {
+        "lang": "de",
+        "name": "B-wasserlöslich"
+      },
+      {
+        "lang": "fr",
+        "name": "B soluble dans l'eau"
       }
     ],
     "thirdPartyIds": [

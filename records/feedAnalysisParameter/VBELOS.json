@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBELOS",
-    "name": "ELOS berekening",
+    "name": "ELOS calculation",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "ELOS berekening"
+      },
+      {
+        "lang": "de",
+        "name": "ELOS-Berechnung"
+      },
+      {
+        "lang": "fr",
+        "name": "Calcul ELOS"
       }
     ],
     "thirdPartyIds": [

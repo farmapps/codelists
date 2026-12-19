@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPREE",
-    "name": "RE-ex als % RE totaal",
+    "name": "CP-ex as % of total CP",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "RE-ex als % RE totaal"
+      },
+      {
+        "lang": "de",
+        "name": "Rp-ex in % des Gesamt-Rp"
+      },
+      {
+        "lang": "fr",
+        "name": "MAT-ex en % des MAT totales"
       }
     ],
     "thirdPartyIds": [

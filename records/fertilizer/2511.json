@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fertilizer",
   "listEntry": {
     "entryId": "2511",
-    "name": "Slaked lime powder eclat",
+    "name": "Slaked lime powder",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gebluste Poederkalk Eclat"
+      },
+      {
+        "lang": "de",
+        "name": "Kalkhydratpulver"
+      },
+      {
+        "lang": "fr",
+        "name": "Chaux éteinte en poudre"
       }
     ],
     "thirdPartyIds": [

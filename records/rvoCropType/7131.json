@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "7131",
-    "name": "Rogge, groenbemesting, vanggewas",
+    "name": "Rye, green manure, catch crop",
     "added": "2024-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rogge, groenbemesting, vanggewas"
+      },
+      {
+        "lang": "de",
+        "name": "Roggen, Gründüngung, Zwischenfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Seigle, engrais vert, culture intermédiaire"
       }
     ],
     "thirdPartyIds": [

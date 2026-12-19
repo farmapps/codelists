@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPVME",
-    "name": "Ned kip: verteerbaar methionine",
+    "name": "NL poultry: digestible methionine",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned kip: verteerbaar methionine"
+      },
+      {
+        "lang": "de",
+        "name": "NL Geflügel: verdauliches Methionin"
+      },
+      {
+        "lang": "fr",
+        "name": "NL volailles: méthionine digestible"
       }
     ],
     "thirdPartyIds": [

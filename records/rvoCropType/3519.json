@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3519",
-    "name": "Soedangras/Sorghum",
+    "name": "Sudan grass / sorghum",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Soedangras/Sorghum"
+      },
+      {
+        "lang": "de",
+        "name": "Sudangras/Sorghum"
+      },
+      {
+        "lang": "fr",
+        "name": "Herbe du Soudan / sorgho"
       }
     ],
     "thirdPartyIds": [

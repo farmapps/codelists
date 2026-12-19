@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMKFI",
-    "name": "Metaboliseerbare energie pluimvee (Finland)",
+    "name": "Metabolisable energy poultry (Finland)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Metaboliseerbare energie pluimvee (Finland)"
+      },
+      {
+        "lang": "de",
+        "name": "Umsetzbare Energie Geflügel (Finnland)"
+      },
+      {
+        "lang": "fr",
+        "name": "Énergie métabolisable volailles (Finlande)"
       }
     ],
     "thirdPartyIds": [

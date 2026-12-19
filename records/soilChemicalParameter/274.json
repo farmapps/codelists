@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "274",
-    "name": "Natron",
+    "name": "Soda (Na2O)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Natron"
+      },
+      {
+        "lang": "de",
+        "name": "Natron (Na2O)"
+      },
+      {
+        "lang": "fr",
+        "name": "Soude (Na2O)"
       }
     ],
     "thirdPartyIds": [

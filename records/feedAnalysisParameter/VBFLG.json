@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBFLG",
-    "name": "Beoordeling kuil Finland volgens Flieg (4-9)",
+    "name": "Silage rating Finland according to Flieg (4-9)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Beoordeling kuil Finland volgens Flieg (4-9)"
+      },
+      {
+        "lang": "de",
+        "name": "Silagebewertung Finnland nach Flieg (4-9)"
+      },
+      {
+        "lang": "fr",
+        "name": "Évaluation de l'ensilage Finlande selon Flieg (4-9)"
       }
     ],
     "thirdPartyIds": [

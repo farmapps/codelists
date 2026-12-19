@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilType",
   "listEntry": {
     "entryId": "ZD",
-    "name": "Zee- / Duinzand",
+    "name": "Marine / dune sand",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zee- / Duinzand"
+      },
+      {
+        "lang": "de",
+        "name": "Meeres- / Dünensand"
+      },
+      {
+        "lang": "fr",
+        "name": "Sable marin / de dune"
       }
     ],
     "thirdPartyIds": [

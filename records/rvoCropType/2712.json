@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2712",
-    "name": "Asperges, zaden en opkweekmateriaal",
+    "name": "Asparagus, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Asperges, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Spargel, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Asperges, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

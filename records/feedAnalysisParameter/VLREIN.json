@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VLREIN",
-    "name": "Norfor: Ruw eiwit totaal",
+    "name": "Norfor: Crude protein total",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Norfor: Ruw eiwit totaal"
+      },
+      {
+        "lang": "de",
+        "name": "Norfor: Rohprotein gesamt"
+      },
+      {
+        "lang": "fr",
+        "name": "Norfor: Protéines brutes totales"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860377",
-    "name": "Kosten loonwerk oogst",
+    "name": "Contractor costs, harvest",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kosten loonwerk oogst"
+      },
+      {
+        "lang": "de",
+        "name": "Lohnunternehmerkosten Ernte"
+      },
+      {
+        "lang": "fr",
+        "name": "Coût des travaux par entreprise, récolte"
       }
     ],
     "thirdPartyIds": [

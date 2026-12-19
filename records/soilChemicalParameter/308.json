@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "308",
-    "name": "Chloor (Cl)",
+    "name": "Chlorine (Cl)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Chloor (Cl)"
+      },
+      {
+        "lang": "de",
+        "name": "Chlor (Cl)"
+      },
+      {
+        "lang": "fr",
+        "name": "Chlore (Cl)"
       }
     ],
     "thirdPartyIds": [

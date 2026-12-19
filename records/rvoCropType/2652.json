@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2652",
-    "name": "Granen, overig",
+    "name": "Cereals, other",
     "added": "2010-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Granen, overig"
+      },
+      {
+        "lang": "de",
+        "name": "Getreide, sonstiges"
+      },
+      {
+        "lang": "fr",
+        "name": "Céréales, autres"
       }
     ],
     "thirdPartyIds": [

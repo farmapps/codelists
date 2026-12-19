@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "376",
-    "name": "Verkruimelbaarheid",
+    "name": "Crumbling ability",
     "added": "2020-07-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Verkruimelbaarheid"
+      },
+      {
+        "lang": "de",
+        "name": "Krümelbarkeit"
+      },
+      {
+        "lang": "fr",
+        "name": "Friabilité"
       }
     ],
     "thirdPartyIds": [

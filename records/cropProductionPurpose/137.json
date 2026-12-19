@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "137",
-    "name": "Vermeerdering-NAK",
+    "name": "Propagation NAK",
     "added": "2024-03-25T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vermeerdering-NAK"
+      },
+      {
+        "lang": "de",
+        "name": "Vermehrung NAK"
+      },
+      {
+        "lang": "fr",
+        "name": "Multiplication NAK"
       }
     ],
     "thirdPartyIds": [

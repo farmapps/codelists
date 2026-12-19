@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPMESP",
-    "name": "Zwe paard: ME häst in product",
+    "name": "SE horse: ME horse in product",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zwe paard: ME häst in product"
+      },
+      {
+        "lang": "de",
+        "name": "SE Pferd: ME Pferd im Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "SE cheval: EM cheval dans le produit"
       }
     ],
     "thirdPartyIds": [

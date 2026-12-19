@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2742",
-    "name": "Kroten/rode bieten, zaden en opkweekmateriaal",
+    "name": "Beetroot, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kroten/rode bieten, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Rote Bete, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Betterave rouge, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

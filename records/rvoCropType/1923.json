@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1923",
-    "name": "Koolzaad, zomer (incl. boterzaad)",
+    "name": "Rapeseed, spring (incl. turnip rape)",
     "added": "2005-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Koolzaad, zomer (incl. boterzaad)"
+      },
+      {
+        "lang": "de",
+        "name": "Raps, Sommer- (inkl. Rübsen)"
+      },
+      {
+        "lang": "fr",
+        "name": "Colza de printemps (y compris navette)"
       }
     ],
     "thirdPartyIds": [

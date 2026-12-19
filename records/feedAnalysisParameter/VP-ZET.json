@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VP-ZET",
-    "name": "Zetmeel in product (krachtvoergrondst.)",
+    "name": "Starch in product (concentrate ingredients)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zetmeel in product (krachtvoergrondst.)"
+      },
+      {
+        "lang": "de",
+        "name": "Stärke im Produkt (Kraftfutterkomponenten)"
+      },
+      {
+        "lang": "fr",
+        "name": "Amidon dans le produit (matières premières concentrés)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAMOLP",
-    "name": "Minerale olieën",
+    "name": "Mineral oils",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Minerale olieën"
+      },
+      {
+        "lang": "de",
+        "name": "Mineralöle"
+      },
+      {
+        "lang": "fr",
+        "name": "Huiles minérales"
       }
     ],
     "thirdPartyIds": [

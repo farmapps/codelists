@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "271",
-    "name": "Wijn productie",
+    "name": "Wine production",
     "added": "2024-12-09T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Wijn productie"
+      },
+      {
+        "lang": "de",
+        "name": "Weinproduktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Production de vin"
       }
     ],
     "thirdPartyIds": [

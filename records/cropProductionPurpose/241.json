@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "241",
-    "name": "Moerbomen",
+    "name": "Mother trees",
     "added": "2015-09-03T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Moerbomen"
+      },
+      {
+        "lang": "de",
+        "name": "Mutterbäume"
       },
       {
         "lang": "fr",

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "279",
-    "name": "Stikstof-totaal",
+    "name": "Nitrogen-total",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stikstof-totaal"
+      },
+      {
+        "lang": "de",
+        "name": "Stickstoff-gesamt"
+      },
+      {
+        "lang": "fr",
+        "name": "Azote total"
       }
     ],
     "thirdPartyIds": [

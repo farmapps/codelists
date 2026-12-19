@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.allocationType",
   "listEntry": {
     "entryId": "RUB",
-    "name": "RUB-gewasbeschermingsmiddel, biocide",
+    "name": "RUB plant protection product, biocide",
     "added": "2013-10-11T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "RUB-gewasbeschermingsmiddel, biocide"
+      },
+      {
+        "lang": "de",
+        "name": "RUB-Pflanzenschutzmittel, Biozid"
+      },
+      {
+        "lang": "fr",
+        "name": "Produit phytopharmaceutique RUB, biocide"
       }
     ],
     "thirdPartyIds": [

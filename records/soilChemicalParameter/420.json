@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "420",
-    "name": "Cu-plantbeschikbaar",
+    "name": "Cu-plant-available",
     "added": "2020-10-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Cu-plantbeschikbaar"
+      },
+      {
+        "lang": "de",
+        "name": "Cu-pflanzenverfügbar"
+      },
+      {
+        "lang": "fr",
+        "name": "Cu assimilable"
       }
     ],
     "thirdPartyIds": [

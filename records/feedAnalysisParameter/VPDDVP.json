@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPDDVP",
-    "name": "Dld paard: DunndarmVerd Rp Pferd product",
+    "name": "DE horse: small intestine digestible CP horse product",
     "added": "2018-09-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld paard: DunndarmVerd Rp Pferd product"
+      },
+      {
+        "lang": "de",
+        "name": "DE Pferd: dünndarmverdauliches Rp Pferd Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "DE cheval: MAT digestibles dans l'intestin grêle cheval produit"
       }
     ],
     "thirdPartyIds": [

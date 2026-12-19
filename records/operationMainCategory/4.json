@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.operationMainCategory",
   "listEntry": {
     "entryId": "4",
-    "name": "Hoofdgrondbewerking",
+    "name": "Primary tillage",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Hoofdgrondbewerking"
+      },
+      {
+        "lang": "de",
+        "name": "Grundbodenbearbeitung"
+      },
+      {
+        "lang": "fr",
+        "name": "Travail du sol principal"
       }
     ],
     "thirdPartyIds": [

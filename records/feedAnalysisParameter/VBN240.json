@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBN240",
-    "name": "NDFverteerbaarheid 240 uur",
+    "name": "NDF digestibility 240 hours",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NDFverteerbaarheid 240 uur"
+      },
+      {
+        "lang": "de",
+        "name": "NDF-Verdaulichkeit 240 Stunden"
+      },
+      {
+        "lang": "fr",
+        "name": "Digestibilité NDF 240 heures"
       }
     ],
     "thirdPartyIds": [

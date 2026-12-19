@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860216",
-    "name": "Bewaring pootgoed",
+    "name": "Seed potato storage",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bewaring pootgoed"
+      },
+      {
+        "lang": "de",
+        "name": "Lagerung Pflanzgut"
+      },
+      {
+        "lang": "fr",
+        "name": "Stockage des plants"
       }
     ],
     "thirdPartyIds": [

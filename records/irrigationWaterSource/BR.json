@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.irrigationWaterSource",
   "listEntry": {
     "entryId": "BR",
-    "name": "Bronwater",
+    "name": "Spring water",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bronwater"
+      },
+      {
+        "lang": "de",
+        "name": "Quellwasser"
+      },
+      {
+        "lang": "fr",
+        "name": "Eau de source"
       }
     ],
     "thirdPartyIds": [

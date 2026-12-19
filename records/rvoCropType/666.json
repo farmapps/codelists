@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "666",
-    "name": "Vlas, olie-. Lijnzaad niet van vezelvlas",
+    "name": "Flax, oil. Linseed not from fibre flax",
     "added": "1970-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vlas, olie-. Lijnzaad niet van vezelvlas"
+      },
+      {
+        "lang": "de",
+        "name": "Lein, Öl-. Leinsamen nicht von Faserlein"
+      },
+      {
+        "lang": "fr",
+        "name": "Lin oléagineux. Graines de lin hors lin fibre"
       }
     ],
     "thirdPartyIds": [

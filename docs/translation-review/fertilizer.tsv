@@ -1,0 +1,1081 @@
+key	field	lang	source (nl)	generated
+101	description	de	Wordt gebruikt voor mengmeststoffen en zelf samengestelde blends; zowel voor MOR als voor MAN.	Wird für Mischdünger und selbst zusammengestellte Blends verwendet; sowohl für MOR als auch für MAN.
+101	description	en	Wordt gebruikt voor mengmeststoffen en zelf samengestelde blends; zowel voor MOR als voor MAN.	Used for compound fertilizers and self-composed blends; for both MOR and MAN.
+101	description	fr	Wordt gebruikt voor mengmeststoffen en zelf samengestelde blends; zowel voor MOR als voor MAN.	Utilisé pour les engrais composés et les mélanges faits soi-même ; pour MOR comme pour MAN.
+101	name	de	Mengmest, blend	Mischdünger, flüssig
+101	name	fr	Mengmest, blend	Engrais de mélange, liquide
+102	description	de	Deze bevat: 10,5 kg N - 5,0 kg P2O5 - 5,5 kg K2O, per ton, werkingscoeffficient N = 50%	Enthält 10,5 kg N - 5,0 kg P2O5 - 5,5 kg K2O pro Tonne; N-Wirkungsgrad = 50 %
+102	description	en	Deze bevat: 10,5 kg N - 5,0 kg P2O5 - 5,5 kg K2O, per ton, werkingscoeffficient N = 50%	Contains 10.5 kg N - 5.0 kg P2O5 - 5.5 kg K2O per tonne; N availability coefficient = 50%
+102	description	fr	Deze bevat: 10,5 kg N - 5,0 kg P2O5 - 5,5 kg K2O, per ton, werkingscoeffficient N = 50%	Contient 10,5 kg N - 5,0 kg P2O5 - 5,5 kg K2O par tonne ; coefficient d'efficacité N = 50 %
+102	name	de	Mengmest	Mischdünger
+102	name	fr	Mengmest	Engrais de mélange
+103	description	de	Deze bevat: 4,0 kg N - 1,0 kg P2O5 - 35,5 kg K2O, per ton, werkingscoeffficient N = 50%	Enthält 4,0 kg N - 1,0 kg P2O5 - 35,5 kg K2O pro Tonne; N-Wirkungsgrad = 50 %
+103	description	en	Deze bevat: 4,0 kg N - 1,0 kg P2O5 - 35,5 kg K2O, per ton, werkingscoeffficient N = 50%	Contains 4.0 kg N - 1.0 kg P2O5 - 35.5 kg K2O per tonne; N availability coefficient = 50%
+103	description	fr	Deze bevat: 4,0 kg N - 1,0 kg P2O5 - 35,5 kg K2O, per ton, werkingscoeffficient N = 50%	Contient 4,0 kg N - 1,0 kg P2O5 - 35,5 kg K2O par tonne ; coefficient d'efficacité N = 50 %
+103	name	de	Mengmest	Mischdünger
+103	name	fr	Mengmest	Engrais de mélange
+104	name	de	Mengmest	Mischdünger
+104	name	fr	Mengmest	Engrais de mélange
+105	name	de	Mengmest	Mischdünger
+105	name	fr	Mengmest	Engrais de mélange
+106	name	de	Mengmest	Mischdünger
+106	name	fr	Mengmest	Engrais de mélange
+2100	name	de	Ammoniumnitraat (vloeibaar)	Ammoniumnitrat, flüssig
+2100	name	fr	Ammoniumnitraat (vloeibaar)	Nitrate d'ammonium, liquide
+2101	name	de	Chilisalpeter	Chilesalpeter (Natriumnitrat)
+2101	name	fr	Chilisalpeter	Salpêtre du Chili (nitrate de sodium)
+2102	name	de	Kalkammonsalpeter	Kalkammonsalpeter
+2102	name	fr	Kalkammonsalpeter	Ammonitrate calcique
+2103	name	de	Magnesamon	Magnesium-Ammonsalpeter
+2103	name	fr	Magnesamon	Nitrate d'ammonium magnésien
+2105	name	de	Ureum (gegranuleerd)	Harnstoff, granuliert
+2105	name	fr	Ureum (gegranuleerd)	Urée granulée
+2106	name	de	Ureum oplossing	Harnstofflösung
+2106	name	fr	Ureum oplossing	Solution d'urée
+2107	name	de	Vloeibare ammoniak	Ammoniak, flüssig
+2107	name	fr	Vloeibare ammoniak	Ammoniac liquide
+2108	name	de	Zwavelzure ammoniak	Schwefelsaures Ammoniak
+2108	name	fr	Zwavelzure ammoniak	Sulfate d'ammoniaque
+2109	name	de	Superfosfaat	Superphosphat
+2109	name	fr	Superfosfaat	Superphosphate
+2110	name	de	Tripelsuperfosfaat	Triplesuperphosphat (TSP)
+2110	name	fr	Tripelsuperfosfaat	Superphosphate triple (TSP)
+2111	name	de	Kali 60	Kali 60
+2111	name	fr	Kali 60	Potasse 60
+2112	name	de	Kaliumsulfaat (standaard)	Kaliumsulfat (Standard)
+2112	name	fr	Kaliumsulfaat (standaard)	Sulfate de potassium (standard)
+2115	name	de	Ammonium-polyfosfaat	Ammoniumpolyphosphat
+2115	name	fr	Ammonium-polyfosfaat	Polyphosphate d'ammonium
+2126	name	de	Kalisalpeter	Kaliumnitrat
+2126	name	fr	Kalisalpeter	Nitrate de potassium
+2130	name	de	BORAX(decahydraat)	Borax (Decahydrat)
+2130	name	en	BORAX(decahydraat)	Borax (decahydrate)
+2130	name	fr	BORAX(decahydraat)	Borax (décahydraté)
+2132	name	de	Landbouwzout	Landwirtschaftssalz
+2132	name	fr	Landbouwzout	Sel agricole
+2136	name	de	Maismest 16-16	Maisdünger 16-16
+2136	name	fr	Maismest 16-16	Engrais maïs 16-16
+2137	name	de	Maismest 16-8	Maisdünger 16-8
+2137	name	fr	Maismest 16-8	Engrais maïs 16-8
+2138	name	de	Maismest 20+20+4MgO	Maisdünger 20-20 + 4MgO
+2138	name	fr	Maismest 20+20+4MgO	Engrais maïs 20-20 + 4MgO
+2139	name	de	Mangaansulfaat	Mangansulfat
+2139	name	fr	Mangaansulfaat	Sulfate de manganèse
+2141	name	de	Kalksalpeter	Kalksalpeter 22 %
+2141	name	fr	Kalksalpeter	Nitrate de calcium 22 %
+2146	name	de	Ammon.sulfa.salpeter.	Ammonsulfatsalpeter
+2146	name	fr	Ammon.sulfa.salpeter.	Sulfonitrate d'ammonium
+2149	name	de	Thomasmeel	Thomasmehl
+2149	name	fr	Thomasmeel	Scories Thomas
+2150	name	de	Zacht natuurfosfaat	Weicherdiges Rohphosphat
+2150	name	en	Zacht natuurfosfaat	Soft natural phosphate
+2150	name	fr	Zacht natuurfosfaat	Phosphate naturel tendre
+2151	name	de	Ruw kalizout	Kalirohsalz
+2151	name	fr	Ruw kalizout	Sel brut de potasse
+2152	name	de	Ruw kaliumnatriumzout	Kali-Natrium-Rohsalz
+2152	name	fr	Ruw kaliumnatriumzout	Sel brut de potasse sodique
+2156	name	de	Mono-ammoniumfosfaat	Monoammoniumphosphat
+2156	name	fr	Mono-ammoniumfosfaat	Phosphate monoammonique
+2166	name	de	Monokaliumfosfaat	Monokaliumphosphat
+2166	name	fr	Monokaliumfosfaat	Phosphate monopotassique
+2179	name	de	Calsiumchloride	Calciumchlorid
+2179	name	fr	Calsiumchloride	Chlorure de calcium
+2207	name	de	Bitterzout	Bittersalz
+2207	name	fr	Bitterzout	Sel d'Epsom
+2226	name	de	Magnesiumnitraat	Magnesiumnitrat
+2226	name	fr	Magnesiumnitraat	Nitrate de magnésium
+2228	name	de	Magnesiumsulfaat	Magnesiumsulfat
+2228	name	fr	Magnesiumsulfaat	Sulfate de magnésium
+2300	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2300	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2300	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2300	name	de	Rundveemest vast	Rindermist, fest
+2300	name	fr	Rundveemest vast	Fumier de bovins, solide
+2302	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2302	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2302	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2302	name	de	Runderdrijfmest, samenstelling nr 14	Rindergülle, Zusammensetzung Nr. 14
+2302	name	fr	Runderdrijfmest, samenstelling nr 14	Lisier de bovins, composition n° 14
+2303	name	de	Rundveegier	Rindergülle (Harnfraktion)
+2303	name	en	Rundveegier	Liquid cattle manure (urine fraction)
+2303	name	fr	Rundveegier	Lisier de bovins (fraction urine)
+2304	name	de	Runderdrijfmest, samenstelling nr 18	Rindergülle, Zusammensetzung Nr. 18
+2304	name	fr	Runderdrijfmest, samenstelling nr 18	Lisier de bovins, composition n° 18
+2305	name	de	Runderdrijfmest (17)	Rindergülle (17)
+2305	name	fr	Runderdrijfmest (17)	Lisier de bovins (17)
+2306	name	de	Vl.varkensmest v.f. (45A)	Schweinegülle – flüssige Fraktion (45A)
+2306	name	fr	Vl.varkensmest v.f. (45A)	Lisier de porcs – fraction liquide (45A)
+2307	name	de	Vl.varkensmest w.f. (44A)	Schweinegülle – wässrige Fraktion (44A)
+2307	name	fr	Vl.varkensmest w.f. (44A)	Lisier de porcs – fraction aqueuse (44A)
+2308	name	de	Fokz./biggendrijfmest(49)	Gülle von Zuchtsauen mit Ferkeln (49)
+2308	name	fr	Fokz./biggendrijfmest(49)	Lisier de truies avec porcelets (49)
+2309	name	de	Fokz./berendrijfmest (50)	Gülle von Zuchtsauen und Ebern (50)
+2309	name	fr	Fokz./berendrijfmest (50)	Lisier de truies et verrats (50)
+2310	name	de	Legkippenmest roost.(34A)	Legehennenmist, Spaltenboden (34A)
+2310	name	fr	Legkippenmest roost.(34A)	Fientes de poules pondeuses, caillebotis (34A)
+2311	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2311	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2311	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2311	name	de	Legkippenmest nagedr.(33)	Legehennenmist, ungesiebt
+2311	name	fr	Legkippenmest nagedr.(33)	Fientes de poules pondeuses, non tamisées
+2313	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2313	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2313	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2313	name	de	Vleeskuikenmest (39)	Masthähnchenmist
+2313	name	fr	Vleeskuikenmest (39)	Fumier de poulets de chair
+2315	name	de	Vleeskalkoenenmest (23)	Mist von Mastputen (23)
+2315	name	fr	Vleeskalkoenenmest (23)	Fumier de dindes de chair (23)
+2317	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2317	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2317	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2317	name	de	Paardenmest	Pferdemist
+2317	name	fr	Paardenmest	Fumier de cheval
+2318	name	de	Nertsenmest vast (75)	Nerzmist – fest (75)
+2318	name	fr	Nertsenmest vast (75)	Fumier de vison – solide (75)
+2319	name	de	Vossenmest vast (70)	Fuchsmist – fest (70)
+2319	name	fr	Vossenmest vast (70)	Fumier de renard – solide (70)
+2320	name	de	Konijnenmest (90)	Kaninchenmist (90)
+2320	name	fr	Konijnenmest (90)	Fumier de lapin (90)
+2321	name	de	Schapenmest rooster (55)	Schafmist – Spaltenboden (55)
+2321	name	fr	Schapenmest rooster (55)	Fumier de moutons – caillebotis (55)
+2322	name	de	Schapenmest stro (56)	Schafmist – Strohsystem (56)
+2322	name	fr	Schapenmest stro (56)	Fumier de moutons – litière paille (56)
+2323	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2323	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2323	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2323	name	de	Geitenmest rooster (60)	Ziegenmist, gesiebt
+2323	name	fr	Geitenmest rooster (60)	Fumier de chèvres, tamisé
+2324	name	de	Geitenmest stro (61)	Ziegenmist – Strohsystem (56)
+2324	name	fr	Geitenmest stro (61)	Fumier de chèvres – litière paille (56)
+2325	name	de	Eendenmest vast (80)	Entenmist, fest (80)
+2325	name	fr	Eendenmest vast (80)	Fumier de canard, solide (80)
+2326	name	de	Eendendrijfmest (81)	Entengülle (81)
+2326	name	fr	Eendendrijfmest (81)	Lisier de canard (81)
+2327	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2327	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2327	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2327	name	de	Rundveemest filtraat	Rindergülle, Filtrat
+2327	name	fr	Rundveemest filtraat	Lisier de bovins, filtrat
+2328	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2328	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2328	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2328	name	de	Rundveemest koek	Rindergülle, Kuchen
+2328	name	fr	Rundveemest koek	Lisier de bovins, gâteau
+2329	name	de	Runderdrijfmest (15)	Rindergülle (15)
+2329	name	fr	Runderdrijfmest (15)	Lisier de bovins (15)
+2330	name	de	Runderdrijfmest (16)	Rindergülle (16)
+2330	name	fr	Runderdrijfmest (16)	Lisier de bovins (16)
+2331	name	de	Runderdrijfmest	Rindergülle
+2331	name	fr	Runderdrijfmest	Lisier de bovins
+2332	name	de	Legkalkoenenmest (20)	Mist von Legeputen (20)
+2332	name	fr	Legkalkoenenmest (20)	Fumier de dindes pondeuses (20)
+2333	name	de	Legkalkoenenmest (21)	Mist von Legeputen (21)
+2333	name	fr	Legkalkoenenmest (21)	Fumier de dindes pondeuses (21)
+2334	name	de	Legkalkoenenmest (22)	Mist von Legeputen (22)
+2334	name	fr	Legkalkoenenmest (22)	Fumier de dindes pondeuses (22)
+2335	name	de	Legkippenmest batt. (30)	Legehennenmist, Käfighaltung (30)
+2335	name	fr	Legkippenmest batt. (30)	Fientes de poules pondeuses, batterie (30)
+2336	name	de	Legkippenmest batt. (30A)	Legehennenmist, Käfighaltung (30A)
+2336	name	fr	Legkippenmest batt. (30A)	Fientes de poules pondeuses, batterie (30A)
+2337	name	de	Legkippenmest deep. (31)	Legehennenmist, Tiefstreu (31)
+2337	name	fr	Legkippenmest deep. (31)	Fientes de poules pondeuses, litière profonde (31)
+2338	name	de	Legkippenmest deep. (31A)	Legehennenmist, Tiefstreu (31A)
+2338	name	fr	Legkippenmest deep. (31A)	Fientes de poules pondeuses, litière profonde (31A)
+2339	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2339	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2339	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2339	name	de	Legkippenmest drog. (32)	Legehennenmist, trocken (32)
+2339	name	fr	Legkippenmest drog. (32)	Fientes de poules pondeuses, sèches (32)
+2340	name	de	Legkippenmest drog. (32A)	Legehennenmist, trocken (32A)
+2340	name	fr	Legkippenmest drog. (32A)	Fientes de poules pondeuses, sèches (32A)
+2341	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2341	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2341	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2341	name	de	Legkippenmest nagedr(33A)	Legehennenmist, nachgetrocknet (33A)
+2341	name	fr	Legkippenmest nagedr(33A)	Fientes de poules pondeuses, post-séchées (33A)
+2342	name	de	Legkippenmest roost. (34)	Legehennenmist, Spaltenboden (34)
+2342	name	fr	Legkippenmest roost. (34)	Fientes de poules pondeuses, caillebotis (34)
+2343	name	de	Vleeskippenmest rst.(34B)	Masthähnchenmist, Spaltenboden (34B)
+2343	name	fr	Vleeskippenmest rst.(34B)	Fumier de poulets de chair, caillebotis (34B)
+2344	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2344	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2344	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2344	name	de	Legkippenmest volie. (35)	Legehennenmist, Volierenhaltung (35)
+2344	name	en	Legkippenmest volie. (35)	Laying hen manure, aviary (35)
+2344	name	fr	Legkippenmest volie. (35)	Fientes de poules pondeuses, volière (35)
+2345	name	de	Legkippenmest volie.(35A)	Legehennenmist, Volierenhaltung (35A)
+2345	name	fr	Legkippenmest volie.(35A)	Fientes de poules pondeuses, volière (35A)
+2346	name	de	Vleeskippenmest vol.(35B)	Masthähnchenmist, Volierenhaltung (35B)
+2346	name	fr	Vleeskippenmest vol.(35B)	Fumier de poulets de chair, volière (35B)
+2347	name	de	Legkippenmest str. (36)	Legehennenmist, Strohsystem (36)
+2347	name	fr	Legkippenmest str. (36)	Fientes de poules pondeuses, litière paille (36)
+2348	name	de	Legkippenmest str. (36A)	Legehennenmist, Strohsystem (36A)
+2348	name	fr	Legkippenmest str. (36A)	Fientes de poules pondeuses, litière paille (36A)
+2349	name	de	Vleeskippenmest str.(36B)	Masthähnchenmist, Strohsystem (36B)
+2349	name	fr	Vleeskippenmest str.(36B)	Fumier de poulets de chair, litière paille (36B)
+2350	name	de	Vleeskippenmest rst. (37)	Masthähnchenmist, Spaltenboden (37)
+2350	name	fr	Vleeskippenmest rst. (37)	Fumier de poulets de chair, caillebotis (37)
+2351	name	de	Vleeskippenmest vol. (38)	Masthähnchenmist, Volierenhaltung (38)
+2351	name	fr	Vleeskippenmest vol. (38)	Fumier de poulets de chair, volière (38)
+2352	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2352	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2352	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2352	name	de	Varkensmest vast	Schweinemist, fest
+2352	name	fr	Varkensmest vast	Fumier de porcs, solide
+2353	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2353	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2353	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2353	name	de	Vl.varkensmest vast(40A)	Schweinegülle, feste Fraktion (40A)
+2353	name	fr	Vl.varkensmest vast(40A)	Lisier de porcs, fraction solide (40A)
+2354	name	de	Varkensgier	Schweinegülle
+2354	name	fr	Varkensgier	Lisier de porcs
+2355	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2355	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2355	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2355	name	de	Vl.varkensgier (41A)	Schweinegülle, fest
+2355	name	fr	Vl.varkensgier (41A)	Lisier de porcs, solide
+2356	name	de	Varkensmest filtraat	Schweinegülle, Filtrat
+2356	name	fr	Varkensmest filtraat	Lisier de porcs, filtrat
+2357	name	de	Vl.varkensmest filt.(42A)	Schweinegülle, gefilterte Fraktion (42A)
+2357	name	fr	Vl.varkensmest filt.(42A)	Lisier de porcs, fraction filtrée (42A)
+2358	name	de	Varkensmest koek	Schweinegülle, Kuchen
+2358	name	fr	Varkensmest koek	Lisier de porcs, gâteau
+2359	name	de	Vl.varkensmest koek (43A)	Schweinegülle, Kuchenfraktion (43A)
+2359	name	fr	Vl.varkensmest koek (43A)	Lisier de porcs, fraction gâteau (43A)
+2360	name	de	Varkensmest waterige fractie	Schweinegülle, flüssige Fraktion
+2360	name	fr	Varkensmest waterige fractie	Lisier de porcs, fraction liquide
+2361	name	de	Varkensmest vaste fractie	Schweinegülle, feste Fraktion
+2361	name	fr	Varkensmest vaste fractie	Lisier de porcs, fraction solide
+2362	name	de	Fokzeugendrijfmest (46)	Zuchtsauengülle (46)
+2362	name	fr	Fokzeugendrijfmest (46)	Lisier de truies reproductrices (46)
+2363	name	de	Biggendrijfmest (47)	Ferkelgülle (47)
+2363	name	fr	Biggendrijfmest (47)	Lisier de porcelets (47)
+2364	name	de	Fokz./berendrijfmest (48)	Zuchtebergülle (48)
+2364	name	fr	Fokz./berendrijfmest (48)	Lisier de verrats (48)
+2365	name	de	Fokz./berendrijfmest (51)	Zuchtebergülle (51)
+2365	name	fr	Fokz./berendrijfmest (51)	Lisier de verrats (51)
+2366	name	de	Zeugen/berendrijfmest (52)	Sauen-/Ebergülle (52)
+2366	name	fr	Zeugen/berendrijfmest (52)	Lisier de truies/verrats (52)
+2367	name	de	Vl.varkensdrijfmest (52A)	Schweinegülle, flüssig (52A)
+2367	name	fr	Vl.varkensdrijfmest (52A)	Lisier de porcs liquide (52A)
+2369	name	de	Vl.varkensdrijfmest (53A)	Schweinegülle, flüssig (53A)
+2369	name	fr	Vl.varkensdrijfmest (53A)	Lisier de porcs liquide (53A)
+2370	name	de	Zeugen/berendrijfmest (54)	Sauen-/Ebergülle (54)
+2370	name	fr	Zeugen/berendrijfmest (54)	Lisier de truies/verrats (54)
+2371	name	de	Vl.varkensdrijfmest (54A)	Sauenmist (54A)
+2371	name	fr	Vl.varkensdrijfmest (54A)	Fumier de truies (54A)
+2372	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+2372	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+2372	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+2372	name	de	Nertsendrijfmest (75A)	Nerzmist (75A)
+2372	name	fr	Nertsendrijfmest (75A)	Fumier de vison (75A)
+2373	name	de	Konijnengier (91)	Kaninchengülle (91)
+2373	name	fr	Konijnengier (91)	Lisier de lapin (91)
+2374	name	de	Konijnendrijfmest (92)	Kaninchenmist (92)
+2374	name	fr	Konijnendrijfmest (92)	Fumier de lapin (92)
+2375	name	de	Parelhoendersmest	Perlhuhnmist
+2375	name	fr	Parelhoendersmest	Fumier de pintade
+2400	name	de	Biet-vinasse	Rübenvinasse
+2400	name	fr	Biet-vinasse	Vinasse de betterave
+2401	name	de	Champost	Champignonkompost
+2401	name	fr	Champost	Compost de champignonnière
+2402	name	de	GFT-Landbouwcompost	Grüngutkompost
+2402	name	fr	GFT-Landbouwcompost	Compost de déchets verts
+2406	name	de	Vinasse	Vinasse
+2406	name	fr	Vinasse	Vinasse
+2407	name	de	Vinasse-Extract	Vinasseextrakt
+2407	name	fr	Vinasse-Extract	Extrait de vinasse
+2408	name	de	Vinassekali (chloorarm)	Vinassekali (chlorarm)
+2408	name	fr	Vinassekali (chloorarm)	Potasse de vinasse (pauvre en chlore)
+2411	name	de	Zuiveringsslib	Klärschlamm
+2411	name	fr	Zuiveringsslib	Boues d'épuration
+2412	name	de	Riool slib	Klärschlamm
+2412	name	fr	Riool slib	Boues d'épuration
+2450	name	de	Overige organische mest 1	Sonstiger organischer Dünger 1
+2450	name	fr	Overige organische mest 1	Autre engrais organique 1
+2511	name	de	Gebluste Poederkalk Eclat	Kalkhydratpulver
+2511	name	en	Gebluste Poederkalk Eclat	Slaked lime powder
+2511	name	fr	Gebluste Poederkalk Eclat	Chaux éteinte en poudre
+2514	name	de	Magnesiakalk	Magnesiumkalk
+2514	name	fr	Magnesiakalk	Chaux magnésienne
+2519	name	de	koolzure landbouwkalk	Kohlensaurer Kalk
+2519	name	fr	koolzure landbouwkalk	Carbonate de calcium agricole
+2520	name	de	Schuimaarde	Carbokalk
+2520	name	en	Schuimaarde	Sugar factory lime
+2520	name	fr	Schuimaarde	Écumes de sucrerie
+2521	name	de	Kalkmergel	Marmorkalk
+2521	name	fr	Kalkmergel	Chaux de marbre
+2533	name	de	Branntkalk	Branntkalk
+2533	name	fr	Branntkalk	Chaux vive
+2543	name	de	Natriummolybdaat	Natriummolybdat
+2543	name	fr	Natriummolybdaat	Molybdate de sodium
+2549	name	de	Gips	Gips
+2549	name	fr	Gips	Gypse
+2553	name	de	Fertraat	Ferrat
+2553	name	fr	Fertraat	Ferrate
+2828	name	de	Wortelmix	Wurzelmischung
+2828	name	fr	Wortelmix	Mélange racines
+2869	name	de	Wortelmix (laag kali)	Wurzelmischung (kaliarm)
+2869	name	fr	Wortelmix (laag kali)	Mélange racines (pauvre en potasse)
+3016	name	de	Natte Kalkslib	Nasskalk
+3016	name	fr	Natte Kalkslib	Chaux humide
+3024	name	de	Ammoniumthiosulfaat (ATS)	Ammoniumthiosulfat (ATS)
+3024	name	fr	Ammoniumthiosulfaat (ATS)	Thiosulfate d'ammonium (ATS)
+3033	name	de	Maïsmest 16+8	Maisdünger 16-8
+3033	name	fr	Maïsmest 16+8	Engrais maïs 16-8
+3036	name	de	Maïsmest 20+20 + 4MgO	Maisdünger 20-20 + 4MgO
+3036	name	fr	Maïsmest 20+20 + 4MgO	Engrais maïs 20-20 + 4MgO
+3039	name	de	Kalkammonsalpeter (KAS 26% + 3	Kalkammonsalpeter (KAS 26 % + 35 % SO3)
+3039	name	fr	Kalkammonsalpeter (KAS 26% + 3	Ammonitrate calcique (KAS 26 % + 35 % SO3)
+3079	name	de	Stikstofmagnesia	Stickstoff-Magnesium
+3079	name	fr	Stikstofmagnesia	Azote-magnésium
+3085	name	de	Kalisalpeter + MgO	Kaliumnitrat + MgO
+3085	name	fr	Kalisalpeter + MgO	Nitrate de potassium + MgO
+3100	name	de	Vloeibare Maïs-Map	Mais-MAP, flüssig
+3100	name	fr	Vloeibare Maïs-Map	MAP maïs, liquide
+3114	name	de	Borium-Vloeibaar	Bor, flüssig
+3114	name	fr	Borium-Vloeibaar	Bore liquide
+3136	name	de	Kalkstikstof	Kalksalpeter
+3136	name	fr	Kalkstikstof	Nitrate de calcium
+3138	name	de	IJzerchelaat	Eisenchelat
+3138	name	fr	IJzerchelaat	Chélate de fer
+3144	name	de	Aspergezout	Spargelsalz
+3144	name	fr	Aspergezout	Sel pour asperges
+3148	name	de	Fosforzuur 59%	Phosphorsäure 59 %
+3148	name	fr	Fosforzuur 59%	Acide phosphorique 59 %
+3149	name	de	Kalksalpeter (vloeibaar)	Kalksalpeter, flüssig
+3149	name	fr	Kalksalpeter (vloeibaar)	Nitrate de calcium liquide
+3150	name	de	Kopersulfaat (pentahydraat)	Kupfersulfat-Pentahydrat
+3150	name	fr	Kopersulfaat (pentahydraat)	Sulfate de cuivre pentahydraté
+3156	name	de	Zwavelzuur 44,1%	Schwefelsäure 44,1 %
+3156	name	fr	Zwavelzuur 44,1%	Acide sulfurique 44,1 %
+3190	name	de	Gafsa zacht natuurfosfaat	Weicherdiges Rohphosphat Gafsa
+3190	name	fr	Gafsa zacht natuurfosfaat	Phosphate naturel tendre de Gafsa
+3193	name	de	Mangaan-/Magnesiumnitraat	Mangan-/Magnesiumnitrat
+3193	name	fr	Mangaan-/Magnesiumnitraat	Nitrate de manganèse/magnésium
+3204	name	de	Kaliumfosfiet	Calciumphosphat
+3204	name	fr	Kaliumfosfiet	Phosphate de calcium
+3209	name	de	ATS-oplossing	ATS-Lösung
+3209	name	fr	ATS-oplossing	Solution d'ATS
+3218	name	de	Bluesulfaat	Kupfervitriol
+3218	name	fr	Bluesulfaat	Sulfate de cuivre
+3224	name	de	Wortelmix	Wurzelmischung
+3224	name	fr	Wortelmix	Mélange racines
+3226	name	de	Ammoniumsulfaat	Ammoniumsulfat
+3226	name	fr	Ammoniumsulfaat	Sulfate d'ammonium
+3231	name	de	Gips	Gips
+3231	name	en	Gips	Gypsum
+3231	name	fr	Gips	Gypse
+3252	name	de	Ureum oplossing 40%	40 % Harnstofflösung
+3252	name	fr	Ureum oplossing 40%	Solution d'urée à 40 %
+3253	name	de	Ijzersulfaat	Eisensulfat
+3253	name	fr	Ijzersulfaat	Sulfate de fer
+3269	description	en	en alle sporenelementen	and all trace elements
+3290	name	de	Bloedmeel N13	Blutmehl N13
+3290	name	fr	Bloedmeel N13	Farine de sang N13
+3297	name	de	Legkippen vaste mest - strooisel	Legehennenmist, Einstreu
+3297	name	fr	Legkippen vaste mest - strooisel	Fientes de poules pondeuses, litière
+3300	name	de	Groencompost	Grünkompost
+3300	name	fr	Groencompost	Compost vert
+3301	name	de	Schorscompost	Rindenkompost
+3301	name	fr	Schorscompost	Compost d'écorce
+3302	name	de	Heidecompost	Heidekompost
+3302	name	fr	Heidecompost	Compost de bruyère
+3303	name	de	Veen	Torf
+3303	name	fr	Veen	Tourbe
+3317	name	de	Beendermeel	Knochenmehl
+3317	name	fr	Beendermeel	Farine d'os
+3318	name	de	Guano	Guano
+3318	name	fr	Guano	Guano
+3319	name	de	Verenmeel	Federmehl
+3319	name	fr	Verenmeel	Farine de plumes
+3333	name	de	Zeer schone compost	Sehr sauberer Kompost
+3333	name	fr	Zeer schone compost	Compost très propre
+3334	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+3334	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+3334	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+3334	name	de	Kalvergier (bewerkt)	Kälbermist, verarbeitet
+3334	name	fr	Kalvergier (bewerkt)	Fumier de veaux, transformé
+3335	name	de	Geiten drijfmest (60)	Ziegengülle (60)
+3335	name	fr	Geiten drijfmest (60)	Lisier de chèvres (60)
+3336	name	de	Ezels vaste mest	Eselmist
+3336	name	fr	Ezels vaste mest	Fumier d'âne
+3337	name	de	Damherten vaste mest	Damwildmist
+3337	name	fr	Damherten vaste mest	Fumier de daim
+3338	name	de	Struisvogels vaste mest	Straußenmist, fest
+3338	name	fr	Struisvogels vaste mest	Fumier d'autruche, solide
+3339	name	de	Edelherten vaste mest	Rotwildmist, fest
+3339	name	fr	Edelherten vaste mest	Fumier de cerf, solide
+3340	name	de	Waterbuffel drijfmest	Wasserbüffelgülle
+3340	name	en	Waterbuffel drijfmest	Water buffalo slurry
+3340	name	fr	Waterbuffel drijfmest	Lisier de buffle
+3341	name	de	Waterbuffel vaste fmest	Wasserbüffelmist, fest
+3341	name	en	Waterbuffel vaste fmest	Water buffalo manure, solid
+3341	name	fr	Waterbuffel vaste fmest	Fumier de buffle, solide
+3342	name	de	Ganzen vaste mest (Knobbelgans	Gänsemist (Höckergans)
+3342	name	fr	Ganzen vaste mest (Knobbelgans	Fumier d'oie (oie à bosse)
+3343	name	de	Ganzen vaste mest (Grauwe gans	Gänsemist (Graugans)
+3343	name	fr	Ganzen vaste mest (Grauwe gans	Fumier d'oie (oie cendrée)
+3344	name	de	Fazantenmest	Fasanenmist
+3344	name	fr	Fazantenmest	Fumier de faisan
+3345	name	de	Patrijzenmest	Rebhuhnmist
+3345	name	fr	Patrijzenmest	Fumier de perdrix
+3346	name	de	Emoemest	Emumist
+3346	name	fr	Emoemest	Fumier d'émeu
+3348	name	de	Vleesduivenmest	Masttaubenmist
+3348	name	fr	Vleesduivenmest	Fumier de pigeons de chair
+3349	name	de	Bruine rattenmest	Wanderrattenkot
+3349	name	fr	Bruine rattenmest	Excréments de rat brun
+3350	name	de	Tamme muizenmest	Hausmauskot
+3350	name	fr	Tamme muizenmest	Crottes de souris domestique
+3351	name	de	Caviamest	Meerschweinchenmist
+3351	name	en	Caviamest	Guinea pig manure
+3351	name	fr	Caviamest	Fumier de cochon d'Inde
+3352	name	de	Goudhamstermest	Goldhamstermist
+3352	name	fr	Goudhamstermest	Fumier de hamster doré
+3353	name	de	Gerbilmest	Rennmausmist
+3353	name	fr	Gerbilmest	Fumier de gerbille
+3361	name	de	Fertraat	Ferrat
+3361	name	fr	Fertraat	Ferrate
+4015	name	de	Diammoniumfosfaat (DAP)	Diammoniumphosphat (DAP)
+4015	name	fr	Diammoniumfosfaat (DAP)	Phosphate diammonique (DAP)
+4026	name	de	Esta Kieserit (gekörnt)	Kieserit, granuliert
+4026	name	fr	Esta Kieserit (gekörnt)	Kiesérite granulée
+4027	name	de	Harnstoff	Harnstoff
+4027	name	fr	Harnstoff	Urée
+4028	name	de	Kalimagnesia	Kaliummagnesiumsulfat
+4028	name	fr	Kalimagnesia	Sulfate de potassium et de magnésium
+4032	name	de	Kalkammonsalpeter (KAS 24% + 15% SO3)	Kalkammonsalpeter (KAS 24 % + 15 % SO3)
+4032	name	fr	Kalkammonsalpeter (KAS 24% + 15% SO3)	Ammonitrate calcique (KAS 24 % + 15 % SO3)
+4033	description	de	Nutrinorm	Nutrinorm
+4033	description	en	Nutrinorm	Nutrinorm
+4033	description	fr	Nutrinorm	Nutrinorm
+4033	name	de	Kalkammonsalpeter (KAS 27% + 4% MgO)	Kalkammonsalpeter (KAS 27 % + 4 % MgO)
+4033	name	fr	Kalkammonsalpeter (KAS 27% + 4% MgO)	Ammonitrate calcique (KAS 27 % + 4 % MgO)
+4034	name	de	Kalkammonsalpeter (KAS 27%)	Kalkammonsalpeter (KAS 27 %)
+4034	name	fr	Kalkammonsalpeter (KAS 27%)	Ammonitrate calcique (KAS 27 %)
+4036	name	de	Kalkstickstoff gemahlen	Gemahlener Kalksalpeter
+4036	name	fr	Kalkstickstoff gemahlen	Nitrate de calcium broyé
+4041	name	de	Mangansulfat	Mangansulfat
+4041	name	fr	Mangansulfat	Sulfate de manganèse
+4045	name	de	Natron-Chile-Salpeter	Natriumnitrat
+4045	name	fr	Natron-Chile-Salpeter	Nitrate de sodium
+4072	name	de	Phosphatkali PK 20+30	Phosphatkali PK 20-30
+4072	name	fr	Phosphatkali PK 20+30	Phosphate-potasse PK 20-30
+4078	name	de	Schwefelsaures Ammoniak (SSA)	Ammoniumsulfat
+4078	name	fr	Schwefelsaures Ammoniak (SSA)	Sulfate d'ammonium
+4080	name	de	Stickstoffmagnesia	Magnesiumnitrat
+4080	name	fr	Stickstoffmagnesia	Nitrate de magnésium
+4084	name	de	Superphosphat	Superphosphat
+4084	name	fr	Superphosphat	Superphosphate
+4087	name	de	Thomasmehl 12	Thomasmehl 12
+4087	name	fr	Thomasmehl 12	Scories Thomas 12
+4088	name	de	Triple-Superphosphat	Triplesuperphosphat
+4088	name	fr	Triple-Superphosphat	Superphosphate triple
+4089	name	de	Blutmehl N13	Blutmehl N13
+4089	name	fr	Blutmehl N13	Farine de sang N13
+4091	name	de	Hornmehl	Hornmehl
+4091	name	fr	Hornmehl	Farine de corne
+4092	name	de	Knochenmehl	Knochenmehl
+4092	name	fr	Knochenmehl	Farine d'os
+4093	name	de	Bullengülle 10%	Bullenmist 10 %
+4093	name	fr	Bullengülle 10%	Fumier de taureaux 10 %
+4094	name	de	Champignonerde 30%	Champignonkompost 30 %
+4094	name	fr	Champignonerde 30%	Compost de champignonnière 30 %
+4095	name	de	Grünkompost	Grünkompost
+4095	name	fr	Grünkompost	Compost vert
+4096	name	de	Hühnertrockenkot	Getrockneter Hühnermist
+4096	name	fr	Hühnertrockenkot	Fientes de volailles séchées
+4097	name	de	Mastschweinegülle 7%	Mastschweinemist 7 %
+4097	name	fr	Mastschweinegülle 7%	Fumier de porcs d'engraissement 7 %
+4098	name	de	Mastschweinegülle 8%	Mastschweinemist 8 %
+4098	name	fr	Mastschweinegülle 8%	Fumier de porcs d'engraissement 8 %
+4099	description	de	werkingscoeffficient N = 50%	N-Wirkungsgrad = 50 %
+4099	description	en	werkingscoeffficient N = 50%	N availability coefficient = 50%
+4099	description	fr	werkingscoeffficient N = 50%	Coefficient d'efficacité N = 50 %
+4099	name	de	Milchviehgülle 8%	Milchviehmist 8 %
+4099	name	fr	Milchviehgülle 8%	Fumier de vaches laitières 8 %
+4100	name	de	Pferdemist 50%	Pferdemist 50 %
+4100	name	fr	Pferdemist 50%	Fumier de cheval 50 %
+4101	name	de	Putenmist 50%	Putenmist 50 %
+4101	name	fr	Putenmist 50%	Fumier de dinde 50 %
+4102	name	de	Rinderjauche 2%	Rindergülle 2 %
+4102	name	fr	Rinderjauche 2%	Lisier de bovins 2 %
+4103	name	de	Rindermist 23%	Rindermist 23 %
+4103	name	fr	Rindermist 23%	Fumier de bovins 23 %
+4104	name	de	Sauengülle 4%	Sauengülle 4 %
+4104	name	fr	Sauengülle 4%	Lisier de truies 4 %
+4105	name	de	Schweinejauche 1.5%	Schweinegülle 1,5 %
+4105	name	fr	Schweinejauche 1.5%	Lisier de porcs 1,5 %
+4106	name	de	Schweinemist 22%	Schweinemist 22 %
+4106	name	fr	Schweinemist 22%	Fumier de porcs 22 %
+4109	name	de	Ammoniak-Gas	Ammoniak, gasförmig
+4109	name	fr	Ammoniak-Gas	Ammoniac gazeux
+4110	name	de	Ammonnitratharnstofflösung (AHL)	Ammonnitrat-Harnstoff-Lösung (AHL/UAN)
+4110	name	fr	Ammonnitratharnstofflösung (AHL)	Solution azotée (AHL/UAN)
+4135	name	de	Mischdünger	Mischdünger
+4135	name	fr	Mischdünger	Engrais de mélange
+4136	name	de	Cultan	CULTAN-Düngung
+4136	name	fr	Cultan	Fertilisation CULTAN
+6025	name	de	Ammonsulfaatsalpeter (ASS)	Ammonsulfatsalpeter (ASN)
+6025	name	fr	Ammonsulfaatsalpeter (ASS)	Sulfonitrate d'ammonium (ASN)
+6026	name	de	ATS (Ammoniumthiosulfaat)	Ammoniumthiosulfat (ATS)
+6026	name	fr	ATS (Ammoniumthiosulfaat)	Thiosulfate d'ammonium (ATS)
+6052	name	de	Kali 60 (chloorhoudend)	Kali 60 (chloridhaltig)
+6052	name	en	Kali 60 (chloorhoudend)	Potash 60 (chloride)
+6052	name	fr	Kali 60 (chloorhoudend)	Potasse 60 (chlorurée)
+6057	name	de	Kalkammonsalpeter + MgO	Kalkammonsalpeter + MgO
+6057	name	fr	Kalkammonsalpeter + MgO	Ammonitrate calcique + MgO
+6066	name	de	Landbouwzout (fijn)	Landwirtschaftssalz, fein
+6066	name	fr	Landbouwzout (fijn)	Sel agricole fin
+6084	name	de	Mono-ammoniumfosfaat 10+50	Monoammoniumphosphat 10-50
+6084	name	fr	Mono-ammoniumfosfaat 10+50	Phosphate monoammonique 10-50
+6191	name	de	Calciumchloride	Calciumchlorid
+6191	name	fr	Calciumchloride	Chlorure de calcium
+6221	name	de	Magnesiumsulfaat (vloeibaar)	Magnesiumsulfat, flüssig
+6221	name	fr	Magnesiumsulfaat (vloeibaar)	Sulfate de magnésium liquide
+6258	name	de	Geiten vaste mest - rooster	Ziegenmist, Spaltenboden
+6258	name	en	Geiten vaste mest - rooster	Goat manure, slatted floor
+6258	name	fr	Geiten vaste mest - rooster	Fumier de chèvres, caillebotis
+6259	name	de	Geiten vaste mest - stro	Ziegenmist, Stroh
+6259	name	fr	Geiten vaste mest - stro	Fumier de chèvres, paille
+6261	name	de	GFT-landbouwcompost (RET)	Organischer Agrarkompost (RET)
+6261	name	fr	GFT-landbouwcompost (RET)	Compost agricole organique (RET)
+6262	name	de	GFT-landbouwcompost (VAR)	Organischer Agrarkompost (VAR)
+6262	name	fr	GFT-landbouwcompost (VAR)	Compost agricole organique (VAR)
+6268	name	de	Legkalkoenenmest	Mist von Legeputen
+6268	name	fr	Legkalkoenenmest	Fumier de dindes pondeuses
+6269	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+6269	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+6269	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+6269	name	de	Legkippen drijfmest - batterij	Legehennengülle, Käfighaltung
+6269	name	fr	Legkippen drijfmest - batterij	Lisier de poules pondeuses, batterie
+6270	name	de	Legkippen vaste mest - deepdit	Legehennenmist, Tiefgrube
+6270	name	fr	Legkippen vaste mest - deepdit	Fientes de poules pondeuses, fosse profonde
+6271	name	de	Legkippen vaste mest - mestband	Legehennenmist, Kotband
+6271	name	fr	Legkippen vaste mest - mestband	Fientes de poules pondeuses, tapis à fientes
+6272	name	de	Legkippen vaste mest - nagedroogd	Legehennenmist, getrocknet
+6272	name	fr	Legkippen vaste mest - nagedroogd	Fientes de poules pondeuses, séchées
+6273	name	de	Legkippen vaste mest - rooster	Legehennenmist, Spaltenboden
+6273	name	en	Legkippen vaste mest - rooster	Laying hen solid manure, slatted floor
+6273	name	fr	Legkippen vaste mest - rooster	Fientes de poules pondeuses, caillebotis
+6274	name	de	Legkippen vaste mest - strooisel	Legehennenmist, Einstreu
+6274	name	fr	Legkippen vaste mest - strooisel	Fientes de poules pondeuses, litière
+6275	name	de	Legkippen vaste mest - volière	Legehennenmist, Voliere
+6275	name	fr	Legkippen vaste mest - volière	Fientes de poules pondeuses, volière
+6284	name	de	Runderdrijfmest	Rindergülle
+6284	name	fr	Runderdrijfmest	Lisier de bovins
+6285	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+6285	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+6285	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+6285	name	de	Rundvee filtraat	Rinderfiltrat
+6285	name	en	Rundvee filtraat	Cattle filtrate
+6285	name	fr	Rundvee filtraat	Filtrat de bovins
+6289	name	de	Schapenmest - rooster	Schafmist, Spaltenboden
+6289	name	fr	Schapenmest - rooster	Fumier de moutons, caillebotis
+6290	name	de	Schapenmest - stro	Schafmist, Stroh
+6290	name	fr	Schapenmest - stro	Fumier de moutons, paille
+6292	name	de	Stieren/kalveren drijfmest	Bullen-/Kälbergülle
+6292	name	fr	Stieren/kalveren drijfmest	Lisier de taureaux/veaux
+6301	name	de	Vinassekali (chloorarm)	Vinassekali (chlorarm)
+6301	name	fr	Vinassekali (chloorarm)	Potasse de vinasse (pauvre en chlore)
+6304	name	de	Vleeskalkoenenmest	Mastkalb
+6304	name	fr	Vleeskalkoenenmest	Veau de boucherie
+6305	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+6305	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+6305	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+6305	name	de	Vleeskalveren drijfmest - roze vlees	Mastkälbergülle, Rosé-Kalb
+6305	name	fr	Vleeskalveren drijfmest - roze vlees	Lisier de veaux, viande rosée
+6306	description	de	Bron: Eurofins Agro	Quelle: Eurofins Agro
+6306	description	en	Bron: Eurofins Agro	Source: Eurofins Agro
+6306	description	fr	Bron: Eurofins Agro	Source : Eurofins Agro
+6306	name	de	Vleeskalveren drijfmest - wit vlees	Mastkälbergülle, weißes Fleisch
+6306	name	fr	Vleeskalveren drijfmest - wit vlees	Lisier de veaux, viande blanche
+6307	name	de	Vleeskippen vaste mest - roostervloer	Mastkälbermist, Spaltenboden
+6307	name	fr	Vleeskippen vaste mest - roostervloer	Fumier de veaux, caillebotis
+6308	name	de	Vleeskippen vaste mest - strooisel	Mastkälbermist, Einstreu
+6308	name	fr	Vleeskippen vaste mest - strooisel	Fumier de veaux, litière
+6309	name	de	Vleeskippen vaste mest - volère	Mastkälbermist, Voliere
+6309	name	fr	Vleeskippen vaste mest - volère	Fumier de veaux, volière
+6312	name	de	Vleesvarkens drijfmest	Mastschweinegülle
+6312	name	fr	Vleesvarkens drijfmest	Lisier de porcs d'engraissement
+6313	name	de	Vleesvarkens filtraat	Mastschweinegülle, Filtrat
+6313	name	fr	Vleesvarkens filtraat	Lisier de porcs d'engraissement, filtrat
+6314	name	de	Vleesvarkens gier	Mastschweinemist
+6314	name	fr	Vleesvarkens gier	Fumier de porcs d'engraissement
+6315	name	de	Vleesvarkens koek	Mastschweinegülle, Kuchen
+6315	name	fr	Vleesvarkens koek	Lisier de porcs d'engraissement, gâteau
+6316	name	de	Vleesvarkens vaste fractie	Mastschweinegülle, feste Fraktion
+6316	name	fr	Vleesvarkens vaste fractie	Lisier de porcs d'engraissement, fraction solide
+6317	name	de	Vleesvarkens vaste mest	Mastschweinemist, fest
+6317	name	fr	Vleesvarkens vaste mest	Fumier de porcs d'engraissement, solide
+6318	name	de	Vleesvarkens waterige fractie	Mastschweinegülle, flüssig
+6318	name	fr	Vleesvarkens waterige fractie	Lisier de porcs d'engraissement, liquide
+6320	name	de	Zeugen drijfmest	Sauengülle
+6320	name	fr	Zeugen drijfmest	Lisier de truies
+6321	name	de	Zeugen/beren drijfmest	Sauen-/Ebergülle
+6321	name	fr	Zeugen/beren drijfmest	Lisier de truies/verrats
+6322	name	de	Zeugen/biggen drijfmest	Sauen-/Ferkelgülle
+6322	name	fr	Zeugen/biggen drijfmest	Lisier de truies/porcelets
+6323	description	en	Staat ook al vermeld als 2411; 6323 komt te vervallen	Also listed as 2411; 6323 will be deleted
+6324	name	de	Zwarte grond	Schwarzerde
+6324	name	fr	Zwarte grond	Terre noire
+7002	name	de	Ammonitrate bas et moyen dosage	Ammoniumnitrat, niedrige und mittlere Dosierung
+7002	name	fr	Ammonitrate bas et moyen dosage	Nitrate d'ammonium, dosage faible et moyen
+7020	name	de	Ecume de secrerie	Carbokalk
+7020	name	en	Ecume de secrerie	Sugar factory lime
+7020	name	fr	Ecume de secrerie	Écumes de sucrerie
+7021	name	de	Ecume de secrerie-Filter	Carbokalk, Filter
+7021	name	en	Ecume de secrerie-Filter	Sugar factory lime, filter
+7021	name	fr	Ecume de secrerie-Filter	Écumes de sucrerie, filtre
+7022	name	de	Ecume de secrerie-Flow	Carbokalk, flüssig
+7022	name	en	Ecume de secrerie-Flow	Sugar factory lime, flow
+7022	name	fr	Ecume de secrerie-Flow	Écumes de sucrerie, liquide
+7064	name	de	Nitrate d ammoniaque + MgO	Ammoniumnitrat + MgO
+7064	name	fr	Nitrate d ammoniaque + MgO	Nitrate d'ammonium + MgO
+7065	name	de	Nitrate de calcium	Kalksalpeter
+7065	name	fr	Nitrate de calcium	Nitrate de calcium
+7067	name	de	Nitrate de potassium	Kaliumnitrat
+7067	name	fr	Nitrate de potassium	Nitrate de potassium
+7068	name	de	Nitrate de potassium + MgO	Kaliumnitrat + MgO
+7068	name	fr	Nitrate de potassium + MgO	Nitrate de potassium + MgO
+7069	name	de	Nitrate de soude de Chili	Chilesalpeter / natürliches Natriumnitrat (NNS)
+7069	name	fr	Nitrate de soude de Chili	Nitrate du Chili / nitrate de soude naturel (NNS)
+7097	name	de	Phosphate d ammoniaque double	Diammoniumphosphat
+7097	name	fr	Phosphate d ammoniaque double	Phosphate diammonique
+7098	name	de	Phosphore d ammoniaque mono 10+50	Monoammoniumphosphat 10-50
+7098	name	fr	Phosphore d ammoniaque mono 10+50	Phosphate monoammonique 10-50
+7107	name	de	Potasse 60 (chloré)	Kali 60 (chloridhaltig)
+7107	name	en	Potasse 60 (chloré)	Potash 60 (chloride)
+7107	name	fr	Potasse 60 (chloré)	Potasse 60 (chlorurée)
+7108	name	de	Scories Thomas	Thomasmehl
+7108	name	fr	Scories Thomas	Scories Thomas
+7109	name	de	Sel de Agriculture	Landwirtschaftssalz
+7109	name	fr	Sel de Agriculture	Sel agricole
+7110	name	de	Sel de potassium/natrium	Kali-/Natriumsalz
+7110	name	fr	Sel de potassium/natrium	Sel de potasse/sodium
+7123	name	de	Sulfate d ammonium	Ammoniumsulfat
+7123	name	fr	Sulfate d ammonium	Sulfate d'ammonium
+7124	name	de	Sulfate de manganèse	Mangansulfat
+7124	name	fr	Sulfate de manganèse	Sulfate de manganèse
+7126	name	de	Sulfate de potassium	Kaliumsulfat
+7126	name	fr	Sulfate de potassium	Sulfate de potassium
+7127	name	de	Superphosphate simple	Einfachsuperphosphat
+7127	name	fr	Superphosphate simple	Superphosphate simple
+7128	name	de	Superphosphate triple	Triplesuperphosphat
+7128	name	fr	Superphosphate triple	Superphosphate triple
+7130	name	de	Urée (granulée)	Harnstoff, granuliert
+7130	name	fr	Urée (granulée)	Urée granulée
+7135	name	de	Autre	Sonstige
+7135	name	fr	Autre	Autre
+7136	name	de	Betterave - Vinasse	Rübenvinasse
+7136	name	fr	Betterave - Vinasse	Vinasse de betterave
+7138	name	de	Boules de stations d épuration	Klärschlamm
+7138	name	fr	Boules de stations d épuration	Boues de station d'épuration
+7139	name	de	Compost - Bruyère	Heidekompost
+7139	name	fr	Compost - Bruyère	Compost de bruyère
+7140	name	de	Compost - Champignon	Champignonkompost
+7140	name	fr	Compost - Champignon	Compost de champignonnière
+7141	name	de	Compost - Vert	Grünkompost
+7141	name	fr	Compost - Vert	Compost vert
+7146	name	de	Fiente de pondeuse - caillebotis	Legehennenmist, Spaltenboden
+7146	name	fr	Fiente de pondeuse - caillebotis	Fientes de poules pondeuses, caillebotis
+7147	name	de	Fiente de pondeuse - paille	Legehennenmist, Stroh
+7147	name	fr	Fiente de pondeuse - paille	Fientes de poules pondeuses, paille
+7148	name	de	Fumier - Bovin	Rindermist
+7148	name	fr	Fumier - Bovin	Fumier de bovins
+7149	name	de	Fumier - Bovin - stabulation libre	Rindermist, Freilauf
+7149	name	fr	Fumier - Bovin - stabulation libre	Fumier de bovins, plein air
+7150	name	de	Fumier - Broiler - paille	Masthähnchenmist, Stroh
+7150	name	fr	Fumier - Broiler - paille	Fumier de poulets de chair, paille
+7151	name	de	Fumier - Canard	Entenmist
+7151	name	fr	Fumier - Canard	Fumier de canard
+7152	name	de	Fumier - Chèvre - paille	Ziegenmist, Stroh
+7152	name	fr	Fumier - Chèvre - paille	Fumier de chèvres, paille
+7153	name	de	Fumier - Dinde	Putenmist
+7153	name	fr	Fumier - Dinde	Fumier de dinde
+7154	name	de	Fumier - Mouton - paille	Schafmist, Stroh
+7154	name	fr	Fumier - Mouton - paille	Fumier de moutons, paille
+7155	name	de	Fumier - Porc - paille	Schweinemist, Stroh
+7155	name	fr	Fumier - Porc - paille	Fumier de porcs, paille
+7156	name	de	GFT-Compost déchets vert	Bioabfallkompost
+7156	name	fr	GFT-Compost déchets vert	Compost de biodéchets
+7157	name	de	Lisier - Bovin	Rindergülle
+7157	name	fr	Lisier - Bovin	Lisier de bovins
+7158	name	de	Lisier - Pondeuse - batterie	Legehennengülle, Käfighaltung
+7158	name	fr	Lisier - Pondeuse - batterie	Lisier de poules pondeuses, batterie
+7159	name	de	Lisier - Porc	Schweinegülle
+7159	name	fr	Lisier - Porc	Lisier de porcs
+7160	name	de	Lisier - Porc (cochonets)	Ferkelgülle
+7160	name	fr	Lisier - Porc (cochonets)	Lisier de porcelets
+7161	name	de	Lisier - Truie	Sauengülle
+7161	name	fr	Lisier - Truie	Lisier de truies
+7162	name	de	Lisier - Veau (viandeux)	Kälbergülle
+7162	name	fr	Lisier - Veau (viandeux)	Lisier de veaux
+7168	name	de	Potassium de Vinasse (chloré minime)	Vinassekali (chloridarm)
+7168	name	fr	Potassium de Vinasse (chloré minime)	Potasse de vinasse (pauvre en chlorure)
+7170	name	de	Purin - Bovin	Rindermist
+7170	name	fr	Purin - Bovin	Fumier de bovins
+7171	name	de	Purin - Porc	Schweinemist
+7171	name	fr	Purin - Porc	Fumier de porcs
+7178	name	de	Terre noire	Schwarzerde
+7178	name	fr	Terre noire	Terre noire
+7184	name	de	Ammoniac anhydre	Wasserfreies Ammoniak
+7184	name	fr	Ammoniac anhydre	Ammoniac anhydre
+7188	name	de	Bore - Liquide	Borsäure, flüssig
+7188	name	fr	Bore - Liquide	Acide borique liquide
+7190	name	de	Calciumchloré	Calciumchlorid
+7190	name	fr	Calciumchloré	Chlorure de calcium
+7194	name	de	Chélate de fer	Eisenchelat
+7194	name	fr	Chélate de fer	Chélate de fer
+7210	name	de	Manganèse liquide Extra	Mangan flüssig extra
+7210	name	fr	Manganèse liquide Extra	Manganèse liquide extra
+7214	name	de	Nitrate d ammoniaque (liquide)	Ammoniumnitrat, flüssig
+7214	name	fr	Nitrate d ammoniaque (liquide)	Nitrate d'ammonium, liquide
+7215	name	de	Nitrate de magnésium (liquide)	Magnesiumnitrat, flüssig
+7215	name	fr	Nitrate de magnésium (liquide)	Nitrate de magnésium liquide
+7218	name	de	Polyphosphate d ammoniaque	Ammoniumpolyphosphat
+7218	name	fr	Polyphosphate d ammoniaque	Polyphosphate d'ammonium
+7222	name	de	Sulfate de magnésium (liquide)	Magnesiumsulfat, flüssig
+7222	name	fr	Sulfate de magnésium (liquide)	Sulfate de magnésium liquide
+7235	name	de	Potasse magnesium	Magnesiakali
+7235	name	fr	Potasse magnesium	Potasse magnésienne
+7236	name	de	Uree 46	Harnstoff 46
+7236	name	fr	Uree 46	Urée 46
+7239	name	de	Vleesduif vaste mest	Taubenmist
+7239	name	fr	Vleesduif vaste mest	Fiente de pigeon
+7240	name	de	Tamme muis vaste mest	Hausmauskot
+7240	name	fr	Tamme muis vaste mest	Crottes de souris domestique
+7241	name	de	Pony 's vaste mest	Ponymist
+7241	name	fr	Pony 's vaste mest	Fumier de poney
+7242	name	de	Drijfmest hobbydieren	Heimtiergülle
+7242	name	fr	Drijfmest hobbydieren	Lisier d'animaux de compagnie
+7243	name	de	Vaste mest hobbydieren	Heimtiermist, fest
+7243	name	fr	Vaste mest hobbydieren	Fumier d'animaux de compagnie, solide
+7244	name	de	Vaste mest overige hobbydieren	Sonstiger Heimtiermist, fest
+7244	name	fr	Vaste mest overige hobbydieren	Autre fumier d'animaux de compagnie, solide
+7249	name	de	Ammoniummolybdaat	Ammoniummolybdat
+7249	name	fr	Ammoniummolybdaat	Molybdate d'ammonium
+7250	name	de	Bitterzout 43%	Bittersalz 43 %
+7250	name	en	Bitterzout 43%	Epsom salt 43%
+7250	name	fr	Bitterzout 43%	Sel d'Epsom 43 %
+7251	name	de	Bitterzout 50%	Bittersalz 50 %
+7251	name	en	Bitterzout 50%	Epsom salt 50%
+7251	name	fr	Bitterzout 50%	Sel d'Epsom 50 %
+7253	name	de	BoorZuur	Borsäure
+7253	name	fr	BoorZuur	Acide borique
+7254	name	de	Calciumchloride 35%	Calciumchlorid 35 %
+7254	name	fr	Calciumchloride 35%	Chlorure de calcium 35 %
+7255	name	de	Calciumchloride 77-80%	Calciumchlorid 77–80 %
+7255	name	fr	Calciumchloride 77-80%	Chlorure de calcium 77–80 %
+7257	name	de	IJzerchelaat 6% vlb	Eisenchelat 6 %, flüssig
+7257	name	fr	IJzerchelaat 6% vlb	Chélate de fer 6 %, liquide
+7258	name	de	IJzerchelaat DTPA 3%	Eisenchelat DTPA 3 %
+7258	name	fr	IJzerchelaat DTPA 3%	Chélate de fer DTPA 3 %
+7260	name	de	Kaliloog 50%	Kaliumchlorid 50 %
+7260	name	fr	Kaliloog 50%	Chlorure de potassium 50 %
+7261	name	de	Kaliumbicarbonaat 20%	Kaliumhydrogencarbonat 20 %
+7261	name	fr	Kaliumbicarbonaat 20%	Bicarbonate de potassium 20 %
+7263	name	de	Mangaanchelaat EDTA 13%	Manganchelat EDTA 13 %
+7263	name	fr	Mangaanchelaat EDTA 13%	Chélate de manganèse EDTA 13 %
+7264	name	de	Ureum 46	Harnstoff 46, flüssig
+7264	name	fr	Ureum 46	Urée 46 liquide
+7265	name	de	Zinkchelaat EDTA 15% Gran	Zink-EDTA-Chelat, 15 % Granulat
+7265	name	fr	Zinkchelaat EDTA 15% Gran	Chélate de zinc EDTA, granulés 15 %
+7267	name	de	Zinksulfaat (monohydraat)	Zinksulfat (Monohydrat)
+7267	name	fr	Zinksulfaat (monohydraat)	Sulfate de zinc (monohydraté)
+7268	name	de	Zinksulfaat	Zinksulfat
+7268	name	fr	Zinksulfaat	Sulfate de zinc
+7316	name	de	Kalksalpeter landbouw 15.5N	Landwirtschaftlicher Kalksalpeter 15,5 N
+7316	name	fr	Kalksalpeter landbouw 15.5N	Nitrate de calcium agricole 15,5 N
+7317	name	de	Kalkstikstof 19.8%	Kalksalpeter 19,8 %
+7317	name	fr	Kalkstikstof 19.8%	Nitrate de calcium 19,8 %
+7318	name	de	Zwavelzure Ammoniak (3mm)	Schwefelsaures Ammoniak (3 mM)
+7318	name	fr	Zwavelzure Ammoniak (3mm)	Sulfate d'ammoniaque (3 mM)
+7336	name	de	Tripelsuper P2O5	Triplesuperphosphat 45 % P2O5
+7336	name	en	Tripelsuper P2O5	Triple superphosphate 45% P2O5
+7336	name	fr	Tripelsuper P2O5	Superphosphate triple 45 % P2O5
+7337	name	de	Kali 40	Kali 40
+7337	name	fr	Kali 40	Potasse 40
+7338	name	de	Kaliumsulfaatgranules	Kaliumsulfat, granuliert
+7338	name	fr	Kaliumsulfaatgranules	Sulfate de potassium granulé
+7342	name	de	Kieseriet korrel	Kieserit, granuliert
+7342	name	fr	Kieseriet korrel	Kiesérite granulée
+7348	name	de	Kalisalpeter fijn tuinb 13-0-46	Kaliumnitrat 13-0-46, fein
+7348	name	fr	Kalisalpeter fijn tuinb 13-0-46	Nitrate de potassium 13-0-46, fin
+7349	name	de	Kaliumsulfaat fijn	Kaliumsulfat, fein
+7349	name	fr	Kaliumsulfaat fijn	Sulfate de potassium fin
+7350	name	de	Kalksalpeter tuinbouw 15.5N	Gartenbau-Kalksalpeter 15,5 N
+7350	name	fr	Kalksalpeter tuinbouw 15.5N	Nitrate de calcium horticole 15,5 N
+7353	name	de	Zwavelzure Ammoniak kristalijn	Ammoniumsulfat, kristallin
+7353	name	fr	Zwavelzure Ammoniak kristalijn	Sulfate d'ammonium cristallisé
+7370	description	en	Based on email Bernardo Maestrini, dd 6jul22.	Based on email from Bernardo Maestrini, dated 6 July 2022.
+7372	name	de	APP vlb	APP, flüssig
+7372	name	fr	APP vlb	APP liquide
+7442	name	de	Natriummolybdeen	Natriummolybdat
+7442	name	fr	Natriummolybdeen	Molybdate de sodium
+7443	name	de	Kaliumchloride kg.	Kaliumchlorid kg
+7443	name	fr	Kaliumchloride kg.	Chlorure de potassium kg
+7446	name	de	Kaliloog 33%	Kalilauge 33 %
+7446	name	en	Kaliloog 33%	Potassium hydroxide solution 33%
+7446	name	fr	Kaliloog 33%	Solution d'hydroxyde de potassium 33 %
+7450	name	de	IJzerchelaat DTPA 6% vast	Eisenchelat DTPA 6 % fest
+7450	name	fr	IJzerchelaat DTPA 6% vast	Chélate de fer DTPA 6 % solide
+7451	description	en	Van Iperen	Van Iperen
+7452	name	de	Calciumnitraat	Kalksalpeter 15,5 %
+7452	name	fr	Calciumnitraat	Nitrate de calcium 15,5 %
+7453	description	en	Royal Brinkman	Royal Brinkman
+7454	description	en	Royal Brinkman	Royal Brinkman
+7455	description	de	Royal Brinkman	Royal Brinkman
+7455	description	en	Royal Brinkman	Royal Brinkman
+7455	description	fr	Royal Brinkman	Royal Brinkman
+7455	name	de	Kaliumchloride vlb.	Kaliumchlorid, flüssig
+7455	name	fr	Kaliumchloride vlb.	Chlorure de potassium liquide
+7463	name	de	Zwavelzuur 20%	Schwefelsäure 20 %
+7463	name	fr	Zwavelzuur 20%	Acide sulfurique 20 %
+7468	name	de	Luzerne EKO pellets	Luzerne-Biopellets
+7468	name	fr	Luzerne EKO pellets	Granulés organiques de luzerne
+7494	name	de	Cobaltsulfaat	Kobaltsulfat
+7494	name	fr	Cobaltsulfaat	Sulfate de cobalt
+7524	name	de	Kaliumtripolyfosfaat	Kaliumtripolyphosphat
+7524	name	fr	Kaliumtripolyfosfaat	Tripolyphosphate de potassium
+7525	name	de	Koper Vloeibaar (250 gr/l)	Kupfer, flüssig (250 g/l)
+7525	name	fr	Koper Vloeibaar (250 gr/l)	Cuivre liquide (250 g/l)
+7528	name	de	Magnesium Extra Vloeibaar	Magnesium extra, flüssig
+7528	name	fr	Magnesium Extra Vloeibaar	Magnésium extra liquide
+7532	name	de	Natriumkali	Natriumkalium
+7532	name	fr	Natriumkali	Sodium-potassium
+7598	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7599	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7600	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7601	description	de	vloeibaar, hoeveelheid uitgedrukt in liter	Flüssig; Menge in Litern angegeben
+7601	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7601	description	fr	vloeibaar, hoeveelheid uitgedrukt in liter	Liquide ; quantité exprimée en litres
+7601	name	de	Aminozuur	Aminosäure
+7601	name	fr	Aminozuur	Acide aminé
+7603	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7604	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7605	description	de	vloeibaar, hoeveelheid uitgedrukt in liter	Flüssig; Menge in Litern angegeben
+7605	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7605	description	fr	vloeibaar, hoeveelheid uitgedrukt in liter	Liquide ; quantité exprimée en litres
+7605	name	de	CalciumChloride 21%	Calciumchlorid 21 %
+7605	name	fr	CalciumChloride 21%	Chlorure de calcium 21 %
+7606	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7607	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7608	name	de	KAS Zwavel 27% + 12% SO3	KAS Schwefel 27 % + 12 % SO3
+7608	name	fr	KAS Zwavel 27% + 12% SO3	Ammonitrate soufré 27 % + 12 % SO3
+7609	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7610	name	de	Zwavel granulaat 87%	Schwefel 87 %, granuliert
+7610	name	fr	Zwavel granulaat 87%	Soufre 87 %, granulés
+7614	description	en	N bindende bacterie	Nitrogen-fixing bacterium
+7615	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7617	description	en	bodemverbeteraar	Soil improver
+7618	description	en	PHC	PHC
+7619	description	en	PHC	PHC
+7620	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7621	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7622	description	en	ICL; glastuinbouw	ICL; greenhouse horticulture
+7624	description	en	Ten Brinke	Ten Brinke
+7625	description	en	Ten Brinke	Ten Brinke
+7626	description	en	Ten Brinke	Ten Brinke
+7627	description	en	Ten Brinke	Ten Brinke
+7628	description	en	Ten Brinke	Ten Brinke
+7629	description	en	Ten Brinke	Ten Brinke
+7630	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7631	description	en	vaste zwavel meststof	Solid sulphur fertilizer
+7633	description	en	organische bladbemesting	Organic foliar fertilizer
+7634	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7635	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7636	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7637	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7638	description	en	Mertens	Mertens
+7639	description	en	Mertens	Mertens
+7640	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7641	description	en	AgroVilal, Magnesiumnitraat	AgroVilal, magnesium nitrate
+7642	description	en	CropSolutions	CropSolutions
+7643	description	en	Soiltech	Soiltech
+7645	description	de	vloeibaar, hoeveelheid uitgedrukt in liter	Flüssig; Menge in Litern angegeben
+7645	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7645	description	fr	vloeibaar, hoeveelheid uitgedrukt in liter	Liquide ; quantité exprimée en litres
+7645	name	de	Bitterzout 37%	Bittersalz 37 %
+7645	name	fr	Bitterzout 37%	Sel d'Epsom 37 %
+7646	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7647	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7648	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7649	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7650	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7651	name	de	Kaliumnitraat	Kaliumnitrat
+7651	name	fr	Kaliumnitraat	Nitrate de potassium
+7652	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7653	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7655	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7662	name	de	Spuiwater	Drainwasser
+7662	name	fr	Spuiwater	Eau de drainage
+7670	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7671	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7696	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7697	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7698	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7699	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7700	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7701	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7702	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7703	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7704	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7705	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7706	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7707	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7708	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7709	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7710	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7711	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7712	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7714	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7716	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7718	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7719	name	de	Varkensmest vast biologisch	Bio-Schweinemist, fest
+7719	name	fr	Varkensmest vast biologisch	Fumier de porcs biologique, solide
+7722	name	de	Compost	Kompost
+7722	name	fr	Compost	Compost
+7723	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7724	description	en	Bladmeststof: https://www.timac-agro.nl/infolen-nieuwe-stikstof-bladmeststof	Foliar fertilizer: https://www.timac-agro.nl/infolen-nieuwe-stikstof-bladmeststof
+7725	description	en	Vloeibare meststof: https://documents.roullier.com/sites/wsr/21/Orgaliq%20folder.pdf	Liquid fertilizer: https://documents.roullier.com/sites/wsr/21/Orgaliq%20folder.pdf
+7726	description	en	Stikstof totaal (N): 6,5% oplosbaar in water. Waarvan Nitraatstikstof (NO3-N): 6,5%. Magnesiumoxide (MgO): 0,6% oplosbaar in water, tegenion ligno-sulfonaatanion Mangaan (Mn): 9,6% oplosbaar in water, NO3 als tegenion, Zink (Zn)): 3,8% oplosbaar in water, NO3 als tegenion.	Total nitrogen (N): 6.5% water-soluble, of which nitrate nitrogen (NO3-N): 6.5%. Magnesium oxide (MgO): 0.6% water-soluble, counter-ion lignosulphonate anion. Manganese (Mn): 9.6% water-soluble, NO3 as counter-ion. Zinc (Zn): 3.8% water-soluble, NO3 as counter-ion.
+7728	name	de	Struviet	Struvit
+7728	name	fr	Struviet	Struvite
+7730	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7731	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7732	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7733	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7741	name	de	Koperchelaat EDTA 15% Cu	Kupferchelat EDTA (15 % Cu)
+7741	name	fr	Koperchelaat EDTA 15% Cu	Chélate de cuivre EDTA (15 % Cu)
+7744	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7745	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7748	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7749	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7750	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7751	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7752	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7753	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7754	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7755	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7756	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7757	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7760	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7764	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7766	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7767	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7768	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7769	description	en	korrelmeststof	Granular fertilizer
+7770	description	en	korrelmeststof	Granular fertilizer
+7772	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7773	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7775	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7776	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7778	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7779	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7780	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7789	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7790	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7794	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7795	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7796	name	de	Basaltmeel	Basaltmehl
+7796	name	fr	Basaltmeel	Poudre de basalte
+7797	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7798	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7799	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7800	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7801	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7804	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7805	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7806	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7807	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7808	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7809	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7810	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7811	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7812	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7813	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7814	description	en	hoeveelheid uitgedrukt in kg	Quantity expressed in kg
+7815	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7816	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7817	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7818	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7819	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7820	description	en	hoeveelheid uitgedrukt in kg	Quantity expressed in kg
+7821	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7822	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7823	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7824	description	en	hoeveelheid uitgedrukt in kg	Quantity expressed in kg
+7825	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7826	description	en	hoeveelheid uitgedrukt in kg	Quantity expressed in kg
+7827	description	en	hoeveelheid uitgedrukt in kg	Quantity expressed in kg
+7828	description	en	hoeveelheid uitgedrukt in kg	Quantity expressed in kg
+7829	description	en	hoeveelheid uitgedrukt in kg	Quantity expressed in kg
+7830	description	en	hoeveelheid uitgedrukt in kg	Quantity expressed in kg
+7831	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7832	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7833	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7834	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7835	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7837	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7838	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7839	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7840	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7841	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7842	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7843	description	en	vloeibaar, hoeveelheid uitgedrukt in liter	Liquid; quantity expressed in litres
+7844	description	en	vloeibare koper bladmeststof, 24% Cu als tribase kopersulfaat (360 g/l)	Liquid copper foliar fertilizer, 24% Cu as tribasic copper sulphate (360 g/l)
+7845	description	de	alleen N is bepaald	Nur N wurde bestimmt
+7845	description	en	alleen N is bepaald	Only N was determined
+7845	description	fr	alleen N is bepaald	Seul N a été déterminé
+7845	name	de	Runderdigestaatkorrel	Rindergärrest-Pellet
+7845	name	fr	Runderdigestaatkorrel	Granulé de digestat bovin
+7846	description	de	alleen N is bepaald	Nur N wurde bestimmt
+7846	description	en	alleen N is bepaald	Only N was determined
+7846	description	fr	alleen N is bepaald	Seul N a été déterminé
+7846	name	de	Microbieel verrijkte compost 1	Mikrobiell angereicherter Kompost 1
+7846	name	fr	Microbieel verrijkte compost 1	Compost enrichi en microbes 1
+7847	description	de	alleen N is bepaald	Nur N wurde bestimmt
+7847	description	en	alleen N is bepaald	Only N was determined
+7847	description	fr	alleen N is bepaald	Seul N a été déterminé
+7847	name	de	Microbieel verrijkte compost 2	Mikrobiell angereicherter Kompost 2
+7847	name	fr	Microbieel verrijkte compost 2	Compost enrichi en microbes 2
+7848	description	de	alleen N is bepaald	Nur N wurde bestimmt
+7848	description	en	alleen N is bepaald	Only N was determined
+7848	description	fr	alleen N is bepaald	Seul N a été déterminé
+7848	name	de	Rund(70%)-paardenmest(30%) mengsel	Mistmischung Rind (70 %) / Pferd (30 %)
+7848	name	fr	Rund(70%)-paardenmest(30%) mengsel	Mélange de fumier bovins (70 %) - cheval (30 %)
+7849	description	de	alleen N is bepaald	Nur N wurde bestimmt
+7849	description	en	alleen N is bepaald	Only N was determined
+7849	description	fr	alleen N is bepaald	Seul N a été déterminé
+7849	name	de	Rund(66.5%)-paarden(28.5%)mest mengsel met biochar (5%)	Mistmischung Rind (66,5 %) / Pferd (28,5 %) mit Pflanzenkohle (5 %)
+7849	name	fr	Rund(66.5%)-paarden(28.5%)mest mengsel met biochar (5%)	Mélange de fumier bovins (66,5 %) - cheval (28,5 %) avec biochar (5 %)
+7850	description	de	alleen N is bepaald	Nur N wurde bestimmt
+7850	description	en	alleen N is bepaald	Only N was determined
+7850	description	fr	alleen N is bepaald	Seul N a été déterminé
+7850	name	de	Kip (80%)-vismest (20%) mengsel	Mischung Hühnermist (80 %) / Fisch (20 %)
+7850	name	fr	Kip (80%)-vismest (20%) mengsel	Mélange fientes de poules (80 %) - poisson (20 %)
+7851	description	de	alleen N is bepaald	Nur N wurde bestimmt
+7851	description	en	alleen N is bepaald	Only N was determined
+7851	description	fr	alleen N is bepaald	Seul N a été déterminé
+7851	name	de	Vis(80%)-kippen(20%)mest mengsel	Mischung Fisch (80 %) / Hühnermist (20 %)
+7851	name	fr	Vis(80%)-kippen(20%)mest mengsel	Mélange poisson (80 %) - fientes de poules (20 %)
+7852	name	de	Digestaat (Plantaardig)	Pflanzlicher Gärrest
+7852	name	fr	Digestaat (Plantaardig)	Digestat végétal
+7859	name	de	Micro Elements Granular	Spurenelemente, granuliert
+7859	name	fr	Micro Elements Granular	Oligo-éléments granulés
+7899	name	en	Alzon vloeibaar - G 20/8	Alzon liquid - G 20/8
+7900	name	en	Alzon vloeibaar - S22/4	Alzon liquid - S22/4
+7901	name	en	Alzon vloeibaar - S 25/6	Alzon liquid - S 25/6
+7943	name	de	Eierschalen	Eierschalen
+7943	name	en	Eierschalen	Eggshells
+7943	name	fr	Eierschalen	Coquilles d'œufs
+7946	name	de	Effluent	Abwasser
+7946	name	fr	Effluent	Effluent
+7948	name	de	Mid stabiele compost na vergisting	Bioabfallkompost mittlerer Stabilität nach Vergärung
+7948	name	fr	Mid stabiele compost na vergisting	Compost de biodéchets de stabilité moyenne après digestion
+7949	name	de	Hoog stabiele compost na vergisting	Bioabfallkompost hoher Stabilität nach Vergärung
+7949	name	fr	Hoog stabiele compost na vergisting	Compost de biodéchets de haute stabilité après digestion
+7950	name	de	Biowaste Digestate	Bioabfall-Gärrest
+7950	name	fr	Biowaste Digestate	Digestat de biodéchets

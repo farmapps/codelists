@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860065",
-    "name": "Methode",
+    "name": "Method",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Methode"
+      },
+      {
+        "lang": "de",
+        "name": "Methode"
+      },
+      {
+        "lang": "fr",
+        "name": "Méthode"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "657",
-    "name": "Drachtplanten",
+    "name": "Bee forage plants",
     "added": "2018-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Drachtplanten"
+      },
+      {
+        "lang": "de",
+        "name": "Trachtpflanzen"
+      },
+      {
+        "lang": "fr",
+        "name": "Plantes mellifères"
       }
     ],
     "thirdPartyIds": [

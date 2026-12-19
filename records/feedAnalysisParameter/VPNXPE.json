@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPNXPE",
-    "name": "NXP ELOS prd",
+    "name": "NXP ELOS product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NXP ELOS prd"
+      },
+      {
+        "lang": "de",
+        "name": "NXP ELOS Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "NXP ELOS produit"
       }
     ],
     "thirdPartyIds": [

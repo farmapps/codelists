@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "bale",
-    "name": "baal",
+    "name": "bale",
     "added": "2020-02-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "baal"
+      },
+      {
+        "lang": "de",
+        "name": "Ballen"
+      },
+      {
+        "lang": "fr",
+        "name": "balle"
       }
     ],
     "thirdPartyIds": [

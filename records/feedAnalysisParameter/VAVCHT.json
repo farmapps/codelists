@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAVCHT",
-    "name": "Vocht in Lds",
+    "name": "Moisture in air-dry matter",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vocht in Lds"
+      },
+      {
+        "lang": "de",
+        "name": "Feuchte in Lufttrockensubstanz"
+      },
+      {
+        "lang": "fr",
+        "name": "Humidité dans la matière sèche à l'air"
       }
     ],
     "thirdPartyIds": [

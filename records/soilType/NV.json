@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilType",
   "listEntry": {
     "entryId": "NV",
-    "name": "Niet-kleiig veen",
+    "name": "Non-clayey peat",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Niet-kleiig veen"
+      },
+      {
+        "lang": "de",
+        "name": "Nicht toniger Torf"
+      },
+      {
+        "lang": "fr",
+        "name": "Tourbe non argileuse"
       }
     ],
     "thirdPartyIds": [

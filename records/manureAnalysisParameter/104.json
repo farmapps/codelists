@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "104",
-    "name": "Chroom (mg)",
+    "name": "Chromium (mg)",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Chroom (mg)"
+      },
+      {
+        "lang": "de",
+        "name": "Chrom (mg)"
+      },
+      {
+        "lang": "fr",
+        "name": "Chrome (mg)"
       }
     ],
     "thirdPartyIds": [

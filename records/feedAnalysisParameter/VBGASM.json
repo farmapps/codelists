@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBGASM",
-    "name": "Biogasopbr (m3)",
+    "name": "Biogas yield (m3)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Biogasopbr (m3)"
+      },
+      {
+        "lang": "de",
+        "name": "Biogasertrag (m3)"
+      },
+      {
+        "lang": "fr",
+        "name": "Rendement en biogaz (m3)"
       }
     ],
     "thirdPartyIds": [

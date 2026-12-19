@@ -2,13 +2,24 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "196",
-    "name": "Kruidenproductie (zaad)",
+    "name": "Herb production (seed)",
+    "description": "Is this seed?",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kruidenproductie (zaad)",
         "description": "Is Zaaizaad?"
+      },
+      {
+        "lang": "de",
+        "name": "Kräuterproduktion (Samen)",
+        "description": "Ist das Saatgut?"
+      },
+      {
+        "lang": "fr",
+        "name": "Production d'herbes (semences)",
+        "description": "S'agit-il de semences ?"
       }
     ],
     "thirdPartyIds": [

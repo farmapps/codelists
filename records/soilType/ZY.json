@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilType",
   "listEntry": {
     "entryId": "ZY",
-    "name": "Zand(IJsselmeergronden)",
+    "name": "Sand (IJsselmeer polders)",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zand(IJsselmeergronden)"
+      },
+      {
+        "lang": "de",
+        "name": "Sand (IJsselmeerpolder)"
+      },
+      {
+        "lang": "fr",
+        "name": "Sable (polders de l'IJsselmeer)"
       }
     ],
     "thirdPartyIds": [

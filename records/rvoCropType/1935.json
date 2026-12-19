@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1935",
-    "name": "Maiskolvensilage",
+    "name": "Maize cob silage",
     "added": "2019-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Maiskolvensilage"
+      },
+      {
+        "lang": "de",
+        "name": "Maiskolbensilage"
+      },
+      {
+        "lang": "fr",
+        "name": "Ensilage d'épis de maïs"
       }
     ],
     "thirdPartyIds": [

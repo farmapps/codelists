@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPREN",
-    "name": "REtotaal als % DS",
+    "name": "Total CP as % of DM",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "REtotaal als % DS"
+      },
+      {
+        "lang": "de",
+        "name": "Gesamt-Rp in % der TS"
+      },
+      {
+        "lang": "fr",
+        "name": "MAT totales en % de la MS"
       }
     ],
     "thirdPartyIds": [

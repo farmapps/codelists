@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1035",
-    "name": "Naaldaar (Setaria)",
+    "name": "Foxtail millet (Setaria)",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Naaldaar (Setaria)"
+      },
+      {
+        "lang": "de",
+        "name": "Kolbenhirse (Setaria)"
+      },
+      {
+        "lang": "fr",
+        "name": "Millet des oiseaux (Setaria)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860363",
-    "name": "Aantal schieters",
+    "name": "Number of bolters",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantal schieters"
+      },
+      {
+        "lang": "de",
+        "name": "Anzahl Schosser"
+      },
+      {
+        "lang": "fr",
+        "name": "Nombre de montées en graines"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "211",
-    "name": "Opkweek",
+    "name": "Raising",
     "added": "2016-03-03T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Opkweek"
+      },
+      {
+        "lang": "de",
+        "name": "Anzucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Élevage de plants"
       }
     ],
     "thirdPartyIds": [

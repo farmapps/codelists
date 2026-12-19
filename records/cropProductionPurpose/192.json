@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "192",
-    "name": "Vruchtgroente",
+    "name": "Fruit vegetables",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vruchtgroente"
+      },
+      {
+        "lang": "de",
+        "name": "Fruchtgemüse"
       },
       {
         "lang": "fr",

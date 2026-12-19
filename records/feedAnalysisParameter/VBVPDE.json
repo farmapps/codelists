@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBVPDE",
-    "name": "Den paard: DE",
+    "name": "DK horse: DE",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Den paard: DE"
+      },
+      {
+        "lang": "de",
+        "name": "DK Pferd: DE"
+      },
+      {
+        "lang": "fr",
+        "name": "DK cheval: DE"
       }
     ],
     "thirdPartyIds": [

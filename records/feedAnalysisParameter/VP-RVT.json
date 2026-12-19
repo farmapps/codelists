@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VP-RVT",
-    "name": "Ruw vet hydr in product (krachtvoergrondst.)",
+    "name": "Crude fat hydrolysed in product (concentrate ingredients)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruw vet hydr in product (krachtvoergrondst.)"
+      },
+      {
+        "lang": "de",
+        "name": "Rohfett hydrolysiert im Produkt (Kraftfutterkomponenten)"
+      },
+      {
+        "lang": "fr",
+        "name": "Matières grasses brutes hydrolysées dans le produit (matières premières concentrés)"
       }
     ],
     "thirdPartyIds": [

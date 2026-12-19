@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "998",
-    "name": "Gladiool, bloembollen en - knollen",
+    "name": "Gladiolus, flower bulbs and tubers",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gladiool, bloembollen en - knollen"
+      },
+      {
+        "lang": "de",
+        "name": "Gladiole, Blumenzwiebeln und -knollen"
+      },
+      {
+        "lang": "fr",
+        "name": "Glaïeul, bulbes et tubercules à fleurs"
       }
     ],
     "thirdPartyIds": [

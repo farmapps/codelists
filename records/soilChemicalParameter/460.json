@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "460",
-    "name": "Ni-plantbeschikbaar",
+    "name": "Ni-plant-available",
     "added": "2024-11-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ni-plantbeschikbaar"
+      },
+      {
+        "lang": "de",
+        "name": "Ni-pflanzenverfügbar"
+      },
+      {
+        "lang": "fr",
+        "name": "Ni assimilable"
       }
     ],
     "thirdPartyIds": [

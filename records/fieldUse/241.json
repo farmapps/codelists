@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "241",
-    "name": "Op stellingen, vermeerdering",
+    "name": "On benches, propagation",
     "added": "2015-07-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Op stellingen, vermeerdering"
+      },
+      {
+        "lang": "de",
+        "name": "Auf Tischen, Vermehrung"
+      },
+      {
+        "lang": "fr",
+        "name": "Sur tablettes, multiplication"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPZN",
-    "name": "Zink product",
+    "name": "Zinc product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zink product"
+      },
+      {
+        "lang": "de",
+        "name": "Zink Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Zinc produit"
       }
     ],
     "thirdPartyIds": [

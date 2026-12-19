@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBVCW",
-    "name": "NDF-verteerbaarheid",
+    "name": "NDF digestibility",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NDF-verteerbaarheid"
+      },
+      {
+        "lang": "de",
+        "name": "NDF-Verdaulichkeit"
+      },
+      {
+        "lang": "fr",
+        "name": "Digestibilité NDF"
       }
     ],
     "thirdPartyIds": [

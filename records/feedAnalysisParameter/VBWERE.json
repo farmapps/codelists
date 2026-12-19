@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBWERE",
-    "name": "Werkelijk eiwit (Reineiweiß) %",
+    "name": "True protein (Reineiweiß) %",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Werkelijk eiwit (Reineiweiß) %"
+      },
+      {
+        "lang": "de",
+        "name": "Reineiweiß %"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines vraies (Reineiweiß) %"
       }
     ],
     "thirdPartyIds": [

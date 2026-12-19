@@ -2,13 +2,17 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "185",
-    "name": "Ui-bosui",
+    "name": "Onion, bunching onion",
     "added": "2014-10-16T00:00:00Z",
     "modified": "2018-04-15T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ui-bosui"
+      },
+      {
+        "lang": "de",
+        "name": "Zwiebel, Bundzwiebel"
       },
       {
         "lang": "fr",

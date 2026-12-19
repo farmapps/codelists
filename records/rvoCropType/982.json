@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "982",
-    "name": "Narcis, overige bloemkwekerijgewassen",
+    "name": "Daffodil, other floriculture crops",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Narcis, overige bloemkwekerijgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Narzisse, sonstige Blumenkulturen"
+      },
+      {
+        "lang": "fr",
+        "name": "Narcisse, autres cultures florales"
       }
     ],
     "thirdPartyIds": [

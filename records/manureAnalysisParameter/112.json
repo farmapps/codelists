@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "112",
-    "name": "Lood (mg)",
+    "name": "Lead (mg)",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Lood (mg)"
+      },
+      {
+        "lang": "de",
+        "name": "Blei (mg)"
+      },
+      {
+        "lang": "fr",
+        "name": "Plomb (mg)"
       }
     ],
     "thirdPartyIds": [

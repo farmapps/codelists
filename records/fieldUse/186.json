@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "186",
-    "name": "Lenteui",
+    "name": "Spring onion",
     "added": "2014-10-16T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Lenteui"
+      },
+      {
+        "lang": "de",
+        "name": "Frühlingszwiebel"
+      },
+      {
+        "lang": "fr",
+        "name": "Oignon de printemps"
       }
     ],
     "thirdPartyIds": [

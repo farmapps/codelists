@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBEVFI",
-    "name": "VRE varkens (Finland)",
+    "name": "DCP pigs (Finland)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "VRE varkens (Finland)"
+      },
+      {
+        "lang": "de",
+        "name": "vRp Schweine (Finnland)"
+      },
+      {
+        "lang": "fr",
+        "name": "MAT digestibles porcs (Finlande)"
       }
     ],
     "thirdPartyIds": [

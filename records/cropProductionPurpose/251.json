@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "251",
-    "name": "Beperkt weiden",
+    "name": "Limited grazing",
     "added": "2021-01-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Beperkt weiden"
+      },
+      {
+        "lang": "de",
+        "name": "Eingeschränkte Beweidung"
       },
       {
         "lang": "fr",

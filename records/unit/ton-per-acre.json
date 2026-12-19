@@ -4,6 +4,16 @@
     "entryId": "ton-per-acre",
     "name": "ton per acre",
     "added": "2020-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "de",
+        "name": "Tonne pro Acre"
+      },
+      {
+        "lang": "fr",
+        "name": "tonne par acre"
+      }
+    ],
     "thirdPartyIds": [
       {
         "content": "TNEACR",

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPTNP",
-    "name": "Fosfaat per ton",
+    "name": "Phosphate per tonne",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fosfaat per ton"
+      },
+      {
+        "lang": "de",
+        "name": "Phosphat pro Tonne"
+      },
+      {
+        "lang": "fr",
+        "name": "Phosphate par tonne"
       }
     ],
     "thirdPartyIds": [

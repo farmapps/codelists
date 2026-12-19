@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1927",
-    "name": "Overige akkerbouwgewassen",
+    "name": "Other arable crops",
     "added": "2018-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Overige akkerbouwgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Sonstige Ackerkulturen"
+      },
+      {
+        "lang": "fr",
+        "name": "Autres grandes cultures"
       }
     ],
     "thirdPartyIds": [

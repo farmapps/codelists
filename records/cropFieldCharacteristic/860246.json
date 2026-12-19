@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860246",
-    "name": "Aantasting septoria",
+    "name": "Septoria infestation",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantasting septoria"
+      },
+      {
+        "lang": "de",
+        "name": "Befall Septoria"
+      },
+      {
+        "lang": "fr",
+        "name": "Attaque de septoriose"
       }
     ],
     "thirdPartyIds": [

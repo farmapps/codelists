@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "488",
-    "name": "C-org bodemvoorraad",
+    "name": "C-org soil reserve",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C-org bodemvoorraad"
+      },
+      {
+        "lang": "de",
+        "name": "C-org-Bodenvorrat"
+      },
+      {
+        "lang": "fr",
+        "name": "Réserve du sol en C org"
       }
     ],
     "thirdPartyIds": [

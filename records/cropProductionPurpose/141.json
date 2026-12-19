@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "141",
-    "name": "Maïs-snijmaïs",
+    "name": "Maize, silage maize",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Maïs-snijmaïs"
+      },
+      {
+        "lang": "de",
+        "name": "Mais, Silomais"
       },
       {
         "lang": "fr",

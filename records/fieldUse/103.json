@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "103",
-    "name": "Bestrijdingsmaatregel AM",
+    "name": "Control measure AM (potato cyst nematode)",
     "added": "2016-03-03T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bestrijdingsmaatregel AM"
+      },
+      {
+        "lang": "de",
+        "name": "Bekämpfungsmaßnahme AM (Kartoffelzystennematode)"
+      },
+      {
+        "lang": "fr",
+        "name": "Mesure de lutte AM (nématode à kyste de la pomme de terre)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDGAM",
-    "name": "Aantal dagen na 1 april",
+    "name": "Number of days after 1 April",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantal dagen na 1 april"
+      },
+      {
+        "lang": "de",
+        "name": "Anzahl Tage nach dem 1. April"
+      },
+      {
+        "lang": "fr",
+        "name": "Nombre de jours après le 1er avril"
       }
     ],
     "thirdPartyIds": [

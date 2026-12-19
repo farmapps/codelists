@@ -1,0 +1,396 @@
+key	field	lang	source (nl)	generated
+1000cells-per-mL	name	de	10^3 cellen per ml	10^3 Zellen pro ml
+1000cells-per-mL	name	fr	10^3 cellen per ml	10^3 cellules par ml
+100kg	name	de	100 kilogram	100 Kilogramm
+100kg	name	fr	100 kilogram	100 kilogrammes
+FE	name	de	FE (Denemarken)	FE (Dänemark)
+FE	name	fr	FE (Denemarken)	FE (Danemark)
+GRMLTR	description	de	Replaced by g-per-L	Ersetzt durch g-per-L
+GRMLTR	description	fr	Replaced by g-per-L	Remplacé par g-per-L
+GRMLTR	name	de	gram per liter	Gramm pro Liter
+GRMLTR	name	fr	gram per liter	gramme par litre
+L	name	de	liter	Liter
+L	name	fr	liter	litre
+L-per-100L	name	de	liter per 100 liter	Liter pro 100 Liter
+L-per-100L	name	fr	liter per 100 liter	litre par 100 litres
+L-per-100km	name	de	liter per 100 kilometer	Liter pro 100 Kilometer
+L-per-100km	name	fr	liter per 100 kilometer	litre aux 100 kilomètres
+L-per-ha	name	de	liter per hectare	Liter pro Hektar
+L-per-ha	name	fr	liter per hectare	litre par hectare
+L-per-kg	name	de	liter per kilogram	Liter pro Kilogramm
+L-per-kg	name	fr	liter per kilogram	litre par kilogramme
+LOR006	name	de	Aantal per 100mL	Anzahl pro 100 mL
+LOR006	name	fr	Aantal per 100mL	nombre par 100 mL
+LOR007	name	de	Aantal per 200mL	Anzahl pro 200 mL
+LOR007	name	fr	Aantal per 200mL	nombre par 200 mL
+LOR009	name	de	Aantal per 100mL	Anzahl pro 100 mL
+LOR009	name	fr	Aantal per 100mL	nombre par 100 mL
+LOR010	name	de	Aantal per 200mL	Anzahl pro 200 mL
+LOR010	name	fr	Aantal per 200mL	nombre par 200 mL
+LOR011	name	de	Aantal per 600mL	Anzahl pro 600 mL
+LOR011	name	fr	Aantal per 600mL	nombre par 600 mL
+LOR013	name	de	Aantal per 1000mL	Anzahl pro 1000 mL
+LOR013	name	fr	Aantal per 1000mL	nombre par 1000 mL
+MGMLTR	name	de	milligram/liter	Milligramm/Liter
+MGMLTR	name	fr	milligram/liter	milligramme/litre
+MINUTE-deleted	name	de	minuut	Minute
+MINUTE-deleted	name	en	minuut	minute
+MINUTE-deleted	name	fr	minuut	minute
+MINUTEKGM	name	de	minuut per kilogram	Minute pro Kilogramm
+MINUTEKGM	name	en	minuut per kilogram	minute per kilogram
+MINUTEKGM	name	fr	minuut per kilogram	minute par kilogramme
+MJ	name	de	megajoule	Megajoule
+MJ	name	fr	megajoule	mégajoule
+MJ-per-kg	name	de	megajoule per kilogram	Megajoule pro Kilogramm
+MJ-per-kg	name	fr	megajoule per kilogram	mégajoule par kilogramme
+Mcal-per-kg	name	de	mcal per kilogram	Megakalorie pro Kilogramm
+Mcal-per-kg	name	fr	mcal per kilogram	mégacalorie par kilogramme
+NBRHAR	name	de	Aantal per hectare	Anzahl pro Hektar
+NBRHAR	name	en	Aantal per hectare	number per hectare
+NBRHAR	name	fr	Aantal per hectare	nombre par hectare
+V	name	de	volt	Volt
+V	name	fr	volt	volt
+VEM-per-kg	name	de	VEM per kg	VEM pro Kilogramm
+VEM-per-kg	name	fr	VEM per kg	VEM par kilogramme
+acre	name	de	acre	Acre
+acre	name	fr	acre	acre
+are	name	de	are	Ar
+are	name	fr	are	are
+bag	name	de	zak	Sack
+bag	name	en	zak	bag
+bag	name	fr	zak	sac
+bale	name	de	baal	Ballen
+bale	name	en	baal	bale
+bale	name	fr	baal	balle
+bar	name	de	druk in atmosfeer	Bar
+bar	name	fr	druk in atmosfeer	bar
+basin	name	de	basin	Becken
+basin	name	fr	basin	bassin
+basket	name	de	mand	Korb
+basket	name	fr	mand	panier
+blank	name	de	blanco	leer
+blank	name	en	blanco	blank
+blank	name	fr	blanco	vide
+blank-per-kg	name	de	blancoper kilogram	leer pro Kilogramm
+blank-per-kg	name	en	blancoper kilogram	blank per kilogram
+blank-per-kg	name	fr	blancoper kilogram	vide par kilogramme
+boolean	name	de	boolean	Boolesch
+boolean	name	fr	boolean	booléen
+box	name	de	box	Kiste
+box	name	fr	box	boîte
+brick-pack	name	de	brick pak	Getränkekarton
+brick-pack	name	en	brick pak	brick pack
+brick-pack	name	fr	brick pak	brique
+bucket	name	de	emmer	Eimer
+bucket	name	en	emmer	bucket
+bucket	name	fr	emmer	seau
+can	name	de	can	Dose
+can	name	fr	can	bidon
+cask	name	de	fust	Fass
+cask	name	en	fust	cask
+cask	name	fr	fust	fût
+catering-or-gift-pack	name	de	grootverbruik, geschenkverpakking	Großverbraucher-, Geschenkverpackung
+catering-or-gift-pack	name	en	grootverbruik, geschenkverpakking	catering or gift pack
+catering-or-gift-pack	name	fr	grootverbruik, geschenkverpakking	conditionnement grande consommation ou cadeau
+cfu-per-g	name	de	kve per gram	KBE pro Gramm
+cfu-per-g	name	en	kve per gram	CFU per gram
+cfu-per-g	name	fr	kve per gram	UFC par gramme
+cfu-per-mL	name	de	kve per milliliter	KBE pro Milliliter
+cfu-per-mL	name	en	kve per milliliter	CFU per millilitre
+cfu-per-mL	name	fr	kve per milliliter	UFC par millilitre
+character-code	name	de	lettercode	Buchstabencode
+character-code	name	fr	lettercode	code alphabétique
+cm	name	de	centimeter	Zentimeter
+cm	name	fr	centimeter	centimètre
+cm2	name	de	vierkante centimeter	Quadratzentimeter
+cm2	name	fr	vierkante centimeter	centimètre carré
+cm2-per-kg	name	de	cm2/kg	Quadratzentimeter pro Kilogramm
+cm2-per-kg	name	fr	cm2/kg	centimètre carré par kilogramme
+cm3	name	de	cubic centimetre	Kubikzentimeter
+cm3	name	fr	cubic centimetre	centimètre cube
+cm3-per-ha	name	de	kubieke cm per hectare	Kubikzentimeter pro Hektar
+cm3-per-ha	name	fr	kubieke cm per hectare	centimètre cube par hectare
+coil	name	de	coil	Spule
+coil	name	fr	coil	bobine
+cup	name	de	cup	Becher
+cup	name	fr	cup	gobelet
+day	name	de	dag	Tag
+day	name	en	dag	day
+day	name	fr	dag	jour
+deg	name	de	graden (hoekverdraaing)	Grad (Winkel)
+deg	name	fr	graden (hoekverdraaing)	degré (angle)
+degC	name	de	graden Celcius	Grad Celsius
+degC	name	fr	graden Celcius	degré Celsius
+degF	name	de	graden Fahrenheit	Grad Fahrenheit
+degF	name	fr	graden Fahrenheit	degré Fahrenheit
+foot	name	de	foot	Fuß
+foot	name	fr	foot	pied
+fraction	name	de	fractie	Anteil
+fraction	name	fr	fractie	fraction
+g	name	de	gram	Gramm
+g	name	fr	gram	gramme
+g-per-100g	name	de	gram per 100 gram	Gramm pro 100 Gramm
+g-per-100g	name	fr	gram per 100 gram	gramme pour 100 grammes
+g-per-16gN	name	de	gram per 16gN	Gramm pro 16 g N
+g-per-16gN	name	en	gram per 16gN	gram per 16 gram N
+g-per-16gN	name	fr	gram per 16gN	gramme pour 16 g N
+g-per-FE	name	de	gram per FE	Gramm pro FE
+g-per-FE	name	fr	gram per FE	gramme par FE
+g-per-L	name	de	gram per liter	Gramm pro Liter
+g-per-L	name	fr	gram per liter	gramme par litre
+g-per-ha	name	de	gram per hectare	Gramm pro Hektar
+g-per-ha	name	fr	gram per hectare	gramme par hectare
+g-per-kg	name	de	gram per kilogram	Gramm pro Kilogramm
+g-per-kg	name	fr	gram per kilogram	gramme par kilogramme
+g-per-m2	name	de	gram per m2	Gramm pro Quadratmeter
+g-per-m2	name	fr	gram per m2	gramme par mètre carré
+gallon-UK	name	de	gallon (UK)	Gallone (UK)
+gallon-UK	name	fr	gallon (UK)	gallon (UK)
+gallon-US	name	de	gallon (US)	Gallone (US)
+gallon-US	name	fr	gallon (US)	gallon (US)
+ha	name	de	hectare	Hektar
+ha	name	fr	hectare	hectare
+hour	name	de	uur	Stunde
+hour	name	fr	uur	heure
+inch	name	de	inch	Zoll
+inch	name	fr	inch	pouce
+kVEM	name	de	kVEM	Kilo-VEM
+kVEM	name	fr	kVEM	kilo VEM
+kW	name	de	kilowatt	Kilowatt
+kW	name	fr	kilowatt	kilowatt
+kWh	name	de	kilowattuur	Kilowattstunde
+kWh	name	fr	kilowattuur	kilowattheure
+kWh-per-km	name	de	kilowattuur per kilometer	Kilowattstunde pro Kilometer
+kWh-per-km	name	fr	kilowattuur per kilometer	kilowattheure par kilomètre
+kg	name	de	kilogram	Kilogramm
+kg	name	fr	kilogram	kilogramme
+kg-CO2eq-per-kg-FPCM	description	de	kilogrammen CO2 equivalenten / kilogram Fat Protein Corrected Milk	Kilogramm CO2-Äquivalent pro Kilogramm fett- und eiweißkorrigierte Milch
+kg-CO2eq-per-kg-FPCM	description	en	kilogrammen CO2 equivalenten / kilogram Fat Protein Corrected Milk	Kilograms of CO2 equivalent per kilogram of fat and protein corrected milk
+kg-CO2eq-per-kg-FPCM	description	fr	kilogrammen CO2 equivalenten / kilogram Fat Protein Corrected Milk	Kilogrammes d'équivalent CO2 par kilogramme de lait corrigé en matières grasses et protéines
+kg-CO2eq-per-kg-FPCM	name	de	kg CO2-eq/kg FPCM	kg CO2-Äquivalent pro kg fett- und eiweißkorrigierte Milch
+kg-CO2eq-per-kg-FPCM	name	fr	kg CO2-eq/kg FPCM	kg équivalent CO2 par kg de lait corrigé en matières grasses et protéines
+kg-per-100L	name	de	kilogram per 100 liter	Kilogramm pro 100 Liter
+kg-per-100L	name	fr	kilogram per 100 liter	kilogramme par 100 litres
+kg-per-FE	name	de	kilogram per FE	Kilogramm pro FE
+kg-per-FE	name	fr	kilogram per FE	kilogramme par FE
+kg-per-L	name	de	kilogram per liter	Kilogramm pro Kilogramm
+kg-per-L	name	fr	kilogram per liter	kilogramme par kilogramme
+kg-per-acre	name	de	kilogram per acre	Kilogramm pro Acre
+kg-per-acre	name	fr	kilogram per acre	kilogramme par acre
+kg-per-ha	name	de	kilogram per hectare	Kilogramm pro Hektar
+kg-per-ha	name	fr	kilogram per hectare	kilogramme par hectare
+kg-per-kg	name	de	kilogram per kilogram	Kilogramm pro Kilogramm
+kg-per-kg	name	fr	kilogram per kilogram	kilogramme par kilogramme
+kg-per-m3	name	de	kg per kubieke meter	Kilogramm pro Kubikmeter
+kg-per-m3	name	fr	kg per kubieke meter	kilogramme par mètre cube
+kg-per-t	name	de	kilogram per ton	Kilogramm pro Tonne
+kg-per-t	name	fr	kilogram per ton	kilogramme par tonne
+km	name	de	kilometer	Kilometer
+km	name	fr	kilometer	kilomètre
+km-per-hour	name	de	kilometer per uur	Kilometer pro Stunde
+km-per-hour	name	fr	kilometer per uur	kilomètre par heure
+load	name	de	vracht	Fuhre
+load	name	en	vracht	load
+load	name	fr	vracht	chargement
+loose	name	de	losverpakt	lose
+loose	name	en	losverpakt	loose
+loose	name	fr	losverpakt	en vrac
+m	name	de	meter	Meter
+m	name	fr	meter	mètre
+m-per-ha	name	de	meter per hectare	Meter pro Hektar
+m-per-ha	name	fr	meter per hectare	mètre par hectare
+m2	name	de	vierkante meter	Quadratmeter
+m2	name	fr	vierkante meter	mètre carré
+m3	name	de	kubieke meter	Kubikmeter
+m3	name	fr	kubieke meter	mètre cube
+m3-per-ha	name	de	kubieke meter per hectare	Kubikmeter pro Hektar
+m3-per-ha	name	fr	kubieke meter per hectare	mètre cube par hectare
+m3-per-hour	name	de	kubieke meter per uur	Kubikmeter pro Stunde
+m3-per-hour	name	en	kubieke meter per uur	cubic metre per hour
+m3-per-hour	name	fr	kubieke meter per uur	mètre cube par heure
+mEq-per-100g	name	de	milli equivalent per 100 gram	Milliäquivalent pro 100 Gramm
+mEq-per-100g	name	fr	milli equivalent per 100 gram	milliéquivalent pour 100 grammes
+mEq-per-KAV	name	de	milli equivalenten bij KAV	Milliäquivalent bei KAK
+mEq-per-KAV	name	fr	milli equivalenten bij KAV	milliéquivalent à la CEC
+mEq-per-kg-DM	name	de	milli equivalent per kg droge stof	Milliäquivalent pro kg Trockensubstanz
+mEq-per-kg-DM	name	fr	milli equivalent per kg droge stof	milliéquivalent par kg de matière sèche
+mL	name	de	milliliter	Milliliter
+mL	name	fr	milliliter	millilitre
+mL-per-200g	name	de	milliliter per 200 gram	Milliliter pro 200 Gramm
+mL-per-200g	name	fr	milliliter per 200 gram	millilitre pour 200 grammes
+mL-per-g	name	de	milliliter per gram	Milliliter pro Gramm
+mL-per-g	name	fr	milliliter per gram	millilitre par gramme
+mL-per-m2	name	de	milliliter per vierkante meter	Milliliter pro Quadratmeter
+mL-per-m2	name	fr	milliliter per vierkante meter	millilitre par mètre carré
+mL-per-m3	name	de	milliliter per kubieke meter	Milliliter pro Kubikmeter
+mL-per-m3	name	fr	milliliter per kubieke meter	millilitre par mètre cube
+mL-per-t	name	de	milliliter per 1000 kilogram	Milliliter pro Tonne
+mL-per-t	name	fr	milliliter per 1000 kilogram	millilitre par tonne
+mS-per-cm	name	de	milliSiemens/centimeter	MilliSiemens/Zentimeter
+mS-per-cm	name	fr	milliSiemens/centimeter	milliSiemens/centimètre
+mS-per-cm-25degC	name	de	milliSiemens/centimeter bij 25 °C	MilliSiemens/Zentimeter bei 25 °C
+mS-per-cm-25degC	name	fr	milliSiemens/centimeter bij 25 °C	milliSiemens/centimètre à 25 °C
+mbar	name	de	millibar	Millibar
+mbar	name	fr	millibar	millibar
+mg	name	de	milligram	Milligramm
+mg	name	fr	milligram	milligramme
+mg-per-100g	name	de	milligram per 100 gram	Milligramm pro 100 Gramm
+mg-per-100g	name	fr	milligram per 100 gram	milligramme pour 100 grammes
+mg-per-L	name	de	milligram per liter	Milligramm pro Liter
+mg-per-L	name	fr	milligram per liter	milligramme par litre
+mg-per-kg	name	de	milligram per kilogram	Milligramm pro Kilogramm
+mg-per-kg	name	fr	milligram per kilogram	milligramme par kilogramme
+mg-per-kg-fat	name	de	milligram per kilogram vet	Milligramm pro Kilogramm Fett
+mg-per-kg-fat	name	fr	milligram per kilogram vet	milligramme par kilogramme de matière grasse
+mg-per-m3	name	de	miligram per kubieke meter	Milligramm pro Kubikmeter
+mg-per-m3	name	fr	miligram per kubieke meter	milligramme par mètre cube
+millijoule	name	de	millijoule	Millijoule
+millijoule	name	fr	millijoule	millijoule
+millijoule-per-kg	name	de	millijoule per kilogram	Millijoule pro Kilogramm
+millijoule-per-kg	name	fr	millijoule per kilogram	millijoule par kilogramme
+minus-log-H	name	de	-log(H+) (bij pH)	-log(H+) (pH)
+minus-log-H	name	fr	-log(H+) (bij pH)	-log(H+) (pH)
+minute	name	de	minuut	Minute
+minute	name	fr	minuut	minute
+minute-per-kg	name	de	minuut per kilogram	Minute pro Kilogramm
+minute-per-kg	name	fr	minuut per kilogram	minute par kilogramme
+mm	name	de	millimeter	Millimeter
+mm	name	fr	millimeter	millimètre
+mmol	name	de	millimol	Millimol
+mmol	name	fr	millimol	millimole
+mmol-O2-per-kg-OM-per-hour	name	de	mmol O2/kg org.stof/uur	mmol O2 pro kg organische Substanz pro Stunde
+mmol-O2-per-kg-OM-per-hour	name	fr	mmol O2/kg org.stof/uur	mmol O2 par kg de matière organique par heure
+mmol-per-100g	name	de	mmol/100 gram	Millimol/100 Gramm
+mmol-per-100g	name	fr	mmol/100 gram	millimole/100 grammes
+mmol-per-L	name	de	mmol/l	Millimol pro Liter
+mmol-per-L	name	fr	mmol/l	millimole par litre
+mmol-per-kg	name	de	millimol per kilogram	Millimol pro Kilogramm
+mmol-per-kg	name	fr	millimol per kilogram	millimole par kilogramme
+month	name	de	maand	Monat
+month	name	en	maand	month
+month	name	fr	maand	mois
+mutually-defined	name	de	mutually defined	gegenseitig vereinbart
+mutually-defined	name	fr	mutually defined	défini d'un commun accord
+ng-TEQ-per-kg	name	de	nanogram TEQ per kg (dioxine)	Nanogramm TEQ/kg (Dioxin)
+ng-TEQ-per-kg	name	fr	nanogram TEQ per kg (dioxine)	nanogramme TEQ/kg (dioxine)
+none	name	de	geen eenheid	keine Einheit
+none	name	fr	geen eenheid	sans unité
+normal-L	name	de	NormLiter	Normliter
+normal-L	name	fr	NormLiter	litre normal
+number	name	de	aantal	Anzahl
+number	name	fr	aantal	nombre
+number-per-1000mL	name	de	aantal per 1000mL	Anzahl pro 1000 mL
+number-per-1000mL	name	fr	aantal per 1000mL	nombre par 1000 mL
+number-per-100mL	name	de	aantal per 100mL	Anzahl pro 100 mL
+number-per-100mL	name	fr	aantal per 100mL	nombre par 100 mL
+number-per-200mL	name	de	aantal per 200mL	Anzahl pro 200 mL
+number-per-200mL	name	fr	aantal per 200mL	nombre par 200 mL
+number-per-250mL	name	de	aantal per 250mL	Anzahl pro 250 mL
+number-per-250mL	name	fr	aantal per 250mL	nombre par 250 mL
+number-per-25g	name	de	aantal per 25gram	Anzahl pro 25 Gramm
+number-per-25g	name	fr	aantal per 25gram	nombre par 25 grammes
+number-per-400mL	name	de	aantal per 400mL	Anzahl pro 400 mL
+number-per-400mL	name	fr	aantal per 400mL	nombre par 400 mL
+number-per-500mL	name	de	aantal per 500mL	Anzahl pro 500 mL
+number-per-500mL	name	fr	aantal per 500mL	nombre par 500 mL
+number-per-600mL	name	de	aantal per 600mL	Anzahl pro 600 mL
+number-per-600mL	name	fr	aantal per 600mL	nombre par 600 mL
+number-per-ha	name	de	eenheden per hectare	Anzahl pro Hektar
+number-per-ha	name	fr	eenheden per hectare	nombre par hectare
+number-per-kg	name	de	aantal per kilogram	Anzahl pro Kilogramm
+number-per-kg	name	fr	aantal per kilogram	nombre par kilogramme
+pH	name	de	zuurgraad	Säuregrad
+pH	name	fr	zuurgraad	acidité
+pallet	name	de	pallet	Palette
+pallet	name	fr	pallet	palette
+per-100kg	name	de	per 100 kilogram	pro 100 Kilogramm
+per-100kg	name	fr	per 100 kilogram	pour 100 kilogrammes
+per-item	name	de	per stuk	pro Stück
+per-item	name	fr	per stuk	par pièce
+percent	name	de	percent	Prozent
+percent	name	fr	percent	pourcentage
+percent-FAME	name	de	procent FAME	Prozent FAME
+percent-FAME	name	fr	procent FAME	pourcentage FAME
+percent-NDF	name	de	procent in NDF (USA)	Prozent in NDF (USA)
+percent-NDF	name	fr	procent in NDF (USA)	pourcentage dans le NDF (USA)
+percent-NFC	name	de	procent in NFC (USA)	Prozent in NFC (USA)
+percent-NFC	name	fr	procent in NFC (USA)	pourcentage dans les NFC (USA)
+percent-RE	name	de	procent in RE (USA)	Prozent in RP (USA)
+percent-RE	name	fr	procent in RE (USA)	pourcentage dans les MAT (USA)
+percent-per-hour	name	de	procent per uur	Prozent pro Stunde
+percent-per-hour	name	fr	procent per uur	pourcentage par heure
+piece	name	de	pieces	Stück
+piece	name	fr	pieces	pièces
+pieces-per-ha	name	de	stuks per ha	Anzahl pro Hektar
+pieces-per-ha	name	fr	stuks per ha	nombre par hectare
+plants-per-ha	name	de	planten per ha	Pflanzen pro Hektar
+plants-per-ha	name	fr	planten per ha	plantes par hectare
+pound	name	de	pound	Pfund
+pound	name	fr	pound	livre
+pound-per-acre	name	de	pound per acre	Pfund pro Acre
+pound-per-acre	name	fr	pound per acre	livre par acre
+ppb	name	de	ppb/µg (mycotoxinen)	ppb/µg (Mykotoxine)
+ppb	name	en	ppb/µg (mycotoxinen)	ppb/µg (mycotoxins)
+ppb	name	fr	ppb/µg (mycotoxinen)	ppb/µg (mycotoxines)
+ppm	name	de	aantal per miljoen	Teile pro Million
+ppm	name	fr	aantal per miljoen	partie par million
+ppth	name	de	aantal per duizend	Teile pro Tausend
+ppth	name	fr	aantal per duizend	partie par millier
+roede	name	de	roede/roe	Rute
+roede	name	fr	roede/roe	verge
+roll	name	de	rol	Rolle
+roll	name	en	rol	roll
+roll	name	fr	rol	rouleau
+seeds-per-ha	name	de	zaden per ha	Samen pro Hektar
+seeds-per-ha	name	fr	zaden per ha	graines par hectare
+shrink-pack	name	de	krimp	Schrumpfpackung
+shrink-pack	name	en	krimp	shrink pack
+shrink-pack	name	fr	krimp	emballage sous film rétractable
+species	name	de	soort	Art
+species	name	fr	soort	espèce
+stand-up-pouch	name	de	stazak, zakje-buidel	Standbeutel
+stand-up-pouch	name	en	stazak, zakje-buidel	stand-up pouch
+stand-up-pouch	name	fr	stazak, zakje-buidel	sachet tenant debout
+strap	name	de	verpakkingsband	Umreifungsband
+strap	name	en	verpakkingsband	strap
+strap	name	fr	verpakkingsband	feuillard
+strip	name	de	reep	Streifen
+strip	name	en	reep	strip
+strip	name	fr	reep	bande
+t	name	de	ton	Tonne
+t	name	fr	ton	tonne
+t-per-ha	name	de	ton per ha	Tonne pro Hektar
+t-per-ha	name	fr	ton per ha	tonne par hectare
+tablet	name	de	tablet	Tablette
+tablet	name	fr	tablet	comprimé
+times	name	de	keer	Mal
+times	name	en	keer	times
+times	name	fr	keer	fois
+ton-per-acre	name	de	ton per acre	Tonne pro Acre
+ton-per-acre	name	fr	ton per acre	tonne par acre
+trip	name	de	rit	Fahrt
+trip	name	en	rit	trip
+trip	name	fr	rit	trajet
+tube	name	de	tube	Tube
+tube	name	fr	tube	tube
+ug	name	de	microgram	Mikrogramm
+ug	name	fr	microgram	microgramme
+ug-per-100g	name	de	microgram per 100 gram	Mikrogramm pro 100 Gramm
+ug-per-100g	name	fr	microgram per 100 gram	microgramme pour 100 grammes
+ug-per-L	name	de	microgram per liter	Mikrogramm pro Liter
+ug-per-L	name	fr	microgram per liter	microgramme par litre
+ug-per-kg	name	de	microgram per kilogram	Mikrogramm pro Kilogramm
+ug-per-kg	name	fr	microgram per kilogram	microgramme par kilogramme
+um	name	de	micrometer	Mikrometer
+um	name	fr	micrometer	micromètre
+umol	name	de	micromol	Mikromol
+umol	name	fr	micromol	micromole
+umol-per-kg	name	de	micromol per kilogram	Mikromol pro Kilogramm
+umol-per-kg	name	fr	micromol per kilogram	micromole par kilogramme
+vacuum-pack	name	de	vacuum verpakt	vakuumverpackt
+vacuum-pack	name	en	vacuum verpakt	vacuum packed
+vacuum-pack	name	fr	vacuum verpakt	emballé sous vide
+week	name	de	week	Woche
+week	name	fr	week	semaine
+year	name	de	jaar	Jahr
+year	name	fr	jaar	année

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBALC",
-    "name": "Alcohol (berekend)",
+    "name": "Alcohol (calculated)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Alcohol (berekend)"
+      },
+      {
+        "lang": "de",
+        "name": "Alkohol (berechnet)"
+      },
+      {
+        "lang": "fr",
+        "name": "Alcool (calculé)"
       }
     ],
     "thirdPartyIds": [

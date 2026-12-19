@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "245",
-    "name": "Open grond, wachtbed",
+    "name": "Open field, holding bed",
     "added": "2015-07-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Open grond, wachtbed"
+      },
+      {
+        "lang": "de",
+        "name": "Freiland, Wartebeet"
+      },
+      {
+        "lang": "fr",
+        "name": "Plein champ, planche d'attente"
       }
     ],
     "thirdPartyIds": [

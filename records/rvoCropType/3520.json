@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3520",
-    "name": "Spurrie",
+    "name": "Corn spurrey",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Spurrie"
+      },
+      {
+        "lang": "de",
+        "name": "Ackerspörgel"
+      },
+      {
+        "lang": "fr",
+        "name": "Spergule des champs"
       }
     ],
     "thirdPartyIds": [

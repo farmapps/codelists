@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6786",
-    "name": "Timothee, graszaad",
+    "name": "Timothy, grass seed",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Timothee, graszaad"
+      },
+      {
+        "lang": "de",
+        "name": "Wiesenlieschgras, Grassamen"
+      },
+      {
+        "lang": "fr",
+        "name": "Fléole des prés, semences de graminées"
       }
     ],
     "thirdPartyIds": [

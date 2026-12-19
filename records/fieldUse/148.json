@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "148",
-    "name": "Vermeerdering kralen",
+    "name": "Propagation from bulblets",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vermeerdering kralen"
+      },
+      {
+        "lang": "de",
+        "name": "Vermehrung aus Brutkörnern"
+      },
+      {
+        "lang": "fr",
+        "name": "Multiplication à partir de bulbilles"
       }
     ],
     "thirdPartyIds": [

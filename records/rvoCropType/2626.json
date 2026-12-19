@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2626",
-    "name": "Laan",
+    "name": "Avenue",
     "added": "2009-05-15T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Laan"
+      },
+      {
+        "lang": "de",
+        "name": "Allee"
+      },
+      {
+        "lang": "fr",
+        "name": "Allée"
       }
     ],
     "thirdPartyIds": [

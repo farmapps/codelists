@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "160",
-    "name": "Zetmeel-namalers",
+    "name": "Starch, late processing",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zetmeel-namalers"
+      },
+      {
+        "lang": "de",
+        "name": "Stärke, späte Verarbeitung"
       },
       {
         "lang": "fr",

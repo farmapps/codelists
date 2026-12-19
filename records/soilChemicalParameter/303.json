@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "303",
-    "name": "Koper (Cu)",
+    "name": "Copper (Cu)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Koper (Cu)"
+      },
+      {
+        "lang": "de",
+        "name": "Kupfer (Cu)"
+      },
+      {
+        "lang": "fr",
+        "name": "Cuivre (Cu)"
       }
     ],
     "thirdPartyIds": [

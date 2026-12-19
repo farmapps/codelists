@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBZT2",
-    "name": "Schothorst: Best.zetmeel g",
+    "name": "Schothorst: Bypass starch g",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Schothorst: Best.zetmeel g"
+      },
+      {
+        "lang": "de",
+        "name": "Schothorst: Beständige Stärke g"
+      },
+      {
+        "lang": "fr",
+        "name": "Schothorst: Amidon by-pass g"
       }
     ],
     "thirdPartyIds": [

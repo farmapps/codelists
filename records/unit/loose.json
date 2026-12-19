@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "loose",
-    "name": "losverpakt",
+    "name": "loose",
     "added": "2016-11-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "losverpakt"
+      },
+      {
+        "lang": "de",
+        "name": "lose"
+      },
+      {
+        "lang": "fr",
+        "name": "en vrac"
       }
     ],
     "thirdPartyIds": [

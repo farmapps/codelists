@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "478",
-    "name": "Gram positief",
+    "name": "Gram positive",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gram positief"
+      },
+      {
+        "lang": "de",
+        "name": "Grampositiv"
+      },
+      {
+        "lang": "fr",
+        "name": "Gram positif"
       }
     ],
     "thirdPartyIds": [

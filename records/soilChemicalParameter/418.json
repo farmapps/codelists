@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "418",
-    "name": "Zn-plantbeschikbaar",
+    "name": "Zn-plant-available",
     "added": "2020-10-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zn-plantbeschikbaar"
+      },
+      {
+        "lang": "de",
+        "name": "Zn-pflanzenverfügbar"
+      },
+      {
+        "lang": "fr",
+        "name": "Zn assimilable"
       }
     ],
     "thirdPartyIds": [

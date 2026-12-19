@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VA_KDN",
-    "name": "BLGG kdNDF (meting)",
+    "name": "BLGG kdNDF (measurement)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "BLGG kdNDF (meting)"
+      },
+      {
+        "lang": "de",
+        "name": "BLGG kdNDF (Messung)"
+      },
+      {
+        "lang": "fr",
+        "name": "BLGG kdNDF (mesure)"
       }
     ],
     "thirdPartyIds": [

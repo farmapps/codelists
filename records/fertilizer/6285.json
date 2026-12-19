@@ -2,13 +2,24 @@
   "$type": "nl.agroconnect.codelist.fertilizer",
   "listEntry": {
     "entryId": "6285",
-    "name": "cattle filtrate",
+    "name": "Cattle filtrate",
+    "description": "Source: Eurofins Agro",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rundvee filtraat",
         "description": "Bron: Eurofins Agro"
+      },
+      {
+        "lang": "de",
+        "name": "Rinderfiltrat",
+        "description": "Quelle: Eurofins Agro"
+      },
+      {
+        "lang": "fr",
+        "name": "Filtrat de bovins",
+        "description": "Source : Eurofins Agro"
       }
     ],
     "thirdPartyIds": [

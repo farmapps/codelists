@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBWZTP",
-    "name": "Oplosbr zetm.Plus",
+    "name": "Soluble starch Plus",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Oplosbr zetm.Plus"
+      },
+      {
+        "lang": "de",
+        "name": "Lösliche Stärke Plus"
+      },
+      {
+        "lang": "fr",
+        "name": "Amidon soluble Plus"
       }
     ],
     "thirdPartyIds": [

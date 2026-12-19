@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "stand-up-pouch",
-    "name": "stazak, zakje-buidel",
+    "name": "stand-up pouch",
     "added": "2016-11-11T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "stazak, zakje-buidel"
+      },
+      {
+        "lang": "de",
+        "name": "Standbeutel"
+      },
+      {
+        "lang": "fr",
+        "name": "sachet tenant debout"
       }
     ],
     "thirdPartyIds": [

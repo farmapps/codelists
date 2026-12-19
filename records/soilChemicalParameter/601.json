@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "601",
-    "name": "Cr-totaal",
+    "name": "Cr-total",
     "added": "2024-11-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Cr-totaal"
+      },
+      {
+        "lang": "de",
+        "name": "Cr-gesamt"
+      },
+      {
+        "lang": "fr",
+        "name": "Cr total"
       }
     ],
     "thirdPartyIds": [

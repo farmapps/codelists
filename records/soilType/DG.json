@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilType",
   "listEntry": {
     "entryId": "DG",
-    "name": "Dalgrond",
+    "name": "Reclaimed peat soil (dalgrond)",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dalgrond"
+      },
+      {
+        "lang": "de",
+        "name": "Abgetorfter Moorboden (Dalgrond)"
+      },
+      {
+        "lang": "fr",
+        "name": "Sol de tourbière exploitée (dalgrond)"
       }
     ],
     "thirdPartyIds": [

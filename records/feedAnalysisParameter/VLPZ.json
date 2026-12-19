@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VLPZ",
-    "name": "Norfor: Propionzuur",
+    "name": "Norfor: Propionic acid",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Norfor: Propionzuur"
+      },
+      {
+        "lang": "de",
+        "name": "Norfor: Propionsäure"
+      },
+      {
+        "lang": "fr",
+        "name": "Norfor: Acide propionique"
       }
     ],
     "thirdPartyIds": [

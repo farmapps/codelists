@@ -3,12 +3,23 @@
   "listEntry": {
     "entryId": "2328",
     "name": "Cattle manure, cake",
+    "description": "Source: Eurofins Agro",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rundveemest koek",
         "description": "Bron: Eurofins Agro"
+      },
+      {
+        "lang": "de",
+        "name": "Rindergülle, Kuchen",
+        "description": "Quelle: Eurofins Agro"
+      },
+      {
+        "lang": "fr",
+        "name": "Lisier de bovins, gâteau",
+        "description": "Source : Eurofins Agro"
       }
     ],
     "thirdPartyIds": [

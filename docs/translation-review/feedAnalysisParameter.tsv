@@ -1,0 +1,2543 @@
+key	field	lang	source (nl)	generated
+BRIX	name	de	Brixgetal (%)	Brix-Wert (%)
+BRIX	name	en	Brixgetal (%)	Brix value (%)
+BRIX	name	fr	Brixgetal (%)	Indice Brix (%)
+KAAFL	name	de	Aflatoxine1	Aflatoxin 1
+KAAFL	name	en	Aflatoxine1	Aflatoxin 1
+KAAFL	name	fr	Aflatoxine1	Aflatoxine 1
+KAAFL2	name	de	Aflatoxine2	Aflatoxin 2
+KAAFL2	name	en	Aflatoxine2	Aflatoxin 2
+KAAFL2	name	fr	Aflatoxine2	Aflatoxine 2
+KAAFLH	name	de	Aflatoxine screening	Aflatoxin-Screening
+KAAFLH	name	en	Aflatoxine screening	Aflatoxin screening
+KAAFLH	name	fr	Aflatoxine screening	Dépistage des aflatoxines
+KAASH	name	de	Arseen	Arsen
+KAASH	name	en	Arseen	Arsenic
+KAASH	name	fr	Arseen	Arsenic
+KABZSP	name	de	Boterzuursporen	Buttersäuresporen
+KABZSP	name	en	Boterzuursporen	Butyric acid spores
+KABZSP	name	fr	Boterzuursporen	Spores butyriques
+KACDH	name	de	Cadmium	Cadmium
+KACDH	name	fr	Cadmium	Cadmium
+KACPLH	name	de	Chloramphenicol	Chloramphenicol
+KACPLH	name	fr	Chloramphenicol	Chloramphénicol
+KACRH	name	de	Chroom (microgram/kg)	Chrom (Mikrogramm/kg)
+KACRH	name	en	Chroom (microgram/kg)	Chromium (microgram/kg)
+KACRH	name	fr	Chroom (microgram/kg)	Chrome (microgramme/kg)
+KACUH	name	de	Koper (microgram/kg)	Kupfer (Mikrogramm/kg)
+KACUH	name	en	Koper (microgram/kg)	Copper (microgram/kg)
+KACUH	name	fr	Koper (microgram/kg)	Cuivre (microgramme/kg)
+KADMH	name	de	Dierlijk materiaal	Tierisches Material
+KADMH	name	en	Dierlijk materiaal	Animal material
+KADMH	name	fr	Dierlijk materiaal	Matériel animal
+KADMS	name	de	Dierlijk mat.: sediment	Tierisches Material: Sediment
+KADMS	name	en	Dierlijk mat.: sediment	Animal material: sediment
+KADMS	name	fr	Dierlijk mat.: sediment	Matériel animal : sédiment
+KADOZE	name	de	Totale risicoanalyse mycotoxinen	Gesamtrisikoanalyse Mykotoxine
+KADOZE	name	en	Totale risicoanalyse mycotoxinen	Total mycotoxin risk analysis
+KADOZE	name	fr	Totale risicoanalyse mycotoxinen	Analyse de risque totale des mycotoxines
+KADXH	name	de	Dioxine screening	Dioxin-Screening
+KADXH	name	en	Dioxine screening	Dioxin screening
+KADXH	name	fr	Dioxine screening	Dépistage des dioxines
+KAFB1	name	de	Fumonisine	Fumonisin
+KAFB1	name	en	Fumonisine	Fumonisin
+KAFB1	name	fr	Fumonisine	Fumonisine
+KAFB12	name	de	FumonisineB2	Fumonisin B2
+KAFB12	name	en	FumonisineB2	Fumonisin B2
+KAFB12	name	fr	FumonisineB2	Fumonisine B2
+KAFEH	name	de	IJzer (microgram/kg)	Eisen (Mikrogramm/kg)
+KAFEH	name	en	IJzer (microgram/kg)	Iron (microgram/kg)
+KAFEH	name	fr	IJzer (microgram/kg)	Fer (microgramme/kg)
+KAGWMN	name	de	Gewicht monster	Probengewicht
+KAGWMN	name	en	Gewicht monster	Sample weight
+KAGWMN	name	fr	Gewicht monster	Poids de l'échantillon
+KAHGH	name	de	Kwik	Quecksilber
+KAHGH	name	en	Kwik	Mercury
+KAHGH	name	fr	Kwik	Mercure
+KAMOEH	name	de	Moederkoren	Mutterkorn
+KAMOEH	name	en	Moederkoren	Ergot
+KAMOEH	name	fr	Moederkoren	Ergot
+KANIH	name	de	Nikkel (microgram/kg)	Nickel (Mikrogramm/kg)
+KANIH	name	en	Nikkel (microgram/kg)	Nickel (microgram/kg)
+KANIH	name	fr	Nikkel (microgram/kg)	Nickel (microgramme/kg)
+KANO2H	name	de	Nitriet	Nitrit
+KANO2H	name	en	Nitriet	Nitrite
+KANO2H	name	fr	Nitriet	Nitrite
+KAOTAH	name	de	Ochratoxine A	Ochratoxin A
+KAOTAH	name	en	Ochratoxine A	Ochratoxin A
+KAOTAH	name	fr	Ochratoxine A	Ochratoxine A
+KAPBH	name	de	Lood	Blei
+KAPBH	name	en	Lood	Lead
+KAPBH	name	fr	Lood	Plomb
+KASAL	name	de	Salmonella grens	Salmonellen-Grenzwert
+KASAL	name	en	Salmonella grens	Salmonella limit
+KASAL	name	fr	Salmonella grens	Limite salmonelles
+KASALH	name	de	Salmonella grensreactie	Salmonellen-Grenzreaktion
+KASALH	name	en	Salmonella grensreactie	Salmonella borderline reaction
+KASALH	name	fr	Salmonella grensreactie	Réaction limite salmonelles
+KAT2T	name	de	T2Toxine1	T-2-Toxin 1
+KAT2T	name	en	T2Toxine1	T-2 toxin 1
+KAT2T	name	fr	T2Toxine1	Toxine T-2 1
+KAT2T2	name	de	T2Toxine2	T-2-Toxin 2
+KAT2T2	name	en	T2Toxine2	T-2 toxin 2
+KAT2T2	name	fr	T2Toxine2	Toxine T-2 2
+KAVT	name	de	Vomitoxine1	Vomitoxin 1
+KAVT	name	en	Vomitoxine1	Vomitoxin 1
+KAVT	name	fr	Vomitoxine1	Vomitoxine 1
+KAVTH	name	de	Vomitoxine (DON)	Vomitoxin (DON)
+KAVTH	name	en	Vomitoxine (DON)	Vomitoxin (DON)
+KAVTH	name	fr	Vomitoxine (DON)	Vomitoxine (DON)
+KAVT_2	name	de	Vomitoxine2	Vomitoxin 2
+KAVT_2	name	en	Vomitoxine2	Vomitoxin 2
+KAVT_2	name	fr	Vomitoxine2	Vomitoxine 2
+KAZEA	name	de	Zearalenon1	Zearalenon 1
+KAZEA	name	en	Zearalenon1	Zearalenone 1
+KAZEA	name	fr	Zearalenon1	Zéaralénone 1
+KAZEA2	name	de	Zearalenon2	Zearalenon 2
+KAZEA2	name	en	Zearalenon2	Zearalenone 2
+KAZEA2	name	fr	Zearalenon2	Zéaralénone 2
+KAZEAH	name	de	Zearalenon	Zearalenon
+KAZEAH	name	en	Zearalenon	Zearalenone
+KAZEAH	name	fr	Zearalenon	Zéaralénone
+KAZNH	name	de	Zink (microgram/kg)	Zink (Mikrogramm/kg)
+KAZNH	name	en	Zink (microgram/kg)	Zinc (microgram/kg)
+KAZNH	name	fr	Zink (microgram/kg)	Zinc (microgramme/kg)
+KPAFL1	name	de	Aflatoxine B1 (µg)	Aflatoxin B1 (µg)
+KPAFL1	name	en	Aflatoxine B1 (µg)	Aflatoxin B1 (µg)
+KPAFL1	name	fr	Aflatoxine B1 (µg)	Aflatoxine B1 (µg)
+KPAFL2	name	de	Aflatoxine B2 (µg)	Aflatoxin B2 (µg)
+KPAFL2	name	en	Aflatoxine B2 (µg)	Aflatoxin B2 (µg)
+KPAFL2	name	fr	Aflatoxine B2 (µg)	Aflatoxine B2 (µg)
+KPAFL3	name	de	Aflatoxine G1 (µg)	Aflatoxin G1 (µg)
+KPAFL3	name	en	Aflatoxine G1 (µg)	Aflatoxin G1 (µg)
+KPAFL3	name	fr	Aflatoxine G1 (µg)	Aflatoxine G1 (µg)
+KPAFL4	name	de	Aflatoxine G2 (µg)	Aflatoxin G2 (µg)
+KPAFL4	name	en	Aflatoxine G2 (µg)	Aflatoxin G2 (µg)
+KPAFL4	name	fr	Aflatoxine G2 (µg)	Aflatoxine G2 (µg)
+KPASPN	name	de	Anaerobe sporen	Anaerobe Sporen
+KPASPN	name	en	Anaerobe sporen	Anaerobic spores
+KPASPN	name	fr	Anaerobe sporen	Spores anaérobies
+KPENK	name	de	Entero's	Enterobakterien
+KPENK	name	en	Entero's	Enterobacteria
+KPENK	name	fr	Entero's	Entérobactéries
+KPHGH	name	de	Kwik	Quecksilber
+KPHGH	name	en	Kwik	Mercury
+KPHGH	name	fr	Kwik	Mercure
+KPMOEH	name	de	Moederkoren	Mutterkorn
+KPMOEH	name	en	Moederkoren	Ergot
+KPMOEH	name	fr	Moederkoren	Ergot
+KPMZB	name	de	Melkzuurbacterien	Milchsäurebakterien
+KPMZB	name	en	Melkzuurbacterien	Lactic acid bacteria
+KPMZB	name	fr	Melkzuurbacterien	Bactéries lactiques
+KV0000	name	de	Onbekend vetzuur	Unbekannte Fettsäure
+KV0000	name	en	Onbekend vetzuur	Unknown fatty acid
+KV0000	name	fr	Onbekend vetzuur	Acide gras inconnu
+KV0400	name	de	C4:0 Boterzuur	C4:0 Buttersäure
+KV0400	name	en	C4:0 Boterzuur	C4:0 Butyric acid
+KV0400	name	fr	C4:0 Boterzuur	C4:0 Acide butyrique
+KV0600	name	de	C6:0 Capronzuur	C6:0 Capronsäure
+KV0600	name	en	C6:0 Capronzuur	C6:0 Caproic acid
+KV0600	name	fr	C6:0 Capronzuur	C6:0 Acide caproïque
+KV0800	name	de	C8:0 Caprylzuur	C8:0 Caprylsäure
+KV0800	name	en	C8:0 Caprylzuur	C8:0 Caprylic acid
+KV0800	name	fr	C8:0 Caprylzuur	C8:0 Acide caprylique
+KV1000	name	de	C10:0 Caprinezuur	C10:0 Caprinsäure
+KV1000	name	en	C10:0 Caprinezuur	C10:0 Capric acid
+KV1000	name	fr	C10:0 Caprinezuur	C10:0 Acide caprique
+KV1100	name	de	C11:0 Undecaanzuur	C11:0 Undecansäure
+KV1100	name	en	C11:0 Undecaanzuur	C11:0 Undecanoic acid
+KV1100	name	fr	C11:0 Undecaanzuur	C11:0 Acide undécanoïque
+KV1200	name	de	C12:0 Laurinezuur	C12:0 Laurinsäure
+KV1200	name	en	C12:0 Laurinezuur	C12:0 Lauric acid
+KV1200	name	fr	C12:0 Laurinezuur	C12:0 Acide laurique
+KV1300	name	de	C13:0 Tridecanoic acid	C13:0 Tridecansäure
+KV1300	name	fr	C13:0 Tridecanoic acid	C13:0 Acide tridécanoïque
+KV1400	name	de	C14:0 Myristinezuur	C14:0 Myristinsäure
+KV1400	name	en	C14:0 Myristinezuur	C14:0 Myristic acid
+KV1400	name	fr	C14:0 Myristinezuur	C14:0 Acide myristique
+KV1410	name	de	C14:1 Myristoliezuur c9	C14:1 Myristoleinsäure c9
+KV1410	name	en	C14:1 Myristoliezuur c9	C14:1 Myristoleic acid c9
+KV1410	name	fr	C14:1 Myristoliezuur c9	C14:1 Acide myristoléique c9
+KV1500	name	de	C15:0 Pentadecaanzuur	C15:0 Pentadecansäure
+KV1500	name	en	C15:0 Pentadecaanzuur	C15:0 Pentadecanoic acid
+KV1500	name	fr	C15:0 Pentadecaanzuur	C15:0 Acide pentadécanoïque
+KV1510	name	de	C15:1 Pentadeceenzr c10	C15:1 Pentadecensäure c10
+KV1510	name	en	C15:1 Pentadeceenzr c10	C15:1 Pentadecenoic acid c10
+KV1510	name	fr	C15:1 Pentadeceenzr c10	C15:1 Acide pentadécénoïque c10
+KV1600	name	de	C16:0 Palmitinezuur	C16:0 Palmitinsäure
+KV1600	name	en	C16:0 Palmitinezuur	C16:0 Palmitic acid
+KV1600	name	fr	C16:0 Palmitinezuur	C16:0 Acide palmitique
+KV161A	name	de	C16:1 Palmiteenzuur c9	C16:1 Palmitoleinsäure c9
+KV161A	name	en	C16:1 Palmiteenzuur c9	C16:1 Palmitoleic acid c9
+KV161A	name	fr	C16:1 Palmiteenzuur c9	C16:1 Acide palmitoléique c9
+KV1700	name	de	C17:0 Margarinezuur	C17:0 Margarinsäure
+KV1700	name	en	C17:0 Margarinezuur	C17:0 Margaric acid
+KV1700	name	fr	C17:0 Margarinezuur	C17:0 Acide margarique
+KV171A	name	de	C17:1 Heptadeceenzr c10	C17:1 Heptadecensäure c10
+KV171A	name	en	C17:1 Heptadeceenzr c10	C17:1 Heptadecenoic acid c10
+KV171A	name	fr	C17:1 Heptadeceenzr c10	C17:1 Acide heptadécénoïque c10
+KV1800	name	de	C18:0 Stearinezuur	C18:0 Stearinsäure
+KV1800	name	en	C18:0 Stearinezuur	C18:0 Stearic acid
+KV1800	name	fr	C18:0 Stearinezuur	C18:0 Acide stéarique
+KV181A	name	de	C18:1 Oliezuur c9 n9	C18:1 Ölsäure c9 n9
+KV181A	name	en	C18:1 Oliezuur c9 n9	C18:1 Oleic acid c9 n9
+KV181A	name	fr	C18:1 Oliezuur c9 n9	C18:1 Acide oléique c9 n9
+KV181B	name	de	C18:1 Elaïnezuur t9	C18:1 Elaidinsäure t9
+KV181B	name	en	C18:1 Elaïnezuur t9	C18:1 Elaidic acid t9
+KV181B	name	fr	C18:1 Elaïnezuur t9	C18:1 Acide élaïdique t9
+KV181C	name	de	C18:1 Vacceenzuur t11	C18:1 Vaccensäure t11
+KV181C	name	en	C18:1 Vacceenzuur t11	C18:1 Vaccenic acid t11
+KV181C	name	fr	C18:1 Vacceenzuur t11	C18:1 Acide vaccénique t11
+KV181D	name	de	C18:1 t-vacceenzuur	C18:1 trans-Vaccensäure
+KV181D	name	en	C18:1 t-vacceenzuur	C18:1 trans-Vaccenic acid
+KV181D	name	fr	C18:1 t-vacceenzuur	C18:1 Acide trans-vaccénique
+KV181E	name	de	C18:1 Petroselin.acid	C18:1 Petroselinsäure
+KV181E	name	en	C18:1 Petroselin.acid	C18:1 Petroselinic acid
+KV181E	name	fr	C18:1 Petroselin.acid	C18:1 Acide pétrosélinique
+KV181F	name	de	C18:1 Vacceenzuur c11	C18:1 Vaccensäure c11
+KV181F	name	en	C18:1 Vacceenzuur c11	C18:1 Vaccenic acid c11
+KV181F	name	fr	C18:1 Vacceenzuur c11	C18:1 Acide vaccénique c11
+KV182A	name	de	C18:2 Linolzr c9,12 n6	C18:2 Linolsäure c9,12 n6
+KV182A	name	en	C18:2 Linolzr c9,12 n6	C18:2 Linoleic acid c9,12 n6
+KV182A	name	fr	C18:2 Linolzr c9,12 n6	C18:2 Acide linoléique c9,12 n6
+KV182B	name	de	C18:2 TransLinolzuur n6	C18:2 trans-Linolsäure n6
+KV182B	name	en	C18:2 TransLinolzuur n6	C18:2 trans-Linoleic acid n6
+KV182B	name	fr	C18:2 TransLinolzuur n6	C18:2 Acide trans-linoléique n6
+KV183A	name	de	C18:3 Gammalinoleenzr n6	C18:3 gamma-Linolensäure n6
+KV183A	name	en	C18:3 Gammalinoleenzr n6	C18:3 gamma-Linolenic acid n6
+KV183A	name	fr	C18:3 Gammalinoleenzr n6	C18:3 Acide gamma-linolénique n6
+KV183B	name	de	C18:3 Alalinoleenzr n3	C18:3 alpha-Linolensäure n3
+KV183B	name	en	C18:3 Alalinoleenzr n3	C18:3 alpha-Linolenic acid n3
+KV183B	name	fr	C18:3 Alalinoleenzr n3	C18:3 Acide alpha-linolénique n3
+KV2000	name	de	C20:0 Arachinezuur	C20:0 Arachinsäure
+KV2000	name	en	C20:0 Arachinezuur	C20:0 Arachidic acid
+KV2000	name	fr	C20:0 Arachinezuur	C20:0 Acide arachidique
+KV201A	name	de	C20:1 Eicoseenzuur	C20:1 Eicosensäure
+KV201A	name	en	C20:1 Eicoseenzuur	C20:1 Eicosenoic acid
+KV201A	name	fr	C20:1 Eicoseenzuur	C20:1 Acide eicosénoïque
+KV202A	name	de	C20:2 Eicosadieenzuur	C20:2 Eicosadiensäure
+KV202A	name	en	C20:2 Eicosadieenzuur	C20:2 Eicosadienoic acid
+KV202A	name	fr	C20:2 Eicosadieenzuur	C20:2 Acide eicosadiénoïque
+KV203A	name	de	C20:3 Dihomogammalinol	C20:3 Dihomo-gamma-Linolensäure
+KV203A	name	en	C20:3 Dihomogammalinol	C20:3 Dihomo-gamma-linolenic acid
+KV203A	name	fr	C20:3 Dihomogammalinol	C20:3 Acide dihomo-gamma-linolénique
+KV203B	name	de	C20:3 Eicosatrieenz c11	C20:3 Eicosatriensäure c11
+KV203B	name	en	C20:3 Eicosatrieenz c11	C20:3 Eicosatrienoic acid c11
+KV203B	name	fr	C20:3 Eicosatrieenz c11	C20:3 Acide eicosatriénoïque c11
+KV204A	name	de	C20:4 Arachidonzuur n6	C20:4 Arachidonsäure n6
+KV204A	name	en	C20:4 Arachidonzuur n6	C20:4 Arachidonic acid n6
+KV204A	name	fr	C20:4 Arachidonzuur n6	C20:4 Acide arachidonique n6
+KV2050	name	de	C20:5 Eicosapentaenzr n3	C20:5 Eicosapentaensäure n3
+KV2050	name	en	C20:5 Eicosapentaenzr n3	C20:5 Eicosapentaenoic acid n3
+KV2050	name	fr	C20:5 Eicosapentaenzr n3	C20:5 Acide eicosapentaénoïque n3
+KV2100	name	de	C21:0 Heneicosaanzuur	C21:0 Heneicosansäure
+KV2100	name	en	C21:0 Heneicosaanzuur	C21:0 Heneicosanoic acid
+KV2100	name	fr	C21:0 Heneicosaanzuur	C21:0 Acide hénéicosanoïque
+KV2200	name	de	C22:0 Beheenzuur	C22:0 Behensäure
+KV2200	name	en	C22:0 Beheenzuur	C22:0 Behenic acid
+KV2200	name	fr	C22:0 Beheenzuur	C22:0 Acide béhénique
+KV221A	name	de	C22:1 Erucazuur c13	C22:1 Erucasäure c13
+KV221A	name	en	C22:1 Erucazuur c13	C22:1 Erucic acid c13
+KV221A	name	fr	C22:1 Erucazuur c13	C22:1 Acide érucique c13
+KV2220	name	de	C22:2 Docosadieenzr c13	C22:2 Docosadiensäure c13
+KV2220	name	en	C22:2 Docosadieenzr c13	C22:2 Docosadienoic acid c13
+KV2220	name	fr	C22:2 Docosadieenzr c13	C22:2 Acide docosadiénoïque c13
+KV226A	name	de	C22:6 Docosahexeenzr c4	C22:6 Docosahexaensäure c4
+KV226A	name	en	C22:6 Docosahexeenzr c4	C22:6 Docosahexaenoic acid c4
+KV226A	name	fr	C22:6 Docosahexeenzr c4	C22:6 Acide docosahexaénoïque c4
+KV2300	name	de	C23:0 Tricosaanzuur	C23:0 Tricosansäure
+KV2300	name	en	C23:0 Tricosaanzuur	C23:0 Tricosanoic acid
+KV2300	name	fr	C23:0 Tricosaanzuur	C23:0 Acide tricosanoïque
+KV2400	name	de	C24:0 Lignocerinezuur	C24:0 Lignocerinsäure
+KV2400	name	en	C24:0 Lignocerinezuur	C24:0 Lignoceric acid
+KV2400	name	fr	C24:0 Lignocerinezuur	C24:0 Acide lignocérique
+KV241A	name	de	C24:1 Tetracoeenzr c15	C24:1 Tetracosensäure c15
+KV241A	name	en	C24:1 Tetracoeenzr c15	C24:1 Tetracosenoic acid c15
+KV241A	name	fr	C24:1 Tetracoeenzr c15	C24:1 Acide tétracosénoïque c15
+KVBMFD	name	de	Som enkelvoudige onverzadigde vetzuren DS	Summe einfach ungesättigter Fettsäuren TS
+KVBMFD	name	en	Som enkelvoudige onverzadigde vetzuren DS	Sum of monounsaturated fatty acids DM
+KVBMFD	name	fr	Som enkelvoudige onverzadigde vetzuren DS	Somme des acides gras monoinsaturés MS
+KVBMUF	name	de	Som enkelvoudige onverzadigde vetzuren %FAME	Summe einfach ungesättigter Fettsäuren %FAME
+KVBMUF	name	en	Som enkelvoudige onverzadigde vetzuren %FAME	Sum of monounsaturated fatty acids %FAME
+KVBMUF	name	fr	Som enkelvoudige onverzadigde vetzuren %FAME	Somme des acides gras monoinsaturés %FAME
+KVBPFD	name	de	Som meervoudige onverzadigde vetzuren DS	Summe mehrfach ungesättigter Fettsäuren TS
+KVBPFD	name	en	Som meervoudige onverzadigde vetzuren DS	Sum of polyunsaturated fatty acids DM
+KVBPFD	name	fr	Som meervoudige onverzadigde vetzuren DS	Somme des acides gras polyinsaturés MS
+KVBPUF	name	de	Som meervoudige onverzadigde vetzuren %FAME	Summe mehrfach ungesättigter Fettsäuren %FAME
+KVBPUF	name	en	Som meervoudige onverzadigde vetzuren %FAME	Sum of polyunsaturated fatty acids %FAME
+KVBPUF	name	fr	Som meervoudige onverzadigde vetzuren %FAME	Somme des acides gras polyinsaturés %FAME
+KVBSFA	name	de	Som vetzuren (FAME) prod	Summe Fettsäuren (FAME) Produkt
+KVBSFA	name	en	Som vetzuren (FAME) prod	Sum of fatty acids (FAME) product
+KVBSFA	name	fr	Som vetzuren (FAME) prod	Somme des acides gras (FAME) produit
+KVBSFD	name	de	Som vetzuren (FAME) in ds	Summe Fettsäuren (FAME) in TS
+KVBSFD	name	en	Som vetzuren (FAME) in ds	Sum of fatty acids (FAME) in DM
+KVBSFD	name	fr	Som vetzuren (FAME) in ds	Somme des acides gras (FAME) dans la MS
+KVBSUD	name	de	Som onverzadigde vetzuren DS	Summe ungesättigter Fettsäuren TS
+KVBSUD	name	en	Som onverzadigde vetzuren DS	Sum of unsaturated fatty acids DM
+KVBSUD	name	fr	Som onverzadigde vetzuren DS	Somme des acides gras insaturés MS
+KVBSUF	name	de	Som onverzadigde vetzuren %FAME	Summe ungesättigter Fettsäuren %FAME
+KVBSUF	name	en	Som onverzadigde vetzuren %FAME	Sum of unsaturated fatty acids %FAME
+KVBSUF	name	fr	Som onverzadigde vetzuren %FAME	Somme des acides gras insaturés %FAME
+KVBVVZ	name	de	Som verzadigde vetzuren %FAME	Summe gesättigter Fettsäuren %FAME
+KVBVVZ	name	en	Som verzadigde vetzuren %FAME	Sum of saturated fatty acids %FAME
+KVBVVZ	name	fr	Som verzadigde vetzuren %FAME	Somme des acides gras saturés %FAME
+KVBVZD	name	de	Som verzadigde vetzuren DS	Summe gesättigter Fettsäuren TS
+KVBVZD	name	en	Som verzadigde vetzuren DS	Sum of saturated fatty acids DM
+KVBVZD	name	fr	Som verzadigde vetzuren DS	Somme des acides gras saturés MS
+KVMUFA	name	de	Som enkelvoudige vetzuren	Summe einfach ungesättigter Fettsäuren
+KVMUFA	name	en	Som enkelvoudige vetzuren	Sum of monounsaturated fatty acids
+KVMUFA	name	fr	Som enkelvoudige vetzuren	Somme des acides gras monoinsaturés
+KVPUFA	name	de	Som meervoudig onverzadigde vetzuren	Summe mehrfach ungesättigter Fettsäuren
+KVPUFA	name	en	Som meervoudig onverzadigde vetzuren	Sum of polyunsaturated fatty acids
+KVPUFA	name	fr	Som meervoudig onverzadigde vetzuren	Somme des acides gras polyinsaturés
+KVS181	name	de	Som C18:1	Summe C18:1
+KVS181	name	en	Som C18:1	Sum C18:1
+KVS181	name	fr	Som C18:1	Somme C18:1
+KVS182	name	de	Som C18:2	Summe C18:2
+KVS182	name	en	Som C18:2	Sum C18:2
+KVS182	name	fr	Som C18:2	Somme C18:2
+KVS183	name	de	Som C18:3	Summe C18:3
+KVS183	name	en	Som C18:3	Sum C18:3
+KVS183	name	fr	Som C18:3	Somme C18:3
+KVSCLA	name	de	Som CLA	Summe CLA
+KVSCLA	name	en	Som CLA	Sum CLA
+KVSCLA	name	fr	Som CLA	Somme CLA
+KVSFA0	name	de	Som SFA	Summe SFA
+KVSFA0	name	en	Som SFA	Sum SFA
+KVSFA0	name	fr	Som SFA	Somme AGS
+KVSFAT	name	de	Som FA	Summe FS
+KVSFAT	name	en	Som FA	Sum FA
+KVSFAT	name	fr	Som FA	Somme AG
+KVSOM3	name	de	Som Omega 3	Summe Omega-3
+KVSOM3	name	en	Som Omega 3	Sum omega-3
+KVSOM3	name	fr	Som Omega 3	Somme oméga-3
+KVSOM6	name	de	Som Omega 6	Summe Omega-6
+KVSOM6	name	en	Som Omega 6	Sum omega-6
+KVSOM6	name	fr	Som Omega 6	Somme oméga-6
+KVSTFA	name	de	Som trans vetzuren	Summe Transfettsäuren
+KVSTFA	name	en	Som trans vetzuren	Sum of trans fatty acids
+KVSTFA	name	fr	Som trans vetzuren	Somme des acides gras trans
+KWCA	name	de	Calcium in water (BLGG)	Calcium in Wasser (BLGG)
+KWCA	name	fr	Calcium in water (BLGG)	Calcium dans l'eau (BLGG)
+KWGSKN	name	de	Gisten en schimmels in water	Hefen und Schimmelpilze in Wasser
+KWGSKN	name	en	Gisten en schimmels in water	Yeasts and moulds in water
+KWGSKN	name	fr	Gisten en schimmels in water	Levures et moisissures dans l'eau
+KWMG	name	de	Magnesium in water (BLGG)	Magnesium in Wasser (BLGG)
+KWMG	name	fr	Magnesium in water (BLGG)	Magnésium dans l'eau (BLGG)
+KWS	name	de	Zwavel in water (BLGG)	Schwefel in Wasser (BLGG)
+KWS	name	en	Zwavel in water (BLGG)	Sulphur in water (BLGG)
+KWS	name	fr	Zwavel in water (BLGG)	Soufre dans l'eau (BLGG)
+VAA1	name	de	Gasproductietechniek: A1	Gasproduktionstechnik: A1
+VAA1	name	en	Gasproductietechniek: A1	Gas production technique: A1
+VAA1	name	fr	Gasproductietechniek: A1	Technique de production de gaz : A1
+VAA1_N	name	de	Gasproductietechniek: A1 (NIRS)	Gasproduktionstechnik: A1 (NIRS)
+VAA1_N	name	en	Gasproductietechniek: A1 (NIRS)	Gas production technique: A1 (NIRS)
+VAA1_N	name	fr	Gasproductietechniek: A1 (NIRS)	Technique de production de gaz : A1 (NIRS)
+VAA2	name	de	Gasproductietechniek: A2	Gasproduktionstechnik: A2
+VAA2	name	en	Gasproductietechniek: A2	Gas production technique: A2
+VAA2	name	fr	Gasproductietechniek: A2	Technique de production de gaz : A2
+VAA2_N	name	de	Gasproductietechniek: A2 (NIRS)	Gasproduktionstechnik: A2 (NIRS)
+VAA2_N	name	en	Gasproductietechniek: A2 (NIRS)	Gas production technique: A2 (NIRS)
+VAA2_N	name	fr	Gasproductietechniek: A2 (NIRS)	Technique de production de gaz : A2 (NIRS)
+VAA3	name	de	Gasproductietechniek: A3	Gasproduktionstechnik: A3
+VAA3	name	en	Gasproductietechniek: A3	Gas production technique: A3
+VAA3	name	fr	Gasproductietechniek: A3	Technique de production de gaz : A3
+VAA3_N	name	de	Gasproductietechniek: A3 (NIRS)	Gasproduktionstechnik: A3 (NIRS)
+VAA3_N	name	en	Gasproductietechniek: A3 (NIRS)	Gas production technique: A3 (NIRS)
+VAA3_N	name	fr	Gasproductietechniek: A3 (NIRS)	Technique de production de gaz : A3 (NIRS)
+VAACH	name	de	Alcohol	Alkohol
+VAACH	name	fr	Alcohol	Alcool
+VAADEN	name	de	ADF onoplosbaar eiwit NIRS	ADF-unlösliches Protein NIRS
+VAADEN	name	en	ADF onoplosbaar eiwit NIRS	ADF insoluble protein NIRS
+VAADEN	name	fr	ADF onoplosbaar eiwit NIRS	Protéines insolubles ADF NIRS
+VAADF	name	de	Acid Detergent Fibre	Säure-Detergens-Faser (ADF)
+VAADF	name	fr	Acid Detergent Fibre	Fibres au détergent acide (ADF)
+VAADFE	name	de	ADF onoplosbaar eiwit	ADF-unlösliches Protein
+VAADFE	name	en	ADF onoplosbaar eiwit	ADF insoluble protein
+VAADFE	name	fr	ADF onoplosbaar eiwit	Protéines insolubles ADF
+VAADL	name	de	Acid Detergent Lignin	Säure-Detergens-Lignin (ADL)
+VAADL	name	fr	Acid Detergent Lignin	Lignine au détergent acide (ADL)
+VAAL	name	de	Aluminium	Aluminium
+VAAL	name	fr	Aluminium	Aluminium
+VAAS	name	de	Arseen	Arsen
+VAAS	name	en	Arseen	Arsenic
+VAAS	name	fr	Arseen	Arsenic
+VAAZ	name	de	Azijnzuur product	Essigsäure Produkt
+VAAZ	name	en	Azijnzuur product	Acetic acid product
+VAAZ	name	fr	Azijnzuur product	Acide acétique produit
+VAAZDP	name	de	Azijnzuur ds (Parchim)	Essigsäure TS (Parchim)
+VAAZDP	name	en	Azijnzuur ds (Parchim)	Acetic acid DM (Parchim)
+VAAZDP	name	fr	Azijnzuur ds (Parchim)	Acide acétique MS (Parchim)
+VAAZDS	description	de	For feed code 178: use VBAZDS	Für Futtercode 178: VBAZDS verwenden
+VAAZDS	description	en	For feed code 178: use VBAZDS	For feed code 178: use VBAZDS
+VAAZDS	description	fr	For feed code 178: use VBAZDS	Pour le code d'aliment 178 : utiliser VBAZDS
+VAAZDS	name	de	Azijnzuur ds	Essigsäure TS
+VAAZDS	name	en	Azijnzuur ds	Acetic acid DM
+VAAZDS	name	fr	Azijnzuur ds	Acide acétique MS
+VAAZDW	name	de	Azijnzuur (Wageningen)	Essigsäure (Wageningen)
+VAAZDW	name	en	Azijnzuur (Wageningen)	Acetic acid (Wageningen)
+VAAZDW	name	fr	Azijnzuur (Wageningen)	Acide acétique (Wageningen)
+VAB1	name	de	Gasproductietechniek: B1	Gasproduktionstechnik: B1
+VAB1	name	en	Gasproductietechniek: B1	Gas production technique: B1
+VAB1	name	fr	Gasproductietechniek: B1	Technique de production de gaz : B1
+VAB1_N	name	de	Gasproductietechniek: B1 (NIRS)	Gasproduktionstechnik: B1 (NIRS)
+VAB1_N	name	en	Gasproductietechniek: B1 (NIRS)	Gas production technique: B1 (NIRS)
+VAB1_N	name	fr	Gasproductietechniek: B1 (NIRS)	Technique de production de gaz : B1 (NIRS)
+VAB2	name	de	Gasproductietechniek: B2	Gasproduktionstechnik: B2
+VAB2	name	en	Gasproductietechniek: B2	Gas production technique: B2
+VAB2	name	fr	Gasproductietechniek: B2	Technique de production de gaz : B2
+VAB2_N	name	de	Gasproductietechniek: B2 (NIRS)	Gasproduktionstechnik: B2 (NIRS)
+VAB2_N	name	en	Gasproductietechniek: B2 (NIRS)	Gas production technique: B2 (NIRS)
+VAB2_N	name	fr	Gasproductietechniek: B2 (NIRS)	Technique de production de gaz : B2 (NIRS)
+VAB3	name	de	Gasproductietechniek: B3	Gasproduktionstechnik: B3
+VAB3	name	en	Gasproductietechniek: B3	Gas production technique: B3
+VAB3	name	fr	Gasproductietechniek: B3	Technique de production de gaz : B3
+VAB3_N	name	de	Gasproductietechniek: B3 (NIRS)	Gasproduktionstechnik: B3 (NIRS)
+VAB3_N	name	en	Gasproductietechniek: B3 (NIRS)	Gas production technique: B3 (NIRS)
+VAB3_N	name	fr	Gasproductietechniek: B3 (NIRS)	Technique de production de gaz : B3 (NIRS)
+VABO	name	de	Borium	Bor
+VABO	name	en	Borium	Boron
+VABO	name	fr	Borium	Bore
+VABU23	name	de	23Butandiol	2,3-Butandiol
+VABU23	name	en	23Butandiol	2,3-Butanediol
+VABU23	name	fr	23Butandiol	2,3-Butanediol
+VABUNW	name	de	n-Butanol (Wageningen)	n-Butanol (Wageningen)
+VABUNW	name	fr	n-Butanol (Wageningen)	n-Butanol (Wageningen)
+VABUTL	name	de	Butanol	Butanol
+VABUTL	name	fr	Butanol	Butanol
+VABZ	name	de	Boterzuur product	Buttersäure Produkt
+VABZ	name	en	Boterzuur product	Butyric acid product
+VABZ	name	fr	Boterzuur product	Acide butyrique produit
+VABZI	name	de	iBoterzuur	Isobuttersäure
+VABZI	name	en	iBoterzuur	Isobutyric acid
+VABZI	name	fr	iBoterzuur	Acide isobutyrique
+VABZID	name	de	iBoterzuur	Isobuttersäure
+VABZID	name	en	iBoterzuur	Isobutyric acid
+VABZID	name	fr	iBoterzuur	Acide isobutyrique
+VABZIW	name	de	i-Boterzuur (Wageningen)	Isobuttersäure (Wageningen)
+VABZIW	name	en	i-Boterzuur (Wageningen)	Isobutyric acid (Wageningen)
+VABZIW	name	fr	i-Boterzuur (Wageningen)	Acide isobutyrique (Wageningen)
+VABZND	name	de	nBoterzuur	n-Buttersäure
+VABZND	name	en	nBoterzuur	n-Butyric acid
+VABZND	name	fr	nBoterzuur	Acide n-butyrique
+VABZNW	name	de	n-Boterzuur (Wageningen)	n-Buttersäure (Wageningen)
+VABZNW	name	en	n-Boterzuur (Wageningen)	n-Butyric acid (Wageningen)
+VABZNW	name	fr	n-Boterzuur (Wageningen)	Acide n-butyrique (Wageningen)
+VABZSP	name	de	Boterzuursporen	Buttersäuresporen
+VABZSP	name	en	Boterzuursporen	Butyric acid spores
+VABZSP	name	fr	Boterzuursporen	Spores butyriques
+VAC	name	de	Koolstof	Kohlenstoff
+VAC	name	en	Koolstof	Carbon
+VAC	name	fr	Koolstof	Carbone
+VAC1	name	de	Gasproductietechniek: C1	Gasproduktionstechnik: C1
+VAC1	name	en	Gasproductietechniek: C1	Gas production technique: C1
+VAC1	name	fr	Gasproductietechniek: C1	Technique de production de gaz : C1
+VAC1_N	name	de	Gasproductietechniek: C1 (NIRS)	Gasproduktionstechnik: C1 (NIRS)
+VAC1_N	name	en	Gasproductietechniek: C1 (NIRS)	Gas production technique: C1 (NIRS)
+VAC1_N	name	fr	Gasproductietechniek: C1 (NIRS)	Technique de production de gaz : C1 (NIRS)
+VAC2	name	de	Gasproductietechniek: C2	Gasproduktionstechnik: C2
+VAC2	name	en	Gasproductietechniek: C2	Gas production technique: C2
+VAC2	name	fr	Gasproductietechniek: C2	Technique de production de gaz : C2
+VAC2_N	name	de	Gasproductietechniek: C2 (NIRS)	Gasproduktionstechnik: C2 (NIRS)
+VAC2_N	name	en	Gasproductietechniek: C2 (NIRS)	Gas production technique: C2 (NIRS)
+VAC2_N	name	fr	Gasproductietechniek: C2 (NIRS)	Technique de production de gaz : C2 (NIRS)
+VAC3	name	de	Gasproductietechniek: C3	Gasproduktionstechnik: C3
+VAC3	name	en	Gasproductietechniek: C3	Gas production technique: C3
+VAC3	name	fr	Gasproductietechniek: C3	Technique de production de gaz : C3
+VAC3_N	name	de	Gasproductietechniek: C3 (NIRS)	Gasproduktionstechnik: C3 (NIRS)
+VAC3_N	name	en	Gasproductietechniek: C3 (NIRS)	Gas production technique: C3 (NIRS)
+VAC3_N	name	fr	Gasproductietechniek: C3 (NIRS)	Technique de production de gaz : C3 (NIRS)
+VACA	name	de	Calcium	Calcium
+VACA	name	fr	Calcium	Calcium
+VACD	name	de	Cadmium	Cadmium
+VACD	name	fr	Cadmium	Cadmium
+VACHO1	name	de	Ethanol	Ethanol
+VACHO1	name	fr	Ethanol	Éthanol
+VACHO2	name	de	Propanol	Propanol
+VACHO2	name	fr	Propanol	Propanol
+VACHO3	name	de	Butanol	Butanol
+VACHO3	name	fr	Butanol	Butanol
+VACL	name	de	Chloor	Chlor
+VACL	name	en	Chloor	Chlorine
+VACL	name	fr	Chloor	Chlore
+VACLV	name	de	Chloor product	Chlor Produkt
+VACLV	name	en	Chloor product	Chlorine product
+VACLV	name	fr	Chloor product	Chlore produit
+VACLVN	name	de	Chloor product (NIRS)	Chlor Produkt (NIRS)
+VACLVN	name	en	Chloor product (NIRS)	Chlorine product (NIRS)
+VACLVN	name	fr	Chloor product (NIRS)	Chlore produit (NIRS)
+VACN	name	de	Koolstof/stikstof (CN) verhouding	Kohlenstoff/Stickstoff-Verhältnis (C/N)
+VACN	name	en	Koolstof/stikstof (CN) verhouding	Carbon/nitrogen (C/N) ratio
+VACN	name	fr	Koolstof/stikstof (CN) verhouding	Rapport carbone/azote (C/N)
+VACO	name	de	Kobalt	Kobalt
+VACO	name	en	Kobalt	Cobalt
+VACO	name	fr	Kobalt	Cobalt
+VACR	name	de	Chroom	Chrom
+VACR	name	en	Chroom	Chromium
+VACR	name	fr	Chroom	Chrome
+VACU	name	de	Koper	Kupfer
+VACU	name	en	Koper	Copper
+VACU	name	fr	Koper	Cuivre
+VACZ	name	de	Capronzuur	Capronsäure
+VACZ	name	en	Capronzuur	Caproic acid
+VACZ	name	fr	Capronzuur	Acide caproïque
+VACZND	name	de	nCapronzuur	n-Capronsäure
+VACZND	name	en	nCapronzuur	n-Caproic acid
+VACZND	name	fr	nCapronzuur	Acide n-caproïque
+VACZNW	name	de	n-Capronzuur (Wageningen)	n-Capronsäure (Wageningen)
+VACZNW	name	en	n-Capronzuur (Wageningen)	n-Caproic acid (Wageningen)
+VACZNW	name	fr	n-Capronzuur (Wageningen)	Acide n-caproïque (Wageningen)
+VADS	name	de	Drogestof	Trockensubstanz
+VADS	name	en	Drogestof	Dry matter
+VADS	name	fr	Drogestof	Matière sèche
+VAELOS	name	de	ELOS bepaling	ELOS-Bestimmung
+VAELOS	name	en	ELOS bepaling	ELOS determination
+VAELOS	name	fr	ELOS bepaling	Détermination ELOS
+VAETHL	name	de	Ethanol	Ethanol
+VAETHL	name	fr	Ethanol	Éthanol
+VAETHW	name	de	Ethanol (Wageningen)	Ethanol (Wageningen)
+VAETHW	name	fr	Ethanol (Wageningen)	Éthanol (Wageningen)
+VAFE	name	de	IJzer	Eisen
+VAFE	name	en	IJzer	Iron
+VAFE	name	fr	IJzer	Fer
+VAFRCT	name	de	Fructanen NIRS	Fruktane NIRS
+VAFRCT	name	en	Fructanen NIRS	Fructans NIRS
+VAFRCT	name	fr	Fructanen NIRS	Fructanes NIRS
+VAHG	name	de	Kwik	Quecksilber
+VAHG	name	en	Kwik	Mercury
+VAHG	name	fr	Kwik	Mercure
+VAI	name	de	Jodium	Jod
+VAI	name	en	Jodium	Iodine
+VAI	name	fr	Jodium	Iode
+VAIVOS	name	de	VCOS-IVOS	VQOS-IVOS
+VAIVOS	name	en	VCOS-IVOS	OMD-IVOMD
+VAIVOS	name	fr	VCOS-IVOS	dMO-IVOS
+VAK	name	de	Kalium	Kalium
+VAK	name	en	Kalium	Potassium
+VAK	name	fr	Kalium	Potassium
+VAKHOP	name	de	Oplosbare koolhydraten NIRS	Lösliche Kohlenhydrate NIRS
+VAKHOP	name	en	Oplosbare koolhydraten NIRS	Soluble carbohydrates NIRS
+VAKHOP	name	fr	Oplosbare koolhydraten NIRS	Glucides solubles NIRS
+VALDN	name	de	Luchtdrogestof NIRS	Lufttrockensubstanz NIRS
+VALDN	name	en	Luchtdrogestof NIRS	Air-dry matter NIRS
+VALDN	name	fr	Luchtdrogestof NIRS	Matière sèche à l'air NIRS
+VALDS	name	de	Luchtdrogestof	Lufttrockensubstanz
+VALDS	name	en	Luchtdrogestof	Air-dry matter
+VALDS	name	fr	Luchtdrogestof	Matière sèche à l'air
+VAMG	name	de	Magnesium	Magnesium
+VAMG	name	fr	Magnesium	Magnésium
+VAMIZD	name	de	Mierenzuur NIRS ds	Ameisensäure NIRS TS
+VAMIZD	name	en	Mierenzuur NIRS ds	Formic acid NIRS DM
+VAMIZD	name	fr	Mierenzuur NIRS ds	Acide formique NIRS MS
+VAMN	name	de	Mangaan	Mangan
+VAMN	name	en	Mangaan	Manganese
+VAMN	name	fr	Mangaan	Manganèse
+VAMO	name	de	Molybdeen	Molybdän
+VAMO	name	en	Molybdeen	Molybdenum
+VAMO	name	fr	Molybdeen	Molybdène
+VAMOLP	name	de	Minerale olieën	Mineralöle
+VAMOLP	name	en	Minerale olieën	Mineral oils
+VAMOLP	name	fr	Minerale olieën	Huiles minérales
+VAMZ	name	de	Melkzuur product	Milchsäure Produkt
+VAMZ	name	en	Melkzuur product	Lactic acid product
+VAMZ	name	fr	Melkzuur product	Acide lactique produit
+VAMZDP	name	de	Melkzuur ds (Parchim)	Milchsäure TS (Parchim)
+VAMZDP	name	en	Melkzuur ds (Parchim)	Lactic acid DM (Parchim)
+VAMZDP	name	fr	Melkzuur ds (Parchim)	Acide lactique MS (Parchim)
+VAMZDS	name	de	Melkzuur	Milchsäure
+VAMZDS	name	en	Melkzuur	Lactic acid
+VAMZDS	name	fr	Melkzuur	Acide lactique
+VAMZDW	name	de	Melkzuur (Wageningen)	Milchsäure (Wageningen)
+VAMZDW	name	en	Melkzuur (Wageningen)	Lactic acid (Wageningen)
+VAMZDW	name	fr	Melkzuur (Wageningen)	Acide lactique (Wageningen)
+VAN	name	de	N-totaal	N-gesamt
+VAN	name	en	N-totaal	N-total
+VAN	name	fr	N-totaal	N total
+VANA	name	de	Natrium	Natrium
+VANA	name	en	Natrium	Sodium
+VANA	name	fr	Natrium	Sodium
+VANDEN	name	de	NDF onoplosbaar eiwit NIRS	NDF-unlösliches Protein NIRS
+VANDEN	name	en	NDF onoplosbaar eiwit NIRS	NDF insoluble protein NIRS
+VANDEN	name	fr	NDF onoplosbaar eiwit NIRS	Protéines insolubles NDF NIRS
+VANDF	name	de	Neutral Detergent Fibre	Neutral-Detergens-Faser (NDF)
+VANDF	name	fr	Neutral Detergent Fibre	Fibres au détergent neutre (NDF)
+VANDFE	name	de	NDF onoplosbaar eiwit	NDF-unlösliches Protein
+VANDFE	name	en	NDF onoplosbaar eiwit	NDF insoluble protein
+VANDFE	name	fr	NDF onoplosbaar eiwit	Protéines insolubles NDF
+VANDFS	name	de	Onverteerbaar NDF (vSoest)	Unverdauliche NDF (van Soest)
+VANDFS	name	en	Onverteerbaar NDF (vSoest)	Indigestible NDF (van Soest)
+VANDFS	name	fr	Onverteerbaar NDF (vSoest)	NDF indigestible (van Soest)
+VANDS4	name	de	Onverteerbaar NDF (vSoest) 24 uur	Unverdauliche NDF (van Soest) 24 Stunden
+VANDS4	name	en	Onverteerbaar NDF (vSoest) 24 uur	Indigestible NDF (van Soest) 24 hours
+VANDS4	name	fr	Onverteerbaar NDF (vSoest) 24 uur	NDF indigestible (van Soest) 24 heures
+VANDSN	name	de	NDF v. Soest (NIRS)	NDF van Soest (NIRS)
+VANDSN	name	en	NDF v. Soest (NIRS)	NDF van Soest (NIRS)
+VANDSN	name	fr	NDF v. Soest (NIRS)	NDF van Soest (NIRS)
+VANH3L	name	de	NH3 in Luchtdrogestof	NH3 in Lufttrockensubstanz
+VANH3L	name	en	NH3 in Luchtdrogestof	NH3 in air-dry matter
+VANH3L	name	fr	NH3 in Luchtdrogestof	NH3 dans la matière sèche à l'air
+VANH3V	name	de	NH3 in Vers materiaal	NH3 in Frischmaterial
+VANH3V	name	en	NH3 in Vers materiaal	NH3 in fresh material
+VANH3V	name	fr	NH3 in Vers materiaal	NH3 dans le produit frais
+VANH4	name	de	Ammonium (mg/kg)	Ammonium (mg/kg)
+VANH4	name	fr	Ammonium (mg/kg)	Ammonium (mg/kg)
+VANH4N	name	de	Ammoniumstikstof (mg/kg)	Ammoniumstickstoff (mg/kg)
+VANH4N	name	en	Ammoniumstikstof (mg/kg)	Ammonium nitrogen (mg/kg)
+VANH4N	name	fr	Ammoniumstikstof (mg/kg)	Azote ammoniacal (mg/kg)
+VANHLN	name	de	NH3 in Luchtdrogestof (NIRS)	NH3 in Lufttrockensubstanz (NIRS)
+VANHLN	name	en	NH3 in Luchtdrogestof (NIRS)	NH3 in air-dry matter (NIRS)
+VANHLN	name	fr	NH3 in Luchtdrogestof (NIRS)	NH3 dans la matière sèche à l'air (NIRS)
+VANHVN	name	de	NH3 in Vers materiaal (NIRS)	NH3 in Frischmaterial (NIRS)
+VANHVN	name	en	NH3 in Vers materiaal (NIRS)	NH3 in fresh material (NIRS)
+VANHVN	name	fr	NH3 in Vers materiaal (NIRS)	NH3 dans le produit frais (NIRS)
+VANI	name	de	Nikkel	Nickel
+VANI	name	en	Nikkel	Nickel
+VANI	name	fr	Nikkel	Nickel
+VANN	name	de	N totaal	N gesamt
+VANN	name	en	N totaal	N total
+VANN	name	fr	N totaal	N total
+VANO3	name	de	Nitraat	Nitrat
+VANO3	name	en	Nitraat	Nitrate
+VANO3	name	fr	Nitraat	Nitrate
+VANO3N	name	de	Nitraat (NIRS)	Nitrat (NIRS)
+VANO3N	name	en	Nitraat (NIRS)	Nitrate (NIRS)
+VANO3N	name	fr	Nitraat (NIRS)	Nitrate (NIRS)
+VANO3N2	name	de	Nitraatstikstof (mg/kg)	Nitratstickstoff (mg/kg)
+VANO3N2	name	en	Nitraatstikstof (mg/kg)	Nitrate nitrogen (mg/kg)
+VANO3N2	name	fr	Nitraatstikstof (mg/kg)	Azote nitrique (mg/kg)
+VANO3V	name	de	Nitraat vers	Nitrat frisch
+VANO3V	name	en	Nitraat vers	Nitrate fresh
+VANO3V	name	fr	Nitraat vers	Nitrate frais
+VANPN	name	de	Non Protein Nitrogen	Nicht-Protein-Stickstoff
+VANPN	name	fr	Non Protein Nitrogen	Azote non protéique
+VAN_N	name	de	N-totaal NIRS	N-gesamt NIRS
+VAN_N	name	en	N-totaal NIRS	N-total NIRS
+VAN_N	name	fr	N-totaal NIRS	N total NIRS
+VAOEW	name	de	Buffer oplosbr eiwit	Pufferlösliches Protein
+VAOEW	name	en	Buffer oplosbr eiwit	Buffer-soluble protein
+VAOEW	name	fr	Buffer oplosbr eiwit	Protéines solubles dans le tampon
+VAOEWN	name	de	Buffer oplosbr eiwit (NIRS)	Pufferlösliches Protein (NIRS)
+VAOEWN	name	en	Buffer oplosbr eiwit (NIRS)	Buffer-soluble protein (NIRS)
+VAOEWN	name	fr	Buffer oplosbr eiwit (NIRS)	Protéines solubles dans le tampon (NIRS)
+VAP	name	de	Fosfor	Phosphor
+VAP	name	en	Fosfor	Phosphorus
+VAP	name	fr	Fosfor	Phosphore
+VAPB	name	de	Lood	Blei
+VAPB	name	en	Lood	Lead
+VAPB	name	fr	Lood	Plomb
+VAPH2	name	de	pH 2 decimalen	pH 2 Dezimalstellen
+VAPH2	name	en	pH 2 decimalen	pH 2 decimals
+VAPH2	name	fr	pH 2 decimalen	pH 2 décimales
+VAPH2N	name	de	pH NIRS 2 decimalen	pH NIRS 2 Dezimalstellen
+VAPH2N	name	en	pH NIRS 2 decimalen	pH NIRS 2 decimals
+VAPH2N	name	fr	pH NIRS 2 decimalen	pH NIRS 2 décimales
+VAPR12	name	de	12Propandiol	1,2-Propandiol
+VAPR12	name	en	12Propandiol	1,2-Propanediol
+VAPR12	name	fr	12Propandiol	1,2-Propanediol
+VAPRNW	name	de	n-Propanol (Wageningen)	n-Propanol (Wageningen)
+VAPRNW	name	fr	n-Propanol (Wageningen)	n-Propanol (Wageningen)
+VAPRPL	name	de	Propanol	Propanol
+VAPRPL	name	fr	Propanol	Propanol
+VAPZ	name	de	Propionzuur product	Propionsäure Produkt
+VAPZ	name	en	Propionzuur product	Propionic acid product
+VAPZ	name	fr	Propionzuur product	Acide propionique produit
+VAPZDP	name	de	Propionzuur	Propionsäure
+VAPZDP	name	en	Propionzuur	Propionic acid
+VAPZDP	name	fr	Propionzuur	Acide propionique
+VAPZDW	name	de	Propionzuur (Wageningen)	Propionsäure (Wageningen)
+VAPZDW	name	en	Propionzuur (Wageningen)	Propionic acid (Wageningen)
+VAPZDW	name	fr	Propionzuur (Wageningen)	Acide propionique (Wageningen)
+VARAS	name	de	Ruw as	Rohasche
+VARAS	name	en	Ruw as	Crude ash
+VARAS	name	fr	Ruw as	Cendres brutes
+VARASN	name	de	Ruw as (NIRS)	Rohasche (NIRS)
+VARASN	name	en	Ruw as (NIRS)	Crude ash (NIRS)
+VARASN	name	fr	Ruw as (NIRS)	Cendres brutes (NIRS)
+VARC	name	de	Ruwe celstof	Rohfaser
+VARC	name	en	Ruwe celstof	Crude fibre
+VARC	name	fr	Ruwe celstof	Cellulose brute
+VARC_N	name	de	Ruwe celstof (NIRS)	Rohfaser (NIRS)
+VARC_N	name	en	Ruwe celstof (NIRS)	Crude fibre (NIRS)
+VARC_N	name	fr	Ruwe celstof (NIRS)	Cellulose brute (NIRS)
+VARE	name	de	Ruw eiwit	Rohprotein
+VARE	name	en	Ruw eiwit	Crude protein
+VARE	name	fr	Ruw eiwit	Protéines brutes
+VAREIW	name	de	Reineiweiß	Reineiweiß
+VAREIW	name	en	Reineiweiß	True protein (Reineiweiß)
+VAREIW	name	fr	Reineiweiß	Protéines vraies (Reineiweiß)
+VAREP	name	de	Ruw eiwit pepsine zoutzuur	Rohprotein Pepsin-Salzsäure
+VAREP	name	en	Ruw eiwit pepsine zoutzuur	Crude protein pepsin-HCl
+VAREP	name	fr	Ruw eiwit pepsine zoutzuur	Protéines brutes pepsine-HCl
+VAREWN	name	de	Reineiweiß NIRS	Reineiweiß NIRS
+VAREWN	name	en	Reineiweiß NIRS	True protein (Reineiweiß) NIRS
+VAREWN	name	fr	Reineiweiß NIRS	Protéines vraies (Reineiweiß) NIRS
+VARE_N	name	de	Ruw eiwit (NIRS)	Rohprotein (NIRS)
+VARE_N	name	en	Ruw eiwit (NIRS)	Crude protein (NIRS)
+VARE_N	name	fr	Ruw eiwit (NIRS)	Protéines brutes (NIRS)
+VARVET	name	de	Ruw vet	Rohfett
+VARVET	name	en	Ruw vet	Crude fat
+VARVET	name	fr	Ruw vet	Matières grasses brutes
+VARVHN	name	de	Ruw vet na hydrolyse NIRS	Rohfett nach Hydrolyse NIRS
+VARVHN	name	en	Ruw vet na hydrolyse NIRS	Crude fat after hydrolysis NIRS
+VARVHN	name	fr	Ruw vet na hydrolyse NIRS	Matières grasses brutes après hydrolyse NIRS
+VARVTH	name	de	Ruw vet na hydrolyse	Rohfett nach Hydrolyse
+VARVTH	name	en	Ruw vet na hydrolyse	Crude fat after hydrolysis
+VARVTH	name	fr	Ruw vet na hydrolyse	Matières grasses brutes après hydrolyse
+VARVTN	name	de	RuwVet (NIRS)	Rohfett (NIRS)
+VARVTN	name	en	RuwVet (NIRS)	Crude fat (NIRS)
+VARVTN	name	fr	RuwVet (NIRS)	Matières grasses brutes (NIRS)
+VAS	name	de	Zwavel	Schwefel
+VAS	name	en	Zwavel	Sulphur
+VAS	name	fr	Zwavel	Soufre
+VASE	name	de	Selenium	Selen
+VASE	name	fr	Selenium	Sélénium
+VASI	name	de	Silicium (mg/kg)	Silizium (mg/kg)
+VASI	name	en	Silicium (mg/kg)	Silicon (mg/kg)
+VASI	name	fr	Silicium (mg/kg)	Silicium (mg/kg)
+VASKRN	name	de	Suiker (NIRS)	Zucker (NIRS)
+VASKRN	name	en	Suiker (NIRS)	Sugar (NIRS)
+VASKRN	name	fr	Suiker (NIRS)	Sucres (NIRS)
+VASUIK	name	de	Suiker	Zucker
+VASUIK	name	en	Suiker	Sugar
+VASUIK	name	fr	Suiker	Sucres
+VAVCHN	name	de	Vocht (NIRS)	Feuchte (NIRS)
+VAVCHN	name	en	Vocht (NIRS)	Moisture (NIRS)
+VAVCHN	name	fr	Vocht (NIRS)	Humidité (NIRS)
+VAVCHP	name	de	Vocht Parchim in Lds	Feuchte Parchim in Lufttrockensubstanz
+VAVCHP	name	en	Vocht Parchim in Lds	Moisture Parchim in air-dry matter
+VAVCHP	name	fr	Vocht Parchim in Lds	Humidité Parchim dans la matière sèche à l'air
+VAVCHT	name	de	Vocht in Lds	Feuchte in Lufttrockensubstanz
+VAVCHT	name	en	Vocht in Lds	Moisture in air-dry matter
+VAVCHT	name	fr	Vocht in Lds	Humidité dans la matière sèche à l'air
+VAVCOS	name	de	Verteringscoëfficiënt Organische Stof	Verdaulichkeit der organischen Substanz
+VAVCOS	name	en	Verteringscoëfficiënt Organische Stof	Organic matter digestibility
+VAVCOS	name	fr	Verteringscoëfficiënt Organische Stof	Digestibilité de la matière organique
+VAVCOT	name	de	VCOS-Tilley & Terry	VQOS Tilley & Terry
+VAVCOT	name	en	VCOS-Tilley & Terry	OMD Tilley & Terry
+VAVCOT	name	fr	VCOS-Tilley & Terry	dMO Tilley & Terry
+VAVZ	name	de	Valeriaanzuur	Valeriansäure
+VAVZ	name	en	Valeriaanzuur	Valeric acid
+VAVZ	name	fr	Valeriaanzuur	Acide valérique
+VAVZID	name	de	iValeriaanzuur	Isovaleriansäure
+VAVZID	name	en	iValeriaanzuur	Isovaleric acid
+VAVZID	name	fr	iValeriaanzuur	Acide isovalérique
+VAVZIW	name	de	i-Valeriaanzuur (Wageningen)	Isovaleriansäure (Wageningen)
+VAVZIW	name	en	i-Valeriaanzuur (Wageningen)	Isovaleric acid (Wageningen)
+VAVZIW	name	fr	i-Valeriaanzuur (Wageningen)	Acide isovalérique (Wageningen)
+VAVZND	name	de	nValeriaanzuur	n-Valeriansäure
+VAVZND	name	en	nValeriaanzuur	n-Valeric acid
+VAVZND	name	fr	nValeriaanzuur	Acide n-valérique
+VAVZNW	name	de	n-Valeriaanzuur (Wageningen)	n-Valeriansäure (Wageningen)
+VAVZNW	name	en	n-Valeriaanzuur (Wageningen)	n-Valeric acid (Wageningen)
+VAVZNW	name	fr	n-Valeriaanzuur (Wageningen)	Acide n-valérique (Wageningen)
+VAWERE	name	de	Werkelijk eiwit (Reineiweiß) g	Reineiweiß g
+VAWERE	name	en	Werkelijk eiwit (Reineiweiß) g	True protein (Reineiweiß) g
+VAWERE	name	fr	Werkelijk eiwit (Reineiweiß) g	Protéines vraies (Reineiweiß) g
+VAXTP	name	de	Xantophyl	Xanthophyll
+VAXTP	name	en	Xantophyl	Xanthophyll
+VAXTP	name	fr	Xantophyl	Xanthophylle
+VAZAND	name	de	As onoplosbaar	Unlösliche Asche
+VAZAND	name	en	As onoplosbaar	Insoluble ash
+VAZAND	name	fr	As onoplosbaar	Cendres insolubles
+VAZET	name	de	Zetmeel	Stärke
+VAZET	name	en	Zetmeel	Starch
+VAZET	name	fr	Zetmeel	Amidon
+VAZETN	name	de	Zetmeel (NIRS)	Stärke (NIRS)
+VAZETN	name	en	Zetmeel (NIRS)	Starch (NIRS)
+VAZETN	name	fr	Zetmeel (NIRS)	Amidon (NIRS)
+VAZN	name	de	Zink	Zink
+VAZN	name	en	Zink	Zinc
+VAZN	name	fr	Zink	Zinc
+VA_KDE	name	de	BLGG kdRE (meting)	BLGG kdRE (Messung)
+VA_KDE	name	en	BLGG kdRE (meting)	BLGG kdRE (measurement)
+VA_KDE	name	fr	BLGG kdRE (meting)	BLGG kdRE (mesure)
+VA_KDN	name	de	BLGG kdNDF (meting)	BLGG kdNDF (Messung)
+VA_KDN	name	en	BLGG kdNDF (meting)	BLGG kdNDF (measurement)
+VA_KDN	name	fr	BLGG kdNDF (meting)	BLGG kdNDF (mesure)
+VA_KDO	name	de	BLGG kdOS (meting)	BLGG kdOS (Messung)
+VA_KDO	name	en	BLGG kdOS (meting)	BLGG kdOS (measurement)
+VA_KDO	name	fr	BLGG kdOS (meting)	BLGG kdOS (mesure)
+VA_KDZ	name	de	BLGG kdZET (meting)	BLGG kdZET (Messung)
+VA_KDZ	name	en	BLGG kdZET (meting)	BLGG kdZET (measurement)
+VA_KDZ	name	fr	BLGG kdZET (meting)	BLGG kdZET (mesure)
+VA_U_E	name	de	BLGG %URE (meting)	BLGG %URE (Messung)
+VA_U_E	name	en	BLGG %URE (meting)	BLGG %URE (measurement)
+VA_U_E	name	fr	BLGG %URE (meting)	BLGG %URE (mesure)
+VA_U_N	name	de	BLGG %UNDF (meting)	BLGG %UNDF (Messung)
+VA_U_N	name	en	BLGG %UNDF (meting)	BLGG %UNDF (measurement)
+VA_U_N	name	fr	BLGG %UNDF (meting)	BLGG %UNDF (mesure)
+VA_U_O	name	de	BLGG %UOS (meting)	BLGG %UOS (Messung)
+VA_U_O	name	en	BLGG %UOS (meting)	BLGG %UOS (measurement)
+VA_U_O	name	fr	BLGG %UOS (meting)	BLGG %UOS (mesure)
+VA_W_E	name	de	BLGG %WRE (meting)	BLGG %WRE (Messung)
+VA_W_E	name	en	BLGG %WRE (meting)	BLGG %WRE (measurement)
+VA_W_E	name	fr	BLGG %WRE (meting)	BLGG %WRE (mesure)
+VA_W_O	name	de	BLGG %WOS (meting)	BLGG %WOS (Messung)
+VA_W_O	name	en	BLGG %WOS (meting)	BLGG %WOS (measurement)
+VA_W_O	name	fr	BLGG %WOS (meting)	BLGG %WOS (mesure)
+VA_W_Z	name	de	BLGG %WZET (meting)	BLGG %WZET (Messung)
+VA_W_Z	name	en	BLGG %WZET (meting)	BLGG %WZET (measurement)
+VA_W_Z	name	fr	BLGG %WZET (meting)	BLGG %WZET (mesure)
+VBAAT	name	de	Den rund: AAT in ds	DK Rind: AAT in TS
+VBAAT	name	en	Den rund: AAT in ds	DK cattle: AAT in DM
+VBAAT	name	fr	Den rund: AAT in ds	DK bovins: AAT dans la MS
+VBAATS	name	de	Nor rund: AAT in ds (Stavanger)	NO Rind: AAT in TS (Stavanger)
+VBAATS	name	en	Nor rund: AAT in ds (Stavanger)	NO cattle: AAT in DM (Stavanger)
+VBAATS	name	fr	Nor rund: AAT in ds (Stavanger)	NO bovins: AAT dans la MS (Stavanger)
+VBADFE	name	de	ADF onoplosbaar eiwit berekend	ADF-unlösliches Protein berechnet
+VBADFE	name	en	ADF onoplosbaar eiwit berekend	ADF insoluble protein calculated
+VBADFE	name	fr	ADF onoplosbaar eiwit berekend	Protéines insolubles ADF calculées
+VBALC	name	de	Alcohol (berekend)	Alkohol (berechnet)
+VBALC	name	en	Alcohol (berekend)	Alcohol (calculated)
+VBALC	name	fr	Alcohol (berekend)	Alcool (calculé)
+VBALCP	name	de	Alcohol (prd) Parchim	Alkohol (Produkt) Parchim
+VBALCP	name	en	Alcohol (prd) Parchim	Alcohol (product) Parchim
+VBALCP	name	fr	Alcohol (prd) Parchim	Alcool (produit) Parchim
+VBAPDE	name	de	APDE Zwi Algemeen	APDE CH allgemein
+VBAPDE	name	en	APDE Zwi Algemeen	APDE CH general
+VBAPDE	name	fr	APDE Zwi Algemeen	APDE CH général
+VBAPDN	name	de	APDN Zwi Algemeen	APDN CH allgemein
+VBAPDN	name	en	APDN Zwi Algemeen	APDN CH general
+VBAPDN	name	fr	APDN Zwi Algemeen	APDN CH général
+VBAPZ	name	de	Azijn- + propionzuur (berekend)	Essig- + Propionsäure (berechnet)
+VBAPZ	name	en	Azijn- + propionzuur (berekend)	Acetic + propionic acid (calculated)
+VBAPZ	name	fr	Azijn- + propionzuur (berekend)	Acide acétique + propionique (calculé)
+VBATFI	name	de	AAT Finland	AAT Finnland
+VBATFI	name	fr	AAT Finland	AAT Finlande
+VBATSE	name	de	Zwe rund: AAT	SE Rind: AAT
+VBATSE	name	en	Zwe rund: AAT	SE cattle: AAT
+VBATSE	name	fr	Zwe rund: AAT	SE bovins: AAT
+VBAZ	name	de	Azijnzuur (berekend)	Essigsäure (berechnet)
+VBAZ	name	en	Azijnzuur (berekend)	Acetic acid (calculated)
+VBAZ	name	fr	Azijnzuur (berekend)	Acide acétique (calculé)
+VBAZC	name	de	Azijnzuur tbv Samplinq	Essigsäure für Samplinq
+VBAZC	name	en	Azijnzuur tbv Samplinq	Acetic acid for Samplinq
+VBAZC	name	fr	Azijnzuur tbv Samplinq	Acide acétique pour Samplinq
+VBAZDS	description	de	Only for feed code 178	Nur für Futtercode 178
+VBAZDS	description	en	Only for feed code 178	Only for feed code 178
+VBAZDS	description	fr	Only for feed code 178	Uniquement pour le code d'aliment 178
+VBAZDS	name	de	Azijnzuur berekend	Essigsäure berechnet
+VBAZDS	name	en	Azijnzuur berekend	Acetic acid calculated
+VBAZDS	name	fr	Azijnzuur berekend	Acide acétique calculé
+VBAZMB	name	de	Azijnzuur (berekend uit VBMZMB met form.MB)	Essigsäure (berechnet aus VBMZMB mit Formel MB)
+VBAZMB	name	en	Azijnzuur (berekend uit VBMZMB met form.MB)	Acetic acid (calculated from VBMZMB with formula MB)
+VBAZMB	name	fr	Azijnzuur (berekend uit VBMZMB met form.MB)	Acide acétique (calculé à partir de VBMZMB avec la formule MB)
+VBBOTS	name	de	Botanische Samenstelling Zwi 101-106	Botanische Zusammensetzung CH 101-106
+VBBOTS	name	en	Botanische Samenstelling Zwi 101-106	Botanical composition CH 101-106
+VBBOTS	name	fr	Botanische Samenstelling Zwi 101-106	Composition botanique CH 101-106
+VBBROE	name	de	Kuilkenner: Broeigevoeligheid	Kuilkenner: Nacherwärmungsneigung
+VBBROE	name	en	Kuilkenner: Broeigevoeligheid	Kuilkenner: Heating susceptibility
+VBBROE	name	fr	Kuilkenner: Broeigevoeligheid	Kuilkenner: Sensibilité à l'échauffement
+VBBRSM	name	de	Kuilkenner mais: broeigevoeligheid	Kuilkenner Mais: Nacherwärmungsneigung
+VBBRSM	name	en	Kuilkenner mais: broeigevoeligheid	Kuilkenner maize: heating susceptibility
+VBBRSM	name	fr	Kuilkenner mais: broeigevoeligheid	Kuilkenner maïs: sensibilité à l'échauffement
+VBBZ	name	de	Boterzuur (berekend)	Buttersäure (berechnet)
+VBBZ	name	en	Boterzuur (berekend)	Butyric acid (calculated)
+VBBZ	name	fr	Boterzuur (berekend)	Acide butyrique (calculé)
+VBBZ0G	name	de	Bestendigheid zetmeel (g) 0 mnd (=VBBZTM)	Stärkebeständigkeit (g) 0 Monate (=VBBZTM)
+VBBZ0G	name	en	Bestendigheid zetmeel (g) 0 mnd (=VBBZTM)	Starch resistance (g) 0 months (=VBBZTM)
+VBBZ0G	name	fr	Bestendigheid zetmeel (g) 0 mnd (=VBBZTM)	Résistance de l'amidon (g) 0 mois (=VBBZTM)
+VBBZ0P	name	de	Bestendigheid zetmeel (%) 0 mnd (=VBBZET)	Stärkebeständigkeit (%) 0 Monate (=VBBZET)
+VBBZ0P	name	en	Bestendigheid zetmeel (%) 0 mnd (=VBBZET)	Starch resistance (%) 0 months (=VBBZET)
+VBBZ0P	name	fr	Bestendigheid zetmeel (%) 0 mnd (=VBBZET)	Résistance de l'amidon (%) 0 mois (=VBBZET)
+VBBZ3G	name	de	Bestendigheid zetmeel (g) 3 mnd	Stärkebeständigkeit (g) 3 Monate
+VBBZ3G	name	en	Bestendigheid zetmeel (g) 3 mnd	Starch resistance (g) 3 months
+VBBZ3G	name	fr	Bestendigheid zetmeel (g) 3 mnd	Résistance de l'amidon (g) 3 mois
+VBBZ3P	name	de	Bestendigheid zetmeel (%) 3 mnd	Stärkebeständigkeit (%) 3 Monate
+VBBZ3P	name	en	Bestendigheid zetmeel (%) 3 mnd	Starch resistance (%) 3 months
+VBBZ3P	name	fr	Bestendigheid zetmeel (%) 3 mnd	Résistance de l'amidon (%) 3 mois
+VBBZ6G	name	de	Bestendigheid zetmeel (g) 6 mnd	Stärkebeständigkeit (g) 6 Monate
+VBBZ6G	name	en	Bestendigheid zetmeel (g) 6 mnd	Starch resistance (g) 6 months
+VBBZ6G	name	fr	Bestendigheid zetmeel (g) 6 mnd	Résistance de l'amidon (g) 6 mois
+VBBZ6P	name	de	Bestendigheid zetmeel (%) 6 mnd	Stärkebeständigkeit (%) 6 Monate
+VBBZ6P	name	en	Bestendigheid zetmeel (%) 6 mnd	Starch resistance (%) 6 months
+VBBZ6P	name	fr	Bestendigheid zetmeel (%) 6 mnd	Résistance de l'amidon (%) 6 mois
+VBBZ9G	name	de	Bestendigheid zetmeel (g) 9 mnd	Stärkebeständigkeit (g) 9 Monate
+VBBZ9G	name	en	Bestendigheid zetmeel (g) 9 mnd	Starch resistance (g) 9 months
+VBBZ9G	name	fr	Bestendigheid zetmeel (g) 9 mnd	Résistance de l'amidon (g) 9 mois
+VBBZ9P	name	de	Bestendigheid zetmeel (%) 9 mnd	Stärkebeständigkeit (%) 9 Monate
+VBBZ9P	name	en	Bestendigheid zetmeel (%) 9 mnd	Starch resistance (%) 9 months
+VBBZ9P	name	fr	Bestendigheid zetmeel (%) 9 mnd	Résistance de l'amidon (%) 9 mois
+VBBZC	description	de	Omschrijving aangepast	Beschreibung geändert
+VBBZC	description	en	Omschrijving aangepast	Description changed
+VBBZC	description	fr	Omschrijving aangepast	Description modifiée
+VBBZC	name	de	Boterzuur tbv Samplinq	Buttersäure für Samplinq
+VBBZC	name	en	Boterzuur tbv Samplinq	Butyric acid for Samplinq
+VBBZC	name	fr	Boterzuur tbv Samplinq	Acide butyrique pour Samplinq
+VBBZET	name	de	Bestendigheid zetmeel	Stärkebeständigkeit
+VBBZET	name	en	Bestendigheid zetmeel	Starch resistance
+VBBZET	name	fr	Bestendigheid zetmeel	Résistance de l'amidon
+VBBZG0	name	de	Bestendig zetmeel (g) 0 mnd (=VBBZTM)	Beständige Stärke (g) 0 Monate (=VBBZTM)
+VBBZG0	name	en	Bestendig zetmeel (g) 0 mnd (=VBBZTM)	Bypass starch (g) 0 months (=VBBZTM)
+VBBZG0	name	fr	Bestendig zetmeel (g) 0 mnd (=VBBZTM)	Amidon by-pass (g) 0 mois (=VBBZTM)
+VBBZG6	name	de	Best.zetmeel (g) 6 maanden	Beständige Stärke (g) 6 Monate
+VBBZG6	name	en	Best.zetmeel (g) 6 maanden	Bypass starch (g) 6 months
+VBBZG6	name	fr	Best.zetmeel (g) 6 maanden	Amidon by-pass (g) 6 mois
+VBBZG7	name	de	Bestendig zetmeel 2007 (hulpvariabele)	Beständige Stärke 2007 (Hilfsvariable)
+VBBZG7	name	en	Bestendig zetmeel 2007 (hulpvariabele)	Bypass starch 2007 (auxiliary variable)
+VBBZG7	name	fr	Bestendig zetmeel 2007 (hulpvariabele)	Amidon by-pass 2007 (variable auxiliaire)
+VBBZG8	name	de	Best.zetmeel (g) 8 maanden	Beständige Stärke (g) 8 Monate
+VBBZG8	name	en	Best.zetmeel (g) 8 maanden	Bypass starch (g) 8 months
+VBBZG8	name	fr	Best.zetmeel (g) 8 maanden	Amidon by-pass (g) 8 mois
+VBBZGP	name	de	Bestendig zetmeel Plus (hulpvariabele)	Beständige Stärke Plus (Hilfsvariable)
+VBBZGP	name	en	Bestendig zetmeel Plus (hulpvariabele)	Bypass starch Plus (auxiliary variable)
+VBBZGP	name	fr	Bestendig zetmeel Plus (hulpvariabele)	Amidon by-pass Plus (variable auxiliaire)
+VBBZID	name	de	Index bestendig zetmeel (verse mais)	Index beständige Stärke (Frischmais)
+VBBZID	name	en	Index bestendig zetmeel (verse mais)	Bypass starch index (fresh maize)
+VBBZID	name	fr	Index bestendig zetmeel (verse mais)	Indice amidon by-pass (maïs frais)
+VBBZP7	name	de	Bestendigheid zetmeel 2007 (hulpvariabele)	Stärkebeständigkeit 2007 (Hilfsvariable)
+VBBZP7	name	en	Bestendigheid zetmeel 2007 (hulpvariabele)	Starch resistance 2007 (auxiliary variable)
+VBBZP7	name	fr	Bestendigheid zetmeel 2007 (hulpvariabele)	Résistance de l'amidon 2007 (variable auxiliaire)
+VBBZPP	name	de	Bestendigheid zetmeel Plus (hulpvariabele)	Stärkebeständigkeit Plus (Hilfsvariable)
+VBBZPP	name	en	Bestendigheid zetmeel Plus (hulpvariabele)	Starch resistance Plus (auxiliary variable)
+VBBZPP	name	fr	Bestendigheid zetmeel Plus (hulpvariabele)	Résistance de l'amidon Plus (variable auxiliaire)
+VBBZT1	name	de	Schothorst: Best.zetmeel %	Schothorst: Beständige Stärke %
+VBBZT1	name	en	Schothorst: Best.zetmeel %	Schothorst: Bypass starch %
+VBBZT1	name	fr	Schothorst: Best.zetmeel %	Schothorst: Amidon by-pass %
+VBBZT2	name	de	Schothorst: Best.zetmeel g	Schothorst: Beständige Stärke g
+VBBZT2	name	en	Schothorst: Best.zetmeel g	Schothorst: Bypass starch g
+VBBZT2	name	fr	Schothorst: Best.zetmeel g	Schothorst: Amidon by-pass g
+VBBZTM	name	de	Bestendig zetmeel	Beständige Stärke
+VBBZTM	name	en	Bestendig zetmeel	Bypass starch
+VBBZTM	name	fr	Bestendig zetmeel	Amidon by-pass
+VBBZTS	name	de	DeHeus: Bestendig zetmeel	DeHeus: Beständige Stärke
+VBBZTS	name	en	DeHeus: Bestendig zetmeel	DeHeus: Bypass starch
+VBBZTS	name	fr	DeHeus: Bestendig zetmeel	DeHeus: Amidon by-pass
+VBBZpct0	name	de	Bestendigheid zetmeel (%) 0 mnd (=VBBZET)	Stärkebeständigkeit (%) 0 Monate (=VBBZET)
+VBBZpct0	name	en	Bestendigheid zetmeel (%) 0 mnd (=VBBZET)	Starch resistance (%) 0 months (=VBBZET)
+VBBZpct0	name	fr	Bestendigheid zetmeel (%) 0 mnd (=VBBZET)	Résistance de l'amidon (%) 0 mois (=VBBZET)
+VBBZpct6	name	de	Best.zetmeel (%) 6 maanden	Beständige Stärke (%) 6 Monate
+VBBZpct6	name	en	Best.zetmeel (%) 6 maanden	Bypass starch (%) 6 months
+VBBZpct6	name	fr	Best.zetmeel (%) 6 maanden	Amidon by-pass (%) 6 mois
+VBBZpct8	name	de	Best.zetmeel (%) 8 maanden	Beständige Stärke (%) 8 Monate
+VBBZpct8	name	en	Best.zetmeel (%) 8 maanden	Bypass starch (%) 8 months
+VBBZpct8	name	fr	Best.zetmeel (%) 8 maanden	Amidon by-pass (%) 8 mois
+VBCAD	name	de	Kation Anion Verschil	Kationen-Anionen-Differenz
+VBCAD	name	en	Kation Anion Verschil	Cation-anion difference
+VBCAD	name	fr	Kation Anion Verschil	Différence cations-anions
+VBCAP	name	de	Ca/P-verhouding (paarden)	Ca/P-Verhältnis (Pferde)
+VBCAP	name	en	Ca/P-verhouding (paarden)	Ca/P ratio (horses)
+VBCAP	name	fr	Ca/P-verhouding (paarden)	Rapport Ca/P (chevaux)
+VBCLHC	name	de	Verhouding Cellulose/hemicellulose	Verhältnis Cellulose/Hemicellulose
+VBCLHC	name	en	Verhouding Cellulose/hemicellulose	Cellulose/hemicellulose ratio
+VBCLHC	name	fr	Verhouding Cellulose/hemicellulose	Rapport cellulose/hémicellulose
+VBCLV	name	de	Chloor vers berekend	Chlor frisch berechnet
+VBCLV	name	en	Chloor vers berekend	Chlorine fresh calculated
+VBCLV	name	fr	Chloor vers berekend	Chlore frais calculé
+VBCLVN	name	de	Chloor vers berekend NIRS	Chlor frisch berechnet NIRS
+VBCLVN	name	en	Chloor vers berekend NIRS	Chlorine fresh calculated NIRS
+VBCLVN	name	fr	Chloor vers berekend NIRS	Chlore frais calculé NIRS
+VBCONS	name	de	Kuilkenner: Conserveringsindex	Kuilkenner: Konservierungsindex
+VBCONS	name	en	Kuilkenner: Conserveringsindex	Kuilkenner: Preservation index
+VBCONS	name	fr	Kuilkenner: Conserveringsindex	Kuilkenner: Indice de conservation
+VBCYS	name	de	Cystine (g/kg ds / 6,25)	Cystin (g/kg TS / 6,25)
+VBCYS	name	en	Cystine (g/kg ds / 6,25)	Cystine (g/kg DM / 6.25)
+VBCYS	name	fr	Cystine (g/kg ds / 6,25)	Cystine (g/kg MS / 6,25)
+VBCYSW	name	de	Cystine (bruto)	Cystin (brutto)
+VBCYSW	name	en	Cystine (bruto)	Cystine (gross)
+VBCYSW	name	fr	Cystine (bruto)	Cystine (brute)
+VBDDVP	name	de	Dld paard: DunndarmVerd Rp Pferd	DE Pferd: dünndarmverdauliches Rp Pferd
+VBDDVP	name	en	Dld paard: DunndarmVerd Rp Pferd	DE horse: small intestine digestible CP horse
+VBDDVP	name	fr	Dld paard: DunndarmVerd Rp Pferd	DE cheval: MAT digestibles dans l'intestin grêle cheval
+VBDE	name	de	Den rund: Verteerbare Energie (Cdadv DDE)	DK Rind: Verdauliche Energie (CdAdv DDE)
+VBDE	name	en	Den rund: Verteerbare Energie (Cdadv DDE)	DK cattle: Digestible energy (CdAdv DDE)
+VBDE	name	fr	Den rund: Verteerbare Energie (Cdadv DDE)	DK bovins: Énergie digestible (CdAdv DDE)
+VBDEPF	name	de	Dld paard: Vert.Energie (DE)	DE Pferd: Verdauliche Energie (DE)
+VBDEPF	name	en	Dld paard: Vert.Energie (DE)	DE horse: Digestible energy (DE)
+VBDEPF	name	fr	Dld paard: Vert.Energie (DE)	DE cheval: Énergie digestible (DE)
+VBDGAM	name	de	Aantal dagen na 1 april	Anzahl Tage nach dem 1. April
+VBDGAM	name	en	Aantal dagen na 1 april	Number of days after 1 April
+VBDGAM	name	fr	Aantal dagen na 1 april	Nombre de jours après le 1er avril
+VBDIER	name	de	Code diersoort (mycotoxinen)	Tierartcode (Mykotoxine)
+VBDIER	name	en	Code diersoort (mycotoxinen)	Animal species code (mycotoxins)
+VBDIER	name	fr	Code diersoort (mycotoxinen)	Code espèce animale (mycotoxines)
+VBDMFE	name	de	NorFor: Kg ds per FE_N	NorFor: kg TS pro FE_N
+VBDMFE	name	en	NorFor: Kg ds per FE_N	NorFor: Kg DM per FE_N
+VBDMFE	name	fr	NorFor: Kg ds per FE_N	NorFor: kg MS par FE_N
+VBDPPF	name	de	Dld paard: Vert.Ruw eiwit	DE Pferd: Verdauliches Rohprotein
+VBDPPF	name	en	Dld paard: Vert.Ruw eiwit	DE horse: Digestible crude protein
+VBDPPF	name	fr	Dld paard: Vert.Ruw eiwit	DE cheval: Protéines brutes digestibles
+VBDS	name	de	Drogestof uit Lds+Vocht (standaard)	Trockensubstanz aus Lufttrockensubstanz + Feuchte (Standard)
+VBDS	name	en	Drogestof uit Lds+Vocht (standaard)	Dry matter from air-dry matter + moisture (standard)
+VBDS	name	fr	Drogestof uit Lds+Vocht (standaard)	Matière sèche à partir de la MS à l'air + humidité (standard)
+VBDVAL	name	de	Ned rund: Darmverteerbr lysine	NL Rind: Darmverdauliches Lysin
+VBDVAL	name	en	Ned rund: Darmverteerbr lysine	NL cattle: Intestinal digestible lysine
+VBDVAL	name	fr	Ned rund: Darmverteerbr lysine	NL bovins: Lysine digestible dans l'intestin
+VBDVAM	name	de	Ned rund: Darmverteerbr methionine	NL Rind: Darmverdauliches Methionin
+VBDVAM	name	en	Ned rund: Darmverteerbr methionine	NL cattle: Intestinal digestible methionine
+VBDVAM	name	fr	Ned rund: Darmverteerbr methionine	NL bovins: Méthionine digestible dans l'intestin
+VBDVAU	name	de	D-Value	D-Wert
+VBDVAU	name	fr	D-Value	Valeur D
+VBDVE	name	de	Ned rund: Darm Verteerbaar Eiwit 1991	NL Rind: Darmverdauliches Protein 1991
+VBDVE	name	en	Ned rund: Darm Verteerbaar Eiwit 1991	NL cattle: Intestinal digestible protein 1991
+VBDVE	name	fr	Ned rund: Darm Verteerbaar Eiwit 1991	NL bovins: Protéines digestibles dans l'intestin 1991
+VBDVE7	name	de	Ned rund: Darm Verteerbaar Eiwit CVB2007	NL Rind: Darmverdauliches Protein CVB2007
+VBDVE7	name	en	Ned rund: Darm Verteerbaar Eiwit CVB2007	NL cattle: Intestinal digestible protein CVB2007
+VBDVE7	name	fr	Ned rund: Darm Verteerbaar Eiwit CVB2007	NL bovins: Protéines digestibles dans l'intestin CVB2007
+VBDVEP	name	de	Ned rund: Darm Verteerbaar Eiwit Blgg2007	NL Rind: Darmverdauliches Protein Blgg2007
+VBDVEP	name	en	Ned rund: Darm Verteerbaar Eiwit Blgg2007	NL cattle: Intestinal digestible protein Blgg2007
+VBDVEP	name	fr	Ned rund: Darm Verteerbaar Eiwit Blgg2007	NL bovins: Protéines digestibles dans l'intestin Blgg2007
+VBDVEZ	name	de	Ned rund: DVE 1991 in zandvrije fractie	NL Rind: DVE 1991 in sandfreier Fraktion
+VBDVEZ	name	en	Ned rund: DVE 1991 in zandvrije fractie	NL cattle: DVE 1991 in sand-free fraction
+VBDVEZ	name	fr	Ned rund: DVE 1991 in zandvrije fractie	NL bovins: DVE 1991 dans la fraction sans sable
+VBDVL7	name	de	Ned rund: Darmverteerbaar Lysine CVB2007	NL Rind: Darmverdauliches Lysin CVB2007
+VBDVL7	name	en	Ned rund: Darmverteerbaar Lysine CVB2007	NL cattle: Intestinal digestible lysine CVB2007
+VBDVL7	name	fr	Ned rund: Darmverteerbaar Lysine CVB2007	NL bovins: Lysine digestible dans l'intestin CVB2007
+VBDVLP	name	de	Ned rund: Darmverteerbaar Lysine Blgg2007	NL Rind: Darmverdauliches Lysin Blgg2007
+VBDVLP	name	en	Ned rund: Darmverteerbaar Lysine Blgg2007	NL cattle: Intestinal digestible lysine Blgg2007
+VBDVLP	name	fr	Ned rund: Darmverteerbaar Lysine Blgg2007	NL bovins: Lysine digestible dans l'intestin Blgg2007
+VBDVLS	name	de	Schothorst: DarmVertbr.Lysine	Schothorst: Darmverdauliches Lysin
+VBDVLS	name	en	Schothorst: DarmVertbr.Lysine	Schothorst: Intestinal digestible lysine
+VBDVLS	name	fr	Schothorst: DarmVertbr.Lysine	Schothorst: Lysine digestible dans l'intestin
+VBDVM7	name	de	Ned rund: Darmverteerbaar Methionine CVB2007	NL Rind: Darmverdauliches Methionin CVB2007
+VBDVM7	name	en	Ned rund: Darmverteerbaar Methionine CVB2007	NL cattle: Intestinal digestible methionine CVB2007
+VBDVM7	name	fr	Ned rund: Darmverteerbaar Methionine CVB2007	NL bovins: Méthionine digestible dans l'intestin CVB2007
+VBDVMP	name	de	Ned rund: Darmverteerbaar Methionine Blgg2007	NL Rind: Darmverdauliches Methionin Blgg2007
+VBDVMP	name	en	Ned rund: Darmverteerbaar Methionine Blgg2007	NL cattle: Intestinal digestible methionine Blgg2007
+VBDVMP	name	fr	Ned rund: Darmverteerbaar Methionine Blgg2007	NL bovins: Méthionine digestible dans l'intestin Blgg2007
+VBDVMS	name	de	Schothorst: DarmVertbr.Methionine	Schothorst: Darmverdauliches Methionin
+VBDVMS	name	en	Schothorst: DarmVertbr.Methionine	Schothorst: Intestinal digestible methionine
+VBDVMS	name	fr	Schothorst: DarmVertbr.Methionine	Schothorst: Méthionine digestible dans l'intestin
+VBDWZ	name	de	Afname WZET% per maand	Abnahme WZET% pro Monat
+VBDWZ	name	en	Afname WZET% per maand	Decrease WZET% per month
+VBDWZ	name	fr	Afname WZET% per maand	Diminution WZET% par mois
+VBDWZT	name	de	Afname %BZET totaal	Abnahme %BZET gesamt
+VBDWZT	name	en	Afname %BZET totaal	Decrease %BZET total
+VBDWZT	name	fr	Afname %BZET totaal	Diminution %BZET totale
+VBDZ08	name	de	Verschil %DZET 0-8 mnd	Differenz %DZET 0-8 Monate
+VBDZ08	name	en	Verschil %DZET 0-8 mnd	Difference %DZET 0-8 months
+VBDZ08	name	fr	Verschil %DZET 0-8 mnd	Différence %DZET 0-8 mois
+VBDZ09	name	de	Verschil DZet 0-9 mnd (%)	Differenz DZET 0-9 Monate (%)
+VBDZ09	name	en	Verschil DZet 0-9 mnd (%)	Difference DZET 0-9 months (%)
+VBDZ09	name	fr	Verschil DZet 0-9 mnd (%)	Différence DZET 0-9 mois (%)
+VBDZET	name	de	Ned rund: verteerbaar zetmeel	NL Rind: verdauliche Stärke
+VBDZET	name	en	Ned rund: verteerbaar zetmeel	NL cattle: digestible starch
+VBDZET	name	fr	Ned rund: verteerbaar zetmeel	NL bovins: amidon digestible
+VBDZG0	name	de	Verteerbr.zetmeel(g) 0 mnd	Verdauliche Stärke (g) 0 Monate
+VBDZG0	name	en	Verteerbr.zetmeel(g) 0 mnd	Digestible starch (g) 0 months
+VBDZG0	name	fr	Verteerbr.zetmeel(g) 0 mnd	Amidon digestible (g) 0 mois
+VBDZG3	name	de	Verteerbr.zetmeel(g) 3 mnd	Verdauliche Stärke (g) 3 Monate
+VBDZG3	name	en	Verteerbr.zetmeel(g) 3 mnd	Digestible starch (g) 3 months
+VBDZG3	name	fr	Verteerbr.zetmeel(g) 3 mnd	Amidon digestible (g) 3 mois
+VBDZG6	name	de	Verteerbr.zetmeel(g) 6 mnd	Verdauliche Stärke (g) 6 Monate
+VBDZG6	name	en	Verteerbr.zetmeel(g) 6 mnd	Digestible starch (g) 6 months
+VBDZG6	name	fr	Verteerbr.zetmeel(g) 6 mnd	Amidon digestible (g) 6 mois
+VBDZG8	name	de	Verteerbr.zetmeel(g) 8 mnd	Verdauliche Stärke (g) 8 Monate
+VBDZG8	name	en	Verteerbr.zetmeel(g) 8 mnd	Digestible starch (g) 8 months
+VBDZG8	name	fr	Verteerbr.zetmeel(g) 8 mnd	Amidon digestible (g) 8 mois
+VBDZG9	name	de	Verteerbr.zetmeel(g) 9 mnd	Verdauliche Stärke (g) 9 Monate
+VBDZG9	name	en	Verteerbr.zetmeel(g) 9 mnd	Digestible starch (g) 9 months
+VBDZG9	name	fr	Verteerbr.zetmeel(g) 9 mnd	Amidon digestible (g) 9 mois
+VBDZT7	name	de	Ned rund: verteerbr zetm.2007 (hulpvar.Sursee)	NL Rind: verdauliche Stärke 2007 (Hilfsvar. Sursee)
+VBDZT7	name	en	Ned rund: verteerbr zetm.2007 (hulpvar.Sursee)	NL cattle: digestible starch 2007 (auxiliary var. Sursee)
+VBDZT7	name	fr	Ned rund: verteerbr zetm.2007 (hulpvar.Sursee)	NL bovins: amidon digestible 2007 (var. auxiliaire Sursee)
+VBDZTP	name	de	Ned rund: verteerbr zetm.Plus (hulpvar.Sursee)	NL Rind: verdauliche Stärke Plus (Hilfsvar. Sursee)
+VBDZTP	name	en	Ned rund: verteerbr zetm.Plus (hulpvar.Sursee)	NL cattle: digestible starch Plus (auxiliary var. Sursee)
+VBDZTP	name	fr	Ned rund: verteerbr zetm.Plus (hulpvar.Sursee)	NL bovins: amidon digestible Plus (var. auxiliaire Sursee)
+VBEAEE	name	de	ADIN als % RE totaal	ADIN in % des Gesamt-Rp
+VBEAEE	name	en	ADIN als % RE totaal	ADIN as % of total CP
+VBEAEE	name	fr	ADIN als % RE totaal	ADIN en % des MAT totales
+VBELOS	name	de	ELOS berekening	ELOS-Berechnung
+VBELOS	name	en	ELOS berekening	ELOS calculation
+VBELOS	name	fr	ELOS berekening	Calcul ELOS
+VBENEE	name	de	NDIN als % RE totaal	NDIN in % des Gesamt-Rp
+VBENEE	name	en	NDIN als % RE totaal	NDIN as % of total CP
+VBENEE	name	fr	NDIN als % RE totaal	NDIN en % des MAT totales
+VBEPFI	name	de	VRE paard Finland	vRp Pferd Finnland
+VBEPFI	name	en	VRE paard Finland	DCP horse Finland
+VBEPFI	name	fr	VRE paard Finland	MAT digestibles cheval Finlande
+VBERDP	name	de	Rumen Degradable Protein (als % RE totaal)	Pansenabbaubares Protein (in % des Gesamt-Rp)
+VBERDP	name	en	Rumen Degradable Protein (als % RE totaal)	Rumen degradable protein (as % of total CP)
+VBERDP	name	fr	Rumen Degradable Protein (als % RE totaal)	Protéines dégradables dans le rumen (en % des MAT totales)
+VBERUP	name	de	Rumen Undegradable Protein (als % RE totaal)	Pansenbeständiges Protein (in % des Gesamt-Rp)
+VBERUP	name	en	Rumen Undegradable Protein (als % RE totaal)	Rumen undegradable protein (as % of total CP)
+VBERUP	name	fr	Rumen Undegradable Protein (als % RE totaal)	Protéines non dégradables dans le rumen (en % des MAT totales)
+VBEVFI	name	de	VRE varkens (Finland)	vRp Schweine (Finnland)
+VBEVFI	name	en	VRE varkens (Finland)	DCP pigs (Finland)
+VBEVFI	name	fr	VRE varkens (Finland)	MAT digestibles porcs (Finlande)
+VBEW	name	de	Ned varken: EnergieWaarde	NL Schwein: Energiewert
+VBEW	name	en	Ned varken: EnergieWaarde	NL pig: Energy value
+VBEW	name	fr	Ned varken: EnergieWaarde	NL porcs: Valeur énergétique
+VBFDCD	name	de	NorFor: Scandinavische voedermiddelcode	NorFor: Skandinavischer Futtermittelcode
+VBFDCD	name	en	NorFor: Scandinavische voedermiddelcode	NorFor: Scandinavian feed code
+VBFDCD	name	fr	NorFor: Scandinavische voedermiddelcode	NorFor: Code d'aliment scandinave
+VBFDGR	name	de	NorFor: Scandinavische voergroep	NorFor: Skandinavische Futtergruppe
+VBFDGR	name	en	NorFor: Scandinavische voergroep	NorFor: Scandinavian feed group
+VBFDGR	name	fr	NorFor: Scandinavische voergroep	NorFor: Groupe d'aliments scandinave
+VBFEM	name	de	Nor rund: FEM (Optiko, RML)	NO Rind: FEM (Optiko, RML)
+VBFEM	name	en	Nor rund: FEM (Optiko, RML)	NO cattle: FEM (Optiko, RML)
+VBFEM	name	fr	Nor rund: FEM (Optiko, RML)	NO bovins: FEM (Optiko, RML)
+VBFEMS	name	de	Nor rund: FEM (Stavanger)	NO Rind: FEM (Stavanger)
+VBFEMS	name	en	Nor rund: FEM (Stavanger)	NO cattle: FEM (Stavanger)
+VBFEMS	name	fr	Nor rund: FEM (Stavanger)	NO bovins: FEM (Stavanger)
+VBFFK	name	de	Den rund: FFk in ds	DK Rind: FFk in TS
+VBFFK	name	en	Den rund: FFk in ds	DK cattle: FFk in DM
+VBFFK	name	fr	Den rund: FFk in ds	DK bovins: FFk dans la MS
+VBFFU	name	de	Den rund: FFu in ds	DK Rind: FFu in TS
+VBFFU	name	en	Den rund: FFu in ds	DK cattle: FFu in DM
+VBFFU	name	fr	Den rund: FFu in ds	DK bovins: FFu dans la MS
+VBFLG	name	de	Beoordeling kuil Finland volgens Flieg (4-9)	Silagebewertung Finnland nach Flieg (4-9)
+VBFLG	name	en	Beoordeling kuil Finland volgens Flieg (4-9)	Silage rating Finland according to Flieg (4-9)
+VBFLG	name	fr	Beoordeling kuil Finland volgens Flieg (4-9)	Évaluation de l'ensilage Finlande selon Flieg (4-9)
+VBFME	name	de	FME Eng (MJ)	FME UK (MJ)
+VBFME	name	en	FME Eng (MJ)	FME UK (MJ)
+VBFME	name	fr	FME Eng (MJ)	FME UK (MJ)
+VBFO72	name	de	Ned rund: Ferment.br. Org.Stof CVB2007 2 uur	NL Rind: Fermentierbare organische Substanz CVB2007 2 Stunden
+VBFO72	name	en	Ned rund: Ferment.br. Org.Stof CVB2007 2 uur	NL cattle: Fermentable organic matter CVB2007 2 hours
+VBFO72	name	fr	Ned rund: Ferment.br. Org.Stof CVB2007 2 uur	NL bovins: Matière organique fermentescible CVB2007 2 heures
+VBFOP2	name	de	Ned rund: Ferment.br. Org.Stof Blgg2007 2 uur	NL Rind: Fermentierbare organische Substanz Blgg2007 2 Stunden
+VBFOP2	name	en	Ned rund: Ferment.br. Org.Stof Blgg2007 2 uur	NL cattle: Fermentable organic matter Blgg2007 2 hours
+VBFOP2	name	fr	Ned rund: Ferment.br. Org.Stof Blgg2007 2 uur	NL bovins: Matière organique fermentescible Blgg2007 2 heures
+VBFOS	name	de	Ned rund: Fermenteerbare Organische Stof 1991	NL Rind: Fermentierbare organische Substanz 1991
+VBFOS	name	en	Ned rund: Fermenteerbare Organische Stof 1991	NL cattle: Fermentable organic matter 1991
+VBFOS	name	fr	Ned rund: Fermenteerbare Organische Stof 1991	NL bovins: Matière organique fermentescible 1991
+VBFOS7	name	de	Ned rund: Fermenteerbare Org.Stof CVB2007	NL Rind: Fermentierbare organische Substanz CVB2007
+VBFOS7	name	en	Ned rund: Fermenteerbare Org.Stof CVB2007	NL cattle: Fermentable organic matter CVB2007
+VBFOS7	name	fr	Ned rund: Fermenteerbare Org.Stof CVB2007	NL bovins: Matière organique fermentescible CVB2007
+VBFOSP	name	de	Ned rund: Fermenteerbare Org.Stof Blgg2007	NL Rind: Fermentierbare organische Substanz Blgg2007
+VBFOSP	name	en	Ned rund: Fermenteerbare Org.Stof Blgg2007	NL cattle: Fermentable organic matter Blgg2007
+VBFOSP	name	fr	Ned rund: Fermenteerbare Org.Stof Blgg2007	NL bovins: Matière organique fermentescible Blgg2007
+VBFOTS	name	de	Weisbach: FermOrgDS g/kg ds	Weisbach: FermOrgDS g/kg TS
+VBFOTS	name	en	Weisbach: FermOrgDS g/kg ds	Weisbach: FermOrgDS g/kg DM
+VBFOTS	name	fr	Weisbach: FermOrgDS g/kg ds	Weisbach: FermOrgDS g/kg MS
+VBFPB	name	de	Ned rund: Fermenteerbare P balans	NL Rind: Fermentierbare P-Bilanz
+VBFPB	name	en	Ned rund: Fermenteerbare P balans	NL cattle: Fermentable P balance
+VBFPB	name	fr	Ned rund: Fermenteerbare P balans	NL bovins: Bilan P fermentescible
+VBFSBS	name	de	Schothorst: Ferm.tr.br. S Balans	Schothorst: Fermentierbare S-Bilanz
+VBFSBS	name	en	Schothorst: Ferm.tr.br. S Balans	Schothorst: Fermentable S balance
+VBFSBS	name	fr	Schothorst: Ferm.tr.br. S Balans	Schothorst: Bilan S fermentescible
+VBFUFI	name	de	Feed Units Finland	Futtereinheiten Finnland
+VBFUFI	name	fr	Feed Units Finland	Unités fourragères Finlande
+VBGASL	name	de	Biogasopbr.(l/kg OS)	Biogasertrag (l/kg oTS)
+VBGASL	name	en	Biogasopbr.(l/kg OS)	Biogas yield (l/kg OM)
+VBGASL	name	fr	Biogasopbr.(l/kg OS)	Rendement en biogaz (l/kg MO)
+VBGASM	name	de	Biogasopbr (m3)	Biogasertrag (m3)
+VBGASM	name	en	Biogasopbr (m3)	Biogas yield (m3)
+VBGASM	name	fr	Biogasopbr (m3)	Rendement en biogaz (m3)
+VBGBIB	name	de	Dld: Gasbildung	DE: Gasbildung
+VBGBIB	name	en	Dld: Gasbildung	DE: Gas formation
+VBGBIB	name	fr	Dld: Gasbildung	DE: Formation de gaz
+VBGEG3	name	de	Dld rund: GE GfE 2023	DE Rind: GE GfE 2023
+VBGEG3	name	en	Dld rund: GE GfE 2023	DE cattle: GE GfE 2023
+VBGEG3	name	fr	Dld rund: GE GfE 2023	DE bovins: GE GfE 2023
+VBGKDN	name	de	KdNDF tbv grafiek	KdNDF für Grafik
+VBGKDN	name	en	KdNDF tbv grafiek	KdNDF for chart
+VBGKDN	name	fr	KdNDF tbv grafiek	KdNDF pour graphique
+VBGSPR	name	de	Weisbach: BiogasopbrLiter/kg pr	Weisbach: Biogasertrag Liter/kg Produkt
+VBGSPR	name	en	Weisbach: BiogasopbrLiter/kg pr	Weisbach: Biogas yield litre/kg product
+VBGSPR	name	fr	Weisbach: BiogasopbrLiter/kg pr	Weisbach: Rendement en biogaz litre/kg produit
+VBGSTS	name	de	Weisbach: BiogasopbrLiter/kg ds	Weisbach: Biogasertrag Liter/kg TS
+VBGSTS	name	en	Weisbach: BiogasopbrLiter/kg ds	Weisbach: Biogas yield litre/kg DM
+VBGSTS	name	fr	Weisbach: BiogasopbrLiter/kg ds	Weisbach: Rendement en biogaz litre/kg MS
+VBGWRE	name	de	Meetwaarde WRE tbv grafiek	Messwert WRE für Grafik
+VBGWRE	name	en	Meetwaarde WRE tbv grafiek	WRE measured value for chart
+VBGWRE	name	fr	Meetwaarde WRE tbv grafiek	Valeur mesurée WRE pour graphique
+VBG_BO	name	de	Bo mg/100g	B mg/100g
+VBG_BO	name	en	Bo mg/100g	B mg/100g
+VBG_BO	name	fr	Bo mg/100g	B mg/100g
+VBG_NT	name	de	N-totaal mg/100g	N-gesamt mg/100g
+VBG_NT	name	en	N-totaal mg/100g	N-total mg/100g
+VBG_NT	name	fr	N-totaal mg/100g	N total mg/100g
+VBHKI	name	de	ForFarmers: Herkauwindex	ForFarmers: Wiederkauindex
+VBHKI	name	en	ForFarmers: Herkauwindex	ForFarmers: Rumination index
+VBHKI	name	fr	ForFarmers: Herkauwindex	ForFarmers: Indice de rumination
+VBINDF	name	de	NorFor: iNDF (formule Herman Vedder)	NorFor: iNDF (Formel Herman Vedder)
+VBINDF	name	en	NorFor: iNDF (formule Herman Vedder)	NorFor: iNDF (formula Herman Vedder)
+VBINDF	name	fr	NorFor: iNDF (formule Herman Vedder)	NorFor: iNDF (formule Herman Vedder)
+VBKCA	name	de	K/Ca-verhouding	K/Ca-Verhältnis
+VBKCA	name	en	K/Ca-verhouding	K/Ca ratio
+VBKCA	name	fr	K/Ca-verhouding	Rapport K/Ca
+VBKNA	name	de	Kuilkenner: K/Na-verhouding	Kuilkenner: K/Na-Verhältnis
+VBKNA	name	en	Kuilkenner: K/Na-verhouding	Kuilkenner: K/Na ratio
+VBKNA	name	fr	Kuilkenner: K/Na-verhouding	Kuilkenner: Rapport K/Na
+VBLPGN	name	de	Schothorst: Lipogene nutrienten	Schothorst: Lipogene Nährstoffe
+VBLPGN	name	en	Schothorst: Lipogene nutrienten	Schothorst: Lipogenic nutrients
+VBLPGN	name	fr	Schothorst: Lipogene nutrienten	Schothorst: Nutriments lipogènes
+VBLUTM	name	de	Kuilkenner: Lutumgehalte grond	Kuilkenner: Tongehalt des Bodens
+VBLUTM	name	en	Kuilkenner: Lutumgehalte grond	Kuilkenner: Soil clay content
+VBLUTM	name	fr	Kuilkenner: Lutumgehalte grond	Kuilkenner: Teneur en argile du sol
+VBLYS	name	de	Lysine (g/kg ds / 6,25)	Lysin (g/kg TS / 6,25)
+VBLYS	name	en	Lysine (g/kg ds / 6,25)	Lysine (g/kg DM / 6.25)
+VBLYS	name	fr	Lysine (g/kg ds / 6,25)	Lysine (g/kg MS / 6,25)
+VBLYSW	name	de	Lysine (bruto)	Lysin (brutto)
+VBLYSW	name	en	Lysine (bruto)	Lysine (gross)
+VBLYSW	name	fr	Lysine (bruto)	Lysine (brute)
+VBME	name	de	Dld rund: Metaboliseerbare Energie	DE Rind: Umsetzbare Energie
+VBME	name	en	Dld rund: Metaboliseerbare Energie	DE cattle: Metabolisable energy
+VBME	name	fr	Dld rund: Metaboliseerbare Energie	DE bovins: Énergie métabolisable
+VBMECH	name	de	ME Zwi Algemeen	ME CH allgemein
+VBMECH	name	en	ME Zwi Algemeen	ME CH general
+VBMECH	name	fr	ME Zwi Algemeen	EM CH général
+VBMEDK	name	de	Den rund: Metaboliseerbare Energie (CdAdv DDK)	DK Rind: Umsetzbare Energie (CdAdv DDK)
+VBMEDK	name	en	Den rund: Metaboliseerbare Energie (CdAdv DDK)	DK cattle: Metabolisable energy (CdAdv DDK)
+VBMEDK	name	fr	Den rund: Metaboliseerbare Energie (CdAdv DDK)	DK bovins: Énergie métabolisable (CdAdv DDK)
+VBMEE	name	de	ME ELOS ds	ME ELOS TS
+VBMEE	name	en	ME ELOS ds	ME ELOS DM
+VBMEE	name	fr	ME ELOS ds	EM ELOS MS
+VBMEFI	name	de	ME Finland	ME Finnland
+VBMEFI	name	fr	ME Finland	EM Finlande
+VBMEG3	name	de	Dld rund: ME GfE 2023	DE Rind: ME GfE 2023
+VBMEG3	name	en	Dld rund: ME GfE 2023	DE cattle: ME GfE 2023
+VBMEG3	name	fr	Dld rund: ME GfE 2023	DE bovins: ME GfE 2023
+VBMEGB	name	de	ME Eng (MJ)	ME UK (MJ)
+VBMEGB	name	en	ME Eng (MJ)	ME UK (MJ)
+VBMEGB	name	fr	ME Eng (MJ)	EM UK (MJ)
+VBMEIX	name	de	ME index Finland	ME-Index Finnland
+VBMEIX	name	fr	ME index Finland	Indice EM Finlande
+VBMENL	name	de	Ned rund: Metaboliseerbare Energie	NL Rind: Umsetzbare Energie
+VBMENL	name	en	Ned rund: Metaboliseerbare Energie	NL cattle: Metabolisable energy
+VBMENL	name	fr	Ned rund: Metaboliseerbare Energie	NL bovins: Énergie métabolisable
+VBMESE	name	de	Zwe rund: Metaboliseerbare energie	SE Rind: Umsetzbare Energie
+VBMESE	name	en	Zwe rund: Metaboliseerbare energie	SE cattle: Metabolisable energy
+VBMESE	name	fr	Zwe rund: Metaboliseerbare energie	SE bovins: Énergie métabolisable
+VBMESP	name	de	Zwe paard: ME häst in ds	SE Pferd: ME Pferd in TS
+VBMESP	name	en	Zwe paard: ME häst in ds	SE horse: ME horse in DM
+VBMESP	name	fr	Zwe paard: ME häst in ds	SE cheval: EM cheval dans la MS
+VBMESW	name	de	Dld varken: ME Schwein	DE Schwein: ME Schwein
+VBMESW	name	en	Dld varken: ME Schwein	DE pig: ME pig
+VBMESW	name	fr	Dld varken: ME Schwein	DE porcs: EM porc
+VBMET	name	de	Methionine (g/kg ds / 6,25)	Methionin (g/kg TS / 6,25)
+VBMET	name	en	Methionine (g/kg ds / 6,25)	Methionine (g/kg DM / 6.25)
+VBMET	name	fr	Methionine (g/kg ds / 6,25)	Méthionine (g/kg MS / 6,25)
+VBMETL	name	de	Methaanopbrengst	Methanertrag
+VBMETL	name	en	Methaanopbrengst	Methane yield
+VBMETL	name	fr	Methaanopbrengst	Rendement en méthane
+VBMETpct	name	de	Methaangehalte	Methangehalt
+VBMETpct	name	en	Methaangehalte	Methane content
+VBMETpct	name	fr	Methaangehalte	Teneur en méthane
+VBMEZ	name	de	Dld rund: Metaboliseerbare Energie excl zand	DE Rind: Umsetzbare Energie ohne Sand
+VBMEZ	name	en	Dld rund: Metaboliseerbare Energie excl zand	DE cattle: Metabolisable energy excl. sand
+VBMEZ	name	fr	Dld rund: Metaboliseerbare Energie excl zand	DE bovins: Énergie métabolisable hors sable
+VBMIDX	name	de	Kuilkenner: methaanindex	Kuilkenner: Methanindex
+VBMIDX	name	en	Kuilkenner: methaanindex	Kuilkenner: methane index
+VBMIDX	name	fr	Kuilkenner: methaanindex	Kuilkenner: indice méthane
+VBMKFI	name	de	Metaboliseerbare energie pluimvee (Finland)	Umsetzbare Energie Geflügel (Finnland)
+VBMKFI	name	en	Metaboliseerbare energie pluimvee (Finland)	Metabolisable energy poultry (Finland)
+VBMKFI	name	fr	Metaboliseerbare energie pluimvee (Finland)	Énergie métabolisable volailles (Finlande)
+VBMOBA	name	de	Monsanto: Biogas Ausbeute	Monsanto: Biogasausbeute
+VBMOBA	name	en	Monsanto: Biogas Ausbeute	Monsanto: Biogas yield
+VBMOBA	name	fr	Monsanto: Biogas Ausbeute	Monsanto: Rendement en biogaz
+VBMTDM	name	de	Monsanto: kg melk/ton ds	Monsanto: kg Milch/t TS
+VBMTDM	name	en	Monsanto: kg melk/ton ds	Monsanto: kg milk/t DM
+VBMTDM	name	fr	Monsanto: kg melk/ton ds	Monsanto: kg de lait/t MS
+VBMTHN	name	de	Kuilkenner: methaan	Kuilkenner: Methan
+VBMTHN	name	en	Kuilkenner: methaan	Kuilkenner: methane
+VBMTHN	name	fr	Kuilkenner: methaan	Kuilkenner: méthane
+VBMTPR	name	de	Weisbach: MethaanopbLiter/kg pr	Weisbach: Methanertrag Liter/kg Produkt
+VBMTPR	name	en	Weisbach: MethaanopbLiter/kg pr	Weisbach: Methane yield litre/kg product
+VBMTPR	name	fr	Weisbach: MethaanopbLiter/kg pr	Weisbach: Rendement en méthane litre/kg produit
+VBMTSW	name	de	Methionine (bruto)	Methionin (brutto)
+VBMTSW	name	en	Methionine (bruto)	Methionine (gross)
+VBMTSW	name	fr	Methionine (bruto)	Méthionine (brute)
+VBMTTS	name	de	Weisbach: MethaanopbLiter/kg ds	Weisbach: Methanertrag Liter/kg TS
+VBMTTS	name	en	Weisbach: MethaanopbLiter/kg ds	Weisbach: Methane yield litre/kg DM
+VBMTTS	name	fr	Weisbach: MethaanopbLiter/kg ds	Weisbach: Rendement en méthane litre/kg MS
+VBMZ	name	de	Kuilkenner: Melkzuur (berekend)	Kuilkenner: Milchsäure (berechnet)
+VBMZ	name	en	Kuilkenner: Melkzuur (berekend)	Kuilkenner: Lactic acid (calculated)
+VBMZ	name	fr	Kuilkenner: Melkzuur (berekend)	Kuilkenner: Acide lactique (calculé)
+VBMZC	name	de	Melkzuur tbv Samplinq	Milchsäure für Samplinq
+VBMZC	name	en	Melkzuur tbv Samplinq	Lactic acid for Samplinq
+VBMZC	name	fr	Melkzuur tbv Samplinq	Acide lactique pour Samplinq
+VBMZMB	name	de	Melkzuur (berekend met formule MB)	Milchsäure (berechnet mit Formel MB)
+VBMZMB	name	en	Melkzuur (berekend met formule MB)	Lactic acid (calculated with formula MB)
+VBMZMB	name	fr	Melkzuur (berekend met formule MB)	Acide lactique (calculé avec la formule MB)
+VBN	name	de	Partijber: Stikstof berekend	Partieberechnung: Stickstoff berechnet
+VBN	name	en	Partijber: Stikstof berekend	Batch calculation: Nitrogen calculated
+VBN	name	fr	Partijber: Stikstof berekend	Calcul du lot: Azote calculé
+VBN120	name	de	NDFverteerbaarheid 120 uur	NDF-Verdaulichkeit 120 Stunden
+VBN120	name	en	NDFverteerbaarheid 120 uur	NDF digestibility 120 hours
+VBN120	name	fr	NDFverteerbaarheid 120 uur	Digestibilité NDF 120 heures
+VBN240	name	de	NDFverteerbaarheid 240 uur	NDF-Verdaulichkeit 240 Stunden
+VBN240	name	en	NDFverteerbaarheid 240 uur	NDF digestibility 240 hours
+VBN240	name	fr	NDFverteerbaarheid 240 uur	Digestibilité NDF 240 heures
+VBNA2O	name	de	Na-HCl Grond	Na-HCl Boden
+VBNA2O	name	en	Na-HCl Grond	Na-HCl soil
+VBNA2O	name	fr	Na-HCl Grond	Na-HCl sol
+VBNADF	name	de	ADF als % NDF	ADF in % der NDF
+VBNADF	name	en	ADF als % NDF	ADF as % of NDF
+VBNADF	name	fr	ADF als % NDF	ADF en % du NDF
+VBNADL	name	de	ADL als % NDF	ADL in % der NDF
+VBNADL	name	en	ADL als % NDF	ADL as % of NDF
+VBNADL	name	fr	ADL als % NDF	ADL en % du NDF
+VBNAT2	name	de	NorFor:AATp 20 kg ds	NorFor: AATp 20 kg TS
+VBNAT2	name	en	NorFor:AATp 20 kg ds	NorFor: AATp 20 kg DM
+VBNAT2	name	fr	NorFor:AATp 20 kg ds	NorFor: AATp 20 kg MS
+VBNCA1	name	de	A1: Acids (als % DS)	A1: Säuren (in % der TS)
+VBNCA1	name	en	A1: Acids (als % DS)	A1: Acids (as % of DM)
+VBNCA1	name	fr	A1: Acids (als % DS)	A1 : Acides (en % de la MS)
+VBNCA2	name	de	A2: Lactic acid (% in DM)	A2: Milchsäure (% in TS)
+VBNCA2	name	fr	A2: Lactic acid (% in DM)	A2 : Acide lactique (% dans la MS)
+VBNCA3	name	de	A3: other organic acids (% in DM)	A3: Sonstige organische Säuren (% in TS)
+VBNCA3	name	en	A3: other organic acids (% in DM)	A3: Other organic acids (% in DM)
+VBNCA3	name	fr	A3: other organic acids (% in DM)	A3 : Autres acides organiques (% dans la MS)
+VBNCA4	name	de	A4: Sugar (als % DS)	A4: Zucker (in % der TS)
+VBNCA4	name	en	A4: Sugar (als % DS)	A4: Sugar (as % of DM)
+VBNCA4	name	fr	A4: Sugar (als % DS)	A4 : Sucres (en % de la MS)
+VBNCB1	name	de	B1: Starch (als % DS)	B1: Stärke (in % der TS)
+VBNCB1	name	en	B1: Starch (als % DS)	B1: Starch (as % of DM)
+VBNCB1	name	fr	B1: Starch (als % DS)	B1 : Amidon (en % de la MS)
+VBNCB2	name	de	B2: Soluble fiber (als % DS)	B2: Lösliche Faser (in % der TS)
+VBNCB2	name	en	B2: Soluble fiber (als % DS)	B2: Soluble fibre (as % of DM)
+VBNCB2	name	fr	B2: Soluble fiber (als % DS)	B2 : Fibres solubles (en % de la MS)
+VBNCB3	name	de	B3: Insoluble available fiber (als % DS)	B3: Unlösliche verfügbare Faser (in % der TS)
+VBNCB3	name	en	B3: Insoluble available fiber (als % DS)	B3: Insoluble available fibre (as % of DM)
+VBNCB3	name	fr	B3: Insoluble available fiber (als % DS)	B3 : Fibres insolubles disponibles (en % de la MS)
+VBNC_C	name	de	C: Insoluble unavailable fiber (als % DS)	C: Unlösliche nicht verfügbare Faser (in % der TS)
+VBNC_C	name	en	C: Insoluble unavailable fiber (als % DS)	C: Insoluble unavailable fibre (as % of DM)
+VBNC_C	name	fr	C: Insoluble unavailable fiber (als % DS)	C : Fibres insolubles non disponibles (en % de la MS)
+VBNDEN	name	de	NDF onoplosbr.eiwit ber	NDF-unlösliches Protein berechnet
+VBNDEN	name	en	NDF onoplosbr.eiwit ber	NDF insoluble protein calculated
+VBNDEN	name	fr	NDF onoplosbr.eiwit ber	Protéines insolubles NDF calculées
+VBNDFE	name	de	NDF excl. aanhangend eiwit	NDF ohne anhaftendes Protein
+VBNDFE	name	en	NDF excl. aanhangend eiwit	NDF excl. adhering protein
+VBNDFE	name	fr	NDF excl. aanhangend eiwit	NDF hors protéines adhérentes
+VBNDFO	name	de	NDF onoplosbr.eiwit ber	NDF-unlösliches Protein berechnet
+VBNDFO	name	en	NDF onoplosbr.eiwit ber	NDF insoluble protein calculated
+VBNDFO	name	fr	NDF onoplosbr.eiwit ber	Protéines insolubles NDF calculées
+VBNDNE	name	de	NDF excl. aanhangend eiwit NIRS	NDF ohne anhaftendes Protein NIRS
+VBNDNE	name	en	NDF excl. aanhangend eiwit NIRS	NDF excl. adhering protein NIRS
+VBNDNE	name	fr	NDF excl. aanhangend eiwit NIRS	NDF hors protéines adhérentes NIRS
+VBNEA1	name	de	A1: NPN (als % RE totaal)	A1: NPN (in % des Gesamt-Rp)
+VBNEA1	name	en	A1: NPN (als % RE totaal)	A1: NPN (as % of total CP)
+VBNEA1	name	fr	A1: NPN (als % RE totaal)	A1 : NPN (en % des MAT totales)
+VBNEA2	name	de	A2: CP Soluble - NPN (als % RE totaal)	A2: Lösliches Rp - NPN (in % des Gesamt-Rp)
+VBNEA2	name	en	A2: CP Soluble - NPN (als % RE totaal)	A2: Soluble CP - NPN (as % of total CP)
+VBNEA2	name	fr	A2: CP Soluble - NPN (als % RE totaal)	A2 : MAT solubles - NPN (en % des MAT totales)
+VBNEB1	name	de	B1: CP total - (CP Soluble + NDIN) (als %REtot)	B1: Gesamt-Rp - (lösliches Rp + NDIN) (in % des Gesamt-Rp)
+VBNEB1	name	en	B1: CP total - (CP Soluble + NDIN) (als %REtot)	B1: Total CP - (soluble CP + NDIN) (as % of total CP)
+VBNEB1	name	fr	B1: CP total - (CP Soluble + NDIN) (als %REtot)	B1 : MAT totales - (MAT solubles + NDIN) (en % des MAT totales)
+VBNEB2	name	de	B2: NDIN - ADIN (als % RE totaal)	B2: NDIN - ADIN (in % des Gesamt-Rp)
+VBNEB2	name	en	B2: NDIN - ADIN (als % RE totaal)	B2: NDIN - ADIN (as % of total CP)
+VBNEB2	name	fr	B2: NDIN - ADIN (als % RE totaal)	B2 : NDIN - ADIN (en % des MAT totales)
+VBNEDY	name	de	Schothorst: Netto Energy Dairy	Schothorst: Nettoenergie Milchvieh
+VBNEDY	name	en	Schothorst: Netto Energy Dairy	Schothorst: Net energy dairy
+VBNEDY	name	fr	Schothorst: Netto Energy Dairy	Schothorst: Énergie nette vaches laitières
+VBNEG1	name	de	NEGrowth 1x USA DS	NEGrowth 1x USA TS
+VBNEG1	name	en	NEGrowth 1x USA DS	NEGrowth 1x USA DM
+VBNEG1	name	fr	NEGrowth 1x USA DS	ENcroissance 1x USA MS
+VBNEL	name	de	Dld rund: Netto Energie Laktation	DE Rind: Nettoenergie Laktation
+VBNEL	name	en	Dld rund: Netto Energie Laktation	DE cattle: Net energy lactation
+VBNEL	name	fr	Dld rund: Netto Energie Laktation	DE bovins: Énergie nette lactation
+VBNEL1	name	de	NELact 1x USA DS	NELact 1x USA TS
+VBNEL1	name	en	NELact 1x USA DS	NELact 1x USA DM
+VBNEL1	name	fr	NELact 1x USA DS	ENlact 1x USA MS
+VBNELE	name	de	NEL ELOS ds	NEL ELOS TS
+VBNELE	name	en	NEL ELOS ds	NEL ELOS DM
+VBNELE	name	fr	NEL ELOS ds	ENL ELOS MS
+VBNELF	name	de	Fra rund: NEL	FR Rind: NEL
+VBNELF	name	en	Fra rund: NEL	FR cattle: NEL
+VBNELF	name	fr	Fra rund: NEL	FR bovins: NEL
+VBNELU	name	de	NELact 3x USA DS	NELact 3x USA TS
+VBNELU	name	en	NELact 3x USA DS	NELact 3x USA DM
+VBNELU	name	fr	NELact 3x USA DS	ENlact 3x USA MS
+VBNELZ	name	de	Dld rund: Netto Energie Laktation excl zand	DE Rind: Nettoenergie Laktation ohne Sand
+VBNELZ	name	en	Dld rund: Netto Energie Laktation excl zand	DE cattle: Net energy lactation excl. sand
+VBNELZ	name	fr	Dld rund: Netto Energie Laktation excl zand	DE bovins: Énergie nette lactation hors sable
+VBNEM1	name	de	NEMaint 1x USA DS	NEMaint 1x USA TS
+VBNEM1	name	en	NEMaint 1x USA DS	NEMaint 1x USA DM
+VBNEM1	name	fr	NEMaint 1x USA DS	ENentretien 1x USA MS
+VBNEUG	name	de	NEGrowth 3x USA DS	NEGrowth 3x USA TS
+VBNEUG	name	en	NEGrowth 3x USA DS	NEGrowth 3x USA DM
+VBNEUG	name	fr	NEGrowth 3x USA DS	ENcroissance 3x USA MS
+VBNEUM	name	de	NEMaint 3x USA DS	NEMaint 3x USA TS
+VBNEUM	name	en	NEMaint 3x USA DS	NEMaint 3x USA DM
+VBNEUM	name	fr	NEMaint 3x USA DS	ENentretien 3x USA MS
+VBNE_C	name	de	C : ADIN (als % RE totaal)	C: ADIN (in % des Gesamt-Rp)
+VBNE_C	name	en	C : ADIN (als % RE totaal)	C: ADIN (as % of total CP)
+VBNE_C	name	fr	C : ADIN (als % RE totaal)	C : ADIN (en % des MAT totales)
+VBNFA1	name	de	A1: Acids (als % NFC)	A1: Säuren (in % NFC)
+VBNFA1	name	en	A1: Acids (als % NFC)	A1: Acids (as % of NFC)
+VBNFA1	name	fr	A1: Acids (als % NFC)	A1 : Acides (en % des NFC)
+VBNFA2	name	de	A2: Lactic acid (% in NFC)	A2: Milchsäure (% in NFC)
+VBNFA2	name	fr	A2: Lactic acid (% in NFC)	A2 : Acide lactique (% des NFC)
+VBNFA3	name	de	A3: other organic acids (% in NFC)	A3: Sonstige organische Säuren (% in NFC)
+VBNFA3	name	en	A3: other organic acids (% in NFC)	A3: Other organic acids (% in NFC)
+VBNFA3	name	fr	A3: other organic acids (% in NFC)	A3 : Autres acides organiques (% des NFC)
+VBNFA4	name	de	A4: Sugar (als % NFC)	A4: Zucker (in % NFC)
+VBNFA4	name	en	A4: Sugar (als % NFC)	A4: Sugar (as % of NFC)
+VBNFA4	name	fr	A4: Sugar (als % NFC)	A4 : Sucres (en % des NFC)
+VBNFB1	name	de	B1: Starch (als % NFC)	B1: Stärke (in % NFC)
+VBNFB1	name	en	B1: Starch (als % NFC)	B1: Starch (as % of NFC)
+VBNFB1	name	fr	B1: Starch (als % NFC)	B1 : Amidon (en % des NFC)
+VBNFB2	name	de	B2: Soluble fiber (als % NFC)	B2: Lösliche Faser (in % NFC)
+VBNFB2	name	en	B2: Soluble fiber (als % NFC)	B2: Soluble fibre (as % of NFC)
+VBNFB2	name	fr	B2: Soluble fiber (als % NFC)	B2 : Fibres solubles (en % des NFC)
+VBNFCD	name	de	Dld rund: Non Fiber Carbohydrates	DE Rind: Nicht-Faser-Kohlenhydrate
+VBNFCD	name	en	Dld rund: Non Fiber Carbohydrates	DE cattle: Non-fibre carbohydrates
+VBNFCD	name	fr	Dld rund: Non Fiber Carbohydrates	DE bovins: Glucides non fibreux
+VBNFE	name	de	N-freie Extraktstoffe	N-freie Extraktstoffe
+VBNFE	name	en	N-freie Extraktstoffe	Nitrogen-free extract
+VBNFE	name	fr	N-freie Extraktstoffe	Extractif non azoté
+VBNFID	name	de	NorFor: Volgnummer onderzoek in FAS	NorFor: Laufende Untersuchungsnummer in FAS
+VBNFID	name	en	NorFor: Volgnummer onderzoek in FAS	NorFor: Analysis sequence number in FAS
+VBNFID	name	fr	NorFor: Volgnummer onderzoek in FAS	NorFor: Numéro d'ordre de l'analyse dans FAS
+VBNH31	name	de	Ammoniakfractie als % RE totaal op 1 decimaal	Ammoniakfraktion in % des Gesamt-Rp auf 1 Dezimalstelle
+VBNH31	name	en	Ammoniakfractie als % RE totaal op 1 decimaal	Ammonia fraction as % of total CP to 1 decimal
+VBNH31	name	fr	Ammoniakfractie als % RE totaal op 1 decimaal	Fraction ammoniacale en % des MAT totales à 1 décimale
+VBNH3F	name	de	Ammoniakfractie	Ammoniakfraktion
+VBNH3F	name	en	Ammoniakfractie	Ammonia fraction
+VBNH3F	name	fr	Ammoniakfractie	Fraction ammoniacale
+VBNIDX	name	de	Kuilkenner: stikstofindex	Kuilkenner: Stickstoffindex
+VBNIDX	name	en	Kuilkenner: stikstofindex	Kuilkenner: nitrogen index
+VBNIDX	name	fr	Kuilkenner: stikstofindex	Kuilkenner: indice azote
+VBNLCH	name	de	NEL Zwi Algemeen	NEL CH allgemein
+VBNLCH	name	en	NEL Zwi Algemeen	NEL CH general
+VBNLCH	name	fr	NEL Zwi Algemeen	ENL CH général
+VBNNFC	name	de	Non Fiber Carbohydrates NFC	Nicht-Faser-Kohlenhydrate NFC
+VBNNFC	name	en	Non Fiber Carbohydrates NFC	Non-fibre carbohydrates NFC
+VBNNFC	name	fr	Non Fiber Carbohydrates NFC	Glucides non fibreux NFC
+VBNNL2	name	de	NorFor:NELp 20 kg ds	NorFor: NELp 20 kg TS
+VBNNL2	name	en	NorFor:NELp 20 kg ds	NorFor: NELp 20 kg DM
+VBNNL2	name	fr	NorFor:NELp 20 kg ds	NorFor: NELp 20 kg MS
+VBNO3	name	de	Nitraat vers berekend	Nitrat frisch berechnet
+VBNO3	name	en	Nitraat vers berekend	Nitrate fresh calculated
+VBNO3	name	fr	Nitraat vers berekend	Nitrate frais calculé
+VBNO3N	name	de	Nitraat vers berekend	Nitrat frisch berechnet
+VBNO3N	name	en	Nitraat vers berekend	Nitrate fresh calculated
+VBNO3N	name	fr	Nitraat vers berekend	Nitrate frais calculé
+VBNO3V	name	de	Nitraat vers berekend	Nitrat frisch berechnet
+VBNO3V	name	en	Nitraat vers berekend	Nitrate fresh calculated
+VBNO3V	name	fr	Nitraat vers berekend	Nitrate frais calculé
+VBNPB2	name	de	NorFor:PBVp 20 kg ds	NorFor: PBVp 20 kg TS
+VBNPB2	name	en	NorFor:PBVp 20 kg ds	NorFor: PBVp 20 kg DM
+VBNPB2	name	fr	NorFor:PBVp 20 kg ds	NorFor: PBVp 20 kg MS
+VBNPUN	name	de	Onverteerbare NDF als % NDF	Unverdauliche NDF in % der NDF
+VBNPUN	name	en	Onverteerbare NDF als % NDF	Indigestible NDF as % of NDF
+VBNPUN	name	fr	Onverteerbare NDF als % NDF	NDF indigestible en % du NDF
+VBNRSN	name	de	Dld rund: Snedenummer	DE Rind: Schnittnummer
+VBNRSN	name	en	Dld rund: Snedenummer	DE cattle: Cut number
+VBNRSN	name	fr	Dld rund: Snedenummer	DE bovins: Numéro de coupe
+VBNS	name	de	Stikstof-zwavel verhouding (vers gras)	Stickstoff/Schwefel-Verhältnis (frisches Gras)
+VBNS	name	en	Stikstof-zwavel verhouding (vers gras)	Nitrogen/sulphur ratio (fresh grass)
+VBNS	name	fr	Stikstof-zwavel verhouding (vers gras)	Rapport azote/soufre (herbe fraîche)
+VBNVC	name	de	Dld rund: NEL uit VCOS	DE Rind: NEL aus VQOS
+VBNVC	name	en	Dld rund: NEL uit VCOS	DE cattle: NEL from OMD
+VBNVC	name	fr	Dld rund: NEL uit VCOS	DE bovins: ENL à partir de la dMO
+VBNVCH	name	de	NEV Zwi Algemeen	NEV CH allgemein
+VBNVCH	name	en	NEV Zwi Algemeen	NEV CH general
+VBNVCH	name	fr	NEV Zwi Algemeen	ENV CH général
+VBNVCW	name	de	NDFvert.br.(%NDF)	NDF-Verdaulichkeit (% NDF)
+VBNVCW	name	en	NDFvert.br.(%NDF)	NDF digestibility (% NDF)
+VBNVCW	name	fr	NDFvert.br.(%NDF)	Digestibilité NDF (% NDF)
+VBNVFI	name	de	Netto Energie varkens (Finland)	Nettoenergie Schweine (Finnland)
+VBNVFI	name	en	Netto Energie varkens (Finland)	Net energy pigs (Finland)
+VBNVFI	name	fr	Netto Energie varkens (Finland)	Énergie nette porcs (Finlande)
+VBNVZP	name	de	Digestible Starch 7 hours percentage	Verdauliche Stärke 7 Stunden Prozent
+VBNVZP	name	fr	Digestible Starch 7 hours percentage	Amidon digestible 7 heures pourcentage
+VBNVZT	name	de	Digestible Starch 7 hours gram	Verdauliche Stärke 7 Stunden Gramm
+VBNVZT	name	fr	Digestible Starch 7 hours gram	Amidon digestible 7 heures gramme
+VBNXG3	name	de	Dld rund: SIDP GfE 2023	DE Rind: SIDP GfE 2023
+VBNXG3	name	en	Dld rund: SIDP GfE 2023	DE cattle: SIDP GfE 2023
+VBNXG3	name	fr	Dld rund: SIDP GfE 2023	DE bovins: SIDP GfE 2023
+VBNXP	name	de	Dld rund: NXP	DE Rind: NXP
+VBNXP	name	en	Dld rund: NXP	DE cattle: NXP
+VBNXP	name	fr	Dld rund: NXP	DE bovins: NXP
+VBNXPE	name	de	NXP ELOS ds	NXP ELOS TS
+VBNXPE	name	en	NXP ELOS ds	NXP ELOS DM
+VBNXPE	name	fr	NXP ELOS ds	NXP ELOS MS
+VBNXPZ	name	de	Dld rund: NXP excl zand	DE Rind: NXP ohne Sand
+VBNXPZ	name	en	Dld rund: NXP excl zand	DE cattle: NXP excl. sand
+VBNXPZ	name	fr	Dld rund: NXP excl zand	DE bovins: NXP hors sable
+VBN_07	name	de	NDFverteerbaarheid 07 uur	NDF-Verdaulichkeit 7 Stunden
+VBN_07	name	en	NDFverteerbaarheid 07 uur	NDF digestibility 7 hours
+VBN_07	name	fr	NDFverteerbaarheid 07 uur	Digestibilité NDF 7 heures
+VBN_12	name	de	NDFverteerbaarheid 12 uur	NDF-Verdaulichkeit 12 Stunden
+VBN_12	name	en	NDFverteerbaarheid 12 uur	NDF digestibility 12 hours
+VBN_12	name	fr	NDFverteerbaarheid 12 uur	Digestibilité NDF 12 heures
+VBN_24	name	de	NDFverteerbaarheid 24 uur	NDF-Verdaulichkeit 24 Stunden
+VBN_24	name	en	NDFverteerbaarheid 24 uur	NDF digestibility 24 hours
+VBN_24	name	fr	NDFverteerbaarheid 24 uur	Digestibilité NDF 24 heures
+VBN_30	name	de	NDFverteerbaarheid 30 uur	NDF-Verdaulichkeit 30 Stunden
+VBN_30	name	en	NDFverteerbaarheid 30 uur	NDF digestibility 30 hours
+VBN_30	name	fr	NDFverteerbaarheid 30 uur	Digestibilité NDF 30 heures
+VBN_48	name	de	NDFverteerbaarheid 48 uur	NDF-Verdaulichkeit 48 Stunden
+VBN_48	name	en	NDFverteerbaarheid 48 uur	NDF digestibility 48 hours
+VBN_48	name	fr	NDFverteerbaarheid 48 uur	Digestibilité NDF 48 heures
+VBOE72	name	de	Ned rund: Onbest.Eiwit balans CVB2007 2 uur	NL Rind: Bilanz pansenabbaubares Protein CVB2007 2 Stunden
+VBOE72	name	en	Ned rund: Onbest.Eiwit balans CVB2007 2 uur	NL cattle: Rumen degradable protein balance CVB2007 2 hours
+VBOE72	name	fr	Ned rund: Onbest.Eiwit balans CVB2007 2 uur	NL bovins: Bilan protéines dégradables CVB2007 2 heures
+VBOEB	name	de	Ned rund: Onbestendig Eiwit balans 1991	NL Rind: Bilanz pansenabbaubares Protein 1991
+VBOEB	name	en	Ned rund: Onbestendig Eiwit balans 1991	NL cattle: Rumen degradable protein balance 1991
+VBOEB	name	fr	Ned rund: Onbestendig Eiwit balans 1991	NL bovins: Bilan protéines dégradables 1991
+VBOEB7	name	de	Ned rund: Onbestendig Eiwit balans CVB2007	NL Rind: Bilanz pansenabbaubares Protein CVB2007
+VBOEB7	name	en	Ned rund: Onbestendig Eiwit balans CVB2007	NL cattle: Rumen degradable protein balance CVB2007
+VBOEB7	name	fr	Ned rund: Onbestendig Eiwit balans CVB2007	NL bovins: Bilan protéines dégradables CVB2007
+VBOEBP	name	de	Ned rund: Onbestendig Eiwit balans Blgg2007	NL Rind: Bilanz pansenabbaubares Protein Blgg2007
+VBOEBP	name	en	Ned rund: Onbestendig Eiwit balans Blgg2007	NL cattle: Rumen degradable protein balance Blgg2007
+VBOEBP	name	fr	Ned rund: Onbestendig Eiwit balans Blgg2007	NL bovins: Bilan protéines dégradables Blgg2007
+VBOEBZ	name	de	Ned rund: OEB 1991 excl zand	NL Rind: OEB 1991 ohne Sand
+VBOEBZ	name	en	Ned rund: OEB 1991 excl zand	NL cattle: OEB 1991 excl. sand
+VBOEBZ	name	fr	Ned rund: OEB 1991 excl zand	NL bovins: OEB 1991 hors sable
+VBOELH	name	de	Ned kip: OE-leghennen	NL Geflügel: OE Legehennen
+VBOELH	name	en	Ned kip: OE-leghennen	NL poultry: OE laying hens
+VBOELH	name	fr	Ned kip: OE-leghennen	NL volailles: OE poules pondeuses
+VBOEP2	name	de	Ned rund: Onbest.Eiwit balans Blgg2007 2 uur	NL Rind: Bilanz pansenabbaubares Protein Blgg2007 2 Stunden
+VBOEP2	name	en	Ned rund: Onbest.Eiwit balans Blgg2007 2 uur	NL cattle: Rumen degradable protein balance Blgg2007 2 hours
+VBOEP2	name	fr	Ned rund: Onbest.Eiwit balans Blgg2007 2 uur	NL bovins: Bilan protéines dégradables Blgg2007 2 heures
+VBOEPL	name	de	Ned kip: OE-pluimvee	NL Geflügel: OE Geflügel
+VBOEPL	name	en	Ned kip: OE-pluimvee	NL poultry: OE poultry
+VBOEPL	name	fr	Ned kip: OE-pluimvee	NL volailles: OE volailles
+VBOESK	name	de	Ned kip: OE-slachtkuikens	NL Geflügel: OE Masthähnchen
+VBOESK	name	en	Ned kip: OE-slachtkuikens	NL poultry: OE broilers
+VBOESK	name	fr	Ned kip: OE-slachtkuikens	NL volailles: OE poulets de chair
+VBOK	name	de	Overige koolhydraten	Sonstige Kohlenhydrate
+VBOK	name	en	Overige koolhydraten	Other carbohydrates
+VBOK	name	fr	Overige koolhydraten	Autres glucides
+VBOMDF	name	de	Dld rund: VCOS FAN1 GfE 2023	DE Rind: VQOS FAN1 GfE 2023
+VBOMDF	name	en	Dld rund: VCOS FAN1 GfE 2023	DE cattle: OMD FAN1 GfE 2023
+VBOMDF	name	fr	Dld rund: VCOS FAN1 GfE 2023	DE bovins: dMO FAN1 GfE 2023
+VBOPEW	name	de	Norfor: Oplosbaar eiwit	Norfor: Lösliches Protein
+VBOPEW	name	en	Norfor: Oplosbaar eiwit	Norfor: Soluble protein
+VBOPEW	name	fr	Norfor: Oplosbaar eiwit	Norfor: Protéines solubles
+VBOS	name	de	Organische stof (g)	Organische Substanz (g)
+VBOS	name	en	Organische stof (g)	Organic matter (g)
+VBOS	name	fr	Organische stof (g)	Matière organique (g)
+VBOSpct	name	de	Organische stof (%)	Organische Substanz (%)
+VBOSpct	name	en	Organische stof (%)	Organic matter (%)
+VBOSpct	name	fr	Organische stof (%)	Matière organique (%)
+VBPA1	name	de	A1: NPN (als % ds)	A1: NPN (in % der TS)
+VBPA1	name	en	A1: NPN (als % ds)	A1: NPN (as % of DM)
+VBPA1	name	fr	A1: NPN (als % ds)	A1 : NPN (en % de la MS)
+VBPA2	name	de	A2: CP Soluble - NPN (als % ds)	A2: Lösliches Rp - NPN (in % der TS)
+VBPA2	name	en	A2: CP Soluble - NPN (als % ds)	A2: Soluble CP - NPN (as % of DM)
+VBPA2	name	fr	A2: CP Soluble - NPN (als % ds)	A2 : MAT solubles - NPN (en % de la MS)
+VBPAEE	name	de	ADIN als % DS	ADIN in % der TS
+VBPAEE	name	en	ADIN als % DS	ADIN as % of DM
+VBPAEE	name	fr	ADIN als % DS	ADIN en % de la MS
+VBPAZ	name	de	Azynzuur (%)	Essigsäure (%)
+VBPAZ	name	en	Azynzuur (%)	Acetic acid (%)
+VBPAZ	name	fr	Azynzuur (%)	Acide acétique (%)
+VBPB1	name	de	B1: CP total - (CP Soluble + NDIN) (als % ds)	B1: Gesamt-Rp - (lösliches Rp + NDIN) (in % der TS)
+VBPB1	name	en	B1: CP total - (CP Soluble + NDIN) (als % ds)	B1: Total CP - (soluble CP + NDIN) (as % of DM)
+VBPB1	name	fr	B1: CP total - (CP Soluble + NDIN) (als % ds)	B1 : MAT totales - (MAT solubles + NDIN) (en % de la MS)
+VBPB2	name	de	B2: NDIN - ADIN (als % ds)	B2: NDIN - ADIN (in % der TS)
+VBPB2	name	en	B2: NDIN - ADIN (als % ds)	B2: NDIN - ADIN (as % of DM)
+VBPB2	name	fr	B2: NDIN - ADIN (als % ds)	B2 : NDIN - ADIN (en % de la MS)
+VBPBFI	name	de	PBV Finland	PBV Finnland
+VBPBFI	name	fr	PBV Finland	PBV Finlande
+VBPBSE	name	de	Zwe rund: PBV	SE Rind: PBV
+VBPBSE	name	en	Zwe rund: PBV	SE cattle: PBV
+VBPBSE	name	fr	Zwe rund: PBV	SE bovins: PBV
+VBPBV	name	de	Den rund: PBV in ds	DK Rind: PBV in TS
+VBPBV	name	en	Den rund: PBV in ds	DK cattle: PBV in DM
+VBPBV	name	fr	Den rund: PBV in ds	DK bovins: PBV dans la MS
+VBPBVS	name	de	Nor rund: PBV in ds (Stavanger)	NO Rind: PBV in TS (Stavanger)
+VBPBVS	name	en	Nor rund: PBV in ds (Stavanger)	NO cattle: PBV in DM (Stavanger)
+VBPBVS	name	fr	Nor rund: PBV in ds (Stavanger)	NO bovins: PBV dans la MS (Stavanger)
+VBPBZ	name	de	Boterzuur (%)	Buttersäure (%)
+VBPBZ	name	en	Boterzuur (%)	Butyric acid (%)
+VBPBZ	name	fr	Boterzuur (%)	Acide butyrique (%)
+VBPCA	name	de	Calcium (% DM)	Calcium (% TS)
+VBPCA	name	fr	Calcium (% DM)	Calcium (% MS)
+VBPCL	name	de	Chloride (% DM)	Chlorid (% TS)
+VBPCL	name	fr	Chloride (% DM)	Chlorure (% MS)
+VBPDI	name	de	Fra rund: PDI	FR Rind: PDI
+VBPDI	name	en	Fra rund: PDI	FR cattle: PDI
+VBPDI	name	fr	Fra rund: PDI	FR bovins: PDI
+VBPDIA	name	de	Fra rund: PDIA	FR Rind: PDIA
+VBPDIA	name	en	Fra rund: PDIA	FR cattle: PDIA
+VBPDIA	name	fr	Fra rund: PDIA	FR bovins: PDIA
+VBPDIE	name	de	Fra rund: PDIE	FR Rind: PDIE
+VBPDIE	name	en	Fra rund: PDIE	FR cattle: PDIE
+VBPDIE	name	fr	Fra rund: PDIE	FR bovins: PDIE
+VBPDIN	name	de	Fra rund: PDIN	FR Rind: PDIN
+VBPDIN	name	en	Fra rund: PDIN	FR cattle: PDIN
+VBPDIN	name	fr	Fra rund: PDIN	FR bovins: PDIN
+VBPDS	name	de	Drogestof in %	Trockensubstanz in %
+VBPDS	name	en	Drogestof in %	Dry matter in %
+VBPDS	name	fr	Drogestof in %	Matière sèche en %
+VBPDVL	name	de	Provimi: DV lysine	Provimi: DV Lysin
+VBPDVL	name	fr	Provimi: DV lysine	Provimi: Lysine DV
+VBPDVM	name	de	Provimi: DV methionine	Provimi: DV Methionin
+VBPDVM	name	fr	Provimi: DV methionine	Provimi: Méthionine DV
+VBPHEM	name	de	Hemicellulose in %	Hemicellulose in %
+VBPHEM	name	fr	Hemicellulose in %	Hémicellulose en %
+VBPIAN	name	de	Fra rund: PDIA	FR Rind: PDIA
+VBPIAN	name	en	Fra rund: PDIA	FR cattle: PDIA
+VBPIAN	name	fr	Fra rund: PDIA	FR bovins: PDIA
+VBPME	name	de	PME Zwi Algemeen	PME CH allgemein
+VBPME	name	en	PME Zwi Algemeen	PME CH general
+VBPME	name	fr	PME Zwi Algemeen	PME CH général
+VBPMG	name	de	Magnesium (% DM)	Magnesium (% TS)
+VBPMG	name	fr	Magnesium (% DM)	Magnésium (% MS)
+VBPMN	name	de	PMN Zwi Algemeen	PMN CH allgemein
+VBPMN	name	en	PMN Zwi Algemeen	PMN CH general
+VBPMN	name	fr	PMN Zwi Algemeen	PMN CH général
+VBPMZ	name	de	Melkzuur (%)	Milchsäure (%)
+VBPMZ	name	en	Melkzuur (%)	Lactic acid (%)
+VBPMZ	name	fr	Melkzuur (%)	Acide lactique (%)
+VBPNA	name	de	Natrium (%DM)	Natrium (% TS)
+VBPNA	name	en	Natrium (%DM)	Sodium (% DM)
+VBPNA	name	fr	Natrium (%DM)	Sodium (% MS)
+VBPNDE	name	de	NDF excl RE(%)	NDF ohne Rp (%)
+VBPNDE	name	en	NDF excl RE(%)	NDF excl. CP (%)
+VBPNDE	name	fr	NDF excl RE(%)	NDF hors MAT (%)
+VBPNEE	name	de	NDIN als % DS	NDIN in % der TS
+VBPNEE	name	en	NDIN als % DS	NDIN as % of DM
+VBPNEE	name	fr	NDIN als % DS	NDIN en % de la MS
+VBPNH3	name	de	Ammoniakfractie als % DS	Ammoniakfraktion in % der TS
+VBPNH3	name	en	Ammoniakfractie als % DS	Ammonia fraction as % of DM
+VBPNH3	name	fr	Ammoniakfractie als % DS	Fraction ammoniacale en % de la MS
+VBPPZ	name	de	Propionzuur%	Propionsäure %
+VBPPZ	name	en	Propionzuur%	Propionic acid %
+VBPPZ	name	fr	Propionzuur%	Acide propionique %
+VBPRAS	name	de	Ruw as in %	Rohasche in %
+VBPRAS	name	en	Ruw as in %	Crude ash in %
+VBPRAS	name	fr	Ruw as in %	Cendres brutes en %
+VBPRC	name	de	Ruwe celstof in %	Rohfaser in %
+VBPRC	name	en	Ruwe celstof in %	Crude fibre in %
+VBPRC	name	fr	Ruwe celstof in %	Cellulose brute en %
+VBPRDP	name	de	Rumen Degradable Protein (als % ds)	Pansenabbaubares Protein (in % der TS)
+VBPRDP	name	en	Rumen Degradable Protein (als % ds)	Rumen degradable protein (as % of DM)
+VBPRDP	name	fr	Rumen Degradable Protein (als % ds)	Protéines dégradables dans le rumen (en % de la MS)
+VBPRE	name	de	Ruw eiwit in % DS	Rohprotein in % TS
+VBPRE	name	en	Ruw eiwit in % DS	Crude protein in % DM
+VBPRE	name	fr	Ruw eiwit in % DS	Protéines brutes en % MS
+VBPREE	name	de	RE-ex als % RE totaal	Rp-ex in % des Gesamt-Rp
+VBPREE	name	en	RE-ex als % RE totaal	CP-ex as % of total CP
+VBPREE	name	fr	RE-ex als % RE totaal	MAT-ex en % des MAT totales
+VBPREN	name	de	REtotaal als % DS	Gesamt-Rp in % der TS
+VBPREN	name	en	REtotaal als % DS	Total CP as % of DM
+VBPREN	name	fr	REtotaal als % DS	MAT totales en % de la MS
+VBPREO	name	de	Oplosbaar eiwit als % DS	Lösliches Protein in % der TS
+VBPREO	name	en	Oplosbaar eiwit als % DS	Soluble protein as % of DM
+VBPREO	name	fr	Oplosbaar eiwit als % DS	Protéines solubles en % de la MS
+VBPRFE	name	de	NorFor: Kg product per FE_N	NorFor: kg Produkt pro FE_N
+VBPRFE	name	fr	NorFor: Kg product per FE_N	NorFor: kg de produit par FE_N
+VBPRUP	name	de	Rumen Undegradable Protein (als % ds)	Pansenbeständiges Protein (in % der TS)
+VBPRUP	name	en	Rumen Undegradable Protein (als % ds)	Rumen undegradable protein (as % of DM)
+VBPRUP	name	fr	Rumen Undegradable Protein (als % ds)	Protéines non dégradables dans le rumen (en % de la MS)
+VBPRVT	name	de	Ruw vet in %	Rohfett in %
+VBPRVT	name	en	Ruw vet in %	Crude fat in %
+VBPRVT	name	fr	Ruw vet in %	Matières grasses brutes en %
+VBPSUI	name	de	Suiker in %	Zucker in %
+VBPSUI	name	en	Suiker in %	Sugar in %
+VBPSUI	name	fr	Suiker in %	Sucres en %
+VBPUNF	name	de	Onverteerbare NDF als % DS	Unverdauliche NDF in % der TS
+VBPUNF	name	en	Onverteerbare NDF als % DS	Indigestible NDF as % of DM
+VBPUNF	name	fr	Onverteerbare NDF als % DS	NDF indigestible en % de la MS
+VBPVCY	name	de	Ned kip: verteerbaar cystine	NL Geflügel: verdauliches Cystin
+VBPVCY	name	en	Ned kip: verteerbaar cystine	NL poultry: digestible cystine
+VBPVCY	name	fr	Ned kip: verteerbaar cystine	NL volailles: cystine digestible
+VBPVLY	name	de	Ned kip: verteerbaar lysine	NL Geflügel: verdauliches Lysin
+VBPVLY	name	en	Ned kip: verteerbaar lysine	NL poultry: digestible lysine
+VBPVLY	name	fr	Ned kip: verteerbaar lysine	NL volailles: lysine digestible
+VBPVME	name	de	Ned kip: verteerbaar methionine	NL Geflügel: verdauliches Methionin
+VBPVME	name	en	Ned kip: verteerbaar methionine	NL poultry: digestible methionine
+VBPVME	name	fr	Ned kip: verteerbaar methionine	NL volailles: méthionine digestible
+VBPWAT	name	de	Vocht (%)	Feuchte (%)
+VBPWAT	name	en	Vocht (%)	Moisture (%)
+VBPWAT	name	fr	Vocht (%)	Humidité (%)
+VBPZ	name	de	Kuilkenner: Propionzuur (berekend)	Kuilkenner: Propionsäure (berechnet)
+VBPZ	name	en	Kuilkenner: Propionzuur (berekend)	Kuilkenner: Propionic acid (calculated)
+VBPZ	name	fr	Kuilkenner: Propionzuur (berekend)	Kuilkenner: Acide propionique (calculé)
+VBPZET	name	de	Zetmeel in %	Stärke in %
+VBPZET	name	en	Zetmeel in %	Starch in %
+VBPZET	name	fr	Zetmeel in %	Amidon en %
+VBP_BE	name	de	Beschikbaar fosfor berekend	Verfügbarer Phosphor berechnet
+VBP_BE	name	en	Beschikbaar fosfor berekend	Available phosphorus calculated
+VBP_BE	name	fr	Beschikbaar fosfor berekend	Phosphore disponible calculé
+VBP_BI	name	de	Beschikbaar fosfor Index	Index verfügbarer Phosphor
+VBP_BI	name	en	Beschikbaar fosfor Index	Available phosphorus index
+VBP_BI	name	fr	Beschikbaar fosfor Index	Indice phosphore disponible
+VBP_C	name	de	C : ADIN (als % ds)	C: ADIN (in % der TS)
+VBP_C	name	en	C : ADIN (als % ds)	C: ADIN (as % of DM)
+VBP_C	name	fr	C : ADIN (als % ds)	C : ADIN (en % de la MS)
+VBP_K	name	de	Kalium (% DM)	Kalium (% TS)
+VBP_K	name	en	Kalium (% DM)	Potassium (% DM)
+VBP_K	name	fr	Kalium (% DM)	Potassium (% MS)
+VBP_P	name	de	Fosfor (% DM)	Phosphor (% TS)
+VBP_P	name	en	Fosfor (% DM)	Phosphorus (% DM)
+VBP_P	name	fr	Fosfor (% DM)	Phosphore (% MS)
+VBP_S	name	de	Zwavel (% DM)	Schwefel (% TS)
+VBP_S	name	en	Zwavel (% DM)	Sulphur (% DM)
+VBP_S	name	fr	Zwavel (% DM)	Soufre (% MS)
+VBRDP	name	de	Fra rund: RDP	FR Rind: RDP
+VBRDP	name	en	Fra rund: RDP	FR cattle: RDP
+VBRDP	name	fr	Fra rund: RDP	FR bovins: RDP
+VBRDPN	name	de	Fra rund: RDP	FR Rind: RDP
+VBRDPN	name	en	Fra rund: RDP	FR cattle: RDP
+VBRDPN	name	fr	Fra rund: RDP	FR bovins: RDP
+VBRDPP	name	de	Dld rund: RDP GfE 2023	DE Rind: RDP GfE 2023
+VBRDPP	name	en	Dld rund: RDP GfE 2023	DE cattle: RDP GfE 2023
+VBRDPP	name	fr	Dld rund: RDP GfE 2023	DE bovins: RDP GfE 2023
+VBREI2	name	de	Ruw eiwit + NH3-N uit Lds	Rohprotein + NH3-N aus Lufttrockensubstanz
+VBREI2	name	en	Ruw eiwit + NH3-N uit Lds	Crude protein + NH3-N from air-dry matter
+VBREI2	name	fr	Ruw eiwit + NH3-N uit Lds	Protéines brutes + NH3-N de la MS à l'air
+VBREIE	name	de	Partijber: RE-totaal excretie	Partieberechnung: Gesamt-Rp-Ausscheidung
+VBREIE	name	en	Partijber: RE-totaal excretie	Batch calculation: Total CP excretion
+VBREIE	name	fr	Partijber: RE-totaal excretie	Calcul du lot: Excrétion de MAT totales
+VBREIN	name	de	Ruw eiwit totaal	Rohprotein gesamt
+VBREIN	name	en	Ruw eiwit totaal	Crude protein total
+VBREIN	name	fr	Ruw eiwit totaal	Protéines brutes totales
+VBREO1	name	de	REoplosbr als % RE totaal	Lösliches Rp in % des Gesamt-Rp
+VBREO1	name	en	REoplosbr als % RE totaal	Soluble CP as % of total CP
+VBREO1	name	fr	REoplosbr als % RE totaal	MAT solubles en % des MAT totales
+VBREOG	name	de	Ned rund: Oplosbaar ruw eiwit in gram	NL Rind: Lösliches Rohprotein in Gramm
+VBREOG	name	en	Ned rund: Oplosbaar ruw eiwit in gram	NL cattle: Soluble crude protein in grams
+VBREOG	name	fr	Ned rund: Oplosbaar ruw eiwit in gram	NL bovins: Protéines brutes solubles en grammes
+VBREOpct	name	de	Ned rund: Oplosbaarheid ruw eiwit in %	NL Rind: Löslichkeit des Rohproteins in %
+VBREOpct	name	en	Ned rund: Oplosbaarheid ruw eiwit in %	NL cattle: Crude protein solubility in %
+VBREOpct	name	fr	Ned rund: Oplosbaarheid ruw eiwit in %	NL bovins: Solubilité des protéines brutes en %
+VBRFV	name	de	Relative Feed Value	Relativer Futterwert
+VBRFV	name	fr	Relative Feed Value	Valeur alimentaire relative
+VBRNB	name	de	Dld rund: RNBDuits (0 decimalen)	DE Rind: RNB deutsch (0 Dezimalstellen)
+VBRNB	name	en	Dld rund: RNBDuits (0 decimalen)	DE cattle: RNB German (0 decimals)
+VBRNB	name	fr	Dld rund: RNBDuits (0 decimalen)	DE bovins: RNB allemand (0 décimale)
+VBRNB1	name	de	Dld rund: RNBDuits (1 decimaal)	DE Rind: RNB deutsch (1 Dezimalstelle)
+VBRNB1	name	en	Dld rund: RNBDuits (1 decimaal)	DE cattle: RNB German (1 decimal)
+VBRNB1	name	fr	Dld rund: RNBDuits (1 decimaal)	DE bovins: RNB allemand (1 décimale)
+VBRNBE	name	de	RNB ELOS ds	RNB ELOS TS
+VBRNBE	name	en	RNB ELOS ds	RNB ELOS DM
+VBRNBE	name	fr	RNB ELOS ds	RNB ELOS MS
+VBRNBZ	name	de	Dld rund: RNB excl zand	DE Rind: RNB ohne Sand
+VBRNBZ	name	en	Dld rund: RNB excl zand	DE cattle: RNB excl. sand
+VBRNBZ	name	fr	Dld rund: RNB excl zand	DE bovins: RNB hors sable
+VBRNG3	name	de	Dld rund: RMD GfE 2023	DE Rind: RMD GfE 2023
+VBRNG3	name	en	Dld rund: RMD GfE 2023	DE cattle: RMD GfE 2023
+VBRNG3	name	fr	Dld rund: RMD GfE 2023	DE bovins: RMD GfE 2023
+VBRPB	name	de	Fra rund: RPB	FR Rind: RPB
+VBRPB	name	en	Fra rund: RPB	FR cattle: RPB
+VBRPB	name	fr	Fra rund: RPB	FR bovins: RPB
+VBRPB1	name	de	Dld EiwFract: RpFraktionierung.B1	DE Proteinfraktionen: Rp-Fraktionierung B1
+VBRPB1	name	en	Dld EiwFract: RpFraktionierung.B1	DE protein fractions: Rp fractionation B1
+VBRPB1	name	fr	Dld EiwFract: RpFraktionierung.B1	DE fractions protéiques: Fractionnement Rp B1
+VBRPB2	name	de	Dld EiwFract: RpFraktionierung.B2	DE Proteinfraktionen: Rp-Fraktionierung B2
+VBRPB2	name	en	Dld EiwFract: RpFraktionierung.B2	DE protein fractions: Rp fractionation B2
+VBRPB2	name	fr	Dld EiwFract: RpFraktionierung.B2	DE fractions protéiques: Fractionnement Rp B2
+VBRPB3	name	de	Dld EiwFract: RpFraktionierung.B3	DE Proteinfraktionen: Rp-Fraktionierung B3
+VBRPB3	name	en	Dld EiwFract: RpFraktionierung.B3	DE protein fractions: Rp fractionation B3
+VBRPB3	name	fr	Dld EiwFract: RpFraktionierung.B3	DE fractions protéiques: Fractionnement Rp B3
+VBRPSM	name	de	Zwe paard: VRE häst in ds	SE Pferd: vRp Pferd in TS
+VBRPSM	name	en	Zwe paard: VRE häst in ds	SE horse: DCP horse in DM
+VBRPSM	name	fr	Zwe paard: VRE häst in ds	SE cheval: MAT digestibles cheval dans la MS
+VBRP_A	name	de	Dld EiwFract: RpFraktionierung.A	DE Proteinfraktionen: Rp-Fraktionierung A
+VBRP_A	name	en	Dld EiwFract: RpFraktionierung.A	DE protein fractions: Rp fractionation A
+VBRP_A	name	fr	Dld EiwFract: RpFraktionierung.A	DE fractions protéiques: Fractionnement Rp A
+VBRP_C	name	de	Dld EiwFract: RpFraktionierung.C	DE Proteinfraktionen: Rp-Fraktionierung C
+VBRP_C	name	en	Dld EiwFract: RpFraktionierung.C	DE protein fractions: Rp fractionation C
+VBRP_C	name	fr	Dld EiwFract: RpFraktionierung.C	DE fractions protéiques: Fractionnement Rp C
+VBRUP	name	de	Fra rund: RUP	FR Rind: RUP
+VBRUP	name	en	Fra rund: RUP	FR cattle: RUP
+VBRUP	name	fr	Fra rund: RUP	FR bovins: RUP
+VBRUPN	name	de	Fra rund: RUP	FR Rind: RUP
+VBRUPN	name	en	Fra rund: RUP	FR cattle: RUP
+VBRUPN	name	fr	Fra rund: RUP	FR bovins: RUP
+VBRVET	name	de	Ruw vet (berekend)	Rohfett (berechnet)
+VBRVET	name	en	Ruw vet (berekend)	Crude fat (calculated)
+VBRVET	name	fr	Ruw vet (berekend)	Matières grasses brutes (calculées)
+VBSDFI	name	de	SDMI index Finland	SDMI-Index Finnland
+VBSDFI	name	fr	SDMI index Finland	Indice SDMI Finlande
+VBSDVL	name	de	DeHeus: DV lysine	DeHeus: DV Lysin
+VBSDVL	name	fr	DeHeus: DV lysine	DeHeus: Lysine DV
+VBSDVM	name	de	DeHeus: DV methionine	DeHeus: DV Methionin
+VBSDVM	name	fr	DeHeus: DV methionine	DeHeus: Méthionine DV
+VBSFVR	name	de	Schothorst: Versienummer	Schothorst: Versionsnummer
+VBSFVR	name	en	Schothorst: Versienummer	Schothorst: Version number
+VBSFVR	name	fr	Schothorst: Versienummer	Schothorst: Numéro de version
+VBSIDX	name	de	Kuilkenner: zwavelindex	Kuilkenner: Schwefelindex
+VBSIDX	name	en	Kuilkenner: zwavelindex	Kuilkenner: sulphur index
+VBSIDX	name	fr	Kuilkenner: zwavelindex	Kuilkenner: indice soufre
+VBSTID	name	de	Kuilkenner: stabiliteitsindex (niet op verslag)	Kuilkenner: Stabilitätsindex (nicht im Bericht)
+VBSTID	name	en	Kuilkenner: stabiliteitsindex (niet op verslag)	Kuilkenner: stability index (not on report)
+VBSTID	name	fr	Kuilkenner: stabiliteitsindex (niet op verslag)	Kuilkenner: indice de stabilité (pas sur le rapport)
+VBSW	name	de	Ned rund: Structuurwaarde	NL Rind: Strukturwert
+VBSW	name	en	Ned rund: Structuurwaarde	NL cattle: Structure value
+VBSW	name	fr	Ned rund: Structuurwaarde	NL bovins: Valeur de structure
+VBTOFA	name	de	Total Fatty Acids	Gesamtfettsäuren
+VBTOFA	name	fr	Total Fatty Acids	Acides gras totaux
+VBTOTZ	name	de	Kuilkenner: totaal zuren (berekend)	Kuilkenner: Gesamtsäuren (berechnet)
+VBTOTZ	name	en	Kuilkenner: totaal zuren (berekend)	Kuilkenner: total acids (calculated)
+VBTOTZ	name	fr	Kuilkenner: totaal zuren (berekend)	Kuilkenner: acides totaux (calculés)
+VBUDP	name	de	Dld rund: UDP	DE Rind: UDP
+VBUDP	name	en	Dld rund: UDP	DE cattle: UDP
+VBUDP	name	fr	Dld rund: UDP	DE bovins: UDP
+VBUDP2	name	de	Dld EiwFract: UDP 2% St	DE Proteinfraktionen: UDP 2% St
+VBUDP2	name	en	Dld EiwFract: UDP 2% St	DE protein fractions: UDP 2% St
+VBUDP2	name	fr	Dld EiwFract: UDP 2% St	DE fractions protéiques: UDP 2% St
+VBUDP5	name	de	Dld EiwFract: UDP 5% St	DE Proteinfraktionen: UDP 5% St
+VBUDP5	name	en	Dld EiwFract: UDP 5% St	DE protein fractions: UDP 5% St
+VBUDP5	name	fr	Dld EiwFract: UDP 5% St	DE fractions protéiques: UDP 5% St
+VBUDP8	name	de	Dld EiwFract: UDP 8% St	DE Proteinfraktionen: UDP 8% St
+VBUDP8	name	en	Dld EiwFract: UDP 8% St	DE protein fractions: UDP 8% St
+VBUDP8	name	fr	Dld EiwFract: UDP 8% St	DE fractions protéiques: UDP 8% St
+VBUDPF	name	de	Dld rund: UDP FAN1 GfE 2023	DE Rind: UDP FAN1 GfE 2023
+VBUDPF	name	en	Dld rund: UDP FAN1 GfE 2023	DE cattle: UDP FAN1 GfE 2023
+VBUDPF	name	fr	Dld rund: UDP FAN1 GfE 2023	DE bovins: UDP FAN1 GfE 2023
+VBUEB	name	de	Fra rund: UEB	FR Rind: UEB
+VBUEB	name	en	Fra rund: UEB	FR cattle: UEB
+VBUEB	name	fr	Fra rund: UEB	FR bovins: UEB
+VBUEL	name	de	Fra rund: UEL	FR Rind: UEL
+VBUEL	name	en	Fra rund: UEL	FR cattle: UEL
+VBUEL	name	fr	Fra rund: UEL	FR bovins: UEL
+VBUEM	name	de	Fra rund: UEM	FR Rind: UEM
+VBUEM	name	en	Fra rund: UEM	FR cattle: UEM
+VBUEM	name	fr	Fra rund: UEM	FR bovins: UEM
+VBUFL	name	de	Fra rund: UFL	FR Rind: UFL
+VBUFL	name	en	Fra rund: UFL	FR cattle: UFL
+VBUFL	name	fr	Fra rund: UFL	FR bovins: UFL
+VBUFLN	name	de	Fra rund: UFL	FR Rind: UFL
+VBUFLN	name	en	Fra rund: UFL	FR cattle: UFL
+VBUFLN	name	fr	Fra rund: UFL	FR bovins: UFL
+VBUFV	name	de	Fra rund: UFV	FR Rind: UFV
+VBUFV	name	en	Fra rund: UFV	FR cattle: UFV
+VBUFV	name	fr	Fra rund: UFV	FR bovins: UFV
+VBUFVN	name	de	Fra rund: UFV	FR Rind: UFV
+VBUFVN	name	en	Fra rund: UFV	FR cattle: UFV
+VBUFVN	name	fr	Fra rund: UFV	FR bovins: UFV
+VBUVFI	name	de	Voeder Eenheden varkens (Finland)	Futtereinheiten Schweine (Finnland)
+VBUVFI	name	en	Voeder Eenheden varkens (Finland)	Feed units pigs (Finland)
+VBUVFI	name	fr	Voeder Eenheden varkens (Finland)	Unités fourragères porcs (Finlande)
+VBVCOI	name	de	Fra rund: dMO INRA (%OS)	FR Rind: dMO INRA (% OS)
+VBVCOI	name	en	Fra rund: dMO INRA (%OS)	FR cattle: dMO INRA (% OM)
+VBVCOI	name	fr	Fra rund: dMO INRA (%OS)	FR bovins: dMO INRA (% MO)
+VBVCW	name	de	NDF-verteerbaarheid	NDF-Verdaulichkeit
+VBVCW	name	en	NDF-verteerbaarheid	NDF digestibility
+VBVCW	name	fr	NDF-verteerbaarheid	Digestibilité NDF
+VBVCW4	name	de	NDF verteerbaarheid 24 uur	NDF-Verdaulichkeit 24 Stunden
+VBVCW4	name	en	NDF verteerbaarheid 24 uur	NDF digestibility 24 hours
+VBVCW4	name	fr	NDF verteerbaarheid 24 uur	Digestibilité NDF 24 heures
+VBVCWN	name	de	NDF-verteerbaarheid NIRS	NDF-Verdaulichkeit NIRS
+VBVCWN	name	en	NDF-verteerbaarheid NIRS	NDF digestibility NIRS
+VBVCWN	name	fr	NDF-verteerbaarheid NIRS	Digestibilité NDF NIRS
+VBVEM	name	de	Ned rund: Voeder Eenheid Melk	NL Rind: Futtereinheit Milch (VEM)
+VBVEM	name	en	Ned rund: Voeder Eenheid Melk	NL cattle: Feed unit milk (VEM)
+VBVEM	name	fr	Ned rund: Voeder Eenheid Melk	NL bovins: Unité fourragère lait (VEM)
+VBVEMZ	name	de	Ned rund: VEM excl. Zand	NL Rind: VEM ohne Sand
+VBVEMZ	name	en	Ned rund: VEM excl. Zand	NL cattle: VEM excl. sand
+VBVEMZ	name	fr	Ned rund: VEM excl. Zand	NL bovins: VEM hors sable
+VBVEP	name	de	Ned paard: Energiewaarde paarden	NL Pferd: Energiewert Pferde
+VBVEP	name	en	Ned paard: Energiewaarde paarden	NL horse: Energy value horses
+VBVEP	name	fr	Ned paard: Energiewaarde paarden	NL cheval: Valeur énergétique chevaux
+VBVEVI	name	de	Ned rund: Voeder Eenheid Vleesvee Intensief	NL Rind: Futtereinheit Mastrinder intensiv (VEVI)
+VBVEVI	name	en	Ned rund: Voeder Eenheid Vleesvee Intensief	NL cattle: Feed unit beef cattle intensive (VEVI)
+VBVEVI	name	fr	Ned rund: Voeder Eenheid Vleesvee Intensief	NL bovins: Unité fourragère bovins à l'engrais intensif (VEVI)
+VBVM22	name	de	Ned rund: Voeder Eenheid Melk 2022 in drogestof	NL Rind: Futtereinheit Milch 2022 in Trockensubstanz
+VBVM22	name	en	Ned rund: Voeder Eenheid Melk 2022 in drogestof	NL cattle: Feed unit milk 2022 in dry matter
+VBVM22	name	fr	Ned rund: Voeder Eenheid Melk 2022 in drogestof	NL bovins: Unité fourragère lait 2022 dans la matière sèche
+VBVNXP	name	de	Dld rund: VerbNXP (in ontwikkeling)	DE Rind: VerbNXP (in Entwicklung)
+VBVNXP	name	en	Dld rund: VerbNXP (in ontwikkeling)	DE cattle: VerbNXP (in development)
+VBVNXP	name	fr	Dld rund: VerbNXP (in ontwikkeling)	DE bovins: VerbNXP (en développement)
+VBVOFI	name	de	VOS (D-value) Finland	VOS (D-Wert) Finnland
+VBVOFI	name	fr	VOS (D-value) Finland	VOS (valeur D) Finlande
+VBVOS	name	de	Ned rund: Verteerbare Org. Stof	NL Rind: Verdauliche organische Substanz
+VBVOS	name	en	Ned rund: Verteerbare Org. Stof	NL cattle: Digestible organic matter
+VBVOS	name	fr	Ned rund: Verteerbare Org. Stof	NL bovins: Matière organique digestible
+VBVOSC	name	de	vOS Zwi Algemeen	vOS CH allgemein
+VBVOSC	name	en	vOS Zwi Algemeen	DOM CH general
+VBVOSC	name	fr	vOS Zwi Algemeen	MOD CH général
+VBVOSU	name	de	vOS Zwi UFA AG	vOS CH UFA AG
+VBVOSU	name	en	vOS Zwi UFA AG	DOM CH UFA AG
+VBVOSU	name	fr	vOS Zwi UFA AG	MOD CH UFA AG
+VBVP	name	de	Verteerbaar fosfor	Verdaulicher Phosphor
+VBVP	name	en	Verteerbaar fosfor	Digestible phosphorus
+VBVP	name	fr	Verteerbaar fosfor	Phosphore digestible
+VBVPDE	name	de	Den paard: DE	DK Pferd: DE
+VBVPDE	name	en	Den paard: DE	DK horse: DE
+VBVPDE	name	fr	Den paard: DE	DK cheval: DE
+VBVPVC	name	de	Ned paard: VCOSp	NL Pferd: VCOSp
+VBVPVC	name	en	Ned paard: VCOSp	NL horse: VCOSp
+VBVPVC	name	fr	Ned paard: VCOSp	NL cheval: VCOSp
+VBVRED	name	de	Den rund: FordRap in ds	DK Rind: FordRap in TS
+VBVRED	name	en	Den rund: FordRap in ds	DK cattle: FordRap in DM
+VBVRED	name	fr	Den rund: FordRap in ds	DK bovins: FordRap dans la MS
+VBVREP	name	de	Ned paard: Verteerbr ruw eiwit	NL Pferd: Verdauliches Rohprotein
+VBVREP	name	en	Ned paard: Verteerbr ruw eiwit	NL horse: Digestible crude protein
+VBVREP	name	fr	Ned paard: Verteerbr ruw eiwit	NL cheval: Protéines brutes digestibles
+VBVRNB	name	de	Dld rund: VerbRNB	DE Rind: VerbRNB
+VBVRNB	name	en	Dld rund: VerbRNB	DE cattle: VerbRNB
+VBVRNB	name	fr	Dld rund: VerbRNB	DE bovins: VerbRNB
+VBVTYD	name	de	Den rund: TygTidFE	DK Rind: TygTidFE
+VBVTYD	name	en	Den rund: TygTidFE	DK cattle: TygTidFE
+VBVTYD	name	fr	Den rund: TygTidFE	DK bovins: TygTidFE
+VBVUDP	name	de	Dld rund: VerbUDP (in ontwikkeling)	DE Rind: VerbUDP (in Entwicklung)
+VBVUDP	name	en	Dld rund: VerbUDP (in ontwikkeling)	DE cattle: VerbUDP (in development)
+VBVUDP	name	fr	Dld rund: VerbUDP (in ontwikkeling)	DE bovins: VerbUDP (en développement)
+VBVVAC	name	de	Ned varken: Darmvert.br. Cystine	NL Schwein: Darmverdauliches Cystin
+VBVVAC	name	en	Ned varken: Darmvert.br. Cystine	NL pig: Intestinal digestible cystine
+VBVVAC	name	fr	Ned varken: Darmvert.br. Cystine	NL porcs: Cystine digestible dans l'intestin
+VBVVAL	name	de	Ned varken: Darmvert.br. Lysine	NL Schwein: Darmverdauliches Lysin
+VBVVAL	name	en	Ned varken: Darmvert.br. Lysine	NL pig: Intestinal digestible lysine
+VBVVAL	name	fr	Ned varken: Darmvert.br. Lysine	NL porcs: Lysine digestible dans l'intestin
+VBVVAM	name	de	Ned varken: Darmvert.br. Methionine	NL Schwein: Darmverdauliches Methionin
+VBVVAM	name	en	Ned varken: Darmvert.br. Methionine	NL pig: Intestinal digestible methionine
+VBVVAM	name	fr	Ned varken: Darmvert.br. Methionine	NL porcs: Méthionine digestible dans l'intestin
+VBVVZ	name	de	Vluchtige vetzuren uit DVE 2007	Flüchtige Fettsäuren aus DVE 2007
+VBVVZ	name	en	Vluchtige vetzuren uit DVE 2007	Volatile fatty acids from DVE 2007
+VBVVZ	name	fr	Vluchtige vetzuren uit DVE 2007	Acides gras volatils issus de DVE 2007
+VBVW	name	de	Ned rund: Verzadigingswaarde	NL Rind: Sättigungswert
+VBVW	name	en	Ned rund: Verzadigingswaarde	NL cattle: Fill value
+VBVW	name	fr	Ned rund: Verzadigingswaarde	NL bovins: Valeur d'encombrement
+VBVZI	name	de	ForFarmers: Verzuringsindex	ForFarmers: Versauerungsindex
+VBVZI	name	en	ForFarmers: Verzuringsindex	ForFarmers: Acidification index
+VBVZI	name	fr	ForFarmers: Verzuringsindex	ForFarmers: Indice d'acidification
+VBWDVP	name	de	Ned rund: Opneembaar fosfor	NL Rind: Resorbierbarer Phosphor
+VBWDVP	name	en	Ned rund: Opneembaar fosfor	NL cattle: Absorbable phosphorus
+VBWDVP	name	fr	Ned rund: Opneembaar fosfor	NL bovins: Phosphore absorbable
+VBWERE	name	de	Werkelijk eiwit (Reineiweiß) %	Reineiweiß %
+VBWERE	name	en	Werkelijk eiwit (Reineiweiß) %	True protein (Reineiweiß) %
+VBWERE	name	fr	Werkelijk eiwit (Reineiweiß) %	Protéines vraies (Reineiweiß) %
+VBWSC	name	de	Koolhydraten WSC	Kohlenhydrate WSC
+VBWSC	name	en	Koolhydraten WSC	Carbohydrates WSC
+VBWSC	name	fr	Koolhydraten WSC	Glucides WSC
+VBWZ08	name	de	Verschil %WZET 0-8 mnd	Differenz %WZET 0-8 Monate
+VBWZ08	name	en	Verschil %WZET 0-8 mnd	Difference %WZET 0-8 months
+VBWZ08	name	fr	Verschil %WZET 0-8 mnd	Différence %WZET 0-8 mois
+VBWZ09	name	de	Verschil WZet 0-9 mnd (%)	Differenz WZET 0-9 Monate (%)
+VBWZ09	name	en	Verschil WZet 0-9 mnd (%)	Difference WZET 0-9 months (%)
+VBWZ09	name	fr	Verschil WZet 0-9 mnd (%)	Différence WZET 0-9 mois (%)
+VBWZET	name	de	Ned rund: oplosbaar zetmeel	NL Rind: lösliche Stärke
+VBWZET	name	en	Ned rund: oplosbaar zetmeel	NL cattle: soluble starch
+VBWZET	name	fr	Ned rund: oplosbaar zetmeel	NL bovins: amidon soluble
+VBWZG0	name	de	Oplosbr.zetmeel(g) 0 mnd	Lösliche Stärke (g) 0 Monate
+VBWZG0	name	en	Oplosbr.zetmeel(g) 0 mnd	Soluble starch (g) 0 months
+VBWZG0	name	fr	Oplosbr.zetmeel(g) 0 mnd	Amidon soluble (g) 0 mois
+VBWZG3	name	de	Oplosbr.zetmeel(g) 3 mnd	Lösliche Stärke (g) 3 Monate
+VBWZG3	name	en	Oplosbr.zetmeel(g) 3 mnd	Soluble starch (g) 3 months
+VBWZG3	name	fr	Oplosbr.zetmeel(g) 3 mnd	Amidon soluble (g) 3 mois
+VBWZG6	name	de	Oplosbr.zetmeel(g) 6 mnd	Lösliche Stärke (g) 6 Monate
+VBWZG6	name	en	Oplosbr.zetmeel(g) 6 mnd	Soluble starch (g) 6 months
+VBWZG6	name	fr	Oplosbr.zetmeel(g) 6 mnd	Amidon soluble (g) 6 mois
+VBWZG8	name	de	Oplosbr.zetmeel(g) 8 mnd	Lösliche Stärke (g) 8 Monate
+VBWZG8	name	en	Oplosbr.zetmeel(g) 8 mnd	Soluble starch (g) 8 months
+VBWZG8	name	fr	Oplosbr.zetmeel(g) 8 mnd	Amidon soluble (g) 8 mois
+VBWZG9	name	de	Oplosbr.zetmeel(g) 9 mnd	Lösliche Stärke (g) 9 Monate
+VBWZG9	name	en	Oplosbr.zetmeel(g) 9 mnd	Soluble starch (g) 9 months
+VBWZG9	name	fr	Oplosbr.zetmeel(g) 9 mnd	Amidon soluble (g) 9 mois
+VBWZT7	name	de	Oplosbr zetm.2007	Lösliche Stärke 2007
+VBWZT7	name	en	Oplosbr zetm.2007	Soluble starch 2007
+VBWZT7	name	fr	Oplosbr zetm.2007	Amidon soluble 2007
+VBWZTP	name	de	Oplosbr zetm.Plus	Lösliche Stärke Plus
+VBWZTP	name	en	Oplosbr zetm.Plus	Soluble starch Plus
+VBWZTP	name	fr	Oplosbr zetm.Plus	Amidon soluble Plus
+VBZAND	name	de	Zand of berekend zand (RAS-120)	Sand oder berechneter Sand (RAS-120)
+VBZAND	name	en	Zand of berekend zand (RAS-120)	Sand or calculated sand (RAS-120)
+VBZAND	name	fr	Zand of berekend zand (RAS-120)	Sable ou sable calculé (RAS-120)
+VB_D_E	name	de	BLGG %DRE (meting)	BLGG %DRE (Messung)
+VB_D_E	name	en	BLGG %DRE (meting)	BLGG %DRE (measurement)
+VB_D_E	name	fr	BLGG %DRE (meting)	BLGG %DRE (mesure)
+VB_D_N	name	de	BLGG %DNDF (meting)	BLGG %DNDF (Messung)
+VB_D_N	name	en	BLGG %DNDF (meting)	BLGG %DNDF (measurement)
+VB_D_N	name	fr	BLGG %DNDF (meting)	BLGG %DNDF (mesure)
+VB_D_O	name	de	BLGG %DOS (meting)	BLGG %DOS (Messung)
+VB_D_O	name	en	BLGG %DOS (meting)	BLGG %DOS (measurement)
+VB_D_O	name	fr	BLGG %DOS (meting)	BLGG %DOS (mesure)
+VB_D_Z	name	de	BLGG %DZET (meting)	BLGG %DZET (Messung)
+VB_D_Z	name	en	BLGG %DZET (meting)	BLGG %DZET (measurement)
+VB_D_Z	name	fr	BLGG %DZET (meting)	BLGG %DZET (mesure)
+VB_IDB	name	de	BLGG alle afbraakkenmerken gemeten 1/-	BLGG alle Abbaumerkmale gemessen 1/-
+VB_IDB	name	en	BLGG alle afbraakkenmerken gemeten 1/-	BLGG all degradation characteristics measured 1/-
+VB_IDB	name	fr	BLGG alle afbraakkenmerken gemeten 1/-	BLGG toutes les caractéristiques de dégradation mesurées 1/-
+VB_KDE	name	de	BLGG kdRE (verslag)	BLGG kdRE (Bericht)
+VB_KDE	name	en	BLGG kdRE (verslag)	BLGG kdRE (report)
+VB_KDE	name	fr	BLGG kdRE (verslag)	BLGG kdRE (rapport)
+VB_KDN	name	de	BLGG kdNDF (verslag)	BLGG kdNDF (Bericht)
+VB_KDN	name	en	BLGG kdNDF (verslag)	BLGG kdNDF (report)
+VB_KDN	name	fr	BLGG kdNDF (verslag)	BLGG kdNDF (rapport)
+VB_KDO	name	de	BLGG kdOS (verslag)	BLGG kdOS (Bericht)
+VB_KDO	name	en	BLGG kdOS (verslag)	BLGG kdOS (report)
+VB_KDO	name	fr	BLGG kdOS (verslag)	BLGG kdOS (rapport)
+VB_KDZ	name	de	BLGG kdZET (verslag)	BLGG kdZET (Bericht)
+VB_KDZ	name	en	BLGG kdZET (verslag)	BLGG kdZET (report)
+VB_KDZ	name	fr	BLGG kdZET (verslag)	BLGG kdZET (rapport)
+VB_U_E	name	de	BLGG %URE (verslag)	BLGG %URE (Bericht)
+VB_U_E	name	en	BLGG %URE (verslag)	BLGG %URE (report)
+VB_U_E	name	fr	BLGG %URE (verslag)	BLGG %URE (rapport)
+VB_U_N	name	de	BLGG %UNDF (verslag)	BLGG %UNDF (Bericht)
+VB_U_N	name	en	BLGG %UNDF (verslag)	BLGG %UNDF (report)
+VB_U_N	name	fr	BLGG %UNDF (verslag)	BLGG %UNDF (rapport)
+VB_U_O	name	de	BLGG %UOS (verslag)	BLGG %UOS (Bericht)
+VB_U_O	name	en	BLGG %UOS (verslag)	BLGG %UOS (report)
+VB_U_O	name	fr	BLGG %UOS (verslag)	BLGG %UOS (rapport)
+VB_U_Z	name	de	BLGG %UZET (verslag)	BLGG %UZET (Bericht)
+VB_U_Z	name	en	BLGG %UZET (verslag)	BLGG %UZET (report)
+VB_U_Z	name	fr	BLGG %UZET (verslag)	BLGG %UZET (rapport)
+VB_W_E	name	de	BLGG %WRE (verslag)	BLGG %WRE (Bericht)
+VB_W_E	name	en	BLGG %WRE (verslag)	BLGG %WRE (report)
+VB_W_E	name	fr	BLGG %WRE (verslag)	BLGG %WRE (rapport)
+VB_W_N	name	de	BLGG %WNDF (verslag)	BLGG %WNDF (Bericht)
+VB_W_N	name	en	BLGG %WNDF (verslag)	BLGG %WNDF (report)
+VB_W_N	name	fr	BLGG %WNDF (verslag)	BLGG %WNDF (rapport)
+VB_W_O	name	de	BLGG WOS (verslag)	BLGG WOS (Bericht)
+VB_W_O	name	en	BLGG WOS (verslag)	BLGG WOS (report)
+VB_W_O	name	fr	BLGG WOS (verslag)	BLGG WOS (rapport)
+VB_W_Z	name	de	BLGG %WZET (verslag)	BLGG %WZET (Bericht)
+VB_W_Z	name	en	BLGG %WZET (verslag)	BLGG %WZET (report)
+VB_W_Z	name	fr	BLGG %WZET (verslag)	BLGG %WZET (rapport)
+VFAAT	name	de	Den rund: AAT in FE	DK Rind: AAT in FE
+VFAAT	name	en	Den rund: AAT in FE	DK cattle: AAT in FE
+VFAAT	name	fr	Den rund: AAT in FE	DK bovins: AAT in FE
+VFAATS	name	de	Nor rund: AAT in FE (Stavanger)	NO Rind: AAT in FE (Stavanger)
+VFAATS	name	en	Nor rund: AAT in FE (Stavanger)	NO cattle: AAT in FE (Stavanger)
+VFAATS	name	fr	Nor rund: AAT in FE (Stavanger)	NO bovins: AAT in FE (Stavanger)
+VFAATZ	name	de	Den rund: AAT in FE excl. Zand	DK Rind: AAT in FE ohne Sand
+VFAATZ	name	en	Den rund: AAT in FE excl. Zand	DK cattle: AAT in FE excl. sand
+VFAATZ	name	fr	Den rund: AAT in FE excl. Zand	DK bovins: AAT dans FE hors sable
+VFDS	name	de	Den rund: Torstof/FE	DK Rind: Trockensubstanz/FE
+VFDS	name	en	Den rund: Torstof/FE	DK cattle: Dry matter/FE
+VFDS	name	fr	Den rund: Torstof/FE	DK bovins: Matière sèche/FE
+VFDSZ	name	de	Den rund: Torstof/FE excl. Zand	DK Rind: Trockensubstanz/FE ohne Sand
+VFDSZ	name	en	Den rund: Torstof/FE excl. Zand	DK cattle: Dry matter/FE excl. sand
+VFDSZ	name	fr	Den rund: Torstof/FE excl. Zand	DK bovins: Matière sèche/FE hors sable
+VFFFK	name	de	Den rund: FFk in FE	DK Rind: FFk in FE
+VFFFK	name	en	Den rund: FFk in FE	DK cattle: FFk in FE
+VFFFK	name	fr	Den rund: FFk in FE	DK bovins: FFk in FE
+VFFFU	name	de	Den rund: Ffu in FE	DK Rind: Ffu in FE
+VFFFU	name	en	Den rund: Ffu in FE	DK cattle: Ffu in FE
+VFFFU	name	fr	Den rund: Ffu in FE	DK bovins: Ffu in FE
+VFFKTS	name	de	Nor rund: FFk in ds (Optiko, RML)	NO Rind: FFk in TS (Optiko, RML)
+VFFKTS	name	en	Nor rund: FFk in ds (Optiko, RML)	NO cattle: FFk in DM (Optiko, RML)
+VFFKTS	name	fr	Nor rund: FFk in ds (Optiko, RML)	NO bovins: FFk dans la MS (Optiko, RML)
+VFFUTS	name	de	Nor rund: FFu in ds (Optiko, RML)	NO Rind: FFu in TS (Optiko, RML)
+VFFUTS	name	en	Nor rund: FFu in ds (Optiko, RML)	NO cattle: FFu in DM (Optiko, RML)
+VFFUTS	name	fr	Nor rund: FFu in ds (Optiko, RML)	NO bovins: FFu dans la MS (Optiko, RML)
+VFPBV	name	de	Den rund: PBV in FE	DK Rind: PBV in FE
+VFPBV	name	en	Den rund: PBV in FE	DK cattle: PBV in FE
+VFPBV	name	fr	Den rund: PBV in FE	DK bovins: PBV in FE
+VFPBVS	name	de	Nor rund: PBV in FE (Stavanger)	NO Rind: PBV in FE (Stavanger)
+VFPBVS	name	en	Nor rund: PBV in FE (Stavanger)	NO cattle: PBV in FE (Stavanger)
+VFPBVS	name	fr	Nor rund: PBV in FE (Stavanger)	NO bovins: PBV in FE (Stavanger)
+VFPBVZ	name	de	Den rund: PBV in FE excl. Zand	DK Rind: PBV in FE ohne Sand
+VFPBVZ	name	en	Den rund: PBV in FE excl. Zand	DK cattle: PBV in FE excl. sand
+VFPBVZ	name	fr	Den rund: PBV in FE excl. Zand	DK bovins: PBV dans FE hors sable
+VFVOER	name	de	Den rund: Foder in FE	DK Rind: Futter in FE
+VFVOER	name	en	Den rund: Foder in FE	DK cattle: Feed in FE
+VFVOER	name	fr	Den rund: Foder in FE	DK bovins: Aliment en FE
+VFVRED	name	de	Den rund: FordRap in FE	DK Rind: FordRap in FE
+VFVRED	name	en	Den rund: FordRap in FE	DK cattle: FordRap in FE
+VFVRED	name	fr	Den rund: FordRap in FE	DK bovins: FordRap in FE
+VFVREZ	name	de	Den rund: FordRap in FE excl. zand	DK Rind: FordRap in FE ohne Sand
+VFVREZ	name	en	Den rund: FordRap in FE excl. zand	DK cattle: FordRap in FE excl. sand
+VFVREZ	name	fr	Den rund: FordRap in FE excl. zand	DK bovins: FordRap dans FE hors sable
+VFVRFM	name	de	kgFoder per FEM (Optiko, RML)	kg Futter pro FEM (Optiko, RML)
+VFVRFM	name	en	kgFoder per FEM (Optiko, RML)	kg feed per FEM (Optiko, RML)
+VFVRFM	name	fr	kgFoder per FEM (Optiko, RML)	kg d'aliment par FEM (Optiko, RML)
+VFVTTS	name	de	Nor rund: VTYD in ds (Optiko, RML)	NO Rind: VTYD in TS (Optiko, RML)
+VFVTTS	name	en	Nor rund: VTYD in ds (Optiko, RML)	NO cattle: VTYD in DM (Optiko, RML)
+VFVTTS	name	fr	Nor rund: VTYD in ds (Optiko, RML)	NO bovins: VTYD dans la MS (Optiko, RML)
+VFVTYD	name	de	Den rund: TygTidFE	DK Rind: TygTidFE
+VFVTYD	name	en	Den rund: TygTidFE	DK cattle: TygTidFE
+VFVTYD	name	fr	Den rund: TygTidFE	DK bovins: TygTidFE
+VHK	name	de	K2O/ton	K2O/t
+VHK	name	en	K2O/ton	K2O/t
+VHK	name	fr	K2O/ton	K2O/t
+VHN	name	de	N/ton product	N/t Produkt
+VHN	name	en	N/ton product	N/t product
+VHN	name	fr	N/ton product	N/t de produit
+VHP	name	de	P2O5/ton	P2O5/t
+VHP	name	en	P2O5/ton	P2O5/t
+VHP	name	fr	P2O5/ton	P2O5/t
+VHREOS	name	de	RE in org.stof	Rp in organischer Substanz
+VHREOS	name	en	RE in org.stof	CP in organic matter
+VHREOS	name	fr	RE in org.stof	MAT dans la matière organique
+VLALC	name	de	Norfor: Alcohol	Norfor: Alkohol
+VLALC	name	fr	Norfor: Alcohol	Norfor: Alcool
+VLAZ	name	de	Norfor: Azijnzuur	Norfor: Essigsäure
+VLAZ	name	en	Norfor: Azijnzuur	Norfor: Acetic acid
+VLAZ	name	fr	Norfor: Azijnzuur	Norfor: Acide acétique
+VLBO	name	de	NorFor: Bo lds (mg)	NorFor: B lufttrocken (mg)
+VLBO	name	en	NorFor: Bo lds (mg)	NorFor: B air-dry (mg)
+VLBO	name	fr	NorFor: Bo lds (mg)	NorFor: B MS à l'air (mg)
+VLBZ	name	de	Norfor: Boterzuur	Norfor: Buttersäure
+VLBZ	name	en	Norfor: Boterzuur	Norfor: Butyric acid
+VLBZ	name	fr	Norfor: Boterzuur	Norfor: Acide butyrique
+VLCA	name	de	NorFor: Ca lds	NorFor: Ca lufttrocken
+VLCA	name	en	NorFor: Ca lds	NorFor: Ca air-dry
+VLCA	name	fr	NorFor: Ca lds	NorFor: Ca MS à l'air
+VLCAD	name	de	NorFor: KAV lds	NorFor: KAK lufttrocken
+VLCAD	name	en	NorFor: KAV lds	NorFor: CEC air-dry
+VLCAD	name	fr	NorFor: KAV lds	NorFor: CEC MS à l'air
+VLCL	name	de	NorFor: Cl lds	NorFor: Cl lufttrocken
+VLCL	name	en	NorFor: Cl lds	NorFor: Cl air-dry
+VLCL	name	fr	NorFor: Cl lds	NorFor: Cl MS à l'air
+VLCO	name	de	NorFor: Co lds (mg)	NorFor: Co lufttrocken (mg)
+VLCO	name	en	NorFor: Co lds (mg)	NorFor: Co air-dry (mg)
+VLCO	name	fr	NorFor: Co lds (mg)	NorFor: Co MS à l'air (mg)
+VLCU	name	de	NorFor: Cu lds	NorFor: Cu lufttrocken
+VLCU	name	en	NorFor: Cu lds	NorFor: Cu air-dry
+VLCU	name	fr	NorFor: Cu lds	NorFor: Cu MS à l'air
+VLFE	name	de	NorFor: Fe lds	NorFor: Fe lufttrocken
+VLFE	name	en	NorFor: Fe lds	NorFor: Fe air-dry
+VLFE	name	fr	NorFor: Fe lds	NorFor: Fe MS à l'air
+VLFZ	name	de	Norfor: Formaldehydezuur (is altijd nul)	Norfor: Ameisensäure (immer null)
+VLFZ	name	en	Norfor: Formaldehydezuur (is altijd nul)	Norfor: Formic acid (always zero)
+VLFZ	name	fr	Norfor: Formaldehydezuur (is altijd nul)	Norfor: Acide formique (toujours zéro)
+VLI	name	de	NorFor: I lds	NorFor: I lufttrocken
+VLI	name	en	NorFor: I lds	NorFor: I air-dry
+VLI	name	fr	NorFor: I lds	NorFor: I MS à l'air
+VLK	name	de	NorFor: K lds	NorFor: K lufttrocken
+VLK	name	en	NorFor: K lds	NorFor: K air-dry
+VLK	name	fr	NorFor: K lds	NorFor: K MS à l'air
+VLLDS	name	de	Norfor: Torstof (lds)	Norfor: Trockensubstanz (lufttrocken)
+VLLDS	name	en	Norfor: Torstof (lds)	Norfor: Dry matter (air-dry)
+VLLDS	name	fr	Norfor: Torstof (lds)	Norfor: Matière sèche (à l'air)
+VLMG	name	de	NorFor: Mg lds	NorFor: Mg lufttrocken
+VLMG	name	en	NorFor: Mg lds	NorFor: Mg air-dry
+VLMG	name	fr	NorFor: Mg lds	NorFor: Mg MS à l'air
+VLMN	name	de	NorFor: Mn lds	NorFor: Mn lufttrocken
+VLMN	name	en	NorFor: Mn lds	NorFor: Mn air-dry
+VLMN	name	fr	NorFor: Mn lds	NorFor: Mn MS à l'air
+VLMO	name	de	NorFor: Mo lds	NorFor: Mo lufttrocken
+VLMO	name	en	NorFor: Mo lds	NorFor: Mo air-dry
+VLMO	name	fr	NorFor: Mo lds	NorFor: Mo MS à l'air
+VLMZ	name	de	Norfor: Melkzuur	Norfor: Milchsäure
+VLMZ	name	en	Norfor: Melkzuur	Norfor: Lactic acid
+VLMZ	name	fr	Norfor: Melkzuur	Norfor: Acide lactique
+VLNA	name	de	NorFor: Na lds	NorFor: Na lufttrocken
+VLNA	name	en	NorFor: Na lds	NorFor: Na air-dry
+VLNA	name	fr	NorFor: Na lds	NorFor: Na MS à l'air
+VLNO3	name	de	NorFor: NO3 lds	NorFor: NO3 lufttrocken
+VLNO3	name	en	NorFor: NO3 lds	NorFor: NO3 air-dry
+VLNO3	name	fr	NorFor: NO3 lds	NorFor: NO3 MS à l'air
+VLP	name	de	NorFor: P lds	NorFor: P lufttrocken
+VLP	name	en	NorFor: P lds	NorFor: P air-dry
+VLP	name	fr	NorFor: P lds	NorFor: P MS à l'air
+VLPZ	name	de	Norfor: Propionzuur	Norfor: Propionsäure
+VLPZ	name	en	Norfor: Propionzuur	Norfor: Propionic acid
+VLPZ	name	fr	Norfor: Propionzuur	Norfor: Acide propionique
+VLRC	name	de	Norfor: Ruwe celstof	Norfor: Rohfaser
+VLRC	name	en	Norfor: Ruwe celstof	Norfor: Crude fibre
+VLRC	name	fr	Norfor: Ruwe celstof	Norfor: Cellulose brute
+VLRE	name	de	NorFor: Ruw eiwit excl NH3N	NorFor: Rohprotein ohne NH3-N
+VLRE	name	en	NorFor: Ruw eiwit excl NH3N	NorFor: Crude protein excl. NH3-N
+VLRE	name	fr	NorFor: Ruw eiwit excl NH3N	NorFor: Protéines brutes hors NH3-N
+VLREI2	name	de	Norfor: Ruw eiwit + NH3in lds	Norfor: Rohprotein + NH3 in Lufttrockensubstanz
+VLREI2	name	en	Norfor: Ruw eiwit + NH3in lds	Norfor: Crude protein + NH3 in air-dry matter
+VLREI2	name	fr	Norfor: Ruw eiwit + NH3in lds	Norfor: Protéines brutes + NH3 dans la MS à l'air
+VLREIN	name	de	Norfor: Ruw eiwit totaal	Norfor: Rohprotein gesamt
+VLREIN	name	en	Norfor: Ruw eiwit totaal	Norfor: Crude protein total
+VLREIN	name	fr	Norfor: Ruw eiwit totaal	Norfor: Protéines brutes totales
+VLREST	name	de	Norfor: Restfractie	Norfor: Restfraktion
+VLREST	name	en	Norfor: Restfractie	Norfor: Residual fraction
+VLREST	name	fr	Norfor: Restfractie	Norfor: Fraction résiduelle
+VLRVET	name	de	Norfor: Ruw vet	Norfor: Rohfett
+VLRVET	name	en	Norfor: Ruw vet	Norfor: Crude fat
+VLRVET	name	fr	Norfor: Ruw vet	Norfor: Matières grasses brutes
+VLRVTH	name	de	Norfor: Ruw vet hydr	Norfor: Rohfett hydrolysiert
+VLRVTH	name	en	Norfor: Ruw vet hydr	Norfor: Crude fat hydrolysed
+VLRVTH	name	fr	Norfor: Ruw vet hydr	Norfor: Matières grasses brutes hydrolysées
+VLS	name	de	NorFor: S lds	NorFor: S lufttrocken
+VLS	name	en	NorFor: S lds	NorFor: S air-dry
+VLS	name	fr	NorFor: S lds	NorFor: S MS à l'air
+VLSE	name	de	NorFor: Se lds (mg)	NorFor: Se lufttrocken (mg)
+VLSE	name	en	NorFor: Se lds (mg)	NorFor: Se air-dry (mg)
+VLSE	name	fr	NorFor: Se lds (mg)	NorFor: Se MS à l'air (mg)
+VLSUIK	name	de	Norfor: Suiker	Norfor: Zucker
+VLSUIK	name	en	Norfor: Suiker	Norfor: Sugar
+VLSUIK	name	fr	Norfor: Suiker	Norfor: Sucres
+VLTOTZ	name	de	Norfor: Totaal zuren	Norfor: Gesamtsäuren
+VLTOTZ	name	en	Norfor: Totaal zuren	Norfor: Total acids
+VLTOTZ	name	fr	Norfor: Totaal zuren	Norfor: Acides totaux
+VLVCOS	name	de	Norfor: VCOS (= VCOS)	Norfor: VQOS (= VCOS)
+VLVCOS	name	en	Norfor: VCOS (= VCOS)	Norfor: OMD (= VCOS)
+VLVCOS	name	fr	Norfor: VCOS (= VCOS)	Norfor: dMO (= VCOS)
+VLZET	name	de	Norfor: Zetmeel	Norfor: Stärke
+VLZET	name	en	Norfor: Zetmeel	Norfor: Starch
+VLZET	name	fr	Norfor: Zetmeel	Norfor: Amidon
+VLZN	name	de	NorFor: Zn lds	NorFor: Zn lufttrocken
+VLZN	name	en	NorFor: Zn lds	NorFor: Zn air-dry
+VLZN	name	fr	NorFor: Zn lds	NorFor: Zn MS à l'air
+VP-NDF	name	de	NDF in product (krachtvoergrondst.)	NDF im Produkt (Kraftfutterkomponenten)
+VP-NDF	name	en	NDF in product (krachtvoergrondst.)	NDF in product (concentrate ingredients)
+VP-NDF	name	fr	NDF in product (krachtvoergrondst.)	NDF dans le produit (matières premières concentrés)
+VP-RAS	name	de	Ruw as in product (krachtvoergrondst.)	Rohasche im Produkt (Kraftfutterkomponenten)
+VP-RAS	name	en	Ruw as in product (krachtvoergrondst.)	Crude ash in product (concentrate ingredients)
+VP-RAS	name	fr	Ruw as in product (krachtvoergrondst.)	Cendres brutes dans le produit (matières premières concentrés)
+VP-RC	name	de	Ruwe celstof in product (krachtvoergrondst.)	Rohfaser im Produkt (Kraftfutterkomponenten)
+VP-RC	name	en	Ruwe celstof in product (krachtvoergrondst.)	Crude fibre in product (concentrate ingredients)
+VP-RC	name	fr	Ruwe celstof in product (krachtvoergrondst.)	Cellulose brute dans le produit (matières premières concentrés)
+VP-RE	name	de	Ruw eiwit in product (krachtvoergrondst.)	Rohprotein im Produkt (Kraftfutterkomponenten)
+VP-RE	name	en	Ruw eiwit in product (krachtvoergrondst.)	Crude protein in product (concentrate ingredients)
+VP-RE	name	fr	Ruw eiwit in product (krachtvoergrondst.)	Protéines brutes dans le produit (matières premières concentrés)
+VP-RVH	name	de	Ruw vet in product (krachtvoergrondst.)	Rohfett im Produkt (Kraftfutterkomponenten)
+VP-RVH	name	en	Ruw vet in product (krachtvoergrondst.)	Crude fat in product (concentrate ingredients)
+VP-RVH	name	fr	Ruw vet in product (krachtvoergrondst.)	Matières grasses brutes dans le produit (matières premières concentrés)
+VP-RVT	name	de	Ruw vet hydr in product (krachtvoergrondst.)	Rohfett hydrolysiert im Produkt (Kraftfutterkomponenten)
+VP-RVT	name	en	Ruw vet hydr in product (krachtvoergrondst.)	Crude fat hydrolysed in product (concentrate ingredients)
+VP-RVT	name	fr	Ruw vet hydr in product (krachtvoergrondst.)	Matières grasses brutes hydrolysées dans le produit (matières premières concentrés)
+VP-SUI	name	de	Suiker in product (krachtvoergrondst.)	Zucker im Produkt (Kraftfutterkomponenten)
+VP-SUI	name	en	Suiker in product (krachtvoergrondst.)	Sugar in product (concentrate ingredients)
+VP-SUI	name	fr	Suiker in product (krachtvoergrondst.)	Sucres dans le produit (matières premières concentrés)
+VP-ZET	name	de	Zetmeel in product (krachtvoergrondst.)	Stärke im Produkt (Kraftfutterkomponenten)
+VP-ZET	name	en	Zetmeel in product (krachtvoergrondst.)	Starch in product (concentrate ingredients)
+VP-ZET	name	fr	Zetmeel in product (krachtvoergrondst.)	Amidon dans le produit (matières premières concentrés)
+VPAATS	name	de	Nor rund: AAT product Stavanger	NO Rind: AAT Produkt Stavanger
+VPAATS	name	en	Nor rund: AAT product Stavanger	NO cattle: AAT product Stavanger
+VPAATS	name	fr	Nor rund: AAT product Stavanger	NO bovins: AAT produit Stavanger
+VPADF	name	de	ADF product	ADF Produkt
+VPADF	name	fr	ADF product	ADF produit
+VPADL	name	de	ADL product	ADL Produkt
+VPADL	name	fr	ADL product	ADL produit
+VPALBL	name	de	Partijber: Aantal balen/(kuil=1)	Partieberechnung: Anzahl Ballen/(Silo=1)
+VPALBL	name	en	Partijber: Aantal balen/(kuil=1)	Batch calculation: Number of bales/(clamp=1)
+VPALBL	name	fr	Partijber: Aantal balen/(kuil=1)	Calcul du lot: Nombre de balles/(silo=1)
+VPB	name	de	Partijber: Breedte	Partieberechnung: Breite
+VPB	name	en	Partijber: Breedte	Batch calculation: Width
+VPB	name	fr	Partijber: Breedte	Calcul du lot: Largeur
+VPBO	name	de	Borium product	Bor Produkt
+VPBO	name	en	Borium product	Boron product
+VPBO	name	fr	Borium product	Bore produit
+VPBYDD	name	de	Partijber: Bijpr.dichtheid drogestof	Partieberechnung: Nebenprodukt Dichte Trockensubstanz
+VPBYDD	name	en	Partijber: Bijpr.dichtheid drogestof	Batch calculation: By-product density dry matter
+VPBYDD	name	fr	Partijber: Bijpr.dichtheid drogestof	Calcul du lot: Densité du coproduit matière sèche
+VPBYDP	name	de	Partijber: Bijpr.dichtheid product	Partieberechnung: Nebenprodukt Dichte Produkt
+VPBYDP	name	en	Partijber: Bijpr.dichtheid product	Batch calculation: By-product density product
+VPBYDP	name	fr	Partijber: Bijpr.dichtheid product	Calcul du lot: Densité du coproduit produit
+VPBYDS	name	de	Bijpr.ds (defaultwaarde)	Nebenprodukt TS (Standardwert)
+VPBYDS	name	en	Bijpr.ds (defaultwaarde)	By-product DM (default value)
+VPBYDS	name	fr	Bijpr.ds (defaultwaarde)	Coproduit MS (valeur par défaut)
+VPBYM3	name	de	Partijber: Bijpr.inhoud	Partieberechnung: Nebenprodukt Inhalt
+VPBYM3	name	en	Partijber: Bijpr.inhoud	Batch calculation: By-product volume
+VPBYM3	name	fr	Partijber: Bijpr.inhoud	Calcul du lot: Volume du coproduit
+VPCA	name	de	Calcium product	Calcium Produkt
+VPCA	name	fr	Calcium product	Calcium produit
+VPCDGW	name	de	Partijber: gewascode bijgemengd product	Partieberechnung: Kulturcode beigemischtes Produkt
+VPCDGW	name	en	Partijber: gewascode bijgemengd product	Batch calculation: crop code of mixed-in product
+VPCDGW	name	fr	Partijber: gewascode bijgemengd product	Calcul du lot: code culture du produit ajouté
+VPCDMK	description	de	1 = gehakseld + aangereden met shovel, 2 = gehakseld materiaal, 3 = aangereden met shovel,	1 = gehäckselt + mit Radlader angefahren, 2 = gehäckseltes Material, 3 = mit Radlader angefahren
+VPCDMK	description	en	1 = gehakseld + aangereden met shovel, 2 = gehakseld materiaal, 3 = aangereden met shovel,	1 = chopped + brought in with a shovel, 2 = chopped material, 3 = brought in with a shovel
+VPCDMK	description	fr	1 = gehakseld + aangereden met shovel, 2 = gehakseld materiaal, 3 = aangereden met shovel,	1 = haché + apporté à la chargeuse, 2 = matériel haché, 3 = apporté à la chargeuse
+VPCDMK	name	de	Partijber: Methodekuilen (1-2-3)	Partieberechnung: Siliermethode (1-2-3)
+VPCDMK	name	en	Partijber: Methodekuilen (1-2-3)	Batch calculation: Ensiling method (1-2-3)
+VPCDMK	name	fr	Partijber: Methodekuilen (1-2-3)	Calcul du lot: Méthode d'ensilage (1-2-3)
+VPCDSK	description	de	1 = rijkuil, 2 = sleufsilo	1 = Feldmiete, 2 = Fahrsilo
+VPCDSK	description	en	1 = rijkuil, 2 = sleufsilo	1 = clamp, 2 = bunker silo
+VPCDSK	description	fr	1 = rijkuil, 2 = sleufsilo	1 = silo taupinière, 2 = silo couloir
+VPCDSK	name	de	Partijber: Soort kuil (1-2)	Partieberechnung: Siloart (1-2)
+VPCDSK	name	en	Partijber: Soort kuil (1-2)	Batch calculation: Type of clamp (1-2)
+VPCDSK	name	fr	Partijber: Soort kuil (1-2)	Calcul du lot: Type de silo (1-2)
+VPCDTV	name	de	Toevoegmiddel	Zusatzstoff
+VPCDTV	name	en	Toevoegmiddel	Additive
+VPCDTV	name	fr	Toevoegmiddel	Additif
+VPCDWK	description	de	1 = in een keer ingekuild, 2 = tegen elkaar ingekuild, 3 = over elkaar ingekuild	1 = in einem Durchgang einsiliert, 2 = aneinander einsiliert, 3 = übereinander einsiliert
+VPCDWK	description	en	1 = in een keer ingekuild, 2 = tegen elkaar ingekuild, 3 = over elkaar ingekuild	1 = ensiled in one go, 2 = ensiled against each other, 3 = ensiled on top of each other
+VPCDWK	description	fr	1 = in een keer ingekuild, 2 = tegen elkaar ingekuild, 3 = over elkaar ingekuild	1 = ensilé en une fois, 2 = ensilé côte à côte, 3 = ensilé en couches superposées
+VPCDWK	name	de	Partijber: Wijze inkuilen (over/tegen elkaar)	Partieberechnung: Art des Einsilierens (über-/aneinander)
+VPCDWK	name	en	Partijber: Wijze inkuilen (over/tegen elkaar)	Batch calculation: Ensiling method (over/against each other)
+VPCDWK	name	fr	Partijber: Wijze inkuilen (over/tegen elkaar)	Calcul du lot: Mode d'ensilage (superposé/accolé)
+VPCL	name	de	Chloor product	Chlor Produkt
+VPCL	name	en	Chloor product	Chlorine product
+VPCL	name	fr	Chloor product	Chlore produit
+VPCMDK	name	de	Partijber: Gronddek (0=nee, 5=ja)	Partieberechnung: Bodenabdeckung (0=nein, 5=ja)
+VPCMDK	name	en	Partijber: Gronddek (0=nee, 5=ja)	Batch calculation: Soil cover (0=no, 5=yes)
+VPCMDK	name	fr	Partijber: Gronddek (0=nee, 5=ja)	Calcul du lot: Couverture de terre (0=non, 5=oui)
+VPCO	name	de	Kobalt product	Kobalt Produkt
+VPCO	name	en	Kobalt product	Cobalt product
+VPCO	name	fr	Kobalt product	Cobalt produit
+VPCR	name	de	Chroom product	Chrom Produkt
+VPCR	name	en	Chroom product	Chromium product
+VPCR	name	fr	Chroom product	Chrome produit
+VPCU	name	de	Koper product	Kupfer Produkt
+VPCU	name	en	Koper product	Copper product
+VPCU	name	fr	Koper product	Cuivre produit
+VPDDVP	name	de	Dld paard: DunndarmVerd Rp Pferd product	DE Pferd: dünndarmverdauliches Rp Pferd Produkt
+VPDDVP	name	en	Dld paard: DunndarmVerd Rp Pferd product	DE horse: small intestine digestible CP horse product
+VPDDVP	name	fr	Dld paard: DunndarmVerd Rp Pferd product	DE cheval: MAT digestibles dans l'intestin grêle cheval produit
+VPDE	name	de	Den rund: Verteerbare Energie product	DK Rind: Verdauliche Energie Produkt
+VPDE	name	en	Den rund: Verteerbare Energie product	DK cattle: Digestible energy product
+VPDE	name	fr	Den rund: Verteerbare Energie product	DK bovins: Énergie digestible produit
+VPDEPF	name	de	DE-Pferd product	DE Pferd Produkt
+VPDEPF	name	en	DE-Pferd product	DE horse product
+VPDEPF	name	fr	DE-Pferd product	ED cheval produit
+VPDIAM	name	de	Partijber: Diameter	Partieberechnung: Durchmesser
+VPDIAM	name	en	Partijber: Diameter	Batch calculation: Diameter
+VPDIAM	name	fr	Partijber: Diameter	Calcul du lot: Diamètre
+VPDPPF	name	de	DP-Pferd product	DP Pferd Produkt
+VPDPPF	name	en	DP-Pferd product	DP horse product
+VPDPPF	name	fr	DP-Pferd product	DP cheval produit
+VPDS	name	de	Drogestof tbv samplinq	Trockensubstanz für Samplinq
+VPDS	name	en	Drogestof tbv samplinq	Dry matter for Samplinq
+VPDS	name	fr	Drogestof tbv samplinq	Matière sèche pour Samplinq
+VPDVE	name	de	DVE product	DVE Produkt
+VPDVE	name	fr	DVE product	DVE produit
+VPDVE7	name	de	DVE prd	DVE Produkt
+VPDVE7	name	en	DVE prd	DVE product
+VPDVE7	name	fr	DVE prd	DVE produit
+VPDVEP	name	de	DVE+ prd	DVE+ Produkt
+VPDVEP	name	en	DVE+ prd	DVE+ product
+VPDVEP	name	fr	DVE+ prd	DVE+ produit
+VPEW	name	de	EW prod.	EW Produkt
+VPEW	name	en	EW prod.	EW product
+VPEW	name	fr	EW prod.	EW produit
+VPFE	name	de	IJzer product	Eisen Produkt
+VPFE	name	en	IJzer product	Iron product
+VPFE	name	fr	IJzer product	Fer produit
+VPFEDK	name	de	FE(DK) product	FE(DK) Produkt
+VPFEDK	name	fr	FE(DK) product	FE(DK) produit
+VPFEM	name	de	FEM product (Optiko, RML)	FEM Produkt (Optiko, RML)
+VPFEM	name	fr	FEM product (Optiko, RML)	FEM produit (Optiko, RML)
+VPFEMS	name	de	FEM product (Stavanger)	FEM Produkt (Stavanger)
+VPFEMS	name	fr	FEM product (Stavanger)	FEM produit (Stavanger)
+VPFO72	name	de	FOSp 2u prd	FOSp 2 h Produkt
+VPFO72	name	en	FOSp 2u prd	FOSp 2h product
+VPFO72	name	fr	FOSp 2u prd	FOSp 2 h produit
+VPFOP2	name	de	FOSp+ 2u prd	FOSp+ 2 h Produkt
+VPFOP2	name	en	FOSp+ 2u prd	FOSp+ 2h product
+VPFOP2	name	fr	FOSp+ 2u prd	FOSp+ 2 h produit
+VPFOS	name	de	FOS (1991) product	FOS (1991) Produkt
+VPFOS	name	fr	FOS (1991) product	FOS (1991) produit
+VPFOS7	name	de	FOSp prd	FOSp Produkt
+VPFOS7	name	en	FOSp prd	FOSp product
+VPFOS7	name	fr	FOSp prd	FOSp produit
+VPFOSF	name	de	Partijber: Fosfor	Partieberechnung: Phosphor
+VPFOSF	name	en	Partijber: Fosfor	Batch calculation: Phosphorus
+VPFOSF	name	fr	Partijber: Fosfor	Calcul du lot: Phosphore
+VPFOSP	name	de	FOSp+ prd	FOSp+ Produkt
+VPFOSP	name	en	FOSp+ prd	FOSp+ product
+VPFOSP	name	fr	FOSp+ prd	FOSp+ produit
+VPGISN	name	de	Gisten	Hefen
+VPGISN	name	en	Gisten	Yeasts
+VPGISN	name	fr	Gisten	Levures
+VPGSKN	name	de	Gisten en schimmels	Hefen und Schimmelpilze
+VPGSKN	name	en	Gisten en schimmels	Yeasts and moulds
+VPGSKN	name	fr	Gisten en schimmels	Levures et moisissures
+VPH	name	de	Partijber: Hoogte	Partieberechnung: Höhe
+VPH	name	en	Partijber: Hoogte	Batch calculation: Height
+VPH	name	fr	Partijber: Hoogte	Calcul du lot: Hauteur
+VPI	name	de	Jodium product	Jod Produkt
+VPI	name	en	Jodium product	Iodine product
+VPI	name	fr	Jodium product	Iode produit
+VPK	name	de	Kali (kg)	Kali (kg)
+VPK	name	en	Kali (kg)	Potash (kg)
+VPK	name	fr	Kali (kg)	Potasse (kg)
+VPKA	name	de	Kalium product	Kalium Produkt
+VPKA	name	en	Kalium product	Potassium product
+VPKA	name	fr	Kalium product	Potassium produit
+VPKGFE	name	de	Totaal FE	FE gesamt
+VPKGFE	name	en	Totaal FE	Total FE
+VPKGFE	name	fr	Totaal FE	FE total
+VPKVEM	name	de	Partijber: KVEM	Partieberechnung: KVEM
+VPKVEM	name	en	Partijber: KVEM	Batch calculation: KVEM
+VPKVEM	name	fr	Partijber: KVEM	Calcul du lot: KVEM
+VPL	name	de	Partijber: Lengte	Partieberechnung: Länge
+VPL	name	en	Partijber: Lengte	Batch calculation: Length
+VPL	name	fr	Partijber: Lengte	Calcul du lot: Longueur
+VPLYFI	name	de	Darmvert. Lysine varkens (Fin) in product	Darmverdauliches Lysin Schweine (FI) im Produkt
+VPLYFI	name	en	Darmvert. Lysine varkens (Fin) in product	Intestinal digestible lysine pigs (FI) in product
+VPLYFI	name	fr	Darmvert. Lysine varkens (Fin) in product	Lysine digestible porcs (FI) dans le produit
+VPM3	name	de	Partijber: Inhoud	Partieberechnung: Inhalt
+VPM3	name	en	Partijber: Inhoud	Batch calculation: Volume
+VPM3	name	fr	Partijber: Inhoud	Calcul du lot: Volume
+VPM3DS	name	de	Partijber: DichthDS	Partieberechnung: Dichte TS
+VPM3DS	name	en	Partijber: DichthDS	Batch calculation: Density DM
+VPM3DS	name	fr	Partijber: DichthDS	Calcul du lot: Densité MS
+VPM3PD	name	de	Partijber: DichthPrd	Partieberechnung: Dichte Produkt
+VPM3PD	name	en	Partijber: DichthPrd	Batch calculation: Density product
+VPM3PD	name	fr	Partijber: DichthPrd	Calcul du lot: Densité produit
+VPMCFI	name	de	Darmvert. Meth+Cyst varkens (Fin) in product	Darmverdauliches Met+Cys Schweine (FI) im Produkt
+VPMCFI	name	en	Darmvert. Meth+Cyst varkens (Fin) in product	Intestinal digestible Met+Cys pigs (FI) in product
+VPMCFI	name	fr	Darmvert. Meth+Cyst varkens (Fin) in product	Met+Cys digestibles porcs (FI) dans le produit
+VPME	name	de	ME product	ME Produkt
+VPME	name	fr	ME product	EM produit
+VPMEDK	name	de	Den rund: Metaboliseerbare Energie product	DK Rind: Umsetzbare Energie Produkt
+VPMEDK	name	en	Den rund: Metaboliseerbare Energie product	DK cattle: Metabolisable energy product
+VPMEDK	name	fr	Den rund: Metaboliseerbare Energie product	DK bovins: Énergie métabolisable produit
+VPMEE	name	de	ME ELOS prd	ME ELOS Produkt
+VPMEE	name	en	ME ELOS prd	ME ELOS product
+VPMEE	name	fr	ME ELOS prd	EM ELOS produit
+VPMENL	name	de	Ned rund: Metaboliseerbare Energie product	NL Rind: Umsetzbare Energie Produkt
+VPMENL	name	en	Ned rund: Metaboliseerbare Energie product	NL cattle: Metabolisable energy product
+VPMENL	name	fr	Ned rund: Metaboliseerbare Energie product	NL bovins: Énergie métabolisable produit
+VPMESP	name	de	Zwe paard: ME häst in product	SE Pferd: ME Pferd im Produkt
+VPMESP	name	en	Zwe paard: ME häst in product	SE horse: ME horse in product
+VPMESP	name	fr	Zwe paard: ME häst in product	SE cheval: EM cheval dans le produit
+VPMESW	name	de	ME-Schweine Produkt	ME Schweine Produkt
+VPMESW	name	en	ME-Schweine Produkt	ME pigs product
+VPMESW	name	fr	ME-Schweine Produkt	EM porcs produit
+VPMG	name	de	Magnesium product	Magnesium Produkt
+VPMG	name	fr	Magnesium product	Magnésium produit
+VPMN	name	de	Mangaan product	Mangan Produkt
+VPMN	name	en	Mangaan product	Manganese product
+VPMN	name	fr	Mangaan product	Manganèse produit
+VPMO	name	de	Molybdeen product	Molybdän Produkt
+VPMO	name	en	Molybdeen product	Molybdenum product
+VPMO	name	fr	Molybdeen product	Molybdène produit
+VPN	name	de	Partijber: Stikstof	Partieberechnung: Stickstoff
+VPN	name	en	Partijber: Stikstof	Batch calculation: Nitrogen
+VPN	name	fr	Partijber: Stikstof	Calcul du lot: Azote
+VPNA	name	de	Natrium product	Natrium Produkt
+VPNA	name	en	Natrium product	Sodium product
+VPNA	name	fr	Natrium product	Sodium produit
+VPNDF	name	de	NDF product	NDF Produkt
+VPNDF	name	fr	NDF product	NDF produit
+VPNEG1	name	de	NEGrowth 1x USA product	NEGrowth 1x USA Produkt
+VPNEG1	name	fr	NEGrowth 1x USA product	ENcroissance 1x USA produit
+VPNEL	name	de	NEL (MJ) product	NEL (MJ) Produkt
+VPNEL	name	fr	NEL (MJ) product	ENL (MJ) produit
+VPNEL1	name	de	NELact 1x USA product	NELact 1x USA Produkt
+VPNEL1	name	fr	NELact 1x USA product	ENlact 1x USA produit
+VPNELE	name	de	NEL ELOS prd	NEL ELOS Produkt
+VPNELE	name	en	NEL ELOS prd	NEL ELOS product
+VPNELE	name	fr	NEL ELOS prd	ENL ELOS produit
+VPNELU	name	de	NELact 3x USA product	NELact 3x USA Produkt
+VPNELU	name	fr	NELact 3x USA product	ENlact 3x USA produit
+VPNEM1	name	de	NEMaint 1x USA product	NEMaint 1x USA Produkt
+VPNEM1	name	fr	NEMaint 1x USA product	ENentretien 1x USA produit
+VPNEUG	name	de	NEGrowth 3x USA product	NEGrowth 3x USA Produkt
+VPNEUG	name	fr	NEGrowth 3x USA product	ENcroissance 3x USA produit
+VPNEUM	name	de	NEMaint 3x USA product	NEMaint 3x USA Produkt
+VPNEUM	name	fr	NEMaint 3x USA product	ENentretien 3x USA produit
+VPNO3	name	de	Nitraat product	Nitrat Produkt
+VPNO3	name	en	Nitraat product	Nitrate product
+VPNO3	name	fr	Nitraat product	Nitrate produit
+VPNVC	name	de	NEL-VC product	NEL-VC Produkt
+VPNVC	name	fr	NEL-VC product	ENL-VC produit
+VPNXP	name	de	nXP product	nXP Produkt
+VPNXP	name	fr	nXP product	nXP produit
+VPNXPE	name	de	NXP ELOS prd	NXP ELOS Produkt
+VPNXPE	name	en	NXP ELOS prd	NXP ELOS product
+VPNXPE	name	fr	NXP ELOS prd	NXP ELOS produit
+VPOE72	name	de	OEB 2u prd	OEB 2 h Produkt
+VPOE72	name	en	OEB 2u prd	OEB 2h product
+VPOE72	name	fr	OEB 2u prd	OEB 2 h produit
+VPOEB	name	de	OEB (1991) product	OEB (1991) Produkt
+VPOEB	name	fr	OEB (1991) product	OEB (1991) produit
+VPOEB7	name	de	OEB prd	OEB Produkt
+VPOEB7	name	en	OEB prd	OEB product
+VPOEB7	name	fr	OEB prd	OEB produit
+VPOEBP	name	de	OEB+ prd	OEB+ Produkt
+VPOEBP	name	en	OEB+ prd	OEB+ product
+VPOEBP	name	fr	OEB+ prd	OEB+ produit
+VPOELH	name	de	OE Leghennen product	OE Legehennen Produkt
+VPOELH	name	en	OE Leghennen product	OE laying hens product
+VPOELH	name	fr	OE Leghennen product	OE poules pondeuses produit
+VPOEP2	name	de	OEB+ 2u prd	OEB+ 2 h Produkt
+VPOEP2	name	en	OEB+ 2u prd	OEB+ 2h product
+VPOEP2	name	fr	OEB+ 2u prd	OEB+ 2 h produit
+VPOEPL	name	de	OE Pluimvee product	OE Geflügel Produkt
+VPOEPL	name	en	OE Pluimvee product	OE poultry product
+VPOEPL	name	fr	OE Pluimvee product	OE volailles produit
+VPOESK	name	de	OE Slachtkuikens product	OE Masthähnchen Produkt
+VPOESK	name	en	OE Slachtkuikens product	OE broilers product
+VPOESK	name	fr	OE Slachtkuikens product	OE poulets de chair produit
+VPOEW	name	de	Buffer oplosbr eiwit	Pufferlösliches Protein
+VPOEW	name	en	Buffer oplosbr eiwit	Buffer-soluble protein
+VPOEW	name	fr	Buffer oplosbr eiwit	Protéines solubles dans le tampon
+VPP	name	de	Fosfaat (kg)	Phosphat (kg)
+VPP	name	en	Fosfaat (kg)	Phosphate (kg)
+VPP	name	fr	Fosfaat (kg)	Phosphate (kg)
+VPPBVS	name	de	Nor rund: PBV product Stavanger	NO Rind: PBV Produkt Stavanger
+VPPBVS	name	en	Nor rund: PBV product Stavanger	NO cattle: PBV product Stavanger
+VPPBVS	name	fr	Nor rund: PBV product Stavanger	NO bovins: PBV produit Stavanger
+VPPHOS	name	de	Fosfor product	Phosphor Produkt
+VPPHOS	name	en	Fosfor product	Phosphorus product
+VPPHOS	name	fr	Fosfor product	Phosphore produit
+VPRAS	name	de	RAS product	RAS Produkt
+VPRAS	name	fr	RAS product	RAS produit
+VPRASP	name	de	Partijber: Ruw as totaal	Partieberechnung: Rohasche gesamt
+VPRASP	name	en	Partijber: Ruw as totaal	Batch calculation: Crude ash total
+VPRASP	name	fr	Partijber: Ruw as totaal	Calcul du lot: Cendres brutes totales
+VPRC	name	de	Ruwe celstof product	Rohfaser Produkt
+VPRC	name	en	Ruwe celstof product	Crude fibre product
+VPRC	name	fr	Ruwe celstof product	Cellulose brute produit
+VPRE	name	de	Ruw eiwit product	Rohprotein Produkt
+VPRE	name	en	Ruw eiwit product	Crude protein product
+VPRE	name	fr	Ruw eiwit product	Protéines brutes produit
+VPREI2	name	de	RE incl NH3-N product	Rp inkl. NH3-N Produkt
+VPREI2	name	en	RE incl NH3-N product	CP incl. NH3-N product
+VPREI2	name	fr	RE incl NH3-N product	MAT y compris NH3-N produit
+VPREIN	name	de	RE totaal product	Rp gesamt Produkt
+VPREIN	name	en	RE totaal product	CP total product
+VPREIN	name	fr	RE totaal product	MAT totales produit
+VPREIW	name	de	Partijber: Ruw eiwit	Partieberechnung: Rohprotein
+VPREIW	name	en	Partijber: Ruw eiwit	Batch calculation: Crude protein
+VPREIW	name	fr	Partijber: Ruw eiwit	Calcul du lot: Protéines brutes
+VPREOpct	name	de	Oplosbaar eiwit tbv samplinq	Lösliches Protein für Samplinq
+VPREOpct	name	en	Oplosbaar eiwit tbv samplinq	Soluble protein for Samplinq
+VPREOpct	name	fr	Oplosbaar eiwit tbv samplinq	Protéines solubles pour Samplinq
+VPRNB	name	de	RNB product (0 decimalen)	RNB Produkt (0 Dezimalstellen)
+VPRNB	name	en	RNB product (0 decimalen)	RNB product (0 decimals)
+VPRNB	name	fr	RNB product (0 decimalen)	RNB produit (0 décimale)
+VPRNB1	name	de	RNB product (1 decimaal)	RNB Produkt (1 Dezimalstelle)
+VPRNB1	name	en	RNB product (1 decimaal)	RNB product (1 decimal)
+VPRNB1	name	fr	RNB product (1 decimaal)	RNB produit (1 décimale)
+VPRNBE	name	de	RNB ELOS prd	RNB ELOS Produkt
+VPRNBE	name	en	RNB ELOS prd	RNB ELOS product
+VPRNBE	name	fr	RNB ELOS prd	RNB ELOS produit
+VPRPSM	name	de	Zwe paard: VRE häst in prd	SE Pferd: vRp Pferd im Produkt
+VPRPSM	name	en	Zwe paard: VRE häst in prd	SE horse: DCP horse in product
+VPRPSM	name	fr	Zwe paard: VRE häst in prd	SE cheval: MAT digestibles cheval dans le produit
+VPRVET	name	de	Ruw vet product	Rohfett Produkt
+VPRVET	name	en	Ruw vet product	Crude fat product
+VPRVET	name	fr	Ruw vet product	Matières grasses brutes produit
+VPRVHN	name	de	Ruw vet na hydrolyse in product NIRS	Rohfett nach Hydrolyse im Produkt NIRS
+VPRVHN	name	en	Ruw vet na hydrolyse in product NIRS	Crude fat after hydrolysis in product NIRS
+VPRVHN	name	fr	Ruw vet na hydrolyse in product NIRS	Matières grasses brutes après hydrolyse dans le produit NIRS
+VPRVTH	name	de	Ruw vet na hydrolyse product	Rohfett nach Hydrolyse Produkt
+VPRVTH	name	en	Ruw vet na hydrolyse product	Crude fat after hydrolysis product
+VPRVTH	name	fr	Ruw vet na hydrolyse product	Matières grasses brutes après hydrolyse produit
+VPS	name	de	Zwavel product	Schwefel Produkt
+VPS	name	en	Zwavel product	Sulphur product
+VPS	name	fr	Zwavel product	Soufre produit
+VPSCHN	name	de	Schimmels	Schimmelpilze
+VPSCHN	name	en	Schimmels	Moulds
+VPSCHN	name	fr	Schimmels	Moisissures
+VPSDVE	name	de	SDVE product	SDVE Produkt
+VPSDVE	name	fr	SDVE product	SDVE produit
+VPSE	name	de	Selenium product	Selen Produkt
+VPSE	name	fr	Selenium product	Sélénium produit
+VPSOEB	name	de	SOEB product	SOEB Produkt
+VPSOEB	name	fr	SOEB product	SOEB produit
+VPSUIK	name	de	Suiker product	Zucker Produkt
+VPSUIK	name	en	Suiker product	Sugar product
+VPSUIK	name	fr	Suiker product	Sucres produit
+VPTHFI	name	de	Darmvert. Threonine varkens (Fin) in product	Darmverdauliches Threonin Schweine (FI) im Produkt
+VPTHFI	name	en	Darmvert. Threonine varkens (Fin) in product	Intestinal digestible threonine pigs (FI) in product
+VPTHFI	name	fr	Darmvert. Threonine varkens (Fin) in product	Thréonine digestible porcs (FI) dans le produit
+VPTNBD	name	de	Partijber: Bijmenging (ton ds)	Partieberechnung: Beimischung (t TS)
+VPTNBD	name	en	Partijber: Bijmenging (ton ds)	Batch calculation: Admixture (t DM)
+VPTNBD	name	fr	Partijber: Bijmenging (ton ds)	Calcul du lot: Mélange ajouté (t MS)
+VPTNBM	name	de	Partijber: Bijmenging (ton pr)	Partieberechnung: Beimischung (t Produkt)
+VPTNBM	name	en	Partijber: Bijmenging (ton pr)	Batch calculation: Admixture (t product)
+VPTNBM	name	fr	Partijber: Bijmenging (ton pr)	Calcul du lot: Mélange ajouté (t produit)
+VPTNDS	name	de	Partijber: Ton drogestof	Partieberechnung: Tonnen Trockensubstanz
+VPTNDS	name	en	Partijber: Ton drogestof	Batch calculation: Tonnes of dry matter
+VPTNDS	name	fr	Partijber: Ton drogestof	Calcul du lot: Tonnes de matière sèche
+VPTNK	name	de	Kali per ton	Kali pro Tonne
+VPTNK	name	en	Kali per ton	Potash per tonne
+VPTNK	name	fr	Kali per ton	Potasse par tonne
+VPTNN	name	de	Stikstof per ton	Stickstoff pro Tonne
+VPTNN	name	en	Stikstof per ton	Nitrogen per tonne
+VPTNN	name	fr	Stikstof per ton	Azote par tonne
+VPTNP	name	de	Fosfaat per ton	Phosphat pro Tonne
+VPTNP	name	en	Fosfaat per ton	Phosphate per tonne
+VPTNP	name	fr	Fosfaat per ton	Phosphate par tonne
+VPTNPD	name	de	Hoeveelheid volgens opgave (ton)	Menge laut Angabe (t)
+VPTNPD	name	en	Hoeveelheid volgens opgave (ton)	Quantity as stated (t)
+VPTNPD	name	fr	Hoeveelheid volgens opgave (ton)	Quantité déclarée (t)
+VPTNPR	name	de	Partijber: Ton product	Partieberechnung: Tonnen Produkt
+VPTNPR	name	en	Partijber: Ton product	Batch calculation: Tonnes of product
+VPTNPR	name	fr	Partijber: Ton product	Calcul du lot: Tonnes de produit
+VPUDP	name	de	UDP product	UDP Produkt
+VPUDP	name	fr	UDP product	UDP produit
+VPVCHT	name	de	Vocht tbv samplinq	Feuchte für Samplinq
+VPVCHT	name	en	Vocht tbv samplinq	Moisture for Samplinq
+VPVCHT	name	fr	Vocht tbv samplinq	Humidité pour Samplinq
+VPVCOS	name	de	Vert.coëf.Org.Stof tbv Samplinq	Verdaulichkeit organische Substanz für Samplinq
+VPVCOS	name	en	Vert.coëf.Org.Stof tbv Samplinq	Organic matter digestibility for Samplinq
+VPVCOS	name	fr	Vert.coëf.Org.Stof tbv Samplinq	Digestibilité de la matière organique pour Samplinq
+VPVEM	name	de	VEM product	VEM Produkt
+VPVEM	name	fr	VEM product	VEM produit
+VPVEP	name	de	EWpa product	EWpa Produkt
+VPVEP	name	fr	EWpa product	EWpa produit
+VPVEVI	name	de	VEVI product	VEVI Produkt
+VPVEVI	name	fr	VEVI product	VEVI produit
+VPVM22	name	de	Ned rund: Voeder Eenheid Melk 2022 in product	NL Rind: Futtereinheit Milch 2022 im Produkt
+VPVM22	name	en	Ned rund: Voeder Eenheid Melk 2022 in product	NL cattle: Feed unit milk 2022 in product
+VPVM22	name	fr	Ned rund: Voeder Eenheid Melk 2022 in product	NL bovins: Unité fourragère lait 2022 dans le produit
+VPVOS	name	de	VOS product	VOS Produkt
+VPVOS	name	fr	VOS product	VOS produit
+VPVPDE	name	de	DE paard product	DE Pferd Produkt
+VPVPDE	name	en	DE paard product	DE horse product
+VPVPDE	name	fr	DE paard product	ED cheval produit
+VPVREP	name	de	VREp product	VREp Produkt
+VPVREP	name	fr	VREp product	VREp produit
+VPZET	name	de	Zetmeel product	Stärke Produkt
+VPZET	name	en	Zetmeel product	Starch product
+VPZET	name	fr	Zetmeel product	Amidon produit
+VPZN	name	de	Zink product	Zink Produkt
+VPZN	name	en	Zink product	Zinc product
+VPZN	name	fr	Zink product	Zinc produit
+VZSFAT	name	de	Som Fatty Acids	Summe Fettsäuren
+VZSFAT	name	en	Som Fatty Acids	Sum of fatty acids
+VZSFAT	name	fr	Som Fatty Acids	Somme des acides gras

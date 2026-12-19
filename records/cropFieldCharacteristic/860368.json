@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860368",
-    "name": "Vorstbescherming voet vd hoop",
+    "name": "Frost protection at foot of the heap",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vorstbescherming voet vd hoop"
+      },
+      {
+        "lang": "de",
+        "name": "Frostschutz am Fuß der Miete"
+      },
+      {
+        "lang": "fr",
+        "name": "Protection contre le gel au pied du tas"
       }
     ],
     "thirdPartyIds": [

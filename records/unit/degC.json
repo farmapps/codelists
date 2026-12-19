@@ -8,6 +8,14 @@
       {
         "lang": "nl",
         "name": "graden Celcius"
+      },
+      {
+        "lang": "de",
+        "name": "Grad Celsius"
+      },
+      {
+        "lang": "fr",
+        "name": "degré Celsius"
       }
     ],
     "thirdPartyIds": [

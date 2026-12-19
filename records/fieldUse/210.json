@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "210",
-    "name": "Pootgoed NAK",
+    "name": "Seed potatoes NAK",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Pootgoed NAK"
+      },
+      {
+        "lang": "de",
+        "name": "Pflanzkartoffeln NAK"
+      },
+      {
+        "lang": "fr",
+        "name": "Plants de pomme de terre NAK"
       }
     ],
     "thirdPartyIds": [

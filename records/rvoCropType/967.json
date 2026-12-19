@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "967",
-    "name": "Gladiool, overige bloemkwekerijgewassen",
+    "name": "Gladiolus, other floriculture crops",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gladiool, overige bloemkwekerijgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Gladiole, sonstige Blumenkulturen"
+      },
+      {
+        "lang": "fr",
+        "name": "Glaïeul, autres cultures florales"
       }
     ],
     "thirdPartyIds": [

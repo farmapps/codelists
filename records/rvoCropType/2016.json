@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2016",
-    "name": "Aardappelen, poot TBM",
+    "name": "Potatoes, seed TBM",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aardappelen, poot TBM"
+      },
+      {
+        "lang": "de",
+        "name": "Kartoffeln, Pflanz- TBM"
+      },
+      {
+        "lang": "fr",
+        "name": "Pommes de terre, plants TBM"
       }
     ],
     "thirdPartyIds": [

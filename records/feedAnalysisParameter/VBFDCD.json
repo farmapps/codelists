@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBFDCD",
-    "name": "NorFor: Scandinavische voedermiddelcode",
+    "name": "NorFor: Scandinavian feed code",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NorFor: Scandinavische voedermiddelcode"
+      },
+      {
+        "lang": "de",
+        "name": "NorFor: Skandinavischer Futtermittelcode"
+      },
+      {
+        "lang": "fr",
+        "name": "NorFor: Code d'aliment scandinave"
       }
     ],
     "thirdPartyIds": [

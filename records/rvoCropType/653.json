@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "653",
-    "name": "Teunisbloem",
+    "name": "Evening primrose",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Teunisbloem"
+      },
+      {
+        "lang": "de",
+        "name": "Nachtkerze"
+      },
+      {
+        "lang": "fr",
+        "name": "Onagre"
       }
     ],
     "thirdPartyIds": [

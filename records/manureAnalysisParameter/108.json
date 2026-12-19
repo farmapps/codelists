@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "108",
-    "name": "Kali",
+    "name": "Potash",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kali"
+      },
+      {
+        "lang": "de",
+        "name": "Kali"
+      },
+      {
+        "lang": "fr",
+        "name": "Potasse"
       }
     ],
     "thirdPartyIds": [

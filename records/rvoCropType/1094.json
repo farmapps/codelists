@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1094",
-    "name": "Vaste planten, pot- en containerteelt",
+    "name": "Perennials, pot and container cultivation",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vaste planten, pot- en containerteelt"
+      },
+      {
+        "lang": "de",
+        "name": "Stauden, Topf- und Containerkultur"
+      },
+      {
+        "lang": "fr",
+        "name": "Plantes vivaces, culture en pots et conteneurs"
       }
     ],
     "thirdPartyIds": [

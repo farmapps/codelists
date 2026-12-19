@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "154",
-    "name": "Wachtbed",
+    "name": "Holding bed",
     "added": "2016-06-25T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Wachtbed"
+      },
+      {
+        "lang": "de",
+        "name": "Wartebeet"
       },
       {
         "lang": "fr",

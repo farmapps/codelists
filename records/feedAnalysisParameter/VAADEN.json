@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAADEN",
-    "name": "ADF onoplosbaar eiwit NIRS",
+    "name": "ADF insoluble protein NIRS",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "ADF onoplosbaar eiwit NIRS"
+      },
+      {
+        "lang": "de",
+        "name": "ADF-unlösliches Protein NIRS"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines insolubles ADF NIRS"
       }
     ],
     "thirdPartyIds": [

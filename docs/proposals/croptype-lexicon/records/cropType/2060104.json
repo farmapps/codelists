@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "2060104",
     "name": "Pickled",
+    "description": "Production purpose CL251=183",
     "added": "2017-12-20T00:00:00Z",
     "modified": "2024-02-09T00:00:00Z",
     "deleted": "2018-04-15T00:00:00Z",
@@ -13,8 +14,14 @@
         "description": "teeltdoel CL251=183"
       },
       {
+        "lang": "de",
+        "name": "Perlzwiebel",
+        "description": "Anbauzweck CL251=183"
+      },
+      {
         "lang": "fr",
-        "name": "Picklers"
+        "name": "Picklers",
+        "description": "Destination CL251=183"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBRP_A",
-    "name": "Dld EiwFract: RpFraktionierung.A",
+    "name": "DE protein fractions: Rp fractionation A",
     "added": "2018-09-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld EiwFract: RpFraktionierung.A"
+      },
+      {
+        "lang": "de",
+        "name": "DE Proteinfraktionen: Rp-Fraktionierung A"
+      },
+      {
+        "lang": "fr",
+        "name": "DE fractions protéiques: Fractionnement Rp A"
       }
     ],
     "thirdPartyIds": [

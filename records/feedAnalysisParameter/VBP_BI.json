@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBP_BI",
-    "name": "Beschikbaar fosfor Index",
+    "name": "Available phosphorus index",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Beschikbaar fosfor Index"
+      },
+      {
+        "lang": "de",
+        "name": "Index verfügbarer Phosphor"
+      },
+      {
+        "lang": "fr",
+        "name": "Indice phosphore disponible"
       }
     ],
     "thirdPartyIds": [

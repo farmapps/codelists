@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2026",
-    "name": "Braak, met bos (SBL-regeling na 28 juni 1995)",
+    "name": "Fallow, with forest (SBL scheme after 28 June 1995)",
     "added": "2006-01-01T00:00:00Z",
     "deleted": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Braak, met bos (SBL-regeling na 28 juni 1995)"
+      },
+      {
+        "lang": "de",
+        "name": "Brache, mit Wald (SBL-Regelung nach 28. Juni 1995)"
+      },
+      {
+        "lang": "fr",
+        "name": "Jachère boisée (régime SBL après le 28 juin 1995)"
       }
     ],
     "thirdPartyIds": [

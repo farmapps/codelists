@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "346",
-    "name": "H-bezetting",
+    "name": "H saturation",
     "added": "2015-11-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "H-bezetting"
+      },
+      {
+        "lang": "de",
+        "name": "H-Belegung"
+      },
+      {
+        "lang": "fr",
+        "name": "Saturation en H"
       }
     ],
     "thirdPartyIds": [

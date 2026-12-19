@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "330",
-    "name": "C/S-ratio",
+    "name": "C/S ratio",
     "added": "2015-11-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C/S-ratio"
+      },
+      {
+        "lang": "de",
+        "name": "C/S-Verhältnis"
+      },
+      {
+        "lang": "fr",
+        "name": "Rapport C/S"
       }
     ],
     "thirdPartyIds": [

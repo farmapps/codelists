@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "253",
-    "name": "Grasdrogen",
+    "name": "Grass drying",
     "added": "2021-01-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Grasdrogen"
+      },
+      {
+        "lang": "de",
+        "name": "Grastrocknung"
       },
       {
         "lang": "fr",

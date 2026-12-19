@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VP-RE",
-    "name": "Ruw eiwit in product (krachtvoergrondst.)",
+    "name": "Crude protein in product (concentrate ingredients)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruw eiwit in product (krachtvoergrondst.)"
+      },
+      {
+        "lang": "de",
+        "name": "Rohprotein im Produkt (Kraftfutterkomponenten)"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines brutes dans le produit (matières premières concentrés)"
       }
     ],
     "thirdPartyIds": [

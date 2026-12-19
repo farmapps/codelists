@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KADMS",
-    "name": "Dierlijk mat.: sediment",
+    "name": "Animal material: sediment",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dierlijk mat.: sediment"
+      },
+      {
+        "lang": "de",
+        "name": "Tierisches Material: Sediment"
+      },
+      {
+        "lang": "fr",
+        "name": "Matériel animal : sédiment"
       }
     ],
     "thirdPartyIds": [

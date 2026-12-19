@@ -2,11 +2,19 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VASI",
-    "name": "Silicium (mg/kg)",
+    "name": "Silicon (mg/kg)",
     "added": "2026-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
+        "name": "Silicium (mg/kg)"
+      },
+      {
+        "lang": "de",
+        "name": "Silizium (mg/kg)"
+      },
+      {
+        "lang": "fr",
         "name": "Silicium (mg/kg)"
       }
     ],

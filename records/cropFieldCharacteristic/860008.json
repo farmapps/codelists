@@ -2,7 +2,7 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860008",
-    "name": "Onderzoeksnummer mestonderzoek",
+    "name": "Manure analysis number",
     "added": "2022-03-29T00:00:00Z",
     "modified": "2022-12-12T00:00:00Z",
     "deleted": "2022-04-06T00:00:00Z",
@@ -10,6 +10,14 @@
       {
         "lang": "nl",
         "name": "Onderzoeksnummer mestonderzoek"
+      },
+      {
+        "lang": "de",
+        "name": "Nummer der Wirtschaftsdüngeruntersuchung"
+      },
+      {
+        "lang": "fr",
+        "name": "Numéro d'analyse d'effluents"
       }
     ],
     "thirdPartyIds": [

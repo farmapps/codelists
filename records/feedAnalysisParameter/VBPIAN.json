@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPIAN",
-    "name": "Fra rund: PDIA",
+    "name": "FR cattle: PDIA",
     "added": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fra rund: PDIA"
+      },
+      {
+        "lang": "de",
+        "name": "FR Rind: PDIA"
+      },
+      {
+        "lang": "fr",
+        "name": "FR bovins: PDIA"
       }
     ],
     "thirdPartyIds": [

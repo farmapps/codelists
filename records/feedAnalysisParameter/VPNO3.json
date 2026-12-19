@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPNO3",
-    "name": "Nitraat product",
+    "name": "Nitrate product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Nitraat product"
+      },
+      {
+        "lang": "de",
+        "name": "Nitrat Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Nitrate produit"
       }
     ],
     "thirdPartyIds": [

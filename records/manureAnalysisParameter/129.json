@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "129",
-    "name": "Borium (B)",
+    "name": "Boron (B)",
     "added": "2021-02-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Borium (B)"
+      },
+      {
+        "lang": "de",
+        "name": "Bor (B)"
+      },
+      {
+        "lang": "fr",
+        "name": "Bore (B)"
       }
     ],
     "thirdPartyIds": [

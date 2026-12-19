@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "WI",
-    "name": "Wikke",
+    "name": "Vetch",
     "added": "2025-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Wikke"
+      },
+      {
+        "lang": "de",
+        "name": "Wicke"
+      },
+      {
+        "lang": "fr",
+        "name": "Vesce"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1016",
-    "name": "Kuifhyacint, overige bloemkwekerijgewassen",
+    "name": "Tassel hyacinth, other floriculture crops",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kuifhyacint, overige bloemkwekerijgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Schopfige Traubenhyazinthe, sonstige Blumenkulturen"
+      },
+      {
+        "lang": "fr",
+        "name": "Muscari à toupet, autres cultures florales"
       }
     ],
     "thirdPartyIds": [

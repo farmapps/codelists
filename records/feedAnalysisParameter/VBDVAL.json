@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDVAL",
-    "name": "Ned rund: Darmverteerbr lysine",
+    "name": "NL cattle: Intestinal digestible lysine",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: Darmverteerbr lysine"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: Darmverdauliches Lysin"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: Lysine digestible dans l'intestin"
       }
     ],
     "thirdPartyIds": [

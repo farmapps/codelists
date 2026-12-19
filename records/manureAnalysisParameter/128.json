@@ -2,11 +2,19 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "128",
-    "name": "Silicium (SiO2)",
+    "name": "Silicon (SiO2)",
     "added": "2021-02-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
+        "name": "Silicium (SiO2)"
+      },
+      {
+        "lang": "de",
+        "name": "Silizium (SiO2)"
+      },
+      {
+        "lang": "fr",
         "name": "Silicium (SiO2)"
       }
     ],

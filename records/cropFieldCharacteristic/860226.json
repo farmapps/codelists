@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860226",
-    "name": "Datum gewas gesloten",
+    "name": "Date crop closed",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Datum gewas gesloten"
+      },
+      {
+        "lang": "de",
+        "name": "Datum Reihenschluss"
+      },
+      {
+        "lang": "fr",
+        "name": "Date de fermeture du couvert"
       }
     ],
     "thirdPartyIds": [

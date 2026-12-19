@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBVEMZ",
-    "name": "Ned rund: VEM excl. Zand",
+    "name": "NL cattle: VEM excl. sand",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: VEM excl. Zand"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: VEM ohne Sand"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: VEM hors sable"
       }
     ],
     "thirdPartyIds": [

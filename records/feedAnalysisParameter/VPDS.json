@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPDS",
-    "name": "Drogestof tbv samplinq",
+    "name": "Dry matter for Samplinq",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Drogestof tbv samplinq"
+      },
+      {
+        "lang": "de",
+        "name": "Trockensubstanz für Samplinq"
+      },
+      {
+        "lang": "fr",
+        "name": "Matière sèche pour Samplinq"
       }
     ],
     "thirdPartyIds": [

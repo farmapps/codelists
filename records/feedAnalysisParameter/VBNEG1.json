@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNEG1",
-    "name": "NEGrowth 1x USA DS",
+    "name": "NEGrowth 1x USA DM",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NEGrowth 1x USA DS"
+      },
+      {
+        "lang": "de",
+        "name": "NEGrowth 1x USA TS"
+      },
+      {
+        "lang": "fr",
+        "name": "ENcroissance 1x USA MS"
       }
     ],
     "thirdPartyIds": [

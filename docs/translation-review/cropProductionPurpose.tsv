@@ -1,0 +1,295 @@
+key	field	lang	source (nl)	generated
+000	name	de	Onbekend	Unbekannt
+001	name	de	Friet	Pommes frites
+002	name	de	Zetmeel	Stärke
+003	name	de	Consumptie	Verzehr
+101	name	de	Brouwerij	Brauerei
+102	name	de	Bakkerij	Bäckerei
+103	name	de	Bestrijdingsmaatregel AM	Nematodenbekämpfung
+104	name	de	Bioenergie	Energie
+105	name	de	Maat-B	Größe B
+105	name	en	Maat-B	Size B
+105	name	fr	Maat-B	Calibre B
+108	name	de	Maat-CD	Größe CD
+108	name	en	Maat-CD	Size CD
+108	name	fr	Maat-CD	Calibre CD
+109	name	de	Conserven	Konserven
+110	name	de	Corncobmix	Corn-Cob-Mix
+110	name	en	Corncobmix	Corn cob mix
+111	name	de	Droog te oogsten	Trockenernte
+112	name	de	Droog te oogsten landbouwerwten	Trockenernte
+113	description	de	Is een TeeltSysteem?	Ist das ein Anbausystem?
+113	description	en	Is een TeeltSysteem?	Is this a cultivation system?
+113	description	fr	Is een TeeltSysteem?	S'agit-il d'un système de culture ?
+113	name	de	Eenmalige oogst	Einmalige Ernte
+113	name	en	Eenmalige oogst	Single harvest
+114	name	de	Eiwitproductie	Eiweiß
+115	name	de	Energiemais	Energiemais
+115	name	en	Energiemais	Energy maize
+116	name	de	Ensilage	Silage
+117	name	de	Faunarand	Faunarand (Blühstreifen)
+118	name	de	Groenbemesting	Gründüngung
+119	name	de	Chips	Chips
+121	name	de	Zaaizaad	Saatgut
+122	name	de	Korrel	Körner
+123	name	de	Lijnzaad	Leinsamen
+123	name	en	Lijnzaad	Linseed
+124	name	de	Maaien	Mähen
+125	name	de	Maalderij	Müllerei
+126	name	de	Meermalige oogst	Mehrmalige Ernte
+126	name	en	Meermalige oogst	Multiple harvests
+127	name	de	Natuur maaigrasland	Natur, Mähgrünland
+128	name	de	Natuur met beweiden	Natur, mit Beweidung
+130	name	de	Onderstam	Unterlage
+131	name	de	Onderteelt	Untersaat
+133	name	de	Pennen	Stifte
+134	name	de	Vermeerdering	Vermehrung
+135	name	de	Vermeerdering-ATR	Vermehrung ATR
+135	name	en	Vermeerdering-ATR	Propagation ATR
+135	name	fr	Vermeerdering-ATR	Multiplication ATR
+136	name	de	Vermeerdering-TBM	Vermehrung TBM
+136	name	en	Vermeerdering-TBM	Propagation TBM
+136	name	fr	Vermeerdering-TBM	Multiplication TBM
+137	name	de	Vermeerdering-NAK	Vermehrung NAK
+137	name	en	Vermeerdering-NAK	Propagation NAK
+137	name	fr	Vermeerdering-NAK	Multiplication NAK
+138	name	de	Kleur-rood	Farbe Rot
+138	name	en	Kleur-rood	Colour red
+139	name	de	Schillerij	Schälbetrieb
+140	name	de	Snijderij	Schneiderei
+141	name	de	Maïs-snijmaïs	Mais, Silomais
+141	name	en	Maïs-snijmaïs	Maize, silage maize
+142	name	de	Spillen	Spindeln
+142	name	en	Spillen	Spindles
+144	description	de	zie 143	Siehe 143
+144	description	en	zie 143	See 143
+144	description	fr	zie 143	Voir 143
+144	name	de	Vermeerdering	Vermehrung
+144	name	en	Vermeerdering	Propagation
+144	name	fr	Vermeerdering	Multiplication
+145	name	de	Vermeerdering-fijnbollige cultivars	Vermehrung, kleinzwiebelige Sorten
+145	name	en	Vermeerdering-fijnbollige cultivars	Propagation, small-bulb cultivars
+146	name	de	Vermeerdering-grofbollige cultivars	Vermehrung, großzwiebelige Sorten
+146	name	en	Vermeerdering-grofbollige cultivars	Propagation, large-bulb cultivars
+147	name	de	Vermeerdering-grote gele cultivars	Vermehrung, große gelbe Sorten
+147	name	en	Vermeerdering-grote gele cultivars	Propagation, large yellow cultivars
+148	name	de	Vermeerdering-kralen	Vermehrung, Brutkörner
+148	name	en	Vermeerdering-kralen	Propagation, bulblets
+149	name	de	Vermeerdering-pitten	Vermehrung, Kerne
+149	name	en	Vermeerdering-pitten	Propagation, cores
+150	name	de	Versmarkt	Frischmarkt
+151	name	de	Vezel	Faser
+152	name	de	Diervoeder	Tierfutter
+154	name	de	Wachtbed	Wartebeet
+154	name	en	Wachtbed	Holding bed
+155	name	de	Beweiden	Beweiden
+155	name	en	Beweiden	Grazing
+156	name	de	Kleur-wit	Farbe Weiß
+156	name	en	Kleur-wit	Colour white
+159	name	de	Zetmeel-campagne	Stärke, Kampagne
+159	name	en	Zetmeel-campagne	Starch, campaign
+160	name	de	Zetmeel-namalers	Stärke, späte Verarbeitung
+160	name	en	Zetmeel-namalers	Starch, late processing
+161	name	de	Zetmeel-voormalers	Stärke, frühe Verarbeitung
+161	name	en	Zetmeel-voormalers	Starch, early processing
+163	name	de	Kleur-zwart	Farbe Schwarz
+163	name	en	Kleur-zwart	Colour black
+166	name	de	Industrie	Industrie
+167	name	de	Peen-bospeen	Möhre, Bundmöhren
+167	name	en	Peen-bospeen	Carrot, bunched carrots
+168	name	de	Peen-parijse wortelen	Möhre, Pariser Karotten
+168	name	en	Peen-parijse wortelen	Carrot, Paris carrots
+169	name	de	Peen-waspeen	Möhre, Waschmöhren
+169	name	en	Peen-waspeen	Carrot, washed carrots
+170	name	de	Boon-wasboon	Bohne, Wachsbohne
+170	name	en	Boon-wasboon	Bean, wax bean
+171	name	de	Tarwe-vultarwe	Weizen, Füllweizen
+171	name	en	Tarwe-vultarwe	Wheat, filler wheat
+172	name	de	Sierteelt	Zierpflanzenbau
+172	name	en	Sierteelt	Ornamental cultivation
+173	name	de	Suiker	Zucker
+175	name	de	Groene braak	Grünbrache
+175	name	en	Groene braak	Green fallow
+178	name	de	Snijgroen	Schnittgrün
+178	name	en	Snijgroen	Cut foliage
+180	name	de	Buitenrozen	Freilandrosen
+180	name	en	Buitenrozen	Outdoor roses
+181	name	de	Zaailingen	Sämlinge
+181	name	en	Zaailingen	Seedlings
+182	name	de	Voedingsmiddel	Lebensmittel
+183	name	de	Ui-picklers	Zwiebel, Einlegezwiebeln
+183	name	en	Ui-picklers	Onion, picklers
+184	name	de	Ui-zilverui	Zwiebel, Silberzwiebel
+184	name	en	Ui-zilverui	Onion, silverskin onion
+185	name	de	Ui-bosui	Zwiebel, Bundzwiebel
+185	name	en	Ui-bosui	Onion, bunching onion
+186	name	de	Ui-lenteui	Zwiebel, Frühlingszwiebel
+186	name	en	Ui-lenteui	Onion, spring onion
+187	name	de	Ui-plantsjalot	Zwiebel, Pflanzschalotte
+187	name	en	Ui-plantsjalot	Onion, shallot from sets
+188	name	de	Ui-zaaisjalot	Zwiebel, Saatschalotte
+188	name	en	Ui-zaaisjalot	Onion, shallot from seed
+189	name	de	Plantgoed	Pflanzgut
+189	name	en	Plantgoed	Planting material
+190	name	de	Met schil	Mit Schale
+190	name	en	Met schil	With peel
+191	name	de	Zonder schil	Ohne Schale
+191	name	en	Zonder schil	Without peel
+192	name	de	Vruchtgroente	Fruchtgemüse
+192	name	en	Vruchtgroente	Fruit vegetables
+193	name	de	Stengels	Stängel
+193	name	en	Stengels	Stems
+194	description	de	Is Verse consumtie?	Ist das Frischverzehr?
+194	description	en	Is Verse consumtie?	Is this fresh consumption?
+194	description	fr	Is Verse consumtie?	S'agit-il de consommation fraîche ?
+194	name	de	Kruiden-vers	Kräuter, frisch
+194	name	en	Kruiden-vers	Herbs, fresh
+195	description	de	Is Droog te oogsten?	Ist das trocken zu ernten?
+195	description	en	Is Droog te oogsten?	Is this harvested dry?
+195	description	fr	Is Droog te oogsten?	S'agit-il d'une récolte sèche ?
+195	name	de	Kruiden-gedroogd	Kräuter, getrocknet
+195	name	en	Kruiden-gedroogd	Herbs, dried
+196	description	de	Is Zaaizaad?	Ist das Saatgut?
+196	description	en	Is Zaaizaad?	Is this seed?
+196	description	fr	Is Zaaizaad?	S'agit-il de semences ?
+196	name	de	Kruiden-zaad	Kräuter, Samen
+196	name	en	Kruiden-zaad	Herbs, seed
+197	name	de	Bloemen	Blumen
+198	name	de	Potplantenproductie	Topfpflanzenproduktion
+198	name	en	Potplantenproductie	Pot plant production
+199	name	de	Trekheesterproductie	Treibgehölzproduktion
+199	name	en	Trekheesterproductie	Forcing shrub production
+200	name	de	Laanboom	Alleebaum
+200	name	en	Laanboom	Avenue tree
+201	name	de	Klimplantproductie	Kletterpflanzenproduktion
+201	name	en	Klimplantproductie	Climbing plant production
+202	name	de	Onderstammenproductie	Unterlagenproduktion
+202	name	en	Onderstammenproductie	Rootstock production
+203	name	de	Sierheesterproductie	Ziergehölzproduktion
+203	name	en	Sierheesterproductie	Ornamental shrub production
+204	name	de	Vruchtbomen en vruchtstruiken	Obstbäume und Obststräucher
+204	name	en	Vruchtbomen en vruchtstruiken	Fruit trees and fruit shrubs
+205	name	de	Vaste plantenproductie	Staudenproduktion
+205	name	en	Vaste plantenproductie	Perennial production
+206	description	de	Veredelingsteelt en basiszaadproductie van akkerbouw- groente en fruitgewassen, kruiden en sierteeltgewassen	Züchtung und Basissaatgutproduktion von Acker-, Gemüse- und Obstkulturen, Kräutern und Zierpflanzen
+206	description	en	Veredelingsteelt en basiszaadproductie van akkerbouw- groente en fruitgewassen, kruiden en sierteeltgewassen	Breeding and basic seed production of arable, vegetable and fruit crops, herbs and ornamental crops
+206	name	de	Veredelingsteelt en basiszaadproductie van akkerbouw- groente en fruitgewassen, kruiden en sierteel…	Züchtung und Basissaatgutproduktion von Acker-, Gemüse-, Obst-, Kräuter- und Zierpflanzen
+206	name	en	Veredelingsteelt en basiszaadproductie van akkerbouw- groente en fruitgewassen, kruiden en sierteel…	Breeding and basic seed production of arable, vegetable, fruit, herb and ornamental crops
+210	name	de	Pootgoed	Pflanzkartoffeln
+210	name	en	Pootgoed	Seed potatoes
+211	name	de	Opkweek	Anzucht
+212	name	de	Groenteverwerkende industrie	Gemüseverarbeitende Industrie
+212	name	en	Groenteverwerkende industrie	Vegetable processing industry
+214	name	de	Droogbloemen	Trockenblumen
+216	name	de	Met peul	Mit Hülse
+216	name	en	Met peul	With pod
+217	name	de	Zonder peul	Ohne Hülse
+217	name	en	Zonder peul	Without pod
+218	name	de	Maïs-kolvensilage	Mais, Kolbensilage
+218	name	en	Maïs-kolvensilage	Maize, cob silage
+219	name	de	Olie	Öl
+220	name	de	Gras-zoden	Gras, Rollrasen
+220	name	en	Gras-zoden	Grass, turf
+221	name	de	Vrucht	Frucht
+221	name	en	Vrucht	Fruit
+222	name	de	Verse groente	Frischgemüse
+222	name	en	Verse groente	Fresh vegetables
+223	name	de	Spruiten	Sprossen
+223	name	en	Spruiten	Sprouts
+224	name	de	Nat te oogsten	Nass zu ernten
+224	name	en	Nat te oogsten	Harvested wet
+225	name	de	Opzetters	Aufsetzer
+225	name	en	Opzetters	Planted-up stock
+226	name	de	Natuur, hoofdfunctie landbouw	Natur, Hauptfunktion Landwirtschaft
+227	name	de	Natuur, hoofdfunctie natuur	Natur, Hauptfunktion Natur
+228	description	de	Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit blijvend gras	Rand neben Dauergrünland oder einer Dauerkultur, überwiegend aus Dauergras
+228	description	en	Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit blijvend gras	Margin next to permanent grassland or a permanent crop, mainly consisting of permanent grass
+228	name	de	Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit blijvend gr…	Rand neben Dauergrünland oder Dauerkultur, überwiegend Dauergras
+228	name	en	Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit blijvend gr…	Margin next to permanent grassland or a permanent crop, mainly permanent grass
+229	name	de	Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit tijdelijk	Rand neben Dauergrünland oder Dauerkultur, überwiegend Wechselgras
+229	name	en	Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit tijdelijk	Margin next to permanent grassland or a permanent crop, mainly temporary grass
+230	name	de	Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit blijvend gras	Rand neben Ackerland, überwiegend Dauergras
+230	name	en	Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit blijvend gras	Margin next to arable land, mainly permanent grass
+231	name	de	Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit tijdelijk gras	Rand neben Ackerland, überwiegend Wechselgras
+231	name	en	Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit tijdelijk gras	Margin next to arable land, mainly temporary grass
+232	name	de	Verharding zonder voegen (bijv. asfalt, beton)	Fugenlose Befestigung (z. B. Asphalt, Beton)
+232	name	en	Verharding zonder voegen (bijv. asfalt, beton)	Paving without joints (e.g. asphalt, concrete)
+233	name	de	Zaad voor consumtie	Samen für den Verzehr
+234	name	de	Aanplant lopend seizoen	Pflanzung laufende Saison
+234	name	en	Aanplant lopend seizoen	Planted in the current season
+235	name	de	Aangeplant voorafgaande aan lopende seizoen	Vor der laufenden Saison gepflanzt
+235	name	en	Aangeplant voorafgaande aan lopende seizoen	Planted before the current season
+236	name	de	Oppervlakte die nog geen productie oplevert	Fläche noch nicht im Ertrag
+236	name	en	Oppervlakte die nog geen productie oplevert	Area not yet in production
+237	name	de	Oppervlakte die productie oplevert	Fläche im Ertrag
+237	name	en	Oppervlakte die productie oplevert	Area in production
+238	name	de	Open grond productie	Freilandproduktion
+238	name	en	Open grond productie	Open field production
+239	name	de	Op stellingen productie	Produktion auf Tischen
+239	name	en	Op stellingen productie	Production on benches
+240	name	de	Medicijn	Arznei
+241	name	de	Moerbomen	Mutterbäume
+241	name	en	Moerbomen	Mother trees
+242	name	de	Overige	Sonstige
+247	name	de	Tagetes erecta (Afrikaantje)	Tagetes erecta (Studentenblume)
+247	name	en	Tagetes erecta (Afrikaantje)	Tagetes erecta (African marigold)
+247	name	fr	Tagetes erecta (Afrikaantje)	Tagetes erecta (rose d'Inde)
+248	name	de	Dekteelt	Gründüngung
+249	name	de	Ui-stengelui	Zwiebel, Lauchzwiebel
+249	name	en	Ui-stengelui	Onion, stem onion
+250	name	de	Baby leaf	Baby Leaf
+251	name	de	Beperkt weiden	Eingeschränkte Beweidung
+251	name	en	Beperkt weiden	Limited grazing
+252	name	de	Bloten weiland	Reine Weide
+252	name	en	Bloten weiland	Pasture only
+253	name	de	Grasdrogen	Grastrocknung
+253	name	en	Grasdrogen	Grass drying
+254	name	de	Hooien	Heuwerbung
+254	name	en	Hooien	Haymaking
+255	name	de	Kuilen	Silieren
+255	name	en	Kuilen	Ensiling
+256	name	de	Naweiden	Nachweide
+256	name	en	Naweiden	Aftermath grazing
+257	name	de	Onbeperkt weiden	Unbeschränkte Beweidung
+257	name	en	Onbeperkt weiden	Unlimited grazing
+258	name	de	Zomerstalvoedering	Sommerstallfütterung
+258	name	en	Zomerstalvoedering	Summer indoor feeding
+259	name	de	Peen-schijvenpeen	Möhre, Scheibenmöhren
+259	name	en	Peen-schijvenpeen	Carrot, carrots for slicing
+259	name	fr	Peen-schijvenpeen	Carotte, carottes en rondelles
+260	name	de	Vlokken	Flocken
+260	name	en	Vlokken	Flakes
+260	name	fr	Vlokken	Flocons
+261	name	de	Intense tomaat	Intensive Tomate
+261	name	en	Intense tomaat	Intensive tomato
+261	name	fr	Intense tomaat	Tomate intensive
+262	name	de	Vanggewas	Zwischenfrucht
+262	name	en	Vanggewas	Catch crop
+262	name	fr	Vanggewas	Culture piège à nitrates
+263	name	de	Bloemen (hoge RVO norm)	Blumen
+264	name	de	Droog te oogsten, geen consumptie	Trocken zu ernten, nicht für den Verzehr
+264	name	en	Droog te oogsten, geen consumptie	Harvested dry, not for consumption
+264	name	fr	Droog te oogsten, geen consumptie	Récolté sec, pas pour la consommation
+265	name	de	Droog te oogsten, consumptie	Trocken zu ernten, für den Verzehr
+265	name	en	Droog te oogsten, consumptie	Harvested dry, for consumption
+265	name	fr	Droog te oogsten, consumptie	Récolté sec, pour la consommation
+266	name	de	Droog te oogsten, conserve	Trocken zu ernten, für Konserven
+266	name	en	Droog te oogsten, conserve	Harvested dry, for canning
+266	name	fr	Droog te oogsten, conserve	Récolté sec, pour la conserve
+267	name	de	Gestort of waterdoor- latend materiaal (bijv. grint, schelpen of grasbeton-tegels)	Geschüttetes oder wasserdurchlässiges Material (z. B. Kies, Muscheln, Rasengittersteine)
+267	name	en	Gestort of waterdoor- latend materiaal (bijv. grint, schelpen of grasbeton-tegels)	Loose or permeable material (e.g. gravel, shells or grass pavers)
+268	name	de	Maaien en weiden	Mähen und Beweiden
+268	name	en	Maaien en weiden	Mowing and grazing
+268	name	fr	Maaien en weiden	Fauche et pâturage
+269	name	de	Trekken	Treiberei
+269	name	en	Trekken	Forcing
+269	name	fr	Trekken	Forçage
+270	name	de	Agrarische natuurmengsel	Landwirtschaftliche Naturmischung
+270	name	en	Agrarische natuurmengsel	Agricultural nature mixture
+270	name	fr	Agrarische natuurmengsel	Mélange nature agricole
+271	name	de	Wijn productie	Weinproduktion
+271	name	en	Wijn productie	Wine production
+271	name	fr	Wijn productie	Production de vin
+272	name	de	Hakhout	Niederwald
+272	name	en	Hakhout	Coppice
+272	name	fr	Hakhout	Taillis

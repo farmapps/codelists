@@ -2,7 +2,7 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860009",
-    "name": "Onderzoeksnummer grasonderzoek",
+    "name": "Grass analysis number",
     "added": "2022-03-29T00:00:00Z",
     "modified": "2022-12-12T00:00:00Z",
     "deleted": "2022-04-06T00:00:00Z",
@@ -10,6 +10,14 @@
       {
         "lang": "nl",
         "name": "Onderzoeksnummer grasonderzoek"
+      },
+      {
+        "lang": "de",
+        "name": "Nummer der Grasuntersuchung"
+      },
+      {
+        "lang": "fr",
+        "name": "Numéro d'analyse d'herbe"
       }
     ],
     "thirdPartyIds": [

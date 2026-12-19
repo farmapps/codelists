@@ -1,0 +1,21 @@
+key	field	lang	source (nl)	generated
+1	name	de	geadviseerd	Empfohlen
+1	name	fr	geadviseerd	Proposé
+10	name	de	geadviseerd, keuze	Empfohlen, Auswahl
+10	name	fr	geadviseerd, keuze	Proposé, au choix
+2	name	de	gepland	Geplant
+2	name	fr	gepland	Planifié
+3	name	de	uitgevoerd	Ausgeführt
+3	name	fr	uitgevoerd	Réalisé
+4	name	de	normatief	Normativ
+4	name	fr	normatief	Normatif
+5	name	de	optioneel	Optional
+5	name	fr	optioneel	Facultatif
+6	name	de	vervallen	Entfallen
+6	name	fr	vervallen	Annulé
+7	name	de	onderbroken	Unterbrochen
+7	name	fr	onderbroken	Interrompu
+8	name	de	in uitvoering	In Ausführung
+8	name	fr	in uitvoering	En cours
+9	name	de	geadviseerd, optioneel	Empfohlen, optional
+9	name	fr	geadviseerd, optioneel	Proposé, facultatif

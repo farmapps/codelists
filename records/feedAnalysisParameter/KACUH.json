@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KACUH",
-    "name": "Koper (microgram/kg)",
+    "name": "Copper (microgram/kg)",
     "added": "2026-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Koper (microgram/kg)"
+      },
+      {
+        "lang": "de",
+        "name": "Kupfer (Mikrogramm/kg)"
+      },
+      {
+        "lang": "fr",
+        "name": "Cuivre (microgramme/kg)"
       }
     ],
     "thirdPartyIds": [

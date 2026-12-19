@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "247",
-    "name": "Blauwmaanzaad",
+    "name": "Blue poppy seed",
     "added": "2001-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Blauwmaanzaad"
+      },
+      {
+        "lang": "de",
+        "name": "Blaumohn"
+      },
+      {
+        "lang": "fr",
+        "name": "Pavot bleu"
       }
     ],
     "thirdPartyIds": [

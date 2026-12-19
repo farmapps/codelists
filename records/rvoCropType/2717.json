@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2717",
-    "name": "Bospeen, productie",
+    "name": "Bunched carrots, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bospeen, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Bundmöhren, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Carottes en bottes, production"
       }
     ],
     "thirdPartyIds": [

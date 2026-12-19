@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "2040401",
     "name": "Kale",
+    "description": "10006144 (Kale) 10006146 (Kohlrabi)",
     "added": "2012-12-13T00:00:00Z",
     "modified": "2024-02-09T00:00:00Z",
     "localized": [
@@ -12,8 +13,14 @@
         "description": "10006144 (Kale = Boerenkool) 10006146 (Kohlrabi = Koolrabi)"
       },
       {
+        "lang": "de",
+        "name": "Grünkohl",
+        "description": "10006144 (Grünkohl) 10006146 (Kohlrabi)"
+      },
+      {
         "lang": "fr",
-        "name": "Kohlrabi"
+        "name": "Kohlrabi",
+        "description": "10006144 (chou frisé) 10006146 (chou-rave)"
       }
     ],
     "thirdPartyIds": [

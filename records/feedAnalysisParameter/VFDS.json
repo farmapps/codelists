@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VFDS",
-    "name": "Den rund: Torstof/FE",
+    "name": "DK cattle: Dry matter/FE",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Den rund: Torstof/FE"
+      },
+      {
+        "lang": "de",
+        "name": "DK Rind: Trockensubstanz/FE"
+      },
+      {
+        "lang": "fr",
+        "name": "DK bovins: Matière sèche/FE"
       }
     ],
     "thirdPartyIds": [

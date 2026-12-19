@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "475",
-    "name": "Zuurgraad (pH-H2O)",
+    "name": "Acidity (pH-H2O)",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zuurgraad (pH-H2O)"
+      },
+      {
+        "lang": "de",
+        "name": "Säuregrad (pH-H2O)"
+      },
+      {
+        "lang": "fr",
+        "name": "Acidité (pH-H2O)"
       }
     ],
     "thirdPartyIds": [

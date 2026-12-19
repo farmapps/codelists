@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "278",
-    "name": "Slib",
+    "name": "Silt fraction (slib)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Slib"
+      },
+      {
+        "lang": "de",
+        "name": "Schlämmbare Teile (Slib)"
+      },
+      {
+        "lang": "fr",
+        "name": "Fraction fine (slib)"
       }
     ],
     "thirdPartyIds": [

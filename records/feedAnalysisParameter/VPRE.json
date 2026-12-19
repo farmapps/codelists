@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPRE",
-    "name": "Ruw eiwit product",
+    "name": "Crude protein product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruw eiwit product"
+      },
+      {
+        "lang": "de",
+        "name": "Rohprotein Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines brutes produit"
       }
     ],
     "thirdPartyIds": [

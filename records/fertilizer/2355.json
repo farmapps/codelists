@@ -3,12 +3,23 @@
   "listEntry": {
     "entryId": "2355",
     "name": "Pig slurry, solid",
+    "description": "Source: Eurofins Agro",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vl.varkensgier (41A)",
         "description": "Bron: Eurofins Agro"
+      },
+      {
+        "lang": "de",
+        "name": "Schweinegülle, fest",
+        "description": "Quelle: Eurofins Agro"
+      },
+      {
+        "lang": "fr",
+        "name": "Lisier de porcs, solide",
+        "description": "Source : Eurofins Agro"
       }
     ],
     "thirdPartyIds": [

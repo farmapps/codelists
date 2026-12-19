@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860386",
-    "name": "Teeltfrequentie",
+    "name": "Cultivation frequency",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Teeltfrequentie"
+      },
+      {
+        "lang": "de",
+        "name": "Anbauhäufigkeit"
+      },
+      {
+        "lang": "fr",
+        "name": "Fréquence de culture"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VACL",
-    "name": "Chloor",
+    "name": "Chlorine",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Chloor"
+      },
+      {
+        "lang": "de",
+        "name": "Chlor"
+      },
+      {
+        "lang": "fr",
+        "name": "Chlore"
       }
     ],
     "thirdPartyIds": [

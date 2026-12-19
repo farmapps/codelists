@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "169",
-    "name": "Peen-waspeen",
+    "name": "Carrot, washed carrots",
     "added": "2012-11-15T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Peen-waspeen"
+      },
+      {
+        "lang": "de",
+        "name": "Möhre, Waschmöhren"
       },
       {
         "lang": "fr",

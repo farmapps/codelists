@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPCL",
-    "name": "Chloor product",
+    "name": "Chlorine product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Chloor product"
+      },
+      {
+        "lang": "de",
+        "name": "Chlor Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Chlore produit"
       }
     ],
     "thirdPartyIds": [

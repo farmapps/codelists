@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "494",
-    "name": "N-plantbeschikbaar",
+    "name": "N-plant-available",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "N-plantbeschikbaar"
+      },
+      {
+        "lang": "de",
+        "name": "N-pflanzenverfügbar"
+      },
+      {
+        "lang": "fr",
+        "name": "N assimilable"
       }
     ],
     "thirdPartyIds": [

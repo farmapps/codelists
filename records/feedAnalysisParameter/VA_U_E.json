@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VA_U_E",
-    "name": "BLGG %URE (meting)",
+    "name": "BLGG %URE (measurement)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "BLGG %URE (meting)"
+      },
+      {
+        "lang": "de",
+        "name": "BLGG %URE (Messung)"
+      },
+      {
+        "lang": "fr",
+        "name": "BLGG %URE (mesure)"
       }
     ],
     "thirdPartyIds": [

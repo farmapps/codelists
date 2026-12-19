@@ -4,6 +4,16 @@
     "entryId": "pound",
     "name": "pound",
     "added": "2020-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "de",
+        "name": "Pfund"
+      },
+      {
+        "lang": "fr",
+        "name": "livre"
+      }
+    ],
     "thirdPartyIds": [
       {
         "content": "LBR",

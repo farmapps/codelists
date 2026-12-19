@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBSIDX",
-    "name": "Kuilkenner: zwavelindex",
+    "name": "Kuilkenner: sulphur index",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kuilkenner: zwavelindex"
+      },
+      {
+        "lang": "de",
+        "name": "Kuilkenner: Schwefelindex"
+      },
+      {
+        "lang": "fr",
+        "name": "Kuilkenner: indice soufre"
       }
     ],
     "thirdPartyIds": [

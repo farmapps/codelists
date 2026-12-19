@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "180",
-    "name": "Buitenrozen",
+    "name": "Outdoor roses",
     "added": "2013-10-02T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Buitenrozen"
+      },
+      {
+        "lang": "de",
+        "name": "Freilandrosen"
+      },
+      {
+        "lang": "fr",
+        "name": "Roses de plein air"
       }
     ],
     "thirdPartyIds": [

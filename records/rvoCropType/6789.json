@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6789",
-    "name": "Veldbeemdgras, groenbemesting, vanggewas",
+    "name": "Smooth meadow-grass, green manure, catch crop",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Veldbeemdgras, groenbemesting, vanggewas"
+      },
+      {
+        "lang": "de",
+        "name": "Wiesenrispe, Gründüngung, Zwischenfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Pâturin des prés, engrais vert, culture intermédiaire"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2017",
-    "name": "Aardappelen, zetmeel",
+    "name": "Potatoes, starch",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aardappelen, zetmeel"
+      },
+      {
+        "lang": "de",
+        "name": "Kartoffeln, Stärke-"
+      },
+      {
+        "lang": "fr",
+        "name": "Pommes de terre féculières"
       }
     ],
     "thirdPartyIds": [

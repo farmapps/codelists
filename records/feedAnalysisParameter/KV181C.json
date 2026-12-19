@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KV181C",
-    "name": "C18:1 Vacceenzuur t11",
+    "name": "C18:1 Vaccenic acid t11",
     "added": "2015-12-05T00:00:00Z",
     "deleted": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C18:1 Vacceenzuur t11"
+      },
+      {
+        "lang": "de",
+        "name": "C18:1 Vaccensäure t11"
+      },
+      {
+        "lang": "fr",
+        "name": "C18:1 Acide vaccénique t11"
       }
     ],
     "thirdPartyIds": [

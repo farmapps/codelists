@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VASKRN",
-    "name": "Suiker (NIRS)",
+    "name": "Sugar (NIRS)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Suiker (NIRS)"
+      },
+      {
+        "lang": "de",
+        "name": "Zucker (NIRS)"
+      },
+      {
+        "lang": "fr",
+        "name": "Sucres (NIRS)"
       }
     ],
     "thirdPartyIds": [

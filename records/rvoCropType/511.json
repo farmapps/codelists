@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "511",
-    "name": "Cichorei",
+    "name": "Chicory",
     "added": "2001-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Cichorei"
+      },
+      {
+        "lang": "de",
+        "name": "Zichorie"
+      },
+      {
+        "lang": "fr",
+        "name": "Chicorée"
       }
     ],
     "thirdPartyIds": [

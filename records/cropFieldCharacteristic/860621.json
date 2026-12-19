@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860621",
-    "name": "Gewasstadium Suikerbiet",
+    "name": "Crop stage sugar beet",
     "added": "2025-06-17T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gewasstadium Suikerbiet"
+      },
+      {
+        "lang": "de",
+        "name": "Kulturstadium Zuckerrübe"
+      },
+      {
+        "lang": "fr",
+        "name": "Stade de la culture betterave sucrière"
       }
     ],
     "thirdPartyIds": [

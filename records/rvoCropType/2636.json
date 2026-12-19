@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2636",
-    "name": "Leibomen",
+    "name": "Espalier trees",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Leibomen"
+      },
+      {
+        "lang": "de",
+        "name": "Spalierbäume"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbres en espalier"
       }
     ],
     "thirdPartyIds": [

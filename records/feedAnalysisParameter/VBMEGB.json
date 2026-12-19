@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMEGB",
-    "name": "ME Eng (MJ)",
+    "name": "ME UK (MJ)",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "ME Eng (MJ)"
+      },
+      {
+        "lang": "de",
+        "name": "ME UK (MJ)"
+      },
+      {
+        "lang": "fr",
+        "name": "EM UK (MJ)"
       }
     ],
     "thirdPartyIds": [

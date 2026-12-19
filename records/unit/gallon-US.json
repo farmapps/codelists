@@ -4,6 +4,16 @@
     "entryId": "gallon-US",
     "name": "gallon (US)",
     "added": "2020-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "de",
+        "name": "Gallone (US)"
+      },
+      {
+        "lang": "fr",
+        "name": "gallon (US)"
+      }
+    ],
     "thirdPartyIds": [
       {
         "content": "GLL",

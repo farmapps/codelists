@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNDNE",
-    "name": "NDF excl. aanhangend eiwit NIRS",
+    "name": "NDF excl. adhering protein NIRS",
     "added": "2018-09-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NDF excl. aanhangend eiwit NIRS"
+      },
+      {
+        "lang": "de",
+        "name": "NDF ohne anhaftendes Protein NIRS"
+      },
+      {
+        "lang": "fr",
+        "name": "NDF hors protéines adhérentes NIRS"
       }
     ],
     "thirdPartyIds": [

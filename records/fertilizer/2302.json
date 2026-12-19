@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "2302",
     "name": "Cattle slurry, composition no. 14",
+    "description": "Source: Eurofins Agro",
     "added": "2012-02-24T00:00:00Z",
     "modified": "2025-04-24T00:00:00Z",
     "localized": [
@@ -10,6 +11,16 @@
         "lang": "nl",
         "name": "Runderdrijfmest, samenstelling nr 14",
         "description": "Bron: Eurofins Agro"
+      },
+      {
+        "lang": "de",
+        "name": "Rindergülle, Zusammensetzung Nr. 14",
+        "description": "Quelle: Eurofins Agro"
+      },
+      {
+        "lang": "fr",
+        "name": "Lisier de bovins, composition n° 14",
+        "description": "Source : Eurofins Agro"
       }
     ],
     "thirdPartyIds": [

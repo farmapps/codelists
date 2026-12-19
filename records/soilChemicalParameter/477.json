@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "477",
-    "name": "Totaal bacteriën",
+    "name": "Total bacteria",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Totaal bacteriën"
+      },
+      {
+        "lang": "de",
+        "name": "Bakterien gesamt"
+      },
+      {
+        "lang": "fr",
+        "name": "Bactéries totales"
       }
     ],
     "thirdPartyIds": [

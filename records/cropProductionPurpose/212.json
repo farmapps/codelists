@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "212",
-    "name": "Groenteverwerkende industrie",
+    "name": "Vegetable processing industry",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Groenteverwerkende industrie"
+      },
+      {
+        "lang": "de",
+        "name": "Gemüseverarbeitende Industrie"
       },
       {
         "lang": "fr",

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2735",
-    "name": "Pompoen, productie",
+    "name": "Pumpkin, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Pompoen, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Kürbis, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Potiron, production"
       }
     ],
     "thirdPartyIds": [

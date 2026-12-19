@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBVCWN",
-    "name": "NDF-verteerbaarheid NIRS",
+    "name": "NDF digestibility NIRS",
     "added": "2018-09-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NDF-verteerbaarheid NIRS"
+      },
+      {
+        "lang": "de",
+        "name": "NDF-Verdaulichkeit NIRS"
+      },
+      {
+        "lang": "fr",
+        "name": "Digestibilité NDF NIRS"
       }
     ],
     "thirdPartyIds": [

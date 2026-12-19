@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "193",
-    "name": "Stengels",
+    "name": "Stems",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stengels"
+      },
+      {
+        "lang": "de",
+        "name": "Stängel"
       },
       {
         "lang": "fr",

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VB_D_E",
-    "name": "BLGG %DRE (meting)",
+    "name": "BLGG %DRE (measurement)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "BLGG %DRE (meting)"
+      },
+      {
+        "lang": "de",
+        "name": "BLGG %DRE (Messung)"
+      },
+      {
+        "lang": "fr",
+        "name": "BLGG %DRE (mesure)"
       }
     ],
     "thirdPartyIds": [

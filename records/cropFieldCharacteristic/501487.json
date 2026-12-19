@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "501487",
-    "name": "Voorvrucht, teeltdoel",
+    "name": "Previous crop, production purpose",
     "added": "2021-12-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Voorvrucht, teeltdoel"
+      },
+      {
+        "lang": "de",
+        "name": "Vorfrucht, Anbauzweck"
+      },
+      {
+        "lang": "fr",
+        "name": "Précédent cultural, destination"
       }
     ],
     "thirdPartyIds": [

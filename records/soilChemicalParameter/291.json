@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "291",
-    "name": "Mangaan (Mn)",
+    "name": "Manganese (Mn)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Mangaan (Mn)"
+      },
+      {
+        "lang": "de",
+        "name": "Mangan (Mn)"
+      },
+      {
+        "lang": "fr",
+        "name": "Manganèse (Mn)"
       }
     ],
     "thirdPartyIds": [

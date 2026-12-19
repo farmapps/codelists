@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPNA",
-    "name": "Natrium product",
+    "name": "Sodium product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Natrium product"
+      },
+      {
+        "lang": "de",
+        "name": "Natrium Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Sodium produit"
       }
     ],
     "thirdPartyIds": [

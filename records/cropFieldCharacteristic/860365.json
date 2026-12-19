@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860365",
-    "name": "Oogst afvoer afland",
+    "name": "Harvest removed from the field",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Oogst afvoer afland"
+      },
+      {
+        "lang": "de",
+        "name": "Ernte vom Feld abgefahren"
+      },
+      {
+        "lang": "fr",
+        "name": "Récolte évacuée du champ"
       }
     ],
     "thirdPartyIds": [

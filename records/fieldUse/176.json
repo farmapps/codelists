@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "176",
-    "name": "Graszaadteelt",
+    "name": "Grass seed production",
     "added": "2013-10-02T00:00:00Z",
     "deleted": "2015-01-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Graszaadteelt"
+      },
+      {
+        "lang": "de",
+        "name": "Grassamenanbau"
+      },
+      {
+        "lang": "fr",
+        "name": "Production de semences de graminées"
       }
     ],
     "thirdPartyIds": [

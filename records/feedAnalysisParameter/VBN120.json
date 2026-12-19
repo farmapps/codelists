@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBN120",
-    "name": "NDFverteerbaarheid 120 uur",
+    "name": "NDF digestibility 120 hours",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NDFverteerbaarheid 120 uur"
+      },
+      {
+        "lang": "de",
+        "name": "NDF-Verdaulichkeit 120 Stunden"
+      },
+      {
+        "lang": "fr",
+        "name": "Digestibilité NDF 120 heures"
       }
     ],
     "thirdPartyIds": [

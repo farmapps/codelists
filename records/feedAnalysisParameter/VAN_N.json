@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAN_N",
-    "name": "N-totaal NIRS",
+    "name": "N-total NIRS",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "N-totaal NIRS"
+      },
+      {
+        "lang": "de",
+        "name": "N-gesamt NIRS"
+      },
+      {
+        "lang": "fr",
+        "name": "N total NIRS"
       }
     ],
     "thirdPartyIds": [

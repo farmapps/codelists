@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860324",
-    "name": "Registratie voltooid",
+    "name": "Registration completed",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Registratie voltooid"
+      },
+      {
+        "lang": "de",
+        "name": "Registrierung abgeschlossen"
+      },
+      {
+        "lang": "fr",
+        "name": "Enregistrement terminé"
       }
     ],
     "thirdPartyIds": [

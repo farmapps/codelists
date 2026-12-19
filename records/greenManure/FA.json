@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "FA",
-    "name": "Facelia",
+    "name": "Phacelia",
     "added": "2017-07-19T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Facelia"
+      },
+      {
+        "lang": "de",
+        "name": "Phacelia"
+      },
+      {
+        "lang": "fr",
+        "name": "Phacélie"
       }
     ],
     "thirdPartyIds": [

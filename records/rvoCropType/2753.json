@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2753",
-    "name": "Raapstelen, productie",
+    "name": "Turnip greens, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Raapstelen, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Stielmus, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Fanes de navet, production"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "147",
-    "name": "Vermeerdering grote gele cultivars",
+    "name": "Propagation of large yellow cultivars",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vermeerdering grote gele cultivars"
+      },
+      {
+        "lang": "de",
+        "name": "Vermehrung großer gelber Sorten"
+      },
+      {
+        "lang": "fr",
+        "name": "Multiplication de grands cultivars jaunes"
       }
     ],
     "thirdPartyIds": [

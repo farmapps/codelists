@@ -1,0 +1,43 @@
+key	field	lang	source (nl)	generated
+1	name	de	Eigendom	Eigentum
+1	name	en	Eigendom	Ownership
+1	name	fr	Eigendom	Propriété
+10	name	de	Pacht van geringe oppervlakten	Pacht kleiner Flächen
+10	name	en	Pacht van geringe oppervlakten	Lease of small areas
+10	name	fr	Pacht van geringe oppervlakten	Bail de petites surfaces
+11	name	de	Natuurpacht (reservaats- of beheerspacht)	Naturpacht (Reservats- oder Bewirtschaftungspacht)
+11	name	en	Natuurpacht (reservaats- of beheerspacht)	Nature lease (reserve or management lease)
+11	name	fr	Natuurpacht (reservaats- of beheerspacht)	Bail nature (bail de réserve ou de gestion)
+12	name	de	Geliberaliseerde pacht, langer dan 6 jaar	Liberalisierte Pacht, länger als 6 Jahre
+12	name	en	Geliberaliseerde pacht, langer dan 6 jaar	Liberalised lease, longer than 6 years
+12	name	fr	Geliberaliseerde pacht, langer dan 6 jaar	Bail libéralisé, plus de 6 ans
+13	name	de	Geliberaliseerde pacht, 6 jaar of korter	Liberalisierte Pacht, 6 Jahre oder kürzer
+13	name	en	Geliberaliseerde pacht, 6 jaar of korter	Liberalised lease, 6 years or shorter
+13	name	fr	Geliberaliseerde pacht, 6 jaar of korter	Bail libéralisé, 6 ans ou moins
+14	name	de	Onbekend/gebruikscode niet opgegeven	Unbekannt / Nutzungscode nicht angegeben
+14	name	en	Onbekend/gebruikscode niet opgegeven	Unknown / use code not given
+14	name	fr	Onbekend/gebruikscode niet opgegeven	Inconnu / code d'utilisation non indiqué
+2	name	de	Reguliere pacht	Reguläre Pacht
+2	name	en	Reguliere pacht	Regular lease
+2	name	fr	Reguliere pacht	Bail régulier
+3	name	de	In gebruik van een terreinbeherende organisatie	In Nutzung einer Naturschutzorganisation
+3	name	en	In gebruik van een terreinbeherende organisatie	In use by a nature management organisation
+3	name	fr	In gebruik van een terreinbeherende organisatie	Utilisé par un organisme de gestion des espaces naturels
+4	name	de	Tijdelijk gebruik Land-, Reconstructie- of Herinrichtingswet	Vorübergehende Nutzung nach Flurbereinigungs-, Rekonstruktions- oder Neuordnungsgesetz
+4	name	en	Tijdelijk gebruik Land-, Reconstructie- of Herinrichtingswet	Temporary use under the Land Consolidation, Reconstruction or Redevelopment Act
+4	name	fr	Tijdelijk gebruik Land-, Reconstructie- of Herinrichtingswet	Usage temporaire au titre de la loi sur le remembrement, la reconstruction ou le réaménagement
+61	name	de	Reguliere pacht kortlopend	Reguläre Pacht, kurzfristig
+61	name	en	Reguliere pacht kortlopend	Regular lease, short-term
+61	name	fr	Reguliere pacht kortlopend	Bail régulier, de courte durée
+62	name	de	Eenmalige pacht	Einmalige Pacht
+62	name	en	Eenmalige pacht	One-off lease
+62	name	fr	Eenmalige pacht	Bail unique
+63	name	de	Teeltpacht	Anbaupacht
+63	name	en	Teeltpacht	Crop lease
+63	name	fr	Teeltpacht	Bail de culture
+7	name	de	Overige exploitatievormen	Sonstige Nutzungsformen
+7	name	en	Overige exploitatievormen	Other forms of use
+7	name	fr	Overige exploitatievormen	Autres formes d'exploitation
+9	name	de	Erfpacht	Erbpacht
+9	name	en	Erfpacht	Long lease (emphyteusis)
+9	name	fr	Erfpacht	Bail emphytéotique

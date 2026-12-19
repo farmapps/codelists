@@ -1,0 +1,116 @@
+key	field	lang	source (nl)	generated
+B-total	name	de	B-totaal	B-gesamt
+B-total	name	fr	B-totaal	B total
+B-ws	name	de	B-oplosbaar in water	B-wasserlöslich
+B-ws	name	en	B-oplosbaar in water	B-ws
+B-ws	name	fr	B-oplosbaar in water	B soluble dans l'eau
+CaO-total	name	de	CaO-totaal	CaO-gesamt
+CaO-total	name	fr	CaO-totaal	CaO total
+CaO-ws	name	de	CaO-oplosbaar in water	CaO-wasserlöslich
+CaO-ws	name	fr	CaO-oplosbaar in water	CaO soluble dans l'eau
+Co-chelated	name	de	Co-totaal gecheleerd	Co-gesamt chelatiert
+Co-chelated	name	en	Co-totaal gecheleerd	Co-total chelated
+Co-chelated	name	fr	Co-totaal gecheleerd	Co total chélaté
+Co-total	name	de	Co-totaal	Co-gesamt
+Co-total	name	fr	Co-totaal	Co total
+Co-ws	name	de	Co-oplosbaar in water	Co-wasserlöslich
+Co-ws	name	en	Co-oplosbaar in water	Co-ws
+Co-ws	name	fr	Co-oplosbaar in water	Co soluble dans l'eau
+Cu-chelated	name	de	Cu-totaal gecheleerd	Cu-gesamt chelatiert
+Cu-chelated	name	en	Cu-totaal gecheleerd	Cu-total chelated
+Cu-chelated	name	fr	Cu-totaal gecheleerd	Cu total chélaté
+Cu-total	name	de	Cu-totaal	Cu-gesamt
+Cu-total	name	fr	Cu-totaal	Cu total
+Cu-ws	name	de	Cu-oplosbaar in water	Cu-wasserlöslich
+Cu-ws	name	en	Cu-oplosbaar in water	Cu-ws
+Cu-ws	name	fr	Cu-oplosbaar in water	Cu soluble dans l'eau
+Fe-chelated	name	de	Fe-totaal gecheleerd	Fe-gesamt chelatiert
+Fe-chelated	name	en	Fe-totaal gecheleerd	Fe-total chelated
+Fe-chelated	name	fr	Fe-totaal gecheleerd	Fe total chélaté
+Fe-ws	name	de	Fe-oplosbaar in water	Fe-wasserlöslich
+Fe-ws	name	fr	Fe-oplosbaar in water	Fe soluble dans l'eau
+K2O-total	name	de	K2O-totaal	K2O-gesamt
+K2O-total	name	fr	K2O-totaal	K2O total
+K2O-ws	name	de	K2O-oplosbaar in water	K2O-wasserlöslich
+K2O-ws	name	fr	K2O-oplosbaar in water	K2O soluble dans l'eau
+MgO-total	name	de	MgO-totaal	MgO-gesamt
+MgO-total	name	fr	MgO-totaal	MgO total
+MgO-ws	name	de	MgO-oplosbaar in water	MgO-wasserlöslich
+MgO-ws	name	fr	MgO-oplosbaar in water	MgO soluble dans l'eau
+Mn-chelated	name	de	Mn-totaal gecheleerd	Mn-gesamt chelatiert
+Mn-chelated	name	en	Mn-totaal gecheleerd	Mn-total chelated
+Mn-chelated	name	fr	Mn-totaal gecheleerd	Mn total chélaté
+Mn-total	name	de	Mn-totaal	Mn-gesamt
+Mn-total	name	fr	Mn-totaal	Mn total
+Mn-ws	name	de	Mn-oplosbaar in water	Mn-wasserlöslich
+Mn-ws	name	en	Mn-oplosbaar in water	Mn-ws
+Mn-ws	name	fr	Mn-oplosbaar in water	Mn soluble dans l'eau
+Mo-ws	name	de	Mo-oplosbaar in water	Mo-wasserlöslich
+Mo-ws	name	fr	Mo-oplosbaar in water	Mo soluble dans l'eau
+N-CDU	name	de	N-crotonylideendiureum	N-Crotonylidendiharnstoff
+N-CDU	name	en	N-crotonylideendiureum	N-crotonylidene diurea
+N-CDU	name	fr	N-crotonylideendiureum	N-crotonylidène diurée
+N-IBDU	name	de	N-isbutylideenureum	N-Isobutylidendiharnstoff
+N-IBDU	name	en	N-isbutylideenureum	N-isobutylidene diurea
+N-IBDU	name	fr	N-isbutylideenureum	N-isobutylidène diurée
+N-NH4	name	de	N-ammonium	N-Ammonium
+N-NH4	name	fr	N-ammonium	N ammoniacal
+N-NO3	name	de	N-nitraat	N-Nitrat
+N-NO3	name	fr	N-nitraat	N nitrique
+N-UF-cold-water	name	de	N-ureumformaldehyde in koud water oplosbaar	N-Harnstoff-Formaldehyd, kaltwasserlöslich
+N-UF-cold-water	name	en	N-ureumformaldehyde in koud water oplosbaar	N-urea formaldehyde, soluble in cold water
+N-UF-cold-water	name	fr	N-ureumformaldehyde in koud water oplosbaar	N-urée-formaldéhyde soluble dans l'eau froide
+N-UF-hot-water-only	name	de	N-ureumformaldehyde uitsluitend in warm water oplosbaar	N-Harnstoff-Formaldehyd, nur heißwasserlöslich
+N-UF-hot-water-only	name	en	N-ureumformaldehyde uitsluitend in warm water oplosbaar	N-urea formaldehyde, soluble only in hot water
+N-UF-hot-water-only	name	fr	N-ureumformaldehyde uitsluitend in warm water oplosbaar	N-urée-formaldéhyde soluble uniquement dans l'eau chaude
+N-amide	name	de	N-amide	N-Amid
+N-amide	name	fr	N-amide	N amidique
+N-mineral	name	de	N-min	N-min
+N-mineral	name	fr	N-min	N minéral
+N-organic	name	de	N-org	N-organisch
+N-organic	name	fr	N-org	N organique
+N-other	name	de	N-overig	N-sonstiger
+N-other	name	fr	N-overig	N autre
+N-total	name	de	N-totaal	N-gesamt
+N-total	name	fr	N-totaal	N total
+N-urea	name	de	N-ureum	N-Harnstoff
+N-urea	name	en	N-ureum	N-urea
+N-urea	name	fr	N-ureum	N uréique
+NO3	name	de	NO3 (nitraat)	NO3 (Nitrat)
+NO3	name	fr	NO3 (nitraat)	NO3 (nitrate)
+P2O5-alkaline-citrate	name	de	P2O5-oplosbaar in alkalisch ammoniumcitraat	P2O5-löslich in alkalischem Ammoniumcitrat
+P2O5-alkaline-citrate	name	en	P2O5-oplosbaar in alkalisch ammoniumcitraat	P2O5-soluble in alkaline ammonium citrate
+P2O5-alkaline-citrate	name	fr	P2O5-oplosbaar in alkalisch ammoniumcitraat	P2O5 soluble dans le citrate d'ammonium alcalin
+P2O5-citric-acid	name	de	P2O5-oplosbaar in 2% citroenzuur	P2O5-löslich in 2 % Zitronensäure
+P2O5-citric-acid	name	en	P2O5-oplosbaar in 2% citroenzuur	P2O5-soluble in 2% citric acid
+P2O5-citric-acid	name	fr	P2O5-oplosbaar in 2% citroenzuur	P2O5 soluble dans l'acide citrique à 2 %
+P2O5-formic-acid	name	de	P2O5-oplosbaar in 2% mierezuur	P2O5-löslich in 2 % Ameisensäure
+P2O5-formic-acid	name	en	P2O5-oplosbaar in 2% mierezuur	P2O5-soluble in 2% formic acid
+P2O5-formic-acid	name	fr	P2O5-oplosbaar in 2% mierezuur	P2O5 soluble dans l'acide formique à 2 %
+P2O5-neutral-citrate-only	name	de	P2O5-uitsluitend oplosbaar in neutraal ammoniumcitraat	P2O5-nur löslich in neutralem Ammoniumcitrat
+P2O5-neutral-citrate-only	name	en	P2O5-uitsluitend oplosbaar in neutraal ammoniumcitraat	P2O5-soluble only in neutral ammonium citrate
+P2O5-neutral-citrate-only	name	fr	P2O5-uitsluitend oplosbaar in neutraal ammoniumcitraat	P2O5 soluble uniquement dans le citrate d'ammonium neutre
+P2O5-total	name	de	P2O5-totaal	P2O5-gesamt
+P2O5-total	name	fr	P2O5-totaal	P2O5 total
+P2O5-ws	name	de	P2O5-oplosbaar in water	P2O5-wasserlöslich
+P2O5-ws	name	fr	P2O5-oplosbaar in water	P2O5 soluble dans l'eau
+P2O5-ws-neutral-citrate	name	de	P2O5-oplosbaar in water en neutraal ammoniumcitraat	P2O5-löslich in Wasser und neutralem Ammoniumcitrat
+P2O5-ws-neutral-citrate	name	en	P2O5-oplosbaar in water en neutraal ammoniumcitraat	P2O5-soluble in water and neutral ammonium citrate
+P2O5-ws-neutral-citrate	name	fr	P2O5-oplosbaar in water en neutraal ammoniumcitraat	P2O5 soluble dans l'eau et le citrate d'ammonium neutre
+S-ws	name	de	S-oplosbaar in water	S-wasserlöslich
+S-ws	name	fr	S-oplosbaar in water	S soluble dans l'eau
+SO3-total	name	de	SO3-totaal	SO3-gesamt
+SO3-total	name	fr	SO3-totaal	SO3 total
+SO3-ws	name	de	SO3-oplosbaar in water	SO3-wasserlöslich
+SO3-ws	name	fr	SO3-oplosbaar in water	SO3 soluble dans l'eau
+Zn-chelated	name	de	Zn-totaal gecheleerd	Zn-gesamt chelatiert
+Zn-chelated	name	en	Zn-totaal gecheleerd	Zn-total chelated
+Zn-chelated	name	fr	Zn-totaal gecheleerd	Zn total chélaté
+Zn-total	name	de	Zn-totaal	Zn-gesamt
+Zn-total	name	fr	Zn-totaal	Zn total
+Zn-ws	name	de	Zn-oplosbaar in water	Zn-wasserlöslich
+Zn-ws	name	en	Zn-oplosbaar in water	Zn-ws
+Zn-ws	name	fr	Zn-oplosbaar in water	Zn soluble dans l'eau
+organic-matter	name	de	Organische stof	Organische Substanz
+organic-matter	name	en	Organische stof	Organic matter
+organic-matter	name	fr	Organische stof	Matière organique

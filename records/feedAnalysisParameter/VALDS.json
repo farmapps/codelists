@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VALDS",
-    "name": "Luchtdrogestof",
+    "name": "Air-dry matter",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Luchtdrogestof"
+      },
+      {
+        "lang": "de",
+        "name": "Lufttrockensubstanz"
+      },
+      {
+        "lang": "fr",
+        "name": "Matière sèche à l'air"
       }
     ],
     "thirdPartyIds": [

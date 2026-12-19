@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2740",
-    "name": "Koolrabi, zaden en opkweekmateriaal",
+    "name": "Kohlrabi, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Koolrabi, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Kohlrabi, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou-rave, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

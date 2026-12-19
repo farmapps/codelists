@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VARAS",
-    "name": "Ruw as",
+    "name": "Crude ash",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruw as"
+      },
+      {
+        "lang": "de",
+        "name": "Rohasche"
+      },
+      {
+        "lang": "fr",
+        "name": "Cendres brutes"
       }
     ],
     "thirdPartyIds": [

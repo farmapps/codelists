@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAA3",
-    "name": "Gasproductietechniek: A3",
+    "name": "Gas production technique: A3",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gasproductietechniek: A3"
+      },
+      {
+        "lang": "de",
+        "name": "Gasproduktionstechnik: A3"
+      },
+      {
+        "lang": "fr",
+        "name": "Technique de production de gaz : A3"
       }
     ],
     "thirdPartyIds": [

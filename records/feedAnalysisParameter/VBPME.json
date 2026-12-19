@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPME",
-    "name": "PME Zwi Algemeen",
+    "name": "PME CH general",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "PME Zwi Algemeen"
+      },
+      {
+        "lang": "de",
+        "name": "PME CH allgemein"
+      },
+      {
+        "lang": "fr",
+        "name": "PME CH général"
       }
     ],
     "thirdPartyIds": [

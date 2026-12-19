@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "305",
-    "name": "Kalium (K)",
+    "name": "Potassium (K)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kalium (K)"
+      },
+      {
+        "lang": "de",
+        "name": "Kalium (K)"
+      },
+      {
+        "lang": "fr",
+        "name": "Potassium (K)"
       }
     ],
     "thirdPartyIds": [

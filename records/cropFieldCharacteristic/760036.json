@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "760036",
-    "name": "Waardering groenbemester",
+    "name": "Green manure rating",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Waardering groenbemester"
+      },
+      {
+        "lang": "de",
+        "name": "Bewertung der Gründüngung"
+      },
+      {
+        "lang": "fr",
+        "name": "Évaluation de l'engrais vert"
       }
     ],
     "thirdPartyIds": [

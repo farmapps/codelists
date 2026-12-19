@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "cfu-per-g",
-    "name": "KVE per gram",
+    "name": "CFU per gram",
     "added": "2015-07-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "kve per gram"
+      },
+      {
+        "lang": "de",
+        "name": "KBE pro Gramm"
+      },
+      {
+        "lang": "fr",
+        "name": "UFC par gramme"
       }
     ],
     "thirdPartyIds": [

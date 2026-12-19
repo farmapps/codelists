@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "170",
-    "name": "Wasboon",
+    "name": "Wax bean",
     "added": "2012-11-23T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Wasboon"
+      },
+      {
+        "lang": "de",
+        "name": "Wachsbohne"
+      },
+      {
+        "lang": "fr",
+        "name": "Haricot beurre"
       }
     ],
     "thirdPartyIds": [

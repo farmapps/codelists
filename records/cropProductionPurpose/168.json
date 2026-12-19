@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "168",
-    "name": "Peen-parijse wortelen",
+    "name": "Carrot, Paris carrots",
     "added": "2012-11-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Peen-parijse wortelen"
+      },
+      {
+        "lang": "de",
+        "name": "Möhre, Pariser Karotten"
       },
       {
         "lang": "fr",

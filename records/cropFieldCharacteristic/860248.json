@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860248",
-    "name": "Aantasting bladluizen",
+    "name": "Aphid infestation",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantasting bladluizen"
+      },
+      {
+        "lang": "de",
+        "name": "Befall Blattläuse"
+      },
+      {
+        "lang": "fr",
+        "name": "Attaque de pucerons"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1048",
-    "name": "Echinacea (zonnehoed), productie",
+    "name": "Echinacea (coneflower), production",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Echinacea (zonnehoed), productie"
+      },
+      {
+        "lang": "de",
+        "name": "Echinacea (Sonnenhut), Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Échinacée, production"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "223",
-    "name": "Spruiten",
+    "name": "Sprouts",
     "added": "2015-05-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Spruiten"
+      },
+      {
+        "lang": "de",
+        "name": "Sprossen"
       },
       {
         "lang": "fr",

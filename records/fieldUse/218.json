@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "218",
-    "name": "Kolvensilage",
+    "name": "Cob silage",
     "added": "2015-05-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kolvensilage"
+      },
+      {
+        "lang": "de",
+        "name": "Kolbensilage"
+      },
+      {
+        "lang": "fr",
+        "name": "Ensilage d'épis"
       }
     ],
     "thirdPartyIds": [

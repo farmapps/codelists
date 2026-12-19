@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBREOpct",
-    "name": "Ned rund: Oplosbaarheid ruw eiwit in %",
+    "name": "NL cattle: Crude protein solubility in %",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: Oplosbaarheid ruw eiwit in %"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: Löslichkeit des Rohproteins in %"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: Solubilité des protéines brutes en %"
       }
     ],
     "thirdPartyIds": [

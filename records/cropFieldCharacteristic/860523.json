@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860523",
-    "name": "Stemphylium (gele vlekjes)",
+    "name": "Stemphylium (yellow spots)",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stemphylium (gele vlekjes)"
+      },
+      {
+        "lang": "de",
+        "name": "Stemphylium (gelbe Flecken)"
+      },
+      {
+        "lang": "fr",
+        "name": "Stemphylium (taches jaunes)"
       }
     ],
     "thirdPartyIds": [

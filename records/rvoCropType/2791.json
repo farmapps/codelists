@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2791",
-    "name": "Overige niet genoemde bladgewassen, productie",
+    "name": "Other leaf crops not mentioned, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Overige niet genoemde bladgewassen, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Sonstige nicht genannte Blattkulturen, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Autres cultures feuillues non mentionnées, production"
       }
     ],
     "thirdPartyIds": [

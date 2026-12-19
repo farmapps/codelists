@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPTNK",
-    "name": "Kali per ton",
+    "name": "Potash per tonne",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kali per ton"
+      },
+      {
+        "lang": "de",
+        "name": "Kali pro Tonne"
+      },
+      {
+        "lang": "fr",
+        "name": "Potasse par tonne"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "237",
-    "name": "Oppervlakte die productie oplevert",
+    "name": "Area in production",
     "added": "2015-07-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Oppervlakte die productie oplevert"
+      },
+      {
+        "lang": "de",
+        "name": "Fläche im Ertrag"
+      },
+      {
+        "lang": "fr",
+        "name": "Surface en production"
       }
     ],
     "thirdPartyIds": [

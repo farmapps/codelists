@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMECH",
-    "name": "ME Zwi Algemeen",
+    "name": "ME CH general",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "ME Zwi Algemeen"
+      },
+      {
+        "lang": "de",
+        "name": "ME CH allgemein"
+      },
+      {
+        "lang": "fr",
+        "name": "EM CH général"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAA2",
-    "name": "Gasproductietechniek: A2",
+    "name": "Gas production technique: A2",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gasproductietechniek: A2"
+      },
+      {
+        "lang": "de",
+        "name": "Gasproduktionstechnik: A2"
+      },
+      {
+        "lang": "fr",
+        "name": "Technique de production de gaz : A2"
       }
     ],
     "thirdPartyIds": [

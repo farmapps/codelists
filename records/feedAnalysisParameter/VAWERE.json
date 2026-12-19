@@ -2,7 +2,7 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAWERE",
-    "name": "Werkelijk eiwit (Reineiweiß) g",
+    "name": "True protein (Reineiweiß) g",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "deleted": "2020-05-13T00:00:00Z",
@@ -10,6 +10,14 @@
       {
         "lang": "nl",
         "name": "Werkelijk eiwit (Reineiweiß) g"
+      },
+      {
+        "lang": "de",
+        "name": "Reineiweiß g"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines vraies (Reineiweiß) g"
       }
     ],
     "thirdPartyIds": [

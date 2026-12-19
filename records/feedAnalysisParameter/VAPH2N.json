@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAPH2N",
-    "name": "pH NIRS 2 decimalen",
+    "name": "pH NIRS 2 decimals",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "pH NIRS 2 decimalen"
+      },
+      {
+        "lang": "de",
+        "name": "pH NIRS 2 Dezimalstellen"
+      },
+      {
+        "lang": "fr",
+        "name": "pH NIRS 2 décimales"
       }
     ],
     "thirdPartyIds": [

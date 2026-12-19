@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBG_BO",
-    "name": "Bo mg/100g",
+    "name": "B mg/100g",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bo mg/100g"
+      },
+      {
+        "lang": "de",
+        "name": "B mg/100g"
+      },
+      {
+        "lang": "fr",
+        "name": "B mg/100g"
       }
     ],
     "thirdPartyIds": [

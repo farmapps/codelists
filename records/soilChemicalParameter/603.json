@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "603",
-    "name": "Hg-totaal",
+    "name": "Hg-total",
     "added": "2024-11-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Hg-totaal"
+      },
+      {
+        "lang": "de",
+        "name": "Hg-gesamt"
+      },
+      {
+        "lang": "fr",
+        "name": "Hg total"
       }
     ],
     "thirdPartyIds": [

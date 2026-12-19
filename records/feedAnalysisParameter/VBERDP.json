@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBERDP",
-    "name": "Rumen Degradable Protein (als % RE totaal)",
+    "name": "Rumen degradable protein (as % of total CP)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rumen Degradable Protein (als % RE totaal)"
+      },
+      {
+        "lang": "de",
+        "name": "Pansenabbaubares Protein (in % des Gesamt-Rp)"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines dégradables dans le rumen (en % des MAT totales)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860007",
-    "name": "Onderzoeksnummer grondonderzoek",
+    "name": "Soil analysis number",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Onderzoeksnummer grondonderzoek"
+      },
+      {
+        "lang": "de",
+        "name": "Nummer der Bodenuntersuchung"
+      },
+      {
+        "lang": "fr",
+        "name": "Numéro d'analyse de sol"
       }
     ],
     "thirdPartyIds": [

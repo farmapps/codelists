@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "1020303",
     "name": "Kamut",
+    "description": "Not known to EPPO",
     "added": "2013-10-02T00:00:00Z",
     "modified": "2024-02-09T00:00:00Z",
     "localized": [
@@ -12,8 +13,14 @@
         "description": "niet bekend bij Eppo"
       },
       {
+        "lang": "de",
+        "name": "Kamut",
+        "description": "Bei EPPO nicht bekannt"
+      },
+      {
         "lang": "fr",
-        "name": "Khorasanta ou Kamut"
+        "name": "Khorasanta ou Kamut",
+        "description": "Inconnu de l'OEPP"
       }
     ],
     "thirdPartyIds": [

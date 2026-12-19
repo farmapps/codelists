@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "217",
-    "name": "Zonder peul",
+    "name": "Without pod",
     "added": "2015-05-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zonder peul"
+      },
+      {
+        "lang": "de",
+        "name": "Ohne Hülse"
+      },
+      {
+        "lang": "fr",
+        "name": "Sans cosse"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "496",
-    "name": "Ni-plantbeschikbaar vrd",
+    "name": "Ni-plant-available vrd",
     "added": "2026-06-15T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ni-plantbeschikbaar vrd"
+      },
+      {
+        "lang": "de",
+        "name": "Ni-pflanzenverfügbar vrd"
+      },
+      {
+        "lang": "fr",
+        "name": "Ni assimilable vrd"
       }
     ],
     "thirdPartyIds": [

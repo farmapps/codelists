@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860366",
-    "name": "Bewaring op verharding",
+    "name": "Storage on paved surface",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bewaring op verharding"
+      },
+      {
+        "lang": "de",
+        "name": "Lagerung auf befestigter Fläche"
+      },
+      {
+        "lang": "fr",
+        "name": "Stockage sur surface stabilisée"
       }
     ],
     "thirdPartyIds": [

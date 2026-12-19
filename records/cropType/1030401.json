@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "1030401",
     "name": "Blue lupine",
+    "description": "Restored.",
     "added": "2012-12-13T00:00:00Z",
     "modified": "2024-03-25T00:00:00Z",
     "localized": [
@@ -12,8 +13,14 @@
         "description": "Hersteld."
       },
       {
+        "lang": "de",
+        "name": "Blaue Lupine",
+        "description": "Wiederhergestellt."
+      },
+      {
         "lang": "fr",
-        "name": "Lupin bleu"
+        "name": "Lupin bleu",
+        "description": "Rétabli."
       }
     ],
     "thirdPartyIds": [

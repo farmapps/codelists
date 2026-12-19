@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6792",
-    "name": "Zeekraal",
+    "name": "Samphire",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zeekraal"
+      },
+      {
+        "lang": "de",
+        "name": "Queller"
+      },
+      {
+        "lang": "fr",
+        "name": "Salicorne"
       }
     ],
     "thirdPartyIds": [

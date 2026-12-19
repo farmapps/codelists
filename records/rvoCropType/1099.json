@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1099",
-    "name": "Wijndruiven",
+    "name": "Wine grapes",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Wijndruiven"
+      },
+      {
+        "lang": "de",
+        "name": "Weintrauben"
+      },
+      {
+        "lang": "fr",
+        "name": "Raisins de cuve"
       }
     ],
     "thirdPartyIds": [

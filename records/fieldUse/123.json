@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "123",
-    "name": "Lijnzaad",
+    "name": "Linseed",
     "added": "2012-10-30T00:00:00Z",
     "deleted": "2015-01-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Lijnzaad"
+      },
+      {
+        "lang": "de",
+        "name": "Leinsamen"
+      },
+      {
+        "lang": "fr",
+        "name": "Graines de lin"
       }
     ],
     "thirdPartyIds": [

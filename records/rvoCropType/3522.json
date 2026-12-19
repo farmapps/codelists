@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3522",
-    "name": "Timothee",
+    "name": "Timothy",
     "added": "2015-01-01T00:00:00Z",
     "deleted": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Timothee"
+      },
+      {
+        "lang": "de",
+        "name": "Wiesenlieschgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Fléole des prés"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBAZ",
-    "name": "Azijnzuur (berekend)",
+    "name": "Acetic acid (calculated)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Azijnzuur (berekend)"
+      },
+      {
+        "lang": "de",
+        "name": "Essigsäure (berechnet)"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide acétique (calculé)"
       }
     ],
     "thirdPartyIds": [

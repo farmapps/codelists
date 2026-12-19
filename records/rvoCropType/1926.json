@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1926",
-    "name": "Agrarisch natuurmengsel",
+    "name": "Agricultural nature mixture",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Agrarisch natuurmengsel"
+      },
+      {
+        "lang": "de",
+        "name": "Landwirtschaftliche Naturmischung"
+      },
+      {
+        "lang": "fr",
+        "name": "Mélange nature agricole"
       }
     ],
     "thirdPartyIds": [

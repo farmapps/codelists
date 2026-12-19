@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBVZI",
-    "name": "ForFarmers: Verzuringsindex",
+    "name": "ForFarmers: Acidification index",
     "added": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "ForFarmers: Verzuringsindex"
+      },
+      {
+        "lang": "de",
+        "name": "ForFarmers: Versauerungsindex"
+      },
+      {
+        "lang": "fr",
+        "name": "ForFarmers: Indice d'acidification"
       }
     ],
     "thirdPartyIds": [

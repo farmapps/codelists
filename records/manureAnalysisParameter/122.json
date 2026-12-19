@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "122",
-    "name": "Ruw as",
+    "name": "Crude ash",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruw as"
+      },
+      {
+        "lang": "de",
+        "name": "Rohasche"
+      },
+      {
+        "lang": "fr",
+        "name": "Cendres brutes"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBZ6P",
-    "name": "Bestendigheid zetmeel (%) 6 mnd",
+    "name": "Starch resistance (%) 6 months",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bestendigheid zetmeel (%) 6 mnd"
+      },
+      {
+        "lang": "de",
+        "name": "Stärkebeständigkeit (%) 6 Monate"
+      },
+      {
+        "lang": "fr",
+        "name": "Résistance de l'amidon (%) 6 mois"
       }
     ],
     "thirdPartyIds": [

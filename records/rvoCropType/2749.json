@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2749",
-    "name": "Prei, productie",
+    "name": "Leek, production",
     "added": "2015-01-01T00:00:00Z",
     "deleted": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Prei, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Porree, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Poireau, production"
       }
     ],
     "thirdPartyIds": [

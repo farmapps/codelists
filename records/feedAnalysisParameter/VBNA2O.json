@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNA2O",
-    "name": "Na-HCl Grond",
+    "name": "Na-HCl soil",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Na-HCl Grond"
+      },
+      {
+        "lang": "de",
+        "name": "Na-HCl Boden"
+      },
+      {
+        "lang": "fr",
+        "name": "Na-HCl sol"
       }
     ],
     "thirdPartyIds": [

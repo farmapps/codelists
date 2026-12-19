@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KAFB12",
-    "name": "FumonisineB2",
+    "name": "Fumonisin B2",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "FumonisineB2"
+      },
+      {
+        "lang": "de",
+        "name": "Fumonisin B2"
+      },
+      {
+        "lang": "fr",
+        "name": "Fumonisine B2"
       }
     ],
     "thirdPartyIds": [

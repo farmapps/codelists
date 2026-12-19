@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860235",
-    "name": "Fase perceel",
+    "name": "Field phase",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fase perceel"
+      },
+      {
+        "lang": "de",
+        "name": "Phase der Parzelle"
+      },
+      {
+        "lang": "fr",
+        "name": "Phase de la parcelle"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBP_P",
-    "name": "Fosfor (% DM)",
+    "name": "Phosphorus (% DM)",
     "added": "2023-02-23T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fosfor (% DM)"
+      },
+      {
+        "lang": "de",
+        "name": "Phosphor (% TS)"
+      },
+      {
+        "lang": "fr",
+        "name": "Phosphore (% MS)"
       }
     ],
     "thirdPartyIds": [

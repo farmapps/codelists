@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPREI2",
-    "name": "RE incl NH3-N product",
+    "name": "CP incl. NH3-N product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "RE incl NH3-N product"
+      },
+      {
+        "lang": "de",
+        "name": "Rp inkl. NH3-N Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "MAT y compris NH3-N produit"
       }
     ],
     "thirdPartyIds": [

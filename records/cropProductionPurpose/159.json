@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "159",
-    "name": "Zetmeel-campagne",
+    "name": "Starch, campaign",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zetmeel-campagne"
+      },
+      {
+        "lang": "de",
+        "name": "Stärke, Kampagne"
       },
       {
         "lang": "fr",

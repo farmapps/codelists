@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2801",
-    "name": "Prei, zomer, productie",
+    "name": "Leek, summer, production",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Prei, zomer, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Porree, Sommer, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Poireau, été, production"
       }
     ],
     "thirdPartyIds": [

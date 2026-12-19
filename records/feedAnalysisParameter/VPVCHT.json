@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPVCHT",
-    "name": "Vocht tbv samplinq",
+    "name": "Moisture for Samplinq",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vocht tbv samplinq"
+      },
+      {
+        "lang": "de",
+        "name": "Feuchte für Samplinq"
+      },
+      {
+        "lang": "fr",
+        "name": "Humidité pour Samplinq"
       }
     ],
     "thirdPartyIds": [

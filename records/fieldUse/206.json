@@ -2,13 +2,24 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "206",
-    "name": "Veredelingsteelt en basiszaadproductie van akkerbouw- groente en fruitgewassen, kruiden en sierteel…",
-    "description": "Veredelingsteelt en basiszaadproductie van akkerbouw- groente en fruitgewassen, kruiden en sierteeltgewassen",
+    "name": "Breeding and basic seed production of arable, vegetable, fruit, herb and ornamental crops",
+    "description": "Breeding and basic seed production of arable, vegetable and fruit crops, herbs and ornamental crops",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
-        "name": "Veredelingsteelt en basiszaadproductie van akkerbouw- groente en fruitgewassen, kruiden en sierteel…"
+        "name": "Veredelingsteelt en basiszaadproductie van akkerbouw- groente en fruitgewassen, kruiden en sierteel…",
+        "description": "Veredelingsteelt en basiszaadproductie van akkerbouw- groente en fruitgewassen, kruiden en sierteeltgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Züchtung und Basissaatgutproduktion von Acker-, Gemüse-, Obst-, Kräuter- und Zierpflanzen",
+        "description": "Züchtung und Basissaatgutproduktion von Acker-, Gemüse- und Obstkulturen, Kräutern und Zierpflanzen"
+      },
+      {
+        "lang": "fr",
+        "name": "Sélection et semences de base : grandes cultures, légumes, fruits, aromates et plantes ornementales",
+        "description": "Sélection et production de semences de base de cultures arables, maraîchères et fruitières, d'herbes aromatiques et de plantes ornementales"
       }
     ],
     "thirdPartyIds": [

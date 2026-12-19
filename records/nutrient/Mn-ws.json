@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "Mn-ws",
-    "name": "Mn-oplosbaar in water",
+    "name": "Mn-ws",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Mn-oplosbaar in water"
+      },
+      {
+        "lang": "de",
+        "name": "Mn-wasserlöslich"
+      },
+      {
+        "lang": "fr",
+        "name": "Mn soluble dans l'eau"
       }
     ],
     "thirdPartyIds": [

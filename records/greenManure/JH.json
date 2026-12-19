@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "JH",
-    "name": "Japanse haver",
+    "name": "Black oat",
     "added": "2017-07-19T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Japanse haver"
+      },
+      {
+        "lang": "de",
+        "name": "Rauhafer"
+      },
+      {
+        "lang": "fr",
+        "name": "Avoine rude"
       }
     ],
     "thirdPartyIds": [

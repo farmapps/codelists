@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPDS",
-    "name": "Drogestof in %",
+    "name": "Dry matter in %",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Drogestof in %"
+      },
+      {
+        "lang": "de",
+        "name": "Trockensubstanz in %"
+      },
+      {
+        "lang": "fr",
+        "name": "Matière sèche en %"
       }
     ],
     "thirdPartyIds": [

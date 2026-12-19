@@ -3,12 +3,23 @@
   "listEntry": {
     "entryId": "kg-CO2eq-per-kg-FPCM",
     "name": "kilogram CO2 equivalent per kilogram fat and protein corrected milk",
+    "description": "Kilograms of CO2 equivalent per kilogram of fat and protein corrected milk",
     "added": "2020-12-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "kg CO2-eq/kg FPCM",
         "description": "kilogrammen CO2 equivalenten / kilogram Fat Protein Corrected Milk"
+      },
+      {
+        "lang": "de",
+        "name": "kg CO2-Äquivalent pro kg fett- und eiweißkorrigierte Milch",
+        "description": "Kilogramm CO2-Äquivalent pro Kilogramm fett- und eiweißkorrigierte Milch"
+      },
+      {
+        "lang": "fr",
+        "name": "kg équivalent CO2 par kg de lait corrigé en matières grasses et protéines",
+        "description": "Kilogrammes d'équivalent CO2 par kilogramme de lait corrigé en matières grasses et protéines"
       }
     ],
     "thirdPartyIds": [

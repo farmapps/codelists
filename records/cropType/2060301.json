@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "2060301",
     "name": "Scallion",
+    "description": "Production purpose CL251=185",
     "added": "2017-12-20T00:00:00Z",
     "modified": "2024-02-09T00:00:00Z",
     "deleted": "2018-04-15T00:00:00Z",
@@ -13,8 +14,14 @@
         "description": "teeltdoel CL251=185"
       },
       {
+        "lang": "de",
+        "name": "Lauchzwiebel",
+        "description": "Anbauzweck CL251=185"
+      },
+      {
         "lang": "fr",
-        "name": "Oignon de printemps"
+        "name": "Oignon de printemps",
+        "description": "Destination CL251=185"
       }
     ],
     "thirdPartyIds": [

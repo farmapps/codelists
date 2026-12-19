@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "107",
-    "name": "Fosfor",
+    "name": "Phosphorus",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fosfor"
+      },
+      {
+        "lang": "de",
+        "name": "Phosphor"
+      },
+      {
+        "lang": "fr",
+        "name": "Phosphore"
       }
     ],
     "thirdPartyIds": [

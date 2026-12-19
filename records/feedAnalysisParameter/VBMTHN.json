@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMTHN",
-    "name": "Kuilkenner: methaan",
+    "name": "Kuilkenner: methane",
     "added": "2025-01-16T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kuilkenner: methaan"
+      },
+      {
+        "lang": "de",
+        "name": "Kuilkenner: Methan"
+      },
+      {
+        "lang": "fr",
+        "name": "Kuilkenner: méthane"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1872",
-    "name": "Kersen, zuur (opbrengst bestemd voor verwerkende industrie)",
+    "name": "Cherries, sour (yield for the processing industry)",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kersen, zuur (opbrengst bestemd voor verwerkende industrie)"
+      },
+      {
+        "lang": "de",
+        "name": "Kirschen, Sauer- (Ertrag für die verarbeitende Industrie)"
+      },
+      {
+        "lang": "fr",
+        "name": "Cerises acides (récolte destinée à l'industrie de transformation)"
       }
     ],
     "thirdPartyIds": [

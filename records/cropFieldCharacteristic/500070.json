@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "500070",
-    "name": "Energie: verkoop elektriciteit",
+    "name": "Energy: electricity sold",
     "added": "2020-02-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Energie: verkoop elektriciteit"
+      },
+      {
+        "lang": "de",
+        "name": "Energie: Stromverkauf"
+      },
+      {
+        "lang": "fr",
+        "name": "Énergie : vente d'électricité"
       }
     ],
     "thirdPartyIds": [

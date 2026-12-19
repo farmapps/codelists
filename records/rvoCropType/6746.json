@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6746",
-    "name": "Beemdlangbloem, graszaad",
+    "name": "Meadow fescue, grass seed",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Beemdlangbloem, graszaad"
+      },
+      {
+        "lang": "de",
+        "name": "Wiesenschwingel, Grassamen"
+      },
+      {
+        "lang": "fr",
+        "name": "Fétuque des prés, semences de graminées"
       }
     ],
     "thirdPartyIds": [

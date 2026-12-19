@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fertilizer",
   "listEntry": {
     "entryId": "7943",
-    "name": "Eierschalen",
+    "name": "Eggshells",
     "added": "2026-06-15T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Eierschalen"
+      },
+      {
+        "lang": "de",
+        "name": "Eierschalen"
+      },
+      {
+        "lang": "fr",
+        "name": "Coquilles d'œufs"
       }
     ],
     "thirdPartyIds": [

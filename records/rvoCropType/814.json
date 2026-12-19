@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "814",
-    "name": "Mais, suiker-",
+    "name": "Maize, sweet",
     "added": "1970-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Mais, suiker-"
+      },
+      {
+        "lang": "de",
+        "name": "Mais, Zucker-"
+      },
+      {
+        "lang": "fr",
+        "name": "Maïs doux"
       }
     ],
     "thirdPartyIds": [

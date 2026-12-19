@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VHN",
-    "name": "N/ton product",
+    "name": "N/t product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "N/ton product"
+      },
+      {
+        "lang": "de",
+        "name": "N/t Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "N/t de produit"
       }
     ],
     "thirdPartyIds": [

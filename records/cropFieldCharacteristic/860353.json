@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860353",
-    "name": "Laat onkruid",
+    "name": "Late weeds",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Laat onkruid"
+      },
+      {
+        "lang": "de",
+        "name": "Spätverunkrautung"
+      },
+      {
+        "lang": "fr",
+        "name": "Adventices tardives"
       }
     ],
     "thirdPartyIds": [

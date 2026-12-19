@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "335",
-    "name": "Natuurterreinen (incl. heide)",
+    "name": "Nature areas (incl. heath)",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Natuurterreinen (incl. heide)"
+      },
+      {
+        "lang": "de",
+        "name": "Naturgebiete (inkl. Heide)"
+      },
+      {
+        "lang": "fr",
+        "name": "Espaces naturels (y compris landes)"
       }
     ],
     "thirdPartyIds": [

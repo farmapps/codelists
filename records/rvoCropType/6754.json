@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6754",
-    "name": "Italiaans raaigras, graszaad",
+    "name": "Italian ryegrass, grass seed",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Italiaans raaigras, graszaad"
+      },
+      {
+        "lang": "de",
+        "name": "Welsches Weidelgras, Grassamen"
+      },
+      {
+        "lang": "fr",
+        "name": "Ray-grass d'Italie, semences de graminées"
       }
     ],
     "thirdPartyIds": [

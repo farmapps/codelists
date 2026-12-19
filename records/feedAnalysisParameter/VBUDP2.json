@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBUDP2",
-    "name": "Dld EiwFract: UDP 2% St",
+    "name": "DE protein fractions: UDP 2% St",
     "added": "2018-09-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld EiwFract: UDP 2% St"
+      },
+      {
+        "lang": "de",
+        "name": "DE Proteinfraktionen: UDP 2% St"
+      },
+      {
+        "lang": "fr",
+        "name": "DE fractions protéiques: UDP 2% St"
       }
     ],
     "thirdPartyIds": [

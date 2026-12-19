@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KV241A",
-    "name": "C24:1 Tetracoeenzr c15",
+    "name": "C24:1 Tetracosenoic acid c15",
     "added": "2015-12-05T00:00:00Z",
     "deleted": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C24:1 Tetracoeenzr c15"
+      },
+      {
+        "lang": "de",
+        "name": "C24:1 Tetracosensäure c15"
+      },
+      {
+        "lang": "fr",
+        "name": "C24:1 Acide tétracosénoïque c15"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2730",
-    "name": "Komkommer, zaden en opkweekmateriaal",
+    "name": "Cucumber, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Komkommer, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Gurke, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Concombre, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

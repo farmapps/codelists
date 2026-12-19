@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilType",
   "listEntry": {
     "entryId": "DZ",
-    "name": "Dekzand",
+    "name": "Cover sand",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dekzand"
+      },
+      {
+        "lang": "de",
+        "name": "Decksand"
+      },
+      {
+        "lang": "fr",
+        "name": "Sable de couverture"
       }
     ],
     "thirdPartyIds": [

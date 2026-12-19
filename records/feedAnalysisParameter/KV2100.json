@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KV2100",
-    "name": "C21:0 Heneicosaanzuur",
+    "name": "C21:0 Heneicosanoic acid",
     "added": "2015-12-05T00:00:00Z",
     "deleted": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C21:0 Heneicosaanzuur"
+      },
+      {
+        "lang": "de",
+        "name": "C21:0 Heneicosansäure"
+      },
+      {
+        "lang": "fr",
+        "name": "C21:0 Acide hénéicosanoïque"
       }
     ],
     "thirdPartyIds": [

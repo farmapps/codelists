@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860619",
-    "name": "Geschatte gewasopbrengst in ton/ha",
+    "name": "Estimated crop yield in t/ha",
     "added": "2022-07-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Geschatte gewasopbrengst in ton/ha"
+      },
+      {
+        "lang": "de",
+        "name": "Geschätzter Ertrag in t/ha"
+      },
+      {
+        "lang": "fr",
+        "name": "Rendement estimé en t/ha"
       }
     ],
     "thirdPartyIds": [

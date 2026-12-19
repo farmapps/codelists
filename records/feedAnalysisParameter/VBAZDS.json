@@ -2,13 +2,24 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBAZDS",
-    "name": "Azijnzuur berekend",
+    "name": "Acetic acid calculated",
+    "description": "Only for feed code 178",
     "added": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Azijnzuur berekend",
         "description": "Only for feed code 178"
+      },
+      {
+        "lang": "de",
+        "name": "Essigsäure berechnet",
+        "description": "Nur für Futtercode 178"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide acétique calculé",
+        "description": "Uniquement pour le code d'aliment 178"
       }
     ],
     "thirdPartyIds": [

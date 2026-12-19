@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "110",
-    "name": "Koper (mg)",
+    "name": "Copper (mg)",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Koper (mg)"
+      },
+      {
+        "lang": "de",
+        "name": "Kupfer (mg)"
+      },
+      {
+        "lang": "fr",
+        "name": "Cuivre (mg)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1040",
-    "name": "Chrysant, droogbloemen",
+    "name": "Chrysanthemum, dried flowers",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Chrysant, droogbloemen"
+      },
+      {
+        "lang": "de",
+        "name": "Chrysantheme, Trockenblumen"
+      },
+      {
+        "lang": "fr",
+        "name": "Chrysanthème, fleurs séchées"
       }
     ],
     "thirdPartyIds": [

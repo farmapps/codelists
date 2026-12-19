@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "7123",
-    "name": "Raapzaad, zomer",
+    "name": "Turnip rape, spring",
     "added": "2024-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Raapzaad, zomer"
+      },
+      {
+        "lang": "de",
+        "name": "Rübsen, Sommer-"
+      },
+      {
+        "lang": "fr",
+        "name": "Navette de printemps"
       }
     ],
     "thirdPartyIds": [

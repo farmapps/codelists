@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "1020301",
     "name": "Japanese oats",
+    "description": "Moved to green manures",
     "added": "2013-10-02T00:00:00Z",
     "modified": "2024-02-09T00:00:00Z",
     "localized": [
@@ -12,8 +13,14 @@
         "description": "naar groenbemesters"
       },
       {
+        "lang": "de",
+        "name": "Rauhafer",
+        "description": "Zu Gründüngung verschoben"
+      },
+      {
         "lang": "fr",
-        "name": "L'avoine japonaise"
+        "name": "L'avoine japonaise",
+        "description": "Déplacé vers les engrais verts"
       }
     ],
     "thirdPartyIds": [

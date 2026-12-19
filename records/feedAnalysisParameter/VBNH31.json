@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNH31",
-    "name": "Ammoniakfractie als % RE totaal op 1 decimaal",
+    "name": "Ammonia fraction as % of total CP to 1 decimal",
     "added": "2016-03-01T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ammoniakfractie als % RE totaal op 1 decimaal"
+      },
+      {
+        "lang": "de",
+        "name": "Ammoniakfraktion in % des Gesamt-Rp auf 1 Dezimalstelle"
+      },
+      {
+        "lang": "fr",
+        "name": "Fraction ammoniacale en % des MAT totales à 1 décimale"
       }
     ],
     "thirdPartyIds": [

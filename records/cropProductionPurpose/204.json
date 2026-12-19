@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "204",
-    "name": "Vruchtbomen en vruchtstruiken",
+    "name": "Fruit trees and fruit shrubs",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vruchtbomen en vruchtstruiken"
+      },
+      {
+        "lang": "de",
+        "name": "Obstbäume und Obststräucher"
       },
       {
         "lang": "fr",

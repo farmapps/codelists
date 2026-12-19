@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860422",
-    "name": "Elk jaar org.bemesting",
+    "name": "Organic fertilizing every year",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Elk jaar org.bemesting"
+      },
+      {
+        "lang": "de",
+        "name": "Jährliche organische Düngung"
+      },
+      {
+        "lang": "fr",
+        "name": "Fertilisation organique chaque année"
       }
     ],
     "thirdPartyIds": [

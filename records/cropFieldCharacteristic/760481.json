@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "760481",
-    "name": "Telernummer herkomst pootgoed",
+    "name": "Grower number of seed potato origin",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Telernummer herkomst pootgoed"
+      },
+      {
+        "lang": "de",
+        "name": "Erzeugernummer Herkunft Pflanzgut"
+      },
+      {
+        "lang": "fr",
+        "name": "Numéro du producteur d'origine des plants"
       }
     ],
     "thirdPartyIds": [

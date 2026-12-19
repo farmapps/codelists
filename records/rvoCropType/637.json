@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "637",
-    "name": "Vrouwenmantel",
+    "name": "Lady's mantle",
     "added": "2018-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vrouwenmantel"
+      },
+      {
+        "lang": "de",
+        "name": "Frauenmantel"
+      },
+      {
+        "lang": "fr",
+        "name": "Alchémille"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6798",
-    "name": "Perceel bedekt met gewasresten (mulching)",
+    "name": "Field covered with crop residues (mulching)",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Perceel bedekt met gewasresten (mulching)"
+      },
+      {
+        "lang": "de",
+        "name": "Fläche mit Ernteresten bedeckt (Mulchen)"
+      },
+      {
+        "lang": "fr",
+        "name": "Parcelle couverte de résidus de culture (paillage)"
       }
     ],
     "thirdPartyIds": [

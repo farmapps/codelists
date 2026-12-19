@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KV1410",
-    "name": "C14:1 Myristoliezuur c9",
+    "name": "C14:1 Myristoleic acid c9",
     "added": "2015-12-05T00:00:00Z",
     "deleted": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C14:1 Myristoliezuur c9"
+      },
+      {
+        "lang": "de",
+        "name": "C14:1 Myristoleinsäure c9"
+      },
+      {
+        "lang": "fr",
+        "name": "C14:1 Acide myristoléique c9"
       }
     ],
     "thirdPartyIds": [

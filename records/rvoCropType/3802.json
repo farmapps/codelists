@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3802",
-    "name": "Tijdelijk onbeteelde grond, anders dan voor publieke werken",
+    "name": "Temporarily uncultivated land, other than for public works",
     "added": "2017-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Tijdelijk onbeteelde grond, anders dan voor publieke werken"
+      },
+      {
+        "lang": "de",
+        "name": "Vorübergehend unbebaute Fläche, außer für öffentliche Arbeiten"
+      },
+      {
+        "lang": "fr",
+        "name": "Terres temporairement non cultivées, hors travaux publics"
       }
     ],
     "thirdPartyIds": [

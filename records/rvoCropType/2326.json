@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2326",
-    "name": "Frambozen",
+    "name": "Raspberries",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Frambozen"
+      },
+      {
+        "lang": "de",
+        "name": "Himbeeren"
+      },
+      {
+        "lang": "fr",
+        "name": "Framboises"
       }
     ],
     "thirdPartyIds": [

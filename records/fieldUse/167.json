@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "167",
-    "name": "Bospeen",
+    "name": "Bunched carrots",
     "added": "2012-11-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bospeen"
+      },
+      {
+        "lang": "de",
+        "name": "Bundmöhren"
+      },
+      {
+        "lang": "fr",
+        "name": "Carottes en bottes"
       }
     ],
     "thirdPartyIds": [

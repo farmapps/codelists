@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VB_W_N",
-    "name": "BLGG %WNDF (verslag)",
+    "name": "BLGG %WNDF (report)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "BLGG %WNDF (verslag)"
+      },
+      {
+        "lang": "de",
+        "name": "BLGG %WNDF (Bericht)"
+      },
+      {
+        "lang": "fr",
+        "name": "BLGG %WNDF (rapport)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VANHLN",
-    "name": "NH3 in Luchtdrogestof (NIRS)",
+    "name": "NH3 in air-dry matter (NIRS)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NH3 in Luchtdrogestof (NIRS)"
+      },
+      {
+        "lang": "de",
+        "name": "NH3 in Lufttrockensubstanz (NIRS)"
+      },
+      {
+        "lang": "fr",
+        "name": "NH3 dans la matière sèche à l'air (NIRS)"
       }
     ],
     "thirdPartyIds": [

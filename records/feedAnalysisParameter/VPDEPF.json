@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPDEPF",
-    "name": "DE-Pferd product",
+    "name": "DE horse product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "DE-Pferd product"
+      },
+      {
+        "lang": "de",
+        "name": "DE Pferd Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "ED cheval produit"
       }
     ],
     "thirdPartyIds": [

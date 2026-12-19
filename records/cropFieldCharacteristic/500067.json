@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "500067",
-    "name": "Water: totaal verbruik",
+    "name": "Water: total consumption",
     "added": "2020-02-21T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Water: totaal verbruik"
+      },
+      {
+        "lang": "de",
+        "name": "Wasser: Gesamtverbrauch"
+      },
+      {
+        "lang": "fr",
+        "name": "Eau : consommation totale"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "347",
-    "name": "Al-bezetting",
+    "name": "Al saturation",
     "added": "2015-11-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Al-bezetting"
+      },
+      {
+        "lang": "de",
+        "name": "Al-Belegung"
+      },
+      {
+        "lang": "fr",
+        "name": "Saturation en Al"
       }
     ],
     "thirdPartyIds": [

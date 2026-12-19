@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBCYSW",
-    "name": "Cystine (bruto)",
+    "name": "Cystine (gross)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Cystine (bruto)"
+      },
+      {
+        "lang": "de",
+        "name": "Cystin (brutto)"
+      },
+      {
+        "lang": "fr",
+        "name": "Cystine (brute)"
       }
     ],
     "thirdPartyIds": [

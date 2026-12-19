@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1049",
-    "name": "Echinacea (zonnehoed), zaden en opkweekmateriaal",
+    "name": "Echinacea (coneflower), seeds and propagation material",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Echinacea (zonnehoed), zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Echinacea (Sonnenhut), Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Échinacée, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

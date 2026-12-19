@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBAZC",
-    "name": "Azijnzuur tbv Samplinq",
+    "name": "Acetic acid for Samplinq",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Azijnzuur tbv Samplinq"
+      },
+      {
+        "lang": "de",
+        "name": "Essigsäure für Samplinq"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide acétique pour Samplinq"
       }
     ],
     "thirdPartyIds": [

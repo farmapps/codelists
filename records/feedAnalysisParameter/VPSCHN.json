@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPSCHN",
-    "name": "Schimmels",
+    "name": "Moulds",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Schimmels"
+      },
+      {
+        "lang": "de",
+        "name": "Schimmelpilze"
+      },
+      {
+        "lang": "fr",
+        "name": "Moisissures"
       }
     ],
     "thirdPartyIds": [

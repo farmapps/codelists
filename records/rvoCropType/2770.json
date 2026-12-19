@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2770",
-    "name": "Sla, radicchio rosso, zaden en opkweekmateriaal",
+    "name": "Lettuce, radicchio rosso, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Sla, radicchio rosso, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Salat, Radicchio rosso, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Salade, radicchio rosso, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

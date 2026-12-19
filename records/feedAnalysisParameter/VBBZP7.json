@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBZP7",
-    "name": "Bestendigheid zetmeel 2007 (hulpvariabele)",
+    "name": "Starch resistance 2007 (auxiliary variable)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bestendigheid zetmeel 2007 (hulpvariabele)"
+      },
+      {
+        "lang": "de",
+        "name": "Stärkebeständigkeit 2007 (Hilfsvariable)"
+      },
+      {
+        "lang": "fr",
+        "name": "Résistance de l'amidon 2007 (variable auxiliaire)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMESW",
-    "name": "Dld varken: ME Schwein",
+    "name": "DE pig: ME pig",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld varken: ME Schwein"
+      },
+      {
+        "lang": "de",
+        "name": "DE Schwein: ME Schwein"
+      },
+      {
+        "lang": "fr",
+        "name": "DE porcs: EM porc"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "500075",
-    "name": "Water: verbruik drainwater",
+    "name": "Water: drain water consumption",
     "added": "2020-02-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Water: verbruik drainwater"
+      },
+      {
+        "lang": "de",
+        "name": "Wasser: Verbrauch Drainwasser"
+      },
+      {
+        "lang": "fr",
+        "name": "Eau : consommation d'eau de drainage"
       }
     ],
     "thirdPartyIds": [

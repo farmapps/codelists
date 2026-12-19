@@ -4,6 +4,16 @@
     "entryId": "gallon-UK",
     "name": "gallon (UK)",
     "added": "2020-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "de",
+        "name": "Gallone (UK)"
+      },
+      {
+        "lang": "fr",
+        "name": "gallon (UK)"
+      }
+    ],
     "thirdPartyIds": [
       {
         "content": "GLI",

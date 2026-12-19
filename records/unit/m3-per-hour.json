@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "m3-per-hour",
-    "name": "kubieke meter per uur",
+    "name": "cubic metre per hour",
     "added": "2020-06-03T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "kubieke meter per uur"
+      },
+      {
+        "lang": "de",
+        "name": "Kubikmeter pro Stunde"
+      },
+      {
+        "lang": "fr",
+        "name": "mètre cube par heure"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "399",
-    "name": "P-oxalaat",
+    "name": "P-oxalate",
     "added": "2020-10-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "P-oxalaat"
+      },
+      {
+        "lang": "de",
+        "name": "P-Oxalat"
+      },
+      {
+        "lang": "fr",
+        "name": "P oxalate"
       }
     ],
     "thirdPartyIds": [

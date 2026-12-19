@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6755",
-    "name": "Italiaans raaigras, groenbemesting, vanggewas",
+    "name": "Italian ryegrass, green manure, catch crop",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Italiaans raaigras, groenbemesting, vanggewas"
+      },
+      {
+        "lang": "de",
+        "name": "Welsches Weidelgras, Gründüngung, Zwischenfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Ray-grass d'Italie, engrais vert, culture intermédiaire"
       }
     ],
     "thirdPartyIds": [

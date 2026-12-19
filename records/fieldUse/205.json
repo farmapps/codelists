@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "205",
-    "name": "Vaste plantenproductie",
+    "name": "Perennial production",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vaste plantenproductie"
+      },
+      {
+        "lang": "de",
+        "name": "Staudenproduktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Production de plantes vivaces"
       }
     ],
     "thirdPartyIds": [

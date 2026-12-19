@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VABZIW",
-    "name": "i-Boterzuur (Wageningen)",
+    "name": "Isobutyric acid (Wageningen)",
     "added": "2016-03-01T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "i-Boterzuur (Wageningen)"
+      },
+      {
+        "lang": "de",
+        "name": "Isobuttersäure (Wageningen)"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide isobutyrique (Wageningen)"
       }
     ],
     "thirdPartyIds": [

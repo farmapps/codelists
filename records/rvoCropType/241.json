@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "241",
-    "name": "Kapucijners (en grauwe erwten)",
+    "name": "Marrowfat peas (and grey peas)",
     "added": "1970-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kapucijners (en grauwe erwten)"
+      },
+      {
+        "lang": "de",
+        "name": "Kapuzinererbsen (und graue Erbsen)"
+      },
+      {
+        "lang": "fr",
+        "name": "Pois capucins (et pois gris)"
       }
     ],
     "thirdPartyIds": [

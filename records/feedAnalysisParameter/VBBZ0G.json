@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBZ0G",
-    "name": "Bestendigheid zetmeel (g) 0 mnd (=VBBZTM)",
+    "name": "Starch resistance (g) 0 months (=VBBZTM)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bestendigheid zetmeel (g) 0 mnd (=VBBZTM)"
+      },
+      {
+        "lang": "de",
+        "name": "Stärkebeständigkeit (g) 0 Monate (=VBBZTM)"
+      },
+      {
+        "lang": "fr",
+        "name": "Résistance de l'amidon (g) 0 mois (=VBBZTM)"
       }
     ],
     "thirdPartyIds": [

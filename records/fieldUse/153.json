@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "153",
-    "name": "Voederteelt",
+    "name": "Fodder production",
     "added": "2012-10-30T00:00:00Z",
     "deleted": "2015-01-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Voederteelt"
+      },
+      {
+        "lang": "de",
+        "name": "Futterbau"
+      },
+      {
+        "lang": "fr",
+        "name": "Culture fourragère"
       }
     ],
     "thirdPartyIds": [

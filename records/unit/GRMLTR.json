@@ -11,6 +11,16 @@
         "lang": "nl",
         "name": "gram per liter",
         "description": "vervangen door g-per-L"
+      },
+      {
+        "lang": "de",
+        "name": "Gramm pro Liter",
+        "description": "Ersetzt durch g-per-L"
+      },
+      {
+        "lang": "fr",
+        "name": "gramme par litre",
+        "description": "Remplacé par g-per-L"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMTTS",
-    "name": "Weisbach: MethaanopbLiter/kg ds",
+    "name": "Weisbach: Methane yield litre/kg DM",
     "added": "2018-09-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Weisbach: MethaanopbLiter/kg ds"
+      },
+      {
+        "lang": "de",
+        "name": "Weisbach: Methanertrag Liter/kg TS"
+      },
+      {
+        "lang": "fr",
+        "name": "Weisbach: Rendement en méthane litre/kg MS"
       }
     ],
     "thirdPartyIds": [

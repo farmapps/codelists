@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBUDP8",
-    "name": "Dld EiwFract: UDP 8% St",
+    "name": "DE protein fractions: UDP 8% St",
     "added": "2018-09-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld EiwFract: UDP 8% St"
+      },
+      {
+        "lang": "de",
+        "name": "DE Proteinfraktionen: UDP 8% St"
+      },
+      {
+        "lang": "fr",
+        "name": "DE fractions protéiques: UDP 8% St"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPMESW",
-    "name": "ME-Schweine Produkt",
+    "name": "ME pigs product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "ME-Schweine Produkt"
+      },
+      {
+        "lang": "de",
+        "name": "ME Schweine Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "EM porcs produit"
       }
     ],
     "thirdPartyIds": [

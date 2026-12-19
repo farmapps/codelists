@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2645",
-    "name": "Notenbomen",
+    "name": "Nut trees",
     "added": "2010-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Notenbomen"
+      },
+      {
+        "lang": "de",
+        "name": "Nussbäume"
+      },
+      {
+        "lang": "fr",
+        "name": "Noyers"
       }
     ],
     "thirdPartyIds": [

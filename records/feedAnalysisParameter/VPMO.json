@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPMO",
-    "name": "Molybdeen product",
+    "name": "Molybdenum product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Molybdeen product"
+      },
+      {
+        "lang": "de",
+        "name": "Molybdän Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Molybdène produit"
       }
     ],
     "thirdPartyIds": [

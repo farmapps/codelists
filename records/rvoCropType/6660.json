@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6660",
-    "name": "Uien, gele zaai-",
+    "name": "Onions, yellow, from seed",
     "added": "2022-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Uien, gele zaai-"
+      },
+      {
+        "lang": "de",
+        "name": "Zwiebeln, gelbe Säzwiebeln"
+      },
+      {
+        "lang": "fr",
+        "name": "Oignons jaunes de semis"
       }
     ],
     "thirdPartyIds": [

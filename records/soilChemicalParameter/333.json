@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "333",
-    "name": "Ca-voorraad",
+    "name": "Ca reserve",
     "added": "2015-11-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ca-voorraad"
+      },
+      {
+        "lang": "de",
+        "name": "Ca-Vorrat"
+      },
+      {
+        "lang": "fr",
+        "name": "Réserve en Ca"
       }
     ],
     "thirdPartyIds": [

@@ -2,13 +2,24 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPCDMK",
-    "name": "Partijber: Methodekuilen (1-2-3)",
+    "name": "Batch calculation: Ensiling method (1-2-3)",
+    "description": "1 = chopped + brought in with a shovel, 2 = chopped material, 3 = brought in with a shovel",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Partijber: Methodekuilen (1-2-3)",
         "description": "1 = gehakseld + aangereden met shovel, 2 = gehakseld materiaal, 3 = aangereden met shovel,"
+      },
+      {
+        "lang": "de",
+        "name": "Partieberechnung: Siliermethode (1-2-3)",
+        "description": "1 = gehäckselt + mit Radlader angefahren, 2 = gehäckseltes Material, 3 = mit Radlader angefahren"
+      },
+      {
+        "lang": "fr",
+        "name": "Calcul du lot: Méthode d'ensilage (1-2-3)",
+        "description": "1 = haché + apporté à la chargeuse, 2 = matériel haché, 3 = apporté à la chargeuse"
       }
     ],
     "thirdPartyIds": [

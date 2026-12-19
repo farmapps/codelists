@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1005",
-    "name": "Zantedeschia, bloembollen en -knollen",
+    "name": "Zantedeschia, flower bulbs and tubers",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zantedeschia, bloembollen en -knollen"
+      },
+      {
+        "lang": "de",
+        "name": "Zantedeschia, Blumenzwiebeln und -knollen"
+      },
+      {
+        "lang": "fr",
+        "name": "Zantedeschia, bulbes et tubercules à fleurs"
       }
     ],
     "thirdPartyIds": [

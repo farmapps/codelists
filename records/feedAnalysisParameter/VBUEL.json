@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBUEL",
-    "name": "Fra rund: UEL",
+    "name": "FR cattle: UEL",
     "added": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fra rund: UEL"
+      },
+      {
+        "lang": "de",
+        "name": "FR Rind: UEL"
+      },
+      {
+        "lang": "fr",
+        "name": "FR bovins: UEL"
       }
     ],
     "thirdPartyIds": [

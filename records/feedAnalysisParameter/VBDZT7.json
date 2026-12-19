@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDZT7",
-    "name": "Ned rund: verteerbr zetm.2007 (hulpvar.Sursee)",
+    "name": "NL cattle: digestible starch 2007 (auxiliary var. Sursee)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: verteerbr zetm.2007 (hulpvar.Sursee)"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: verdauliche Stärke 2007 (Hilfsvar. Sursee)"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: amidon digestible 2007 (var. auxiliaire Sursee)"
       }
     ],
     "thirdPartyIds": [

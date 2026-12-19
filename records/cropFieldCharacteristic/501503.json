@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "501503",
-    "name": "Vanggewas",
+    "name": "Catch crop",
     "added": "2017-07-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vanggewas"
+      },
+      {
+        "lang": "de",
+        "name": "Zwischenfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Culture piège à nitrates"
       }
     ],
     "thirdPartyIds": [

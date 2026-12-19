@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDZG6",
-    "name": "Verteerbr.zetmeel(g) 6 mnd",
+    "name": "Digestible starch (g) 6 months",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Verteerbr.zetmeel(g) 6 mnd"
+      },
+      {
+        "lang": "de",
+        "name": "Verdauliche Stärke (g) 6 Monate"
+      },
+      {
+        "lang": "fr",
+        "name": "Amidon digestible (g) 6 mois"
       }
     ],
     "thirdPartyIds": [

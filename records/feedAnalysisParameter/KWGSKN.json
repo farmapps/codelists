@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KWGSKN",
-    "name": "Gisten en schimmels in water",
+    "name": "Yeasts and moulds in water",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gisten en schimmels in water"
+      },
+      {
+        "lang": "de",
+        "name": "Hefen und Schimmelpilze in Wasser"
+      },
+      {
+        "lang": "fr",
+        "name": "Levures et moisissures dans l'eau"
       }
     ],
     "thirdPartyIds": [

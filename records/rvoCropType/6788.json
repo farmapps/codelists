@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6788",
-    "name": "Veldbeemdgras, graszaad",
+    "name": "Smooth meadow-grass, grass seed",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Veldbeemdgras, graszaad"
+      },
+      {
+        "lang": "de",
+        "name": "Wiesenrispe, Grassamen"
+      },
+      {
+        "lang": "fr",
+        "name": "Pâturin des prés, semences de graminées"
       }
     ],
     "thirdPartyIds": [

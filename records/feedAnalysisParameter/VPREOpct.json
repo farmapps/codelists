@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPREOpct",
-    "name": "Oplosbaar eiwit tbv samplinq",
+    "name": "Soluble protein for Samplinq",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Oplosbaar eiwit tbv samplinq"
+      },
+      {
+        "lang": "de",
+        "name": "Lösliches Protein für Samplinq"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines solubles pour Samplinq"
       }
     ],
     "thirdPartyIds": [

@@ -2,11 +2,15 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "155",
-    "name": "Beweiden",
+    "name": "Grazing",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
+        "name": "Beweiden"
+      },
+      {
+        "lang": "de",
         "name": "Beweiden"
       },
       {

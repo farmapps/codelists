@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBERUP",
-    "name": "Rumen Undegradable Protein (als % RE totaal)",
+    "name": "Rumen undegradable protein (as % of total CP)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rumen Undegradable Protein (als % RE totaal)"
+      },
+      {
+        "lang": "de",
+        "name": "Pansenbeständiges Protein (in % des Gesamt-Rp)"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines non dégradables dans le rumen (en % des MAT totales)"
       }
     ],
     "thirdPartyIds": [

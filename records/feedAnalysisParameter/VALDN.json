@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VALDN",
-    "name": "Luchtdrogestof NIRS",
+    "name": "Air-dry matter NIRS",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Luchtdrogestof NIRS"
+      },
+      {
+        "lang": "de",
+        "name": "Lufttrockensubstanz NIRS"
+      },
+      {
+        "lang": "fr",
+        "name": "Matière sèche à l'air NIRS"
       }
     ],
     "thirdPartyIds": [

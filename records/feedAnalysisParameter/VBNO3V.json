@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNO3V",
-    "name": "Nitraat vers berekend",
+    "name": "Nitrate fresh calculated",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Nitraat vers berekend"
+      },
+      {
+        "lang": "de",
+        "name": "Nitrat frisch berechnet"
+      },
+      {
+        "lang": "fr",
+        "name": "Nitrate frais calculé"
       }
     ],
     "thirdPartyIds": [

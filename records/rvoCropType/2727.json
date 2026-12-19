@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2727",
-    "name": "Knolvenkel/venkel, productie",
+    "name": "Fennel, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Knolvenkel/venkel, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Knollenfenchel/Fenchel, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Fenouil, production"
       }
     ],
     "thirdPartyIds": [

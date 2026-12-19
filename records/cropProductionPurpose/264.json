@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "264",
-    "name": "Droog te oogsten, geen consumptie",
+    "name": "Harvested dry, not for consumption",
     "added": "2024-02-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Droog te oogsten, geen consumptie"
+      },
+      {
+        "lang": "de",
+        "name": "Trocken zu ernten, nicht für den Verzehr"
+      },
+      {
+        "lang": "fr",
+        "name": "Récolté sec, pas pour la consommation"
       }
     ],
     "thirdPartyIds": [

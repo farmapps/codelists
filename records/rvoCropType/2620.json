@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2620",
-    "name": "Poel en klein historisch water",
+    "name": "Pond and small historic water",
     "added": "2009-05-15T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Poel en klein historisch water"
+      },
+      {
+        "lang": "de",
+        "name": "Tümpel und kleines historisches Gewässer"
+      },
+      {
+        "lang": "fr",
+        "name": "Mare et petit plan d'eau historique"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860594",
-    "name": "Aantal balen ruwvoer van dit perceel.",
+    "name": "Number of forage bales from this field",
     "added": "2021-01-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantal balen ruwvoer van dit perceel."
+      },
+      {
+        "lang": "de",
+        "name": "Anzahl Grundfutterballen von dieser Parzelle"
+      },
+      {
+        "lang": "fr",
+        "name": "Nombre de balles de fourrage de cette parcelle"
       }
     ],
     "thirdPartyIds": [

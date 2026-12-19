@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1004",
-    "name": "Tulp, bloembollen en -knollen",
+    "name": "Tulip, flower bulbs and tubers",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Tulp, bloembollen en -knollen"
+      },
+      {
+        "lang": "de",
+        "name": "Tulpe, Blumenzwiebeln und -knollen"
+      },
+      {
+        "lang": "fr",
+        "name": "Tulipe, bulbes et tubercules à fleurs"
       }
     ],
     "thirdPartyIds": [

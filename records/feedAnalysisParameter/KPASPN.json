@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KPASPN",
-    "name": "Anaerobe sporen",
+    "name": "Anaerobic spores",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Anaerobe sporen"
+      },
+      {
+        "lang": "de",
+        "name": "Anaerobe Sporen"
+      },
+      {
+        "lang": "fr",
+        "name": "Spores anaérobies"
       }
     ],
     "thirdPartyIds": [

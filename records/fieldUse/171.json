@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "171",
-    "name": "Vultarwe",
+    "name": "Filler wheat",
     "added": "2012-11-23T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vultarwe"
+      },
+      {
+        "lang": "de",
+        "name": "Füllweizen"
+      },
+      {
+        "lang": "fr",
+        "name": "Blé de remplissage"
       }
     ],
     "thirdPartyIds": [

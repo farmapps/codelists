@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAVCOS",
-    "name": "Verteringscoëfficiënt Organische Stof",
+    "name": "Organic matter digestibility",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Verteringscoëfficiënt Organische Stof"
+      },
+      {
+        "lang": "de",
+        "name": "Verdaulichkeit der organischen Substanz"
+      },
+      {
+        "lang": "fr",
+        "name": "Digestibilité de la matière organique"
       }
     ],
     "thirdPartyIds": [

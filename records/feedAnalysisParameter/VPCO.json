@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPCO",
-    "name": "Kobalt product",
+    "name": "Cobalt product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kobalt product"
+      },
+      {
+        "lang": "de",
+        "name": "Kobalt Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Cobalt produit"
       }
     ],
     "thirdPartyIds": [

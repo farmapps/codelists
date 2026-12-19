@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAPH2",
-    "name": "pH 2 decimalen",
+    "name": "pH 2 decimals",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "pH 2 decimalen"
+      },
+      {
+        "lang": "de",
+        "name": "pH 2 Dezimalstellen"
+      },
+      {
+        "lang": "fr",
+        "name": "pH 2 décimales"
       }
     ],
     "thirdPartyIds": [

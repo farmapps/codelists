@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KPENK",
-    "name": "Entero's",
+    "name": "Enterobacteria",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Entero's"
+      },
+      {
+        "lang": "de",
+        "name": "Enterobakterien"
+      },
+      {
+        "lang": "fr",
+        "name": "Entérobactéries"
       }
     ],
     "thirdPartyIds": [

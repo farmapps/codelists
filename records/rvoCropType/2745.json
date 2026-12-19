@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2745",
-    "name": "Paksoi, productie",
+    "name": "Pak choi, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Paksoi, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Pak Choi, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Pak-choï, production"
       }
     ],
     "thirdPartyIds": [

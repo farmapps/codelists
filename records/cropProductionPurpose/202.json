@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "202",
-    "name": "Onderstammenproductie",
+    "name": "Rootstock production",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Onderstammenproductie"
+      },
+      {
+        "lang": "de",
+        "name": "Unterlagenproduktion"
       },
       {
         "lang": "fr",

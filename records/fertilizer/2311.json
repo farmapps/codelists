@@ -3,12 +3,23 @@
   "listEntry": {
     "entryId": "2311",
     "name": "Laying hen manure, unscreened",
+    "description": "Source: Eurofins Agro",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Legkippenmest nagedr.(33)",
         "description": "Bron: Eurofins Agro"
+      },
+      {
+        "lang": "de",
+        "name": "Legehennenmist, ungesiebt",
+        "description": "Quelle: Eurofins Agro"
+      },
+      {
+        "lang": "fr",
+        "name": "Fientes de poules pondeuses, non tamisées",
+        "description": "Source : Eurofins Agro"
       }
     ],
     "thirdPartyIds": [

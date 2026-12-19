@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860599",
-    "name": "Eindverantwoordelijke",
+    "name": "Person with final responsibility",
     "added": "2021-04-07T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Eindverantwoordelijke"
+      },
+      {
+        "lang": "de",
+        "name": "Endverantwortlicher"
+      },
+      {
+        "lang": "fr",
+        "name": "Responsable final"
       }
     ],
     "thirdPartyIds": [

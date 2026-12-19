@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAB3_N",
-    "name": "Gasproductietechniek: B3 (NIRS)",
+    "name": "Gas production technique: B3 (NIRS)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gasproductietechniek: B3 (NIRS)"
+      },
+      {
+        "lang": "de",
+        "name": "Gasproduktionstechnik: B3 (NIRS)"
+      },
+      {
+        "lang": "fr",
+        "name": "Technique de production de gaz : B3 (NIRS)"
       }
     ],
     "thirdPartyIds": [

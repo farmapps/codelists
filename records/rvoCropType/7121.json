@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "7121",
-    "name": "Bonen, witte-",
+    "name": "Beans, white",
     "added": "2024-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bonen, witte-"
+      },
+      {
+        "lang": "de",
+        "name": "Bohnen, weiße"
+      },
+      {
+        "lang": "fr",
+        "name": "Haricots blancs"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2795",
-    "name": "Bloemkool, winter, productie",
+    "name": "Cauliflower, winter, production",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bloemkool, winter, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Blumenkohl, Winter, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou-fleur, hiver, production"
       }
     ],
     "thirdPartyIds": [

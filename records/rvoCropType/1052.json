@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1052",
-    "name": "Iris, Rhizoomvormend",
+    "name": "Iris, rhizomatous",
     "added": "2018-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Iris, Rhizoomvormend"
+      },
+      {
+        "lang": "de",
+        "name": "Iris, rhizombildend"
+      },
+      {
+        "lang": "fr",
+        "name": "Iris rhizomateux"
       }
     ],
     "thirdPartyIds": [

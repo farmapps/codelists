@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "126",
-    "name": "Meermalige oogst",
+    "name": "Multiple harvests",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Meermalige oogst"
+      },
+      {
+        "lang": "de",
+        "name": "Mehrmalige Ernte"
       },
       {
         "lang": "fr",

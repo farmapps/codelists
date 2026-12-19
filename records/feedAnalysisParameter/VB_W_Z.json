@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VB_W_Z",
-    "name": "BLGG %WZET (verslag)",
+    "name": "BLGG %WZET (report)",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "BLGG %WZET (verslag)"
+      },
+      {
+        "lang": "de",
+        "name": "BLGG %WZET (Bericht)"
+      },
+      {
+        "lang": "fr",
+        "name": "BLGG %WZET (rapport)"
       }
     ],
     "thirdPartyIds": [

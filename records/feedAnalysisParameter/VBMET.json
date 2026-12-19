@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMET",
-    "name": "Methionine (g/kg ds / 6,25)",
+    "name": "Methionine (g/kg DM / 6.25)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Methionine (g/kg ds / 6,25)"
+      },
+      {
+        "lang": "de",
+        "name": "Methionin (g/kg TS / 6,25)"
+      },
+      {
+        "lang": "fr",
+        "name": "Méthionine (g/kg MS / 6,25)"
       }
     ],
     "thirdPartyIds": [

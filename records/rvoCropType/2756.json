@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2756",
-    "name": "Rabarber, zaden en opkweekmateriaal",
+    "name": "Rhubarb, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rabarber, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Rhabarber, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Rhubarbe, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "500071",
-    "name": "Energie: verbruik gas",
+    "name": "Energy: gas consumption",
     "added": "2020-02-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Energie: verbruik gas"
+      },
+      {
+        "lang": "de",
+        "name": "Energie: Gasverbrauch"
+      },
+      {
+        "lang": "fr",
+        "name": "Énergie : consommation de gaz"
       }
     ],
     "thirdPartyIds": [

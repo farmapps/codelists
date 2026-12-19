@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAREIW",
-    "name": "Reineiweiß",
+    "name": "True protein (Reineiweiß)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Reineiweiß"
+      },
+      {
+        "lang": "de",
+        "name": "Reineiweiß"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines vraies (Reineiweiß)"
       }
     ],
     "thirdPartyIds": [

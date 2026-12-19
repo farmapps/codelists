@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3805",
-    "name": "Rietzwenkgras, industriegras",
+    "name": "Tall fescue, industrial grass",
     "added": "2017-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rietzwenkgras, industriegras"
+      },
+      {
+        "lang": "de",
+        "name": "Rohrschwingel, Industriegras"
+      },
+      {
+        "lang": "fr",
+        "name": "Fétuque élevée, herbe industrielle"
       }
     ],
     "thirdPartyIds": [

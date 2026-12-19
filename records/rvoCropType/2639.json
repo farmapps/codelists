@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2639",
-    "name": "Water, overig",
+    "name": "Water, other",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Water, overig"
+      },
+      {
+        "lang": "de",
+        "name": "Gewässer, sonstige"
+      },
+      {
+        "lang": "fr",
+        "name": "Eau, autre"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2025",
-    "name": "Aardappelen, bestrijdingsmaatregel AM",
+    "name": "Potatoes, control measure AM",
     "added": "2006-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aardappelen, bestrijdingsmaatregel AM"
+      },
+      {
+        "lang": "de",
+        "name": "Kartoffeln, Bekämpfungsmaßnahme AM"
+      },
+      {
+        "lang": "fr",
+        "name": "Pommes de terre, mesure de lutte AM"
       }
     ],
     "thirdPartyIds": [

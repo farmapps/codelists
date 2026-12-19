@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNVC",
-    "name": "Dld rund: NEL uit VCOS",
+    "name": "DE cattle: NEL from OMD",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld rund: NEL uit VCOS"
+      },
+      {
+        "lang": "de",
+        "name": "DE Rind: NEL aus VQOS"
+      },
+      {
+        "lang": "fr",
+        "name": "DE bovins: ENL à partir de la dMO"
       }
     ],
     "thirdPartyIds": [

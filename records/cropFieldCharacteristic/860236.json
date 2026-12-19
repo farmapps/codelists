@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860236",
-    "name": "Wortelvliegbestrijding eerste vlucht",
+    "name": "Carrot fly control, first flight",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Wortelvliegbestrijding eerste vlucht"
+      },
+      {
+        "lang": "de",
+        "name": "Möhrenfliegenbekämpfung, erster Flug"
+      },
+      {
+        "lang": "fr",
+        "name": "Lutte contre la mouche de la carotte, premier vol"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1038",
-    "name": "Peterselie, zaden en opkweekmateriaal",
+    "name": "Parsley, seeds and propagation material",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Peterselie, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Petersilie, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Persil, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

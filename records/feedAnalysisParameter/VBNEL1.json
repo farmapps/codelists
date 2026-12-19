@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNEL1",
-    "name": "NELact 1x USA DS",
+    "name": "NELact 1x USA DM",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NELact 1x USA DS"
+      },
+      {
+        "lang": "de",
+        "name": "NELact 1x USA TS"
+      },
+      {
+        "lang": "fr",
+        "name": "ENlact 1x USA MS"
       }
     ],
     "thirdPartyIds": [

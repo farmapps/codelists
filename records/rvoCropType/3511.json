@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3511",
-    "name": "Klaver, incarnaat",
+    "name": "Clover, crimson",
     "added": "2015-01-01T00:00:00Z",
     "deleted": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Klaver, incarnaat"
+      },
+      {
+        "lang": "de",
+        "name": "Klee, Inkarnat-"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle incarnat"
       }
     ],
     "thirdPartyIds": [

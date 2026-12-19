@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860271",
-    "name": "Onderzoeksinstituut alen",
+    "name": "Nematode testing institute",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Onderzoeksinstituut alen"
+      },
+      {
+        "lang": "de",
+        "name": "Untersuchungsinstitut Nematoden"
+      },
+      {
+        "lang": "fr",
+        "name": "Institut d'analyse des nématodes"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "254",
-    "name": "Hooien",
+    "name": "Haymaking",
     "added": "2021-01-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Hooien"
+      },
+      {
+        "lang": "de",
+        "name": "Heuwerbung"
       },
       {
         "lang": "fr",

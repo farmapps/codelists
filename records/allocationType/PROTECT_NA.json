@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.allocationType",
   "listEntry": {
     "entryId": "PROTECT_NA",
-    "name": "Gewasbeschermingsmiddelen zonder toelating",
+    "name": "Plant protection products without authorisation",
     "added": "2017-11-17T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gewasbeschermingsmiddelen zonder toelating"
+      },
+      {
+        "lang": "de",
+        "name": "Pflanzenschutzmittel ohne Zulassung"
+      },
+      {
+        "lang": "fr",
+        "name": "Produits phytopharmaceutiques sans autorisation"
       }
     ],
     "thirdPartyIds": [

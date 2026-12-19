@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPTNBD",
-    "name": "Partijber: Bijmenging (ton ds)",
+    "name": "Batch calculation: Admixture (t DM)",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Partijber: Bijmenging (ton ds)"
+      },
+      {
+        "lang": "de",
+        "name": "Partieberechnung: Beimischung (t TS)"
+      },
+      {
+        "lang": "fr",
+        "name": "Calcul du lot: Mélange ajouté (t MS)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6761",
-    "name": "Klaver, Perzische, klaverzaad",
+    "name": "Clover, Persian, clover seed",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Klaver, Perzische, klaverzaad"
+      },
+      {
+        "lang": "de",
+        "name": "Klee, Persischer, Kleesamen"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle de Perse, semences de trèfle"
       }
     ],
     "thirdPartyIds": [

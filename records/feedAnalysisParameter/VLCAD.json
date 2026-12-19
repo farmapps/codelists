@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VLCAD",
-    "name": "NorFor: KAV lds",
+    "name": "NorFor: CEC air-dry",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NorFor: KAV lds"
+      },
+      {
+        "lang": "de",
+        "name": "NorFor: KAK lufttrocken"
+      },
+      {
+        "lang": "fr",
+        "name": "NorFor: CEC MS à l'air"
       }
     ],
     "thirdPartyIds": [

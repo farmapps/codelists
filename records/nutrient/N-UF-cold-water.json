@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "N-UF-cold-water",
-    "name": "N-ureumformaldehyde in koud water oplosbaar",
+    "name": "N-urea formaldehyde, soluble in cold water",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "N-ureumformaldehyde in koud water oplosbaar"
+      },
+      {
+        "lang": "de",
+        "name": "N-Harnstoff-Formaldehyd, kaltwasserlöslich"
+      },
+      {
+        "lang": "fr",
+        "name": "N-urée-formaldéhyde soluble dans l'eau froide"
       }
     ],
     "thirdPartyIds": [

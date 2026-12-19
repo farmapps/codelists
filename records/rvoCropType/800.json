@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "800",
-    "name": "Rolklaver",
+    "name": "Bird's-foot trefoil",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rolklaver"
+      },
+      {
+        "lang": "de",
+        "name": "Hornklee"
+      },
+      {
+        "lang": "fr",
+        "name": "Lotier corniculé"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "965",
-    "name": "Dahlia, droogbloemen",
+    "name": "Dahlia, dried flowers",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dahlia, droogbloemen"
+      },
+      {
+        "lang": "de",
+        "name": "Dahlie, Trockenblumen"
+      },
+      {
+        "lang": "fr",
+        "name": "Dahlia, fleurs séchées"
       }
     ],
     "thirdPartyIds": [

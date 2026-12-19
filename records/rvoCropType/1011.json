@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1011",
-    "name": "Sierui, droogbloemen",
+    "name": "Ornamental onion, dried flowers",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Sierui, droogbloemen"
+      },
+      {
+        "lang": "de",
+        "name": "Zierlauch, Trockenblumen"
+      },
+      {
+        "lang": "fr",
+        "name": "Ail d'ornement, fleurs séchées"
       }
     ],
     "thirdPartyIds": [

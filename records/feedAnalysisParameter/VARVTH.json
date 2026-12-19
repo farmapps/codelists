@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VARVTH",
-    "name": "Ruw vet na hydrolyse",
+    "name": "Crude fat after hydrolysis",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruw vet na hydrolyse"
+      },
+      {
+        "lang": "de",
+        "name": "Rohfett nach Hydrolyse"
+      },
+      {
+        "lang": "fr",
+        "name": "Matières grasses brutes après hydrolyse"
       }
     ],
     "thirdPartyIds": [

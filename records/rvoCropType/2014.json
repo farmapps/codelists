@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2014",
-    "name": "Aardappelen, consumptie",
+    "name": "Potatoes, ware",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aardappelen, consumptie"
+      },
+      {
+        "lang": "de",
+        "name": "Kartoffeln, Speise-"
+      },
+      {
+        "lang": "fr",
+        "name": "Pommes de terre de consommation"
       }
     ],
     "thirdPartyIds": [

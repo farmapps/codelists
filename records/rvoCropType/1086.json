@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1086",
-    "name": "Laanbomen/parkbomen, spillen, pot- en containerveld",
+    "name": "Avenue trees/park trees, spindles, pot and container field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Laanbomen/parkbomen, spillen, pot- en containerveld"
+      },
+      {
+        "lang": "de",
+        "name": "Alleebäume/Parkbäume, Spindeln, Topf- und Containerfläche"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbres d'alignement/arbres de parc, scions, culture en pots et conteneurs"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDEPF",
-    "name": "Dld paard: Vert.Energie (DE)",
+    "name": "DE horse: Digestible energy (DE)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld paard: Vert.Energie (DE)"
+      },
+      {
+        "lang": "de",
+        "name": "DE Pferd: Verdauliche Energie (DE)"
+      },
+      {
+        "lang": "fr",
+        "name": "DE cheval: Énergie digestible (DE)"
       }
     ],
     "thirdPartyIds": [

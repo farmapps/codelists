@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "760031",
-    "name": "Jaar zelfde gewas",
+    "name": "Year of same crop",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Jaar zelfde gewas"
+      },
+      {
+        "lang": "de",
+        "name": "Jahr derselben Kultur"
+      },
+      {
+        "lang": "fr",
+        "name": "Année de la même culture"
       }
     ],
     "thirdPartyIds": [

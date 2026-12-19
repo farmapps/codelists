@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.operationMainCategory",
   "listEntry": {
     "entryId": "3",
-    "name": "Voorbehandelen uitgangsmateriaal",
+    "name": "Pre-treatment of propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Voorbehandelen uitgangsmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Vorbehandlung des Ausgangsmaterials"
+      },
+      {
+        "lang": "fr",
+        "name": "Prétraitement du matériel de départ"
       }
     ],
     "thirdPartyIds": [

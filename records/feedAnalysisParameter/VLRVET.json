@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VLRVET",
-    "name": "Norfor: Ruw vet",
+    "name": "Norfor: Crude fat",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Norfor: Ruw vet"
+      },
+      {
+        "lang": "de",
+        "name": "Norfor: Rohfett"
+      },
+      {
+        "lang": "fr",
+        "name": "Norfor: Matières grasses brutes"
       }
     ],
     "thirdPartyIds": [

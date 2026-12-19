@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VANO3N",
-    "name": "Nitraat (NIRS)",
+    "name": "Nitrate (NIRS)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Nitraat (NIRS)"
+      },
+      {
+        "lang": "de",
+        "name": "Nitrat (NIRS)"
+      },
+      {
+        "lang": "fr",
+        "name": "Nitrate (NIRS)"
       }
     ],
     "thirdPartyIds": [

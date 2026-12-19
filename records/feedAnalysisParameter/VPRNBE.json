@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPRNBE",
-    "name": "RNB ELOS prd",
+    "name": "RNB ELOS product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "RNB ELOS prd"
+      },
+      {
+        "lang": "de",
+        "name": "RNB ELOS Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "RNB ELOS produit"
       }
     ],
     "thirdPartyIds": [

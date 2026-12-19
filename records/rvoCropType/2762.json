@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2762",
-    "name": "Savooiekool, zaden en opkweekmateriaal",
+    "name": "Savoy cabbage, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Savooiekool, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Wirsing, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou de Milan, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

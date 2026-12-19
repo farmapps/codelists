@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPRC",
-    "name": "Ruwe celstof product",
+    "name": "Crude fibre product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruwe celstof product"
+      },
+      {
+        "lang": "de",
+        "name": "Rohfaser Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Cellulose brute produit"
       }
     ],
     "thirdPartyIds": [

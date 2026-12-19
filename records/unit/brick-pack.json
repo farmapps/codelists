@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "brick-pack",
-    "name": "brick pak",
+    "name": "brick pack",
     "added": "2016-11-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "brick pak"
+      },
+      {
+        "lang": "de",
+        "name": "Getränkekarton"
+      },
+      {
+        "lang": "fr",
+        "name": "brique"
       }
     ],
     "thirdPartyIds": [

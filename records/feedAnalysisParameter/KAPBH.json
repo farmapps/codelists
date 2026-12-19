@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KAPBH",
-    "name": "Lood",
+    "name": "Lead",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Lood"
+      },
+      {
+        "lang": "de",
+        "name": "Blei"
+      },
+      {
+        "lang": "fr",
+        "name": "Plomb"
       }
     ],
     "thirdPartyIds": [

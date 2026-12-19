@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPVCY",
-    "name": "Ned kip: verteerbaar cystine",
+    "name": "NL poultry: digestible cystine",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned kip: verteerbaar cystine"
+      },
+      {
+        "lang": "de",
+        "name": "NL Geflügel: verdauliches Cystin"
+      },
+      {
+        "lang": "fr",
+        "name": "NL volailles: cystine digestible"
       }
     ],
     "thirdPartyIds": [

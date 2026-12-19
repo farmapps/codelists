@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPFE",
-    "name": "IJzer product",
+    "name": "Iron product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "IJzer product"
+      },
+      {
+        "lang": "de",
+        "name": "Eisen Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Fer produit"
       }
     ],
     "thirdPartyIds": [

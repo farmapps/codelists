@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2765",
-    "name": "Selderij, bleek- en groen-, productie",
+    "name": "Celery, blanched and green, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Selderij, bleek- en groen-, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Sellerie, Bleich- und Grün-, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Céleri, blanc et vert, production"
       }
     ],
     "thirdPartyIds": [

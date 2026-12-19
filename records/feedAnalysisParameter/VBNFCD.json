@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNFCD",
-    "name": "Dld rund: Non Fiber Carbohydrates",
+    "name": "DE cattle: Non-fibre carbohydrates",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld rund: Non Fiber Carbohydrates"
+      },
+      {
+        "lang": "de",
+        "name": "DE Rind: Nicht-Faser-Kohlenhydrate"
+      },
+      {
+        "lang": "fr",
+        "name": "DE bovins: Glucides non fibreux"
       }
     ],
     "thirdPartyIds": [

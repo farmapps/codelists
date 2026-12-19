@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "1030404",
     "name": "White Lupine",
+    "description": "Restored",
     "added": "2015-01-19T00:00:00Z",
     "modified": "2024-03-25T00:00:00Z",
     "localized": [
@@ -12,8 +13,14 @@
         "description": "Hersteld"
       },
       {
+        "lang": "de",
+        "name": "Weiße Lupine",
+        "description": "Wiederhergestellt"
+      },
+      {
         "lang": "fr",
-        "name": "Lupin blanc"
+        "name": "Lupin blanc",
+        "description": "Rétabli"
       }
     ],
     "thirdPartyIds": [

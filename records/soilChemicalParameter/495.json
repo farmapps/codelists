@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "495",
-    "name": "C-totaal bodemvoorraad",
+    "name": "C-total soil reserve",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C-totaal bodemvoorraad"
+      },
+      {
+        "lang": "de",
+        "name": "C-gesamt-Bodenvorrat"
+      },
+      {
+        "lang": "fr",
+        "name": "Réserve du sol en C total"
       }
     ],
     "thirdPartyIds": [

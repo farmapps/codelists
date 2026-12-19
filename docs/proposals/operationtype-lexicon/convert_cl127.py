@@ -3,8 +3,8 @@
     python3 docs/proposals/operationtype-lexicon/convert_cl127.py [concept.xlsx | mail.eml]
 
 Run from the repository root. Without an argument it reads the workbook attached to the mail in
-docs/codelists/email cl127/. CL127 itself (names, dates) comes from the AgroConnect zip through
-tools/convert.py (v2026p04); the concept adds the hierarchy and the mapping. Writes, all under
+docs/codelists/email cl127/. CL127 itself (names, dates) comes from records/operationType, which
+is maintained in the records; the concept adds the hierarchy and the mapping. Writes, all under
 docs/proposals/operationtype-lexicon/records/:
 
 - culturalPractice/<code>.json        CL291 level 1
@@ -28,7 +28,6 @@ import re
 import shutil
 import sys
 import tempfile
-import zipfile
 
 ROOT = os.getcwd()
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
@@ -97,11 +96,8 @@ def main():
     stats, check = collections.Counter(), []
     with tempfile.TemporaryDirectory() as tmp:
         wb = workbook(src, tmp)
-        config = json.load(open(C.CONFIG))
-        units = C.load_units()
-        with zipfile.ZipFile(C.ZIP) as zf:
-            overview = C.read_overview(zf, config['overview'])
-            cl127, _ = C.convert('CL127', config['lists']['CL127'], zf, units, overview, tmp)
+
+    cl127 = C.load_records('operationType')  # CL127 is maintained in the records
 
     # The three lists of the concept.
     recs = {}

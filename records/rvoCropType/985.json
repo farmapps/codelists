@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "985",
-    "name": "Tulp, overige bloemkwekerijgewassen",
+    "name": "Tulip, other floriculture crops",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Tulp, overige bloemkwekerijgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Tulpe, sonstige Blumenkulturen"
+      },
+      {
+        "lang": "fr",
+        "name": "Tulipe, autres cultures florales"
       }
     ],
     "thirdPartyIds": [

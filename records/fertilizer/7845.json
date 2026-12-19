@@ -3,12 +3,23 @@
   "listEntry": {
     "entryId": "7845",
     "name": "Cattle digestate pellet",
+    "description": "Only N was determined",
     "added": "2025-11-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Runderdigestaatkorrel",
         "description": "alleen N is bepaald"
+      },
+      {
+        "lang": "de",
+        "name": "Rindergärrest-Pellet",
+        "description": "Nur N wurde bestimmt"
+      },
+      {
+        "lang": "fr",
+        "name": "Granulé de digestat bovin",
+        "description": "Seul N a été déterminé"
       }
     ],
     "thirdPartyIds": [

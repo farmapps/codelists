@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "257",
-    "name": "Bieten, voeder-",
+    "name": "Beet, fodder",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bieten, voeder-"
+      },
+      {
+        "lang": "de",
+        "name": "Rüben, Futter-"
+      },
+      {
+        "lang": "fr",
+        "name": "Betteraves fourragères"
       }
     ],
     "thirdPartyIds": [

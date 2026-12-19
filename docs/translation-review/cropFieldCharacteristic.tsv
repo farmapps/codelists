@@ -1,0 +1,506 @@
+key	field	lang	source (nl)	generated
+400347	name	de	Gewastoestand	Bestandeszustand
+400347	name	en	Gewastoestand	Crop condition
+400347	name	fr	Gewastoestand	État de la culture
+500066	name	de	Energie: totaal verbruik	Energie: Gesamtverbrauch
+500066	name	en	Energie: totaal verbruik	Energy: total consumption
+500066	name	fr	Energie: totaal verbruik	Énergie : consommation totale
+500067	name	de	Water: totaal verbruik	Wasser: Gesamtverbrauch
+500067	name	en	Water: totaal verbruik	Water: total consumption
+500067	name	fr	Water: totaal verbruik	Eau : consommation totale
+500068	name	de	Energie: inkoop elektriciteit	Energie: Stromeinkauf
+500068	name	en	Energie: inkoop elektriciteit	Energy: electricity purchased
+500068	name	fr	Energie: inkoop elektriciteit	Énergie : achat d'électricité
+500069	name	de	Energie: inkoop groene electriciteit	Energie: Einkauf von Ökostrom
+500069	name	en	Energie: inkoop groene electriciteit	Energy: green electricity purchased
+500069	name	fr	Energie: inkoop groene electriciteit	Énergie : achat d'électricité verte
+500070	name	de	Energie: verkoop elektriciteit	Energie: Stromverkauf
+500070	name	en	Energie: verkoop elektriciteit	Energy: electricity sold
+500070	name	fr	Energie: verkoop elektriciteit	Énergie : vente d'électricité
+500071	name	de	Energie: verbruik gas	Energie: Gasverbrauch
+500071	name	en	Energie: verbruik gas	Energy: gas consumption
+500071	name	fr	Energie: verbruik gas	Énergie : consommation de gaz
+500072	name	de	Water: verbruik oppervlakte water	Wasser: Verbrauch Oberflächenwasser
+500072	name	en	Water: verbruik oppervlakte water	Water: surface water consumption
+500072	name	fr	Water: verbruik oppervlakte water	Eau : consommation d'eau de surface
+500073	name	de	Water: verbruik regenwater	Wasser: Verbrauch Regenwasser
+500073	name	en	Water: verbruik regenwater	Water: rainwater consumption
+500073	name	fr	Water: verbruik regenwater	Eau : consommation d'eau de pluie
+500074	name	de	Water: verbruik leidingwater	Wasser: Verbrauch Leitungswasser
+500074	name	en	Water: verbruik leidingwater	Water: tap water consumption
+500074	name	fr	Water: verbruik leidingwater	Eau : consommation d'eau du réseau
+500075	name	de	Water: verbruik drainwater	Wasser: Verbrauch Drainwasser
+500075	name	en	Water: verbruik drainwater	Water: drain water consumption
+500075	name	fr	Water: verbruik drainwater	Eau : consommation d'eau de drainage
+501486	name	de	Voorvrucht, gewascode	Vorfrucht, Kulturcode
+501486	name	en	Voorvrucht, gewascode	Previous crop, crop code
+501486	name	fr	Voorvrucht, gewascode	Précédent cultural, code de culture
+501487	name	de	Voorvrucht, teeltdoel	Vorfrucht, Anbauzweck
+501487	name	en	Voorvrucht, teeltdoel	Previous crop, production purpose
+501487	name	fr	Voorvrucht, teeltdoel	Précédent cultural, destination
+501497	name	de	Voorteelt	Vorkultur
+501497	name	en	Voorteelt	Preceding crop
+501497	name	fr	Voorteelt	Culture précédente
+501503	name	de	Vanggewas	Zwischenfrucht
+501503	name	en	Vanggewas	Catch crop
+501503	name	fr	Vanggewas	Culture piège à nitrates
+501504	name	de	Groenbemester voor de teelt	Gründüngung vor der Kultur
+501504	name	en	Groenbemester voor de teelt	Green manure before the crop
+501504	name	fr	Groenbemester voor de teelt	Engrais vert avant la culture
+501505	name	de	Groenbemester na de teelt	Gründüngung nach der Kultur
+501505	name	en	Groenbemester na de teelt	Green manure after the crop
+501505	name	fr	Groenbemester na de teelt	Engrais vert après la culture
+502298	name	de	Zaaidiepte	Saattiefe
+502298	name	en	Zaaidiepte	Sowing depth
+502298	name	fr	Zaaidiepte	Profondeur de semis
+760031	name	de	Jaar zelfde gewas	Jahr derselben Kultur
+760031	name	en	Jaar zelfde gewas	Year of same crop
+760031	name	fr	Jaar zelfde gewas	Année de la même culture
+760032	name	de	Vorig ras rotatie	Vorherige Sorte in der Fruchtfolge
+760032	name	en	Vorig ras rotatie	Previous variety in rotation
+760032	name	fr	Vorig ras rotatie	Variété précédente dans la rotation
+760034	name	de	Groenbemester	Gründüngung
+760034	name	en	Groenbemester	Green manure
+760034	name	fr	Groenbemester	Engrais vert
+760036	name	de	Waardering groenbemester	Bewertung der Gründüngung
+760036	name	en	Waardering groenbemester	Green manure rating
+760036	name	fr	Waardering groenbemester	Évaluation de l'engrais vert
+760080	name	de	Afstand in de rij	Abstand in der Reihe
+760080	name	en	Afstand in de rij	Distance in the row
+760080	name	fr	Afstand in de rij	Distance sur le rang
+760089	name	de	Percentage legering	Lagerprozent
+760089	name	en	Percentage legering	Lodging percentage
+760089	name	fr	Percentage legering	Pourcentage de verse
+760090	name	de	Datum legering	Lagerdatum
+760090	name	en	Datum legering	Lodging date
+760090	name	fr	Datum legering	Date de verse
+760481	name	de	Telernummer herkomst pootgoed	Erzeugernummer Herkunft Pflanzgut
+760481	name	en	Telernummer herkomst pootgoed	Grower number of seed potato origin
+760481	name	fr	Telernummer herkomst pootgoed	Numéro du producteur d'origine des plants
+760508	name	de	Uitgangsmateriaal potermaat	Pflanzgutgröße
+760508	name	en	Uitgangsmateriaal potermaat	Seed potato size
+760508	name	fr	Uitgangsmateriaal potermaat	Calibre des plants
+760513	name	de	Uitgangsmateriaal NAK nummer	Ausgangsmaterial NAK-Nummer
+760513	name	en	Uitgangsmateriaal NAK nummer	Propagation material NAK number
+760513	name	fr	Uitgangsmateriaal NAK nummer	Numéro NAK du matériel de départ
+760514	name	de	Uitgangsmateriaal Klasse	Ausgangsmaterial Klasse
+760514	name	en	Uitgangsmateriaal Klasse	Propagation material class
+760514	name	fr	Uitgangsmateriaal Klasse	Classe du matériel de départ
+760595	name	de	Datum toepassing warmtestoot	Datum der Wärmestoßbehandlung
+760595	name	en	Datum toepassing warmtestoot	Date of heat shock treatment
+760595	name	fr	Datum toepassing warmtestoot	Date du traitement par choc thermique
+760866	name	de	Afstand tussen de rijen	Reihenabstand
+760866	name	en	Afstand tussen de rijen	Row spacing
+760866	name	fr	Afstand tussen de rijen	Écartement entre rangs
+860007	name	de	Onderzoeksnummer grondonderzoek	Nummer der Bodenuntersuchung
+860007	name	en	Onderzoeksnummer grondonderzoek	Soil analysis number
+860007	name	fr	Onderzoeksnummer grondonderzoek	Numéro d'analyse de sol
+860008	name	de	Onderzoeksnummer mestonderzoek	Nummer der Wirtschaftsdüngeruntersuchung
+860008	name	en	Onderzoeksnummer mestonderzoek	Manure analysis number
+860008	name	fr	Onderzoeksnummer mestonderzoek	Numéro d'analyse d'effluents
+860009	name	de	Onderzoeksnummer grasonderzoek	Nummer der Grasuntersuchung
+860009	name	en	Onderzoeksnummer grasonderzoek	Grass analysis number
+860009	name	fr	Onderzoeksnummer grasonderzoek	Numéro d'analyse d'herbe
+860010	name	de	Onderzoeksnummer kuilvoeronderzoek	Nummer der Silageuntersuchung
+860010	name	en	Onderzoeksnummer kuilvoeronderzoek	Silage analysis number
+860010	name	fr	Onderzoeksnummer kuilvoeronderzoek	Numéro d'analyse d'ensilage
+860065	name	de	Methode	Methode
+860065	name	en	Methode	Method
+860065	name	fr	Methode	Méthode
+860070	name	de	Herkomst water	Wasserherkunft
+860070	name	en	Herkomst water	Water source
+860070	name	fr	Herkomst water	Origine de l'eau
+860150	name	de	Toepasser	Anwender
+860150	name	en	Toepasser	Applicator
+860150	name	fr	Toepasser	Applicateur
+860153	name	de	Reden	Grund
+860153	name	en	Reden	Reason
+860153	name	fr	Reden	Raison
+860214	name	de	Herkomst Pootgoed	Herkunft Pflanzgut
+860214	name	en	Herkomst Pootgoed	Seed potato origin
+860214	name	fr	Herkomst Pootgoed	Origine des plants
+860215	name	de	Aantal jaar pootgoed vermeerderd	Anzahl Jahre Pflanzgut vermehrt
+860215	name	en	Aantal jaar pootgoed vermeerderd	Number of years seed potatoes propagated
+860215	name	fr	Aantal jaar pootgoed vermeerderd	Nombre d'années de multiplication des plants
+860216	name	de	Bewaring pootgoed	Lagerung Pflanzgut
+860216	name	en	Bewaring pootgoed	Seed potato storage
+860216	name	fr	Bewaring pootgoed	Stockage des plants
+860217	name	de	Droging pootgoed	Trocknung Pflanzgut
+860217	name	en	Droging pootgoed	Seed potato drying
+860217	name	fr	Droging pootgoed	Séchage des plants
+860218	name	de	Klimaatbeheersingsmethode	Klimasteuerungsmethode
+860218	name	en	Klimaatbeheersingsmethode	Climate control method
+860218	name	fr	Klimaatbeheersingsmethode	Méthode de contrôle du climat
+860226	name	de	Datum gewas gesloten	Datum Reihenschluss
+860226	name	en	Datum gewas gesloten	Date crop closed
+860226	name	fr	Datum gewas gesloten	Date de fermeture du couvert
+860235	name	de	Fase perceel	Phase der Parzelle
+860235	name	en	Fase perceel	Field phase
+860235	name	fr	Fase perceel	Phase de la parcelle
+860236	name	de	Wortelvliegbestrijding eerste vlucht	Möhrenfliegenbekämpfung, erster Flug
+860236	name	en	Wortelvliegbestrijding eerste vlucht	Carrot fly control, first flight
+860236	name	fr	Wortelvliegbestrijding eerste vlucht	Lutte contre la mouche de la carotte, premier vol
+860237	name	de	Wortelvliegbestrijding tweede vlucht	Möhrenfliegenbekämpfung, zweiter Flug
+860237	name	en	Wortelvliegbestrijding tweede vlucht	Carrot fly control, second flight
+860237	name	fr	Wortelvliegbestrijding tweede vlucht	Lutte contre la mouche de la carotte, second vol
+860238	name	de	Aantal planten per meter	Anzahl Pflanzen pro Meter
+860238	name	en	Aantal planten per meter	Number of plants per metre
+860238	name	fr	Aantal planten per meter	Nombre de plantes par mètre
+860243	name	de	Aantasting meeldauw	Befall Mehltau
+860243	name	en	Aantasting meeldauw	Powdery mildew infestation
+860243	name	fr	Aantasting meeldauw	Attaque d'oïdium
+860244	name	de	Aantasting gele roest	Befall Gelbrost
+860244	name	en	Aantasting gele roest	Yellow rust infestation
+860244	name	fr	Aantasting gele roest	Attaque de rouille jaune
+860245	name	de	Aantasting bruine roest	Befall Braunrost
+860245	name	en	Aantasting bruine roest	Brown rust infestation
+860245	name	fr	Aantasting bruine roest	Attaque de rouille brune
+860246	name	de	Aantasting septoria	Befall Septoria
+860246	name	en	Aantasting septoria	Septoria infestation
+860246	name	fr	Aantasting septoria	Attaque de septoriose
+860247	name	de	Aantasting fusarium	Befall Fusarium
+860247	name	en	Aantasting fusarium	Fusarium infestation
+860247	name	fr	Aantasting fusarium	Attaque de fusariose
+860248	name	de	Aantasting bladluizen	Befall Blattläuse
+860248	name	en	Aantasting bladluizen	Aphid infestation
+860248	name	fr	Aantasting bladluizen	Attaque de pucerons
+860249	name	de	Aantasting grashaantje	Befall Getreidehähnchen
+860249	name	en	Aantasting grashaantje	Cereal leaf beetle infestation
+860249	name	fr	Aantasting grashaantje	Attaque de criocère des céréales
+860253	name	de	Merk wortelrooier	Marke Möhrenroder
+860253	name	en	Merk wortelrooier	Make of carrot harvester
+860253	name	fr	Merk wortelrooier	Marque de l'arracheuse à carottes
+860257	name	de	Merk en type frees	Marke und Typ der Fräse
+860257	name	en	Merk en type frees	Make and type of rotary cultivator
+860257	name	fr	Merk en type frees	Marque et type de fraise
+860260	name	de	Stro of Bietenblad ondergewerkt	Stroh oder Rübenblatt eingearbeitet
+860260	name	en	Stro of Bietenblad ondergewerkt	Straw or beet leaves incorporated
+860260	name	fr	Stro of Bietenblad ondergewerkt	Paille ou feuilles de betterave enfouies
+860262	name	de	Laatste aardappelras	Letzte Kartoffelsorte
+860262	name	en	Laatste aardappelras	Last potato variety
+860262	name	fr	Laatste aardappelras	Dernière variété de pomme de terre
+860263	name	de	Jaar AM-onderzoek	Jahr der AM-Untersuchung
+860263	name	en	Jaar AM-onderzoek	Year of AM test
+860263	name	fr	Jaar AM-onderzoek	Année de l'analyse AM
+860270	name	de	Datum bemonstering vrijlevende alen	Datum der Probenahme freilebender Nematoden
+860270	name	en	Datum bemonstering vrijlevende alen	Date of free-living nematode sampling
+860270	name	fr	Datum bemonstering vrijlevende alen	Date d'échantillonnage des nématodes libres
+860271	name	de	Onderzoeksinstituut alen	Untersuchungsinstitut Nematoden
+860271	name	en	Onderzoeksinstituut alen	Nematode testing institute
+860271	name	fr	Onderzoeksinstituut alen	Institut d'analyse des nématodes
+860296	name	de	Stuifbestrijding	Bekämpfung der Winderosion
+860296	name	en	Stuifbestrijding	Wind erosion control
+860296	name	fr	Stuifbestrijding	Lutte contre l'érosion éolienne
+860306	name	de	Pathotype AM	Pathotyp AM
+860306	name	en	Pathotype AM	AM pathotype
+860306	name	fr	Pathotype AM	Pathotype AM
+860307	name	de	Code-stuifbestrijding	Code Winderosionsbekämpfung
+860307	name	en	Code-stuifbestrijding	Wind erosion control code
+860307	name	fr	Code-stuifbestrijding	Code de lutte contre l'érosion éolienne
+860311	name	de	Knolziekte pootgoed	Knollenkrankheit Pflanzgut
+860311	name	en	Knolziekte pootgoed	Seed potato tuber disease
+860311	name	fr	Knolziekte pootgoed	Maladie des tubercules de plants
+860320	name	de	Spuitsporen en wendakkers meegerekend	Fahrgassen und Vorgewende eingerechnet
+860320	name	en	Spuitsporen en wendakkers meegerekend	Tramlines and headlands included
+860320	name	fr	Spuitsporen en wendakkers meegerekend	Passages de pulvérisation et tournières inclus
+860321	name	de	Gemiddeld onderwatergewicht	Durchschnittliches Unterwassergewicht
+860321	name	en	Gemiddeld onderwatergewicht	Average underwater weight
+860321	name	fr	Gemiddeld onderwatergewicht	Poids sous l'eau moyen
+860324	name	de	Registratie voltooid	Registrierung abgeschlossen
+860324	name	en	Registratie voltooid	Registration completed
+860324	name	fr	Registratie voltooid	Enregistrement terminé
+860327	name	de	Opkomstdatum	Auflaufdatum
+860327	name	en	Opkomstdatum	Emergence date
+860327	name	fr	Opkomstdatum	Date de levée
+860331	name	de	Kosten zaaizaad	Saatgutkosten
+860331	name	en	Kosten zaaizaad	Seed costs
+860331	name	fr	Kosten zaaizaad	Coût des semences
+860342	name	de	Aaltjes onderzoek	Nematodenuntersuchung
+860342	name	en	Aaltjes onderzoek	Nematode test
+860342	name	fr	Aaltjes onderzoek	Analyse de nématodes
+860346	name	de	Plantaantal per ha in 4-bladstadium	Pflanzenzahl pro ha im 4-Blatt-Stadium
+860346	name	en	Plantaantal per ha in 4-bladstadium	Plant count per ha at 4-leaf stage
+860346	name	fr	Plantaantal per ha in 4-bladstadium	Nombre de plantes par ha au stade 4 feuilles
+860347	name	de	Plantaantal beinvloed-reden 1	Pflanzenzahl beeinflusst, Grund 1
+860347	name	en	Plantaantal beinvloed-reden 1	Plant count affected, reason 1
+860347	name	fr	Plantaantal beinvloed-reden 1	Nombre de plantes affecté, raison 1
+860348	name	de	Plantaantal beinvloed-reden 2	Pflanzenzahl beeinflusst, Grund 2
+860348	name	en	Plantaantal beinvloed-reden 2	Plant count affected, reason 2
+860348	name	fr	Plantaantal beinvloed-reden 2	Nombre de plantes affecté, raison 2
+860349	name	de	Plantaantal beinvloed-reden 3	Pflanzenzahl beeinflusst, Grund 3
+860349	name	en	Plantaantal beinvloed-reden 3	Plant count affected, reason 3
+860349	name	fr	Plantaantal beinvloed-reden 3	Nombre de plantes affecté, raison 3
+860350	name	de	Aantal uren p. ha handwerk mech-onkruidbestr	Stunden pro ha manuelle mechanische Unkrautbekämpfung
+860350	name	en	Aantal uren p. ha handwerk mech-onkruidbestr	Hours per ha of manual mechanical weed control
+860350	name	fr	Aantal uren p. ha handwerk mech-onkruidbestr	Heures par ha de désherbage mécanique manuel
+860352	name	de	Aantasting bietencysteaaltjes	Befall Rübenzystennematoden
+860352	name	en	Aantasting bietencysteaaltjes	Beet cyst nematode infestation
+860352	name	fr	Aantasting bietencysteaaltjes	Attaque de nématodes à kyste de la betterave
+860353	name	de	Laat onkruid	Spätverunkrautung
+860353	name	en	Laat onkruid	Late weeds
+860353	name	fr	Laat onkruid	Adventices tardives
+860357	name	de	Aantasting cercospora	Befall Cercospora
+860357	name	en	Aantasting cercospora	Cercospora infestation
+860357	name	fr	Aantasting cercospora	Attaque de cercosporiose
+860358	name	de	Aantasting ramularia	Befall Ramularia
+860358	name	en	Aantasting ramularia	Ramularia infestation
+860358	name	fr	Aantasting ramularia	Attaque de ramulariose
+860359	name	de	Aantasting rhizoctonia	Befall Rhizoctonia
+860359	name	en	Aantasting rhizoctonia	Rhizoctonia infestation
+860359	name	fr	Aantasting rhizoctonia	Attaque de rhizoctone
+860360	name	de	Aantasting rhizomanie	Befall Rizomania
+860360	name	en	Aantasting rhizomanie	Rhizomania infestation
+860360	name	fr	Aantasting rhizomanie	Attaque de rhizomanie
+860361	name	de	Aantasting rupsen	Befall Raupen
+860361	name	en	Aantasting rupsen	Caterpillar infestation
+860361	name	fr	Aantasting rupsen	Attaque de chenilles
+860362	name	de	Aantasting roest	Befall Rost
+860362	name	en	Aantasting roest	Rust infestation
+860362	name	fr	Aantasting roest	Attaque de rouille
+860363	name	de	Aantal schieters	Anzahl Schosser
+860363	name	en	Aantal schieters	Number of bolters
+860363	name	fr	Aantal schieters	Nombre de montées en graines
+860364	name	de	Type rooimachine	Rodertyp
+860364	name	en	Type rooimachine	Type of harvester
+860364	name	fr	Type rooimachine	Type d'arracheuse
+860365	name	de	Oogst afvoer afland	Ernte vom Feld abgefahren
+860365	name	en	Oogst afvoer afland	Harvest removed from the field
+860365	name	fr	Oogst afvoer afland	Récolte évacuée du champ
+860366	name	de	Bewaring op verharding	Lagerung auf befestigter Fläche
+860366	name	en	Bewaring op verharding	Storage on paved surface
+860366	name	fr	Bewaring op verharding	Stockage sur surface stabilisée
+860367	name	de	Bewaring onder	Lagerung unter
+860367	name	en	Bewaring onder	Storage under
+860367	name	fr	Bewaring onder	Stockage sous
+860368	name	de	Vorstbescherming voet vd hoop	Frostschutz am Fuß der Miete
+860368	name	en	Vorstbescherming voet vd hoop	Frost protection at foot of the heap
+860368	name	fr	Vorstbescherming voet vd hoop	Protection contre le gel au pied du tas
+860369	name	de	Aanduiding regio	Regionsangabe
+860369	name	en	Aanduiding regio	Region indication
+860369	name	fr	Aanduiding regio	Indication de la région
+860370	name	de	Zaadsoort	Saatgutart
+860370	name	en	Zaadsoort	Seed type
+860370	name	fr	Zaadsoort	Type de semence
+860371	name	de	Kosten loonwerk	Lohnunternehmerkosten
+860371	name	en	Kosten loonwerk	Contractor costs
+860371	name	fr	Kosten loonwerk	Coût des travaux par entreprise
+860372	name	de	Gewasstadium	Kulturstadium
+860372	name	en	Gewasstadium	Crop stage
+860372	name	fr	Gewasstadium	Stade de la culture
+860373	name	de	Kosten loonwerk gewasbescherming	Lohnunternehmerkosten Pflanzenschutz
+860373	name	en	Kosten loonwerk gewasbescherming	Contractor costs, crop protection
+860373	name	fr	Kosten loonwerk gewasbescherming	Coût des travaux par entreprise, protection des cultures
+860375	name	de	Kosten loonwerk bemesting	Lohnunternehmerkosten Düngung
+860375	name	en	Kosten loonwerk bemesting	Contractor costs, fertilizing
+860375	name	fr	Kosten loonwerk bemesting	Coût des travaux par entreprise, fertilisation
+860377	name	de	Kosten loonwerk oogst	Lohnunternehmerkosten Ernte
+860377	name	en	Kosten loonwerk oogst	Contractor costs, harvest
+860377	name	fr	Kosten loonwerk oogst	Coût des travaux par entreprise, récolte
+860386	name	de	Teeltfrequentie	Anbauhäufigkeit
+860386	name	en	Teeltfrequentie	Cultivation frequency
+860386	name	fr	Teeltfrequentie	Fréquence de culture
+860388	name	de	Merk en type verkruimel- en aandrukrol	Marke und Typ der Krümel- und Andruckwalze
+860388	name	en	Merk en type verkruimel- en aandrukrol	Make and type of crumbler and press roller
+860388	name	fr	Merk en type verkruimel- en aandrukrol	Marque et type de rouleau émotteur et plombeur
+860389	name	de	Oogstopbrengst in euro	Ernteerlös in Euro
+860389	name	en	Oogstopbrengst in euro	Harvest revenue in euro
+860389	name	fr	Oogstopbrengst in euro	Revenu de la récolte en euros
+860399	name	de	Kosten loonwerk bewerking	Lohnunternehmerkosten Bodenbearbeitung
+860399	name	en	Kosten loonwerk bewerking	Contractor costs, tillage
+860399	name	fr	Kosten loonwerk bewerking	Coût des travaux par entreprise, travail du sol
+860400	name	de	Verticillium	Verticillium
+860400	name	fr	Verticillium	Verticillium
+860401	name	de	Aantasting vergelingsziekte	Befall Vergilbungskrankheit
+860401	name	en	Aantasting vergelingsziekte	Beet yellows infestation
+860401	name	fr	Aantasting vergelingsziekte	Attaque de jaunisse
+860402	name	de	Datum pootgoed uit bewaring	Datum Pflanzgut aus dem Lager
+860402	name	en	Datum pootgoed uit bewaring	Date seed potatoes out of storage
+860402	name	fr	Datum pootgoed uit bewaring	Date de sortie de stockage des plants
+860422	name	de	Elk jaar org.bemesting	Jährliche organische Düngung
+860422	name	en	Elk jaar org.bemesting	Organic fertilizing every year
+860422	name	fr	Elk jaar org.bemesting	Fertilisation organique chaque année
+860423	name	de	Beregeningsmethode	Beregnungsmethode
+860423	name	en	Beregeningsmethode	Irrigation method
+860423	name	fr	Beregeningsmethode	Méthode d'irrigation
+860511	name	de	Verwachte oogstdatum	Erwartetes Erntedatum
+860511	name	en	Verwachte oogstdatum	Expected harvest date
+860511	name	fr	Verwachte oogstdatum	Date de récolte prévue
+860514	name	de	Opkomst 80%	80 % Auflauf
+860514	name	en	Opkomst 80%	80% emergence
+860514	name	fr	Opkomst 80%	Levée à 80 %
+860520	name	de	Witte_Gele bietencysteaaltjes	Weiße/gelbe Rübenzystennematoden
+860520	name	en	Witte_Gele bietencysteaaltjes	White/yellow beet cyst nematodes
+860520	name	fr	Witte_Gele bietencysteaaltjes	Nématodes à kyste blancs/jaunes de la betterave
+860521	name	de	Stengelaaltjes	Stängelnematoden
+860521	name	en	Stengelaaltjes	Stem nematodes
+860521	name	fr	Stengelaaltjes	Nématodes des tiges
+860522	name	de	Vrijlevende aaltjes	Freilebende Nematoden
+860522	name	en	Vrijlevende aaltjes	Free-living nematodes
+860522	name	fr	Vrijlevende aaltjes	Nématodes libres
+860523	name	de	Stemphylium (gele vlekjes)	Stemphylium (gelbe Flecken)
+860523	name	en	Stemphylium (gele vlekjes)	Stemphylium (yellow spots)
+860523	name	fr	Stemphylium (gele vlekjes)	Stemphylium (taches jaunes)
+860527	name	de	Veiligheidstermijn	Wartezeit
+860527	name	en	Veiligheidstermijn	Pre-harvest interval
+860527	name	fr	Veiligheidstermijn	Délai avant récolte
+860528	name	de	Fosfaatarme grond (J/N)?	Phosphatarmer Boden (J/N)?
+860528	name	en	Fosfaatarme grond (J/N)?	Low-phosphate soil (Y/N)?
+860528	name	fr	Fosfaatarme grond (J/N)?	Sol pauvre en phosphate (O/N) ?
+860529	name	de	Percentage klaver	Kleeanteil
+860529	name	en	Percentage klaver	Clover percentage
+860529	name	fr	Percentage klaver	Pourcentage de trèfle
+860530	name	de	Verdeling zand	Sandverteilung
+860530	name	en	Verdeling zand	Sand distribution
+860530	name	fr	Verdeling zand	Répartition du sable
+860531	name	de	Derogatie niveau	Derogationsstufe
+860531	name	en	Derogatie niveau	Derogation level
+860531	name	fr	Derogatie niveau	Niveau de dérogation
+860561	name	de	Plantaantal beinvloed-reden 4	Pflanzenzahl beeinflusst, Grund 4
+860561	name	en	Plantaantal beinvloed-reden 4	Plant count affected, reason 4
+860561	name	fr	Plantaantal beinvloed-reden 4	Nombre de plantes affecté, raison 4
+860562	name	de	Plantaantal beinvloed-reden 5	Pflanzenzahl beeinflusst, Grund 5
+860562	name	en	Plantaantal beinvloed-reden 5	Plant count affected, reason 5
+860562	name	fr	Plantaantal beinvloed-reden 5	Nombre de plantes affecté, raison 5
+860563	name	de	Plantaantal beinvloed-reden 6	Pflanzenzahl beeinflusst, Grund 6
+860563	name	en	Plantaantal beinvloed-reden 6	Plant count affected, reason 6
+860563	name	fr	Plantaantal beinvloed-reden 6	Nombre de plantes affecté, raison 6
+860564	name	de	Plantaantal beinvloed-reden 7	Pflanzenzahl beeinflusst, Grund 7
+860564	name	en	Plantaantal beinvloed-reden 7	Plant count affected, reason 7
+860564	name	fr	Plantaantal beinvloed-reden 7	Nombre de plantes affecté, raison 7
+860565	name	de	Plantaantal beinvloed-reden 8	Pflanzenzahl beeinflusst, Grund 8
+860565	name	en	Plantaantal beinvloed-reden 8	Plant count affected, reason 8
+860565	name	fr	Plantaantal beinvloed-reden 8	Nombre de plantes affecté, raison 8
+860566	name	de	Plantaantal beinvloed-reden 9	Pflanzenzahl beeinflusst, Grund 9
+860566	name	en	Plantaantal beinvloed-reden 9	Plant count affected, reason 9
+860566	name	fr	Plantaantal beinvloed-reden 9	Nombre de plantes affecté, raison 9
+860567	name	de	Plantaantal beinvloed-reden 10	Pflanzenzahl beeinflusst, Grund 10
+860567	name	en	Plantaantal beinvloed-reden 10	Plant count affected, reason 10
+860567	name	fr	Plantaantal beinvloed-reden 10	Nombre de plantes affecté, raison 10
+860568	name	de	Plantaantal beinvloed-reden 11	Pflanzenzahl beeinflusst, Grund 11
+860568	name	en	Plantaantal beinvloed-reden 11	Plant count affected, reason 11
+860568	name	fr	Plantaantal beinvloed-reden 11	Nombre de plantes affecté, raison 11
+860569	name	de	Plantaantal beinvloed-reden 12	Pflanzenzahl beeinflusst, Grund 12
+860569	name	en	Plantaantal beinvloed-reden 12	Plant count affected, reason 12
+860569	name	fr	Plantaantal beinvloed-reden 12	Nombre de plantes affecté, raison 12
+860570	name	de	Plantaantal beinvloed-reden 13	Pflanzenzahl beeinflusst, Grund 13
+860570	name	en	Plantaantal beinvloed-reden 13	Plant count affected, reason 13
+860570	name	fr	Plantaantal beinvloed-reden 13	Nombre de plantes affecté, raison 13
+860571	name	de	Plantaantal beinvloed-reden 14	Pflanzenzahl beeinflusst, Grund 14
+860571	name	en	Plantaantal beinvloed-reden 14	Plant count affected, reason 14
+860571	name	fr	Plantaantal beinvloed-reden 14	Nombre de plantes affecté, raison 14
+860572	name	de	Plantaantal beinvloed-reden 15	Pflanzenzahl beeinflusst, Grund 15
+860572	name	en	Plantaantal beinvloed-reden 15	Plant count affected, reason 15
+860572	name	fr	Plantaantal beinvloed-reden 15	Nombre de plantes affecté, raison 15
+860573	name	de	Opmerking teelt	Anmerkung Anbau
+860573	name	en	Opmerking teelt	Cultivation remark
+860573	name	fr	Opmerking teelt	Remarque sur la culture
+860574	name	de	Opmerking registratie	Anmerkung Registrierung
+860574	name	en	Opmerking registratie	Registration remark
+860574	name	fr	Opmerking registratie	Remarque sur l'enregistrement
+860575	name	de	CropField is deleted	Parzelle ist gelöscht
+860575	name	fr	CropField is deleted	La parcelle est supprimée
+860576	name	de	Weersomstandigheid bij spuiten	Wetterbedingungen beim Spritzen
+860576	name	en	Weersomstandigheid bij spuiten	Weather conditions during spraying
+860576	name	fr	Weersomstandigheid bij spuiten	Conditions météorologiques lors de la pulvérisation
+860577	name	de	Spuitdop	Spritzdüse
+860577	name	en	Spuitdop	Spray nozzle
+860577	name	fr	Spuitdop	Buse de pulvérisation
+860578	name	de	SamplingProtocol	Probenahmeprotokoll
+860578	name	fr	SamplingProtocol	Protocole d'échantillonnage
+860581	name	de	AboveAveragePotatoes	Kartoffeln über dem Durchschnitt
+860581	name	fr	AboveAveragePotatoes	Pommes de terre au-dessus de la moyenne
+860582	name	de	AboveAverageSugarbeet	Zuckerrüben über dem Durchschnitt
+860582	name	fr	AboveAverageSugarbeet	Betteraves sucrières au-dessus de la moyenne
+860583	name	de	Behorende bij een, op deze datum compleet gezet bedrijf	Zugehörig zu einem an diesem Datum vollständig erfassten Betrieb
+860583	name	en	Behorende bij een, op deze datum compleet gezet bedrijf	Belonging to a farm completed on this date
+860583	name	fr	Behorende bij een, op deze datum compleet gezet bedrijf	Appartenant à une exploitation complétée à cette date
+860584	name	de	Geschatte gewasopbrengst in kg	Geschätzter Ertrag in kg
+860584	name	en	Geschatte gewasopbrengst in kg	Estimated crop yield in kg
+860584	name	fr	Geschatte gewasopbrengst in kg	Rendement estimé en kg
+860585	name	de	Datum van de registratie	Datum der Registrierung
+860585	name	en	Datum van de registratie	Registration date
+860585	name	fr	Datum van de registratie	Date de l'enregistrement
+860586	name	de	Mutatiedatum van de registratie	Änderungsdatum der Registrierung
+860586	name	en	Mutatiedatum van de registratie	Registration change date
+860586	name	fr	Mutatiedatum van de registratie	Date de modification de l'enregistrement
+860587	name	de	Veiligheidstermijn	Wartezeit
+860587	name	en	Veiligheidstermijn	Pre-harvest interval
+860587	name	fr	Veiligheidstermijn	Délai avant récolte
+860588	name	de	Hoeveelheid droge stof per ha.	Trockensubstanzmenge pro ha
+860588	name	en	Hoeveelheid droge stof per ha.	Amount of dry matter per ha
+860588	name	fr	Hoeveelheid droge stof per ha.	Quantité de matière sèche par ha
+860589	name	de	Totale hoeveeldheid droge stof voor dit perceel.	Gesamte Trockensubstanzmenge für diese Parzelle
+860589	name	en	Totale hoeveeldheid droge stof voor dit perceel.	Total amount of dry matter for this field
+860589	name	fr	Totale hoeveeldheid droge stof voor dit perceel.	Quantité totale de matière sèche pour cette parcelle
+860590	name	de	Interne code geweide diergroep.	Interner Code der beweideten Tiergruppe
+860590	name	en	Interne code geweide diergroep.	Internal code of grazed animal group
+860590	name	fr	Interne code geweide diergroep.	Code interne du groupe d'animaux pâturant
+860591	name	de	Interne naam geweide diergroep.	Interner Name der beweideten Tiergruppe
+860591	name	en	Interne naam geweide diergroep.	Internal name of grazed animal group
+860591	name	fr	Interne naam geweide diergroep.	Nom interne du groupe d'animaux pâturant
+860592	name	de	Interne code toevoegmiddel ruwvoer.	Interner Code des Grundfutterzusatzes
+860592	name	en	Interne code toevoegmiddel ruwvoer.	Internal code of forage additive
+860592	name	fr	Interne code toevoegmiddel ruwvoer.	Code interne de l'additif pour fourrage
+860593	name	de	Interne naam toevoegmiddel ruwvoer.	Interner Name des Grundfutterzusatzes
+860593	name	en	Interne naam toevoegmiddel ruwvoer.	Internal name of forage additive
+860593	name	fr	Interne naam toevoegmiddel ruwvoer.	Nom interne de l'additif pour fourrage
+860594	name	de	Aantal balen ruwvoer van dit perceel.	Anzahl Grundfutterballen von dieser Parzelle
+860594	name	en	Aantal balen ruwvoer van dit perceel.	Number of forage bales from this field
+860594	name	fr	Aantal balen ruwvoer van dit perceel.	Nombre de balles de fourrage de cette parcelle
+860595	name	de	Interne code ruwvoer kuil.	Interner Code des Grundfuttersilos
+860595	name	en	Interne code ruwvoer kuil.	Internal code of forage silage clamp
+860595	name	fr	Interne code ruwvoer kuil.	Code interne du silo de fourrage
+860596	name	de	Interne naam ruwvoer kuil.	Interner Name des Grundfuttersilos
+860596	name	en	Interne naam ruwvoer kuil.	Internal name of forage silage clamp
+860596	name	fr	Interne naam ruwvoer kuil.	Nom interne du silo de fourrage
+860597	name	de	Hoeveelheid water bij toepassing	Wassermenge bei der Anwendung
+860597	name	en	Hoeveelheid water bij toepassing	Amount of water at application
+860597	name	fr	Hoeveelheid water bij toepassing	Quantité d'eau lors de l'application
+860598	name	de	Temperatuur	Lufttemperatur
+860598	name	fr	Temperatuur	Température de l'air
+860599	name	de	Eindverantwoordelijke	Endverantwortlicher
+860599	name	en	Eindverantwoordelijke	Person with final responsibility
+860599	name	fr	Eindverantwoordelijke	Responsable final
+860600	name	de	Plaatsaanduiding behandeling	Ortsangabe der Behandlung
+860600	name	en	Plaatsaanduiding behandeling	Treatment location
+860600	name	fr	Plaatsaanduiding behandeling	Emplacement du traitement
+860601	name	de	Percentage driftreductie	Prozent Abdriftminderung
+860601	name	en	Percentage driftreductie	Drift reduction percentage
+860601	name	fr	Percentage driftreductie	Pourcentage de réduction de la dérive
+860610	name	de	Bewolking	Bewölkung
+860610	name	fr	Bewolking	Nébulosité
+860611	name	de	Luchtvochtigheid	Luftfeuchtigkeit
+860611	name	fr	Luchtvochtigheid	Humidité de l'air
+860612	name	de	Zonneschijn / instraling	Sonnenschein / Einstrahlung
+860612	name	fr	Zonneschijn / instraling	Ensoleillement / rayonnement
+860613	name	de	Windsnelheid	Windgeschwindigkeit
+860613	name	fr	Windsnelheid	Vitesse du vent
+860614	name	de	Neerslag	Niederschlag
+860614	name	fr	Neerslag	Précipitations
+860615	name	de	Neerslagintensiteit	Niederschlagsintensität
+860615	name	fr	Neerslagintensiteit	Intensité des précipitations
+860616	name	de	Luchtdruk	Luftdruck
+860616	name	fr	Luchtdruk	Pression atmosphérique
+860617	name	de	Windrichting	Windrichtung
+860617	name	fr	Windrichting	Direction du vent
+860618	name	de	Windrichting in graden	Windrichtung in Grad
+860618	name	fr	Windrichting in graden	Direction du vent en degrés
+860619	name	de	Geschatte gewasopbrengst in ton/ha	Geschätzter Ertrag in t/ha
+860619	name	en	Geschatte gewasopbrengst in ton/ha	Estimated crop yield in t/ha
+860619	name	fr	Geschatte gewasopbrengst in ton/ha	Rendement estimé en t/ha
+860620	name	de	Gewasstadium Ui	Kulturstadium Zwiebel
+860620	name	en	Gewasstadium Ui	Crop stage onion
+860620	name	fr	Gewasstadium Ui	Stade de la culture oignon
+860621	name	de	Gewasstadium Suikerbiet	Kulturstadium Zuckerrübe
+860621	name	en	Gewasstadium Suikerbiet	Crop stage sugar beet
+860621	name	fr	Gewasstadium Suikerbiet	Stade de la culture betterave sucrière
+860622	name	de	Spuitdruk	Spritzdruck
+860622	name	fr	Spuitdruk	Pression de pulvérisation
+860623	name	de	Zaaidtijdstip groenbemester	Saatzeitpunkt der Gründüngung
+860623	name	en	Zaaidtijdstip groenbemester	Green manure sowing time
+860623	name	fr	Zaaidtijdstip groenbemester	Date de semis de l'engrais vert
+860624	name	de	Gewashoogte groenbemester	Bestandeshöhe der Gründüngung
+860624	name	en	Gewashoogte groenbemester	Green manure crop height
+860624	name	fr	Gewashoogte groenbemester	Hauteur de l'engrais vert
+860625	name	de	BBCH gewasstadium	BBCH-Stadium
+860625	name	fr	BBCH gewasstadium	Stade BBCH

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6752",
-    "name": "Festulolium, graszaad",
+    "name": "Festulolium, grass seed",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Festulolium, graszaad"
+      },
+      {
+        "lang": "de",
+        "name": "Festulolium, Grassamen"
+      },
+      {
+        "lang": "fr",
+        "name": "Festulolium, semences de graminées"
       }
     ],
     "thirdPartyIds": [

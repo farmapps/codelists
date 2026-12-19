@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "101",
-    "name": "Arseen (mg)",
+    "name": "Arsenic (mg)",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Arseen (mg)"
+      },
+      {
+        "lang": "de",
+        "name": "Arsen (mg)"
+      },
+      {
+        "lang": "fr",
+        "name": "Arsenic (mg)"
       }
     ],
     "thirdPartyIds": [

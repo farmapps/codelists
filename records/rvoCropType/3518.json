@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3518",
-    "name": "Seradelle",
+    "name": "Serradella",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Seradelle"
+      },
+      {
+        "lang": "de",
+        "name": "Serradella"
+      },
+      {
+        "lang": "fr",
+        "name": "Serradelle"
       }
     ],
     "thirdPartyIds": [

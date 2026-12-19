@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VA_U_N",
-    "name": "BLGG %UNDF (meting)",
+    "name": "BLGG %UNDF (measurement)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "BLGG %UNDF (meting)"
+      },
+      {
+        "lang": "de",
+        "name": "BLGG %UNDF (Messung)"
+      },
+      {
+        "lang": "fr",
+        "name": "BLGG %UNDF (mesure)"
       }
     ],
     "thirdPartyIds": [

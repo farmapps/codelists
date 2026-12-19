@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMIDX",
-    "name": "Kuilkenner: methaanindex",
+    "name": "Kuilkenner: methane index",
     "added": "2025-01-16T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kuilkenner: methaanindex"
+      },
+      {
+        "lang": "de",
+        "name": "Kuilkenner: Methanindex"
+      },
+      {
+        "lang": "fr",
+        "name": "Kuilkenner: indice méthane"
       }
     ],
     "thirdPartyIds": [

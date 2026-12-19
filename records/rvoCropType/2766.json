@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2766",
-    "name": "Selderij, bleek- en groen-, zaden en opkweekmateriaal",
+    "name": "Celery, blanched and green, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Selderij, bleek- en groen-, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Sellerie, Bleich- und Grün-, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Céleri, blanc et vert, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

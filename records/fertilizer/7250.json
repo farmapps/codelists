@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.fertilizer",
   "listEntry": {
     "entryId": "7250",
-    "name": "Bitter salt 43%",
+    "name": "Epsom salt 43%",
     "added": "2018-12-17T00:00:00Z",
     "modified": "2021-03-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bitterzout 43%"
+      },
+      {
+        "lang": "de",
+        "name": "Bittersalz 43 %"
+      },
+      {
+        "lang": "fr",
+        "name": "Sel d'Epsom 43 %"
       }
     ],
     "thirdPartyIds": [

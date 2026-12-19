@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "100",
-    "name": "Ammoniak-stikstof",
+    "name": "Ammonium nitrogen",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ammoniak-stikstof"
+      },
+      {
+        "lang": "de",
+        "name": "Ammoniumstickstoff"
+      },
+      {
+        "lang": "fr",
+        "name": "Azote ammoniacal"
       }
     ],
     "thirdPartyIds": [

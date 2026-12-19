@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860245",
-    "name": "Aantasting bruine roest",
+    "name": "Brown rust infestation",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantasting bruine roest"
+      },
+      {
+        "lang": "de",
+        "name": "Befall Braunrost"
+      },
+      {
+        "lang": "fr",
+        "name": "Attaque de rouille brune"
       }
     ],
     "thirdPartyIds": [

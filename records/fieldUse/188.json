@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "188",
-    "name": "Zaaisjalot",
+    "name": "Shallot from seed",
     "added": "2014-10-16T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zaaisjalot"
+      },
+      {
+        "lang": "de",
+        "name": "Saatschalotte"
+      },
+      {
+        "lang": "fr",
+        "name": "Échalote de semis"
       }
     ],
     "thirdPartyIds": [

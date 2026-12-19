@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2300",
-    "name": "Onbeteelde grond vanwege een teeltverbod/ontheffing",
+    "name": "Uncultivated land due to a cultivation ban/exemption",
     "added": "2008-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Onbeteelde grond vanwege een teeltverbod/ontheffing"
+      },
+      {
+        "lang": "de",
+        "name": "Unbebaute Fläche wegen Anbauverbot/Befreiung"
+      },
+      {
+        "lang": "fr",
+        "name": "Terres non cultivées en raison d'une interdiction/dérogation"
       }
     ],
     "thirdPartyIds": [

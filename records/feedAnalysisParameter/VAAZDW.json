@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAAZDW",
-    "name": "Azijnzuur (Wageningen)",
+    "name": "Acetic acid (Wageningen)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Azijnzuur (Wageningen)"
+      },
+      {
+        "lang": "de",
+        "name": "Essigsäure (Wageningen)"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide acétique (Wageningen)"
       }
     ],
     "thirdPartyIds": [

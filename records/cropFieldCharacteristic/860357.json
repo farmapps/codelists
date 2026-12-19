@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860357",
-    "name": "Aantasting cercospora",
+    "name": "Cercospora infestation",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantasting cercospora"
+      },
+      {
+        "lang": "de",
+        "name": "Befall Cercospora"
+      },
+      {
+        "lang": "fr",
+        "name": "Attaque de cercosporiose"
       }
     ],
     "thirdPartyIds": [

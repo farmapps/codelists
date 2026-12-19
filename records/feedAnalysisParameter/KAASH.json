@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KAASH",
-    "name": "Arseen",
+    "name": "Arsenic",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Arseen"
+      },
+      {
+        "lang": "de",
+        "name": "Arsen"
+      },
+      {
+        "lang": "fr",
+        "name": "Arsenic"
       }
     ],
     "thirdPartyIds": [

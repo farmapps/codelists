@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2789",
-    "name": "Witte kool, productie",
+    "name": "White cabbage, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Witte kool, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Weißkohl, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou blanc, production"
       }
     ],
     "thirdPartyIds": [

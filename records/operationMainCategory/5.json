@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.operationMainCategory",
   "listEntry": {
     "entryId": "5",
-    "name": "Zaaibedbereiding",
+    "name": "Seedbed preparation",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zaaibedbereiding"
+      },
+      {
+        "lang": "de",
+        "name": "Saatbettbereitung"
+      },
+      {
+        "lang": "fr",
+        "name": "Préparation du lit de semence"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "466",
-    "name": "Veldcapaciteit (pF 2,0)",
+    "name": "Field capacity (pF 2.0)",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Veldcapaciteit (pF 2,0)"
+      },
+      {
+        "lang": "de",
+        "name": "Feldkapazität (pF 2,0)"
+      },
+      {
+        "lang": "fr",
+        "name": "Capacité au champ (pF 2,0)"
       }
     ],
     "thirdPartyIds": [

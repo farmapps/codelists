@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "111",
-    "name": "Kwik (mg)",
+    "name": "Mercury (mg)",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kwik (mg)"
+      },
+      {
+        "lang": "de",
+        "name": "Quecksilber (mg)"
+      },
+      {
+        "lang": "fr",
+        "name": "Mercure (mg)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "343",
-    "name": "Zand",
+    "name": "Sand",
     "added": "2015-11-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zand"
+      },
+      {
+        "lang": "de",
+        "name": "Sand"
+      },
+      {
+        "lang": "fr",
+        "name": "Sable"
       }
     ],
     "thirdPartyIds": [

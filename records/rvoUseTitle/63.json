@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoUseTitle",
   "listEntry": {
     "entryId": "63",
-    "name": "Teeltpacht",
+    "name": "Crop lease",
     "added": "2014-11-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Teeltpacht"
+      },
+      {
+        "lang": "de",
+        "name": "Anbaupacht"
+      },
+      {
+        "lang": "fr",
+        "name": "Bail de culture"
       }
     ],
     "thirdPartyIds": [

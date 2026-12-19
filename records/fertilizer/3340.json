@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fertilizer",
   "listEntry": {
     "entryId": "3340",
-    "name": "Water bufalo slurry",
+    "name": "Water buffalo slurry",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Waterbuffel drijfmest"
+      },
+      {
+        "lang": "de",
+        "name": "Wasserbüffelgülle"
+      },
+      {
+        "lang": "fr",
+        "name": "Lisier de buffle"
       }
     ],
     "thirdPartyIds": [

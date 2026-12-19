@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "P2O5-neutral-citrate-only",
-    "name": "P2O5-uitsluitend oplosbaar in neutraal ammoniumcitraat",
+    "name": "P2O5-soluble only in neutral ammonium citrate",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "P2O5-uitsluitend oplosbaar in neutraal ammoniumcitraat"
+      },
+      {
+        "lang": "de",
+        "name": "P2O5-nur löslich in neutralem Ammoniumcitrat"
+      },
+      {
+        "lang": "fr",
+        "name": "P2O5 soluble uniquement dans le citrate d'ammonium neutre"
       }
     ],
     "thirdPartyIds": [

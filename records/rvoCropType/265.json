@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "265",
-    "name": "Grasland, blijvend",
+    "name": "Grassland, permanent",
     "added": "1970-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Grasland, blijvend"
+      },
+      {
+        "lang": "de",
+        "name": "Grünland, Dauer-"
+      },
+      {
+        "lang": "fr",
+        "name": "Prairie permanente"
       }
     ],
     "thirdPartyIds": [

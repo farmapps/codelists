@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "224",
-    "name": "Nat te oogsten",
+    "name": "Harvested wet",
     "added": "2015-06-25T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Nat te oogsten"
+      },
+      {
+        "lang": "de",
+        "name": "Nass zu ernten"
+      },
+      {
+        "lang": "fr",
+        "name": "Récolté humide"
       }
     ],
     "thirdPartyIds": [

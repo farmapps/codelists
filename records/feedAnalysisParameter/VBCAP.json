@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBCAP",
-    "name": "Ca/P-verhouding (paarden)",
+    "name": "Ca/P ratio (horses)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ca/P-verhouding (paarden)"
+      },
+      {
+        "lang": "de",
+        "name": "Ca/P-Verhältnis (Pferde)"
+      },
+      {
+        "lang": "fr",
+        "name": "Rapport Ca/P (chevaux)"
       }
     ],
     "thirdPartyIds": [

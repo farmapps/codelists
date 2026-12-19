@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2744",
-    "name": "Kruiden, zaden en opkweekmateriaal",
+    "name": "Herbs, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kruiden, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Kräuter, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Herbes aromatiques, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

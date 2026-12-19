@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPREO",
-    "name": "Oplosbaar eiwit als % DS",
+    "name": "Soluble protein as % of DM",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Oplosbaar eiwit als % DS"
+      },
+      {
+        "lang": "de",
+        "name": "Lösliches Protein in % der TS"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines solubles en % de la MS"
       }
     ],
     "thirdPartyIds": [

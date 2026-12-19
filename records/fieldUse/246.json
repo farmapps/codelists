@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "246",
-    "name": "Open grond, zaden en opkweekmateriaal",
+    "name": "Open field, seeds and propagation material",
     "added": "2015-07-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Open grond, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Freiland, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Plein champ, semences et matériel d'élevage"
       }
     ],
     "thirdPartyIds": [

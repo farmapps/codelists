@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2794",
-    "name": "Overige niet genoemde groenten, zaden en opkweekmateriaal",
+    "name": "Other vegetables not mentioned, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Overige niet genoemde groenten, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Sonstiges nicht genanntes Gemüse, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Autres légumes non mentionnés, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBZG7",
-    "name": "Bestendig zetmeel 2007 (hulpvariabele)",
+    "name": "Bypass starch 2007 (auxiliary variable)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bestendig zetmeel 2007 (hulpvariabele)"
+      },
+      {
+        "lang": "de",
+        "name": "Beständige Stärke 2007 (Hilfsvariable)"
+      },
+      {
+        "lang": "fr",
+        "name": "Amidon by-pass 2007 (variable auxiliaire)"
       }
     ],
     "thirdPartyIds": [

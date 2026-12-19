@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoUseTitle",
   "listEntry": {
     "entryId": "11",
-    "name": "Natuurpacht (reservaats- of beheerspacht)",
+    "name": "Nature lease (reserve or management lease)",
     "added": "2014-11-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Natuurpacht (reservaats- of beheerspacht)"
+      },
+      {
+        "lang": "de",
+        "name": "Naturpacht (Reservats- oder Bewirtschaftungspacht)"
+      },
+      {
+        "lang": "fr",
+        "name": "Bail nature (bail de réserve ou de gestion)"
       }
     ],
     "thirdPartyIds": [

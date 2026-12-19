@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "253",
-    "name": "CEC (klei-humus)",
+    "name": "CEC (clay-humus)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "CEC (klei-humus)"
+      },
+      {
+        "lang": "de",
+        "name": "KAK (Ton-Humus)"
+      },
+      {
+        "lang": "fr",
+        "name": "CEC (argilo-humique)"
       }
     ],
     "thirdPartyIds": [

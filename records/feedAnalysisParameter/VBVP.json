@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBVP",
-    "name": "Verteerbaar fosfor",
+    "name": "Digestible phosphorus",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Verteerbaar fosfor"
+      },
+      {
+        "lang": "de",
+        "name": "Verdaulicher Phosphor"
+      },
+      {
+        "lang": "fr",
+        "name": "Phosphore digestible"
       }
     ],
     "thirdPartyIds": [

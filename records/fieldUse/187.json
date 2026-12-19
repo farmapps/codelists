@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "187",
-    "name": "Plantsjalot",
+    "name": "Shallot from sets",
     "added": "2014-10-16T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Plantsjalot"
+      },
+      {
+        "lang": "de",
+        "name": "Pflanzschalotte"
+      },
+      {
+        "lang": "fr",
+        "name": "Échalote de plantation"
       }
     ],
     "thirdPartyIds": [

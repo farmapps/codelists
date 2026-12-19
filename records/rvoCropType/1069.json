@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1069",
-    "name": "Ericaceae (Zoals erica, calluna, rododendron, azalea), open grond",
+    "name": "Ericaceae (such as erica, calluna, rhododendron, azalea), open field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ericaceae (Zoals erica, calluna, rododendron, azalea), open grond"
+      },
+      {
+        "lang": "de",
+        "name": "Ericaceae (wie Erika, Calluna, Rhododendron, Azalee), Freiland"
+      },
+      {
+        "lang": "fr",
+        "name": "Éricacées (comme bruyère, callune, rhododendron, azalée), plein champ"
       }
     ],
     "thirdPartyIds": [

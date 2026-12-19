@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1081",
-    "name": "Bos- en haagplanten, pot- en containerveld",
+    "name": "Forest and hedge plants, pot and container field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bos- en haagplanten, pot- en containerveld"
+      },
+      {
+        "lang": "de",
+        "name": "Forst- und Heckenpflanzen, Topf- und Containerfläche"
+      },
+      {
+        "lang": "fr",
+        "name": "Plants forestiers et de haies, culture en pots et conteneurs"
       }
     ],
     "thirdPartyIds": [

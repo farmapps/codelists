@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "267",
-    "name": "Gestort of waterdoor- latend materiaal (bijv. grint, schelpen of grasbeton-tegels)",
+    "name": "Loose or permeable material (e.g. gravel, shells or grass pavers)",
     "added": "2024-02-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gestort of waterdoor- latend materiaal (bijv. grint, schelpen of grasbeton-tegels)"
+      },
+      {
+        "lang": "de",
+        "name": "Geschüttetes oder wasserdurchlässiges Material (z. B. Kies, Muscheln, Rasengittersteine)"
       },
       {
         "lang": "fr",

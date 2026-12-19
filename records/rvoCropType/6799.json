@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6799",
-    "name": "Rijst",
+    "name": "Rice",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rijst"
+      },
+      {
+        "lang": "de",
+        "name": "Reis"
+      },
+      {
+        "lang": "fr",
+        "name": "Riz"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6762",
-    "name": "Klaver, rode, groenbemesting, vanggewas",
+    "name": "Clover, red, green manure, catch crop",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Klaver, rode, groenbemesting, vanggewas"
+      },
+      {
+        "lang": "de",
+        "name": "Klee, Rot-, Gründüngung, Zwischenfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle violet, engrais vert, culture intermédiaire"
       }
     ],
     "thirdPartyIds": [

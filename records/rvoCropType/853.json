@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "853",
-    "name": "Bonen, tuin- (droog te oogsten) (geen consumptie)",
+    "name": "Beans, broad (harvested dry) (not for consumption)",
     "added": "1970-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bonen, tuin- (droog te oogsten) (geen consumptie)"
+      },
+      {
+        "lang": "de",
+        "name": "Bohnen, Acker- (trocken zu ernten) (nicht für den Verzehr)"
+      },
+      {
+        "lang": "fr",
+        "name": "Fèves (récoltées sèches) (pas pour la consommation)"
       }
     ],
     "thirdPartyIds": [

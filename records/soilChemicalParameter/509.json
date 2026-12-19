@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "509",
-    "name": "K-bodemvoorraad",
+    "name": "K soil reserve",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "K-bodemvoorraad"
+      },
+      {
+        "lang": "de",
+        "name": "K-Bodenvorrat"
+      },
+      {
+        "lang": "fr",
+        "name": "Réserve du sol en K"
       }
     ],
     "thirdPartyIds": [

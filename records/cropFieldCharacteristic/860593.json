@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860593",
-    "name": "Interne naam toevoegmiddel ruwvoer.",
+    "name": "Internal name of forage additive",
     "added": "2021-01-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Interne naam toevoegmiddel ruwvoer."
+      },
+      {
+        "lang": "de",
+        "name": "Interner Name des Grundfutterzusatzes"
+      },
+      {
+        "lang": "fr",
+        "name": "Nom interne de l'additif pour fourrage"
       }
     ],
     "thirdPartyIds": [

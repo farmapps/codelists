@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBROE",
-    "name": "Kuilkenner: Broeigevoeligheid",
+    "name": "Kuilkenner: Heating susceptibility",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kuilkenner: Broeigevoeligheid"
+      },
+      {
+        "lang": "de",
+        "name": "Kuilkenner: Nacherwärmungsneigung"
+      },
+      {
+        "lang": "fr",
+        "name": "Kuilkenner: Sensibilité à l'échauffement"
       }
     ],
     "thirdPartyIds": [

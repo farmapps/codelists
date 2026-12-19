@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "AF",
-    "name": "Afrikaantjes",
+    "name": "Marigold (Tagetes)",
     "added": "2017-07-19T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Afrikaantjes"
+      },
+      {
+        "lang": "de",
+        "name": "Tagetes"
+      },
+      {
+        "lang": "fr",
+        "name": "Tagète"
       }
     ],
     "thirdPartyIds": [

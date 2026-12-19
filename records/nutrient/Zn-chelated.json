@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "Zn-chelated",
-    "name": "Zn-totaal gecheleerd",
+    "name": "Zn-total chelated",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zn-totaal gecheleerd"
+      },
+      {
+        "lang": "de",
+        "name": "Zn-gesamt chelatiert"
+      },
+      {
+        "lang": "fr",
+        "name": "Zn total chélaté"
       }
     ],
     "thirdPartyIds": [

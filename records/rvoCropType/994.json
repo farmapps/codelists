@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "994",
-    "name": "Amaryllis, overige bloemkwekerijgewassen",
+    "name": "Amaryllis, other floriculture crops",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Amaryllis, overige bloemkwekerijgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Amaryllis, sonstige Blumenkulturen"
+      },
+      {
+        "lang": "fr",
+        "name": "Amaryllis, autres cultures florales"
       }
     ],
     "thirdPartyIds": [

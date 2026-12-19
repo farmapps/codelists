@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNVCH",
-    "name": "NEV Zwi Algemeen",
+    "name": "NEV CH general",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NEV Zwi Algemeen"
+      },
+      {
+        "lang": "de",
+        "name": "NEV CH allgemein"
+      },
+      {
+        "lang": "fr",
+        "name": "ENV CH général"
       }
     ],
     "thirdPartyIds": [

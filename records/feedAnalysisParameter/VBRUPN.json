@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBRUPN",
-    "name": "Fra rund: RUP",
+    "name": "FR cattle: RUP",
     "added": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fra rund: RUP"
+      },
+      {
+        "lang": "de",
+        "name": "FR Rind: RUP"
+      },
+      {
+        "lang": "fr",
+        "name": "FR bovins: RUP"
       }
     ],
     "thirdPartyIds": [

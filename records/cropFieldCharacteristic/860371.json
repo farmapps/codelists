@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860371",
-    "name": "Kosten loonwerk",
+    "name": "Contractor costs",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kosten loonwerk"
+      },
+      {
+        "lang": "de",
+        "name": "Lohnunternehmerkosten"
+      },
+      {
+        "lang": "fr",
+        "name": "Coût des travaux par entreprise"
       }
     ],
     "thirdPartyIds": [

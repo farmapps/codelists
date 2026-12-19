@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6522",
-    "name": "Riet",
+    "name": "Reed",
     "added": "2020-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Riet"
+      },
+      {
+        "lang": "de",
+        "name": "Schilf"
+      },
+      {
+        "lang": "fr",
+        "name": "Roseau"
       }
     ],
     "thirdPartyIds": [

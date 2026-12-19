@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBVW",
-    "name": "Ned rund: Verzadigingswaarde",
+    "name": "NL cattle: Fill value",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: Verzadigingswaarde"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: Sättigungswert"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: Valeur d'encombrement"
       }
     ],
     "thirdPartyIds": [

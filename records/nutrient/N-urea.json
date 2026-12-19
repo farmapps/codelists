@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "N-urea",
-    "name": "N-ureum",
+    "name": "N-urea",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "N-ureum"
+      },
+      {
+        "lang": "de",
+        "name": "N-Harnstoff"
+      },
+      {
+        "lang": "fr",
+        "name": "N uréique"
       }
     ],
     "thirdPartyIds": [

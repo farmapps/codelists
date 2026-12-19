@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBCLVN",
-    "name": "Chloor vers berekend NIRS",
+    "name": "Chlorine fresh calculated NIRS",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Chloor vers berekend NIRS"
+      },
+      {
+        "lang": "de",
+        "name": "Chlor frisch berechnet NIRS"
+      },
+      {
+        "lang": "fr",
+        "name": "Chlore frais calculé NIRS"
       }
     ],
     "thirdPartyIds": [

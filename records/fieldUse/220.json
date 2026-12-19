@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "220",
-    "name": "Zoden",
+    "name": "Turf",
     "added": "2015-05-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zoden"
+      },
+      {
+        "lang": "de",
+        "name": "Rollrasen"
+      },
+      {
+        "lang": "fr",
+        "name": "Gazon en plaques"
       }
     ],
     "thirdPartyIds": [

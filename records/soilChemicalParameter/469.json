@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "469",
-    "name": "P-Bindend Vermogen",
+    "name": "P-binding capacity",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "P-Bindend Vermogen"
+      },
+      {
+        "lang": "de",
+        "name": "P-Bindungsvermögen"
+      },
+      {
+        "lang": "fr",
+        "name": "Capacité de fixation du P"
       }
     ],
     "thirdPartyIds": [

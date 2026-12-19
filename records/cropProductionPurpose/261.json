@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "261",
-    "name": "Intense tomaat",
+    "name": "Intensive tomato",
     "added": "2023-06-15T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Intense tomaat"
+      },
+      {
+        "lang": "de",
+        "name": "Intensive Tomate"
+      },
+      {
+        "lang": "fr",
+        "name": "Tomate intensive"
       }
     ],
     "thirdPartyIds": [

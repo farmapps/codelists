@@ -2,13 +2,24 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPCDSK",
-    "name": "Partijber: Soort kuil (1-2)",
+    "name": "Batch calculation: Type of clamp (1-2)",
+    "description": "1 = clamp, 2 = bunker silo",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Partijber: Soort kuil (1-2)",
         "description": "1 = rijkuil, 2 = sleufsilo"
+      },
+      {
+        "lang": "de",
+        "name": "Partieberechnung: Siloart (1-2)",
+        "description": "1 = Feldmiete, 2 = Fahrsilo"
+      },
+      {
+        "lang": "fr",
+        "name": "Calcul du lot: Type de silo (1-2)",
+        "description": "1 = silo taupinière, 2 = silo couloir"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2705",
-    "name": "Aardbeien op stellingen, wachtbed",
+    "name": "Strawberries on benches, holding bed",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aardbeien op stellingen, wachtbed"
+      },
+      {
+        "lang": "de",
+        "name": "Erdbeeren auf Stellagen, Wartebeet"
+      },
+      {
+        "lang": "fr",
+        "name": "Fraises sur tablettes, planche d'attente"
       }
     ],
     "thirdPartyIds": [

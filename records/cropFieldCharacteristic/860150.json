@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860150",
-    "name": "Toepasser",
+    "name": "Applicator",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Toepasser"
+      },
+      {
+        "lang": "de",
+        "name": "Anwender"
+      },
+      {
+        "lang": "fr",
+        "name": "Applicateur"
       }
     ],
     "thirdPartyIds": [

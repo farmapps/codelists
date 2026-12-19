@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBZET",
-    "name": "Bestendigheid zetmeel",
+    "name": "Starch resistance",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bestendigheid zetmeel"
+      },
+      {
+        "lang": "de",
+        "name": "Stärkebeständigkeit"
+      },
+      {
+        "lang": "fr",
+        "name": "Résistance de l'amidon"
       }
     ],
     "thirdPartyIds": [

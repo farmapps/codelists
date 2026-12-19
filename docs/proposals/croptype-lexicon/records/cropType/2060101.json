@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "2060101",
     "name": "Onion",
+    "description": "An onion crop sown from seed, not planted as sets.",
     "added": "2014-10-17T00:00:00Z",
     "modified": "2024-12-09T00:00:00Z",
     "localized": [
@@ -12,8 +13,14 @@
         "description": "betreft een gewas uien waarbij de uien gezaaid zijn en niet als platuitjes geplant zijn."
       },
       {
+        "lang": "de",
+        "name": "Zwiebel",
+        "description": "Zwiebelkultur aus Saat, nicht aus Steckzwiebeln gepflanzt."
+      },
+      {
         "lang": "fr",
-        "name": "Oignon"
+        "name": "Oignon",
+        "description": "Culture d'oignons semée, et non plantée à partir de bulbilles."
       }
     ],
     "thirdPartyIds": [

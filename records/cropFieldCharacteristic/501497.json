@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "501497",
-    "name": "Voorteelt",
+    "name": "Preceding crop",
     "added": "2017-07-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Voorteelt"
+      },
+      {
+        "lang": "de",
+        "name": "Vorkultur"
+      },
+      {
+        "lang": "fr",
+        "name": "Culture précédente"
       }
     ],
     "thirdPartyIds": [

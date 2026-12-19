@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBGASL",
-    "name": "Biogasopbr.(l/kg OS)",
+    "name": "Biogas yield (l/kg OM)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Biogasopbr.(l/kg OS)"
+      },
+      {
+        "lang": "de",
+        "name": "Biogasertrag (l/kg oTS)"
+      },
+      {
+        "lang": "fr",
+        "name": "Rendement en biogaz (l/kg MO)"
       }
     ],
     "thirdPartyIds": [

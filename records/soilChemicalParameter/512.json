@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "512",
-    "name": "Mg-bodemvoorraad",
+    "name": "Mg soil reserve",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Mg-bodemvoorraad"
+      },
+      {
+        "lang": "de",
+        "name": "Mg-Bodenvorrat"
+      },
+      {
+        "lang": "fr",
+        "name": "Réserve du sol en Mg"
       }
     ],
     "thirdPartyIds": [

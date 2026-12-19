@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "198",
-    "name": "Potplantenproductie",
+    "name": "Pot plant production",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Potplantenproductie"
+      },
+      {
+        "lang": "de",
+        "name": "Topfpflanzenproduktion"
       },
       {
         "lang": "fr",

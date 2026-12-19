@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBWZG8",
-    "name": "Oplosbr.zetmeel(g) 8 mnd",
+    "name": "Soluble starch (g) 8 months",
     "added": "2015-12-05T00:00:00Z",
     "deleted": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Oplosbr.zetmeel(g) 8 mnd"
+      },
+      {
+        "lang": "de",
+        "name": "Lösliche Stärke (g) 8 Monate"
+      },
+      {
+        "lang": "fr",
+        "name": "Amidon soluble (g) 8 mois"
       }
     ],
     "thirdPartyIds": [

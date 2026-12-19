@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6807",
-    "name": "Stroken wild gras",
+    "name": "Strips of wild grass",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stroken wild gras"
+      },
+      {
+        "lang": "de",
+        "name": "Wildgrasstreifen"
+      },
+      {
+        "lang": "fr",
+        "name": "Bandes d'herbes sauvages"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "760595",
-    "name": "Datum toepassing warmtestoot",
+    "name": "Date of heat shock treatment",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Datum toepassing warmtestoot"
+      },
+      {
+        "lang": "de",
+        "name": "Datum der Wärmestoßbehandlung"
+      },
+      {
+        "lang": "fr",
+        "name": "Date du traitement par choc thermique"
       }
     ],
     "thirdPartyIds": [

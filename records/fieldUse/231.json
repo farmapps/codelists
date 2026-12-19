@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "231",
-    "name": "Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit tijdelijk gras",
+    "name": "Margin next to arable land, mainly temporary grass",
     "added": "2015-06-25T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit tijdelijk gras"
+      },
+      {
+        "lang": "de",
+        "name": "Rand neben Ackerland, überwiegend Wechselgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Bordure le long de terres arables, surtout herbe temporaire"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2702",
-    "name": "Aardbeien open grond, productie",
+    "name": "Strawberries open field, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aardbeien open grond, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Erdbeeren Freiland, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Fraises plein champ, production"
       }
     ],
     "thirdPartyIds": [

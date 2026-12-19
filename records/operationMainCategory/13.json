@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.operationMainCategory",
   "listEntry": {
     "entryId": "13",
-    "name": "Grondontsmetten",
+    "name": "Soil disinfection",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Grondontsmetten"
+      },
+      {
+        "lang": "de",
+        "name": "Bodenentseuchung"
+      },
+      {
+        "lang": "fr",
+        "name": "Désinfection du sol"
       }
     ],
     "thirdPartyIds": [

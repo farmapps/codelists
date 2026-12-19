@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "370",
-    "name": "P-bodemvoorraad (P)",
+    "name": "P soil reserve (P)",
     "added": "2020-07-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "P-bodemvoorraad (P)"
+      },
+      {
+        "lang": "de",
+        "name": "P-Bodenvorrat (P)"
+      },
+      {
+        "lang": "fr",
+        "name": "Réserve du sol en P (P)"
       }
     ],
     "thirdPartyIds": [

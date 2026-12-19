@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KAVTH",
-    "name": "Vomitoxine (DON)",
+    "name": "Vomitoxin (DON)",
     "added": "2015-12-05T00:00:00Z",
     "deleted": "2020-05-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
+        "name": "Vomitoxine (DON)"
+      },
+      {
+        "lang": "de",
+        "name": "Vomitoxin (DON)"
+      },
+      {
+        "lang": "fr",
         "name": "Vomitoxine (DON)"
       }
     ],

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2748",
-    "name": "Peulen, zaden en opkweekmateriaal",
+    "name": "Mangetout, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Peulen, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Zuckererbsen, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Pois mange-tout, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

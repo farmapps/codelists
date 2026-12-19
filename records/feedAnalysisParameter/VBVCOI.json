@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBVCOI",
-    "name": "Fra rund: dMO INRA (%OS)",
+    "name": "FR cattle: dMO INRA (% OM)",
     "added": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fra rund: dMO INRA (%OS)"
+      },
+      {
+        "lang": "de",
+        "name": "FR Rind: dMO INRA (% OS)"
+      },
+      {
+        "lang": "fr",
+        "name": "FR bovins: dMO INRA (% MO)"
       }
     ],
     "thirdPartyIds": [

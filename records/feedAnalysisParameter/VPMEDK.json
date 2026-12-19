@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPMEDK",
-    "name": "Den rund: Metaboliseerbare Energie product",
+    "name": "DK cattle: Metabolisable energy product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Den rund: Metaboliseerbare Energie product"
+      },
+      {
+        "lang": "de",
+        "name": "DK Rind: Umsetzbare Energie Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "DK bovins: Énergie métabolisable produit"
       }
     ],
     "thirdPartyIds": [

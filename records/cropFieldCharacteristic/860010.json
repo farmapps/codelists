@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860010",
-    "name": "Onderzoeksnummer kuilvoeronderzoek",
+    "name": "Silage analysis number",
     "added": "2022-12-20T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Onderzoeksnummer kuilvoeronderzoek"
+      },
+      {
+        "lang": "de",
+        "name": "Nummer der Silageuntersuchung"
+      },
+      {
+        "lang": "fr",
+        "name": "Numéro d'analyse d'ensilage"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860528",
-    "name": "Fosfaatarme grond (J/N)?",
+    "name": "Low-phosphate soil (Y/N)?",
     "added": "2016-01-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fosfaatarme grond (J/N)?"
+      },
+      {
+        "lang": "de",
+        "name": "Phosphatarmer Boden (J/N)?"
+      },
+      {
+        "lang": "fr",
+        "name": "Sol pauvre en phosphate (O/N) ?"
       }
     ],
     "thirdPartyIds": [

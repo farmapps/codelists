@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860514",
-    "name": "Opkomst 80%",
+    "name": "80% emergence",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Opkomst 80%"
+      },
+      {
+        "lang": "de",
+        "name": "80 % Auflauf"
+      },
+      {
+        "lang": "fr",
+        "name": "Levée à 80 %"
       }
     ],
     "thirdPartyIds": [

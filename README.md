@@ -14,6 +14,10 @@ instead of their codes, e.g. `nl.agroconnect.codelist.nutrient/N-total` and
 
 The records are published to an atproto space (see [Publishing](#publishing)).
 
+The 29 lists in the first space (`docs/min clset.txt`) are maintained in this repository:
+their lexicons and records are the source, not the spreadsheets. Edit their records
+directly; the converter skips them (see [Lists maintained in the records](#lists-maintained-in-the-records)).
+
 ## Repository layout
 
 | Path | Contents |
@@ -26,6 +30,7 @@ The records are published to an atproto space (see [Publishing](#publishing)).
 | `tools/spacepub/` | Publishes selected code lists to an atproto space (Go) |
 | `docs/conversion-report.md` | What was converted per list, what was adjusted, and which lists are not converted |
 | `docs/min clset.txt` | The code lists in the first space (one CL number per line) |
+| `docs/translation-review/` | Generated English, German and French names and descriptions, for review |
 
 ## Record format
 
@@ -47,8 +52,12 @@ for some lists. This is code 1 of the nutrient list (CL363), N-total:
 }
 ```
 
-- `name` is English. When a list has no English names, `name` holds the Dutch name.
-- `localized` holds the Dutch, German and French names where the source has them.
+- `name` and `description` are English. In the lists maintained in the records, a name
+  that is the same in every language (a variety, a product or brand, a taxon code, a
+  formula) is kept as it is. In the other lists, `name` holds the Dutch name when the
+  source has no English name.
+- `localized` holds the Dutch, German and French names and descriptions. Generated ones
+  are listed in `docs/translation-review/`.
 - `added`, `modified` and `deleted` are the dates from the source. Deleted codes are kept,
   so existing references keep resolving.
 - `thirdPartyIds` holds the original AgroConnect code. Its `schemeId` is the list id in
@@ -202,11 +211,26 @@ python3 tools/convert.py CL363     # one or more lists
 ```
 
 The converter reads the spreadsheets straight from the zip. For each list it replaces
-`records/<list>/` and writes the lexicon. The lexicons of `nutrient` (CL363), `unit`
+`records/<list>/` and writes the lexicon, except for the lists marked
+`"source": "records"`. The lexicons of `nutrient` (CL363), `unit`
 (CL020) and `fertilizer` (CL022) are maintained by hand and are not overwritten.
 
 To read the old `.xls` files (CL762, CL767), the converter needs LibreOffice Calc
 (`soffice`).
+
+### Lists maintained in the records
+
+The lists in `docs/min clset.txt` are marked `"source": "records"` in
+`tools/codelists.json`. The converter does not convert them and does not overwrite their
+records or lexicons; the conversion report lists them as maintained in the records. Other
+lists still read them: references to units go through the unit records, and the proposal
+scripts read `records/cropType` and `records/operationType`. A new version of one of these
+spreadsheets is not converted: apply its changes to the records by hand.
+
+The English, German and French names and descriptions of these lists were partly
+generated. `docs/translation-review/<list>.tsv` lists every generated value (record key,
+field, language, Dutch source, generated text) for AgroConnect to review. Names that are
+the same in every language have no German or French entries.
 
 ### Updating or adding a list
 

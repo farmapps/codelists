@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "801",
-    "name": "Esparcette",
+    "name": "Sainfoin",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Esparcette"
+      },
+      {
+        "lang": "de",
+        "name": "Esparsette"
+      },
+      {
+        "lang": "fr",
+        "name": "Sainfoin"
       }
     ],
     "thirdPartyIds": [

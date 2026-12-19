@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VFFKTS",
-    "name": "Nor rund: FFk in ds (Optiko, RML)",
+    "name": "NO cattle: FFk in DM (Optiko, RML)",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Nor rund: FFk in ds (Optiko, RML)"
+      },
+      {
+        "lang": "de",
+        "name": "NO Rind: FFk in TS (Optiko, RML)"
+      },
+      {
+        "lang": "fr",
+        "name": "NO bovins: FFk dans la MS (Optiko, RML)"
       }
     ],
     "thirdPartyIds": [

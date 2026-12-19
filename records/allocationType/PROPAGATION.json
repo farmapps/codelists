@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.allocationType",
   "listEntry": {
     "entryId": "PROPAGATION",
-    "name": "Zaaizaad, pootgoed, plantmateriaal",
+    "name": "Seed, seed potatoes, plant material",
     "added": "2014-08-19T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zaaizaad, pootgoed, plantmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Saatgut, Pflanzkartoffeln, Pflanzenmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Semences, plants de pomme de terre, matériel végétal"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBGKDN",
-    "name": "KdNDF tbv grafiek",
+    "name": "KdNDF for chart",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "KdNDF tbv grafiek"
+      },
+      {
+        "lang": "de",
+        "name": "KdNDF für Grafik"
+      },
+      {
+        "lang": "fr",
+        "name": "KdNDF pour graphique"
       }
     ],
     "thirdPartyIds": [

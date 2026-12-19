@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1030",
-    "name": "Wilde marjolein (Oregano), productie",
+    "name": "Oregano, production",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Wilde marjolein (Oregano), productie"
+      },
+      {
+        "lang": "de",
+        "name": "Oregano, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Origan, production"
       }
     ],
     "thirdPartyIds": [

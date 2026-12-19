@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "Zn-ws",
-    "name": "Zn-oplosbaar in water",
+    "name": "Zn-ws",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zn-oplosbaar in water"
+      },
+      {
+        "lang": "de",
+        "name": "Zn-wasserlöslich"
+      },
+      {
+        "lang": "fr",
+        "name": "Zn soluble dans l'eau"
       }
     ],
     "thirdPartyIds": [

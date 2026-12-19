@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "146",
-    "name": "Vermeerdering-grofbollige cultivars",
+    "name": "Propagation, large-bulb cultivars",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vermeerdering-grofbollige cultivars"
+      },
+      {
+        "lang": "de",
+        "name": "Vermehrung, großzwiebelige Sorten"
       },
       {
         "lang": "fr",

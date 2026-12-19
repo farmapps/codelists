@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "802",
-    "name": "Wikke, bonte",
+    "name": "Vetch, woolly-pod",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Wikke, bonte"
+      },
+      {
+        "lang": "de",
+        "name": "Wicke, Zottel-"
+      },
+      {
+        "lang": "fr",
+        "name": "Vesce velue"
       }
     ],
     "thirdPartyIds": [

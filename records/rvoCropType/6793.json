@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6793",
-    "name": "Graften",
+    "name": "Lynchets (graften)",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Graften"
+      },
+      {
+        "lang": "de",
+        "name": "Ackerterrassen (Graften)"
+      },
+      {
+        "lang": "fr",
+        "name": "Rideaux de culture (graften)"
       }
     ],
     "thirdPartyIds": [

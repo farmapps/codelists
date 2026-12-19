@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBN_30",
-    "name": "NDFverteerbaarheid 30 uur",
+    "name": "NDF digestibility 30 hours",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NDFverteerbaarheid 30 uur"
+      },
+      {
+        "lang": "de",
+        "name": "NDF-Verdaulichkeit 30 Stunden"
+      },
+      {
+        "lang": "fr",
+        "name": "Digestibilité NDF 30 heures"
       }
     ],
     "thirdPartyIds": [

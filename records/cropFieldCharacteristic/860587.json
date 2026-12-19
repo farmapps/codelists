@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860587",
-    "name": "Veiligheidstermijn",
+    "name": "Pre-harvest interval",
     "added": "2020-12-23T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Veiligheidstermijn"
+      },
+      {
+        "lang": "de",
+        "name": "Wartezeit"
+      },
+      {
+        "lang": "fr",
+        "name": "Délai avant récolte"
       }
     ],
     "thirdPartyIds": [

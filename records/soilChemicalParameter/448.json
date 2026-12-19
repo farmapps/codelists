@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "448",
-    "name": "Org.stof voorraad",
+    "name": "Organic matter reserve",
     "added": "2022-02-21T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Org.stof voorraad"
+      },
+      {
+        "lang": "de",
+        "name": "Vorrat organische Substanz"
+      },
+      {
+        "lang": "fr",
+        "name": "Réserve de matière organique"
       }
     ],
     "thirdPartyIds": [

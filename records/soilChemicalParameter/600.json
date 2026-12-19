@@ -2,13 +2,24 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "600",
-    "name": "Cd-totaal",
+    "name": "Cd-total",
+    "description": "Same as the numbering for compost",
     "added": "2024-11-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Cd-totaal",
         "description": "idem aan nummering bij compost"
+      },
+      {
+        "lang": "de",
+        "name": "Cd-gesamt",
+        "description": "Wie die Nummerierung bei Kompost"
+      },
+      {
+        "lang": "fr",
+        "name": "Cd total",
+        "description": "Identique à la numérotation pour le compost"
       }
     ],
     "thirdPartyIds": [

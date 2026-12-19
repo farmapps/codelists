@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VLRE",
-    "name": "NorFor: Ruw eiwit excl NH3N",
+    "name": "NorFor: Crude protein excl. NH3-N",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NorFor: Ruw eiwit excl NH3N"
+      },
+      {
+        "lang": "de",
+        "name": "NorFor: Rohprotein ohne NH3-N"
+      },
+      {
+        "lang": "fr",
+        "name": "NorFor: Protéines brutes hors NH3-N"
       }
     ],
     "thirdPartyIds": [

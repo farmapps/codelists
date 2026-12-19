@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBOTS",
-    "name": "Botanische Samenstelling Zwi 101-106",
+    "name": "Botanical composition CH 101-106",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Botanische Samenstelling Zwi 101-106"
+      },
+      {
+        "lang": "de",
+        "name": "Botanische Zusammensetzung CH 101-106"
+      },
+      {
+        "lang": "fr",
+        "name": "Composition botanique CH 101-106"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoUseTitle",
   "listEntry": {
     "entryId": "4",
-    "name": "Tijdelijk gebruik Land-, Reconstructie- of Herinrichtingswet",
+    "name": "Temporary use under the Land Consolidation, Reconstruction or Redevelopment Act",
     "added": "2014-11-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Tijdelijk gebruik Land-, Reconstructie- of Herinrichtingswet"
+      },
+      {
+        "lang": "de",
+        "name": "Vorübergehende Nutzung nach Flurbereinigungs-, Rekonstruktions- oder Neuordnungsgesetz"
+      },
+      {
+        "lang": "fr",
+        "name": "Usage temporaire au titre de la loi sur le remembrement, la reconstruction ou le réaménagement"
       }
     ],
     "thirdPartyIds": [

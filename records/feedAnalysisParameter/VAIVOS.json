@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAIVOS",
-    "name": "VCOS-IVOS",
+    "name": "OMD-IVOMD",
     "added": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "VCOS-IVOS"
+      },
+      {
+        "lang": "de",
+        "name": "VQOS-IVOS"
+      },
+      {
+        "lang": "fr",
+        "name": "dMO-IVOS"
       }
     ],
     "thirdPartyIds": [

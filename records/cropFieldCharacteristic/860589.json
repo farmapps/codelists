@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860589",
-    "name": "Totale hoeveeldheid droge stof voor dit perceel.",
+    "name": "Total amount of dry matter for this field",
     "added": "2021-01-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Totale hoeveeldheid droge stof voor dit perceel."
+      },
+      {
+        "lang": "de",
+        "name": "Gesamte Trockensubstanzmenge für diese Parzelle"
+      },
+      {
+        "lang": "fr",
+        "name": "Quantité totale de matière sèche pour cette parcelle"
       }
     ],
     "thirdPartyIds": [

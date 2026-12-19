@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3503",
-    "name": "Bladraap",
+    "name": "Fodder turnip",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bladraap"
+      },
+      {
+        "lang": "de",
+        "name": "Stoppelrübe (Blattrübe)"
+      },
+      {
+        "lang": "fr",
+        "name": "Navette fourragère"
       }
     ],
     "thirdPartyIds": [

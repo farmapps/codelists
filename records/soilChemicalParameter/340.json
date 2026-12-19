@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "340",
-    "name": "C-organisch",
+    "name": "C-organic",
     "added": "2015-11-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C-organisch"
+      },
+      {
+        "lang": "de",
+        "name": "C-organisch"
+      },
+      {
+        "lang": "fr",
+        "name": "C organique"
       }
     ],
     "thirdPartyIds": [

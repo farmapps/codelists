@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "296",
-    "name": "Stikstof (NO3-N)",
+    "name": "Nitrogen (NO3-N)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stikstof (NO3-N)"
+      },
+      {
+        "lang": "de",
+        "name": "Stickstoff (NO3-N)"
+      },
+      {
+        "lang": "fr",
+        "name": "Azote (NO3-N)"
       }
     ],
     "thirdPartyIds": [

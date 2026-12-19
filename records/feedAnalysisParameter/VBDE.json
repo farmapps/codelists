@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDE",
-    "name": "Den rund: Verteerbare Energie (Cdadv DDE)",
+    "name": "DK cattle: Digestible energy (CdAdv DDE)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Den rund: Verteerbare Energie (Cdadv DDE)"
+      },
+      {
+        "lang": "de",
+        "name": "DK Rind: Verdauliche Energie (CdAdv DDE)"
+      },
+      {
+        "lang": "fr",
+        "name": "DK bovins: Énergie digestible (CdAdv DDE)"
       }
     ],
     "thirdPartyIds": [

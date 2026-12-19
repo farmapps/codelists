@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2771",
-    "name": "Sla, overig, productie",
+    "name": "Lettuce, other, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Sla, overig, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Salat, sonstiger, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Salade, autres, production"
       }
     ],
     "thirdPartyIds": [

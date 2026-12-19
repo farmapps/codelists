@@ -2,14 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "228",
-    "name": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit blijvend gr…",
-    "description": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit blijvend gras",
+    "name": "Margin next to permanent grassland or a permanent crop, mainly permanent grass",
+    "description": "Margin next to permanent grassland or a permanent crop, mainly consisting of permanent grass",
     "added": "2015-06-25T00:00:00Z",
     "deleted": "2024-03-20T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
-        "name": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit blijvend gr…"
+        "name": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit blijvend gr…",
+        "description": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit blijvend gras"
+      },
+      {
+        "lang": "de",
+        "name": "Rand neben Dauergrünland oder Dauerkultur, überwiegend Dauergras",
+        "description": "Rand neben Dauergrünland oder einer Dauerkultur, überwiegend aus Dauergras"
       },
       {
         "lang": "fr",

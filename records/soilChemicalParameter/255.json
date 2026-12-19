@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "255",
-    "name": "Fosfaat",
+    "name": "Phosphate",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fosfaat"
+      },
+      {
+        "lang": "de",
+        "name": "Phosphat"
+      },
+      {
+        "lang": "fr",
+        "name": "Phosphate"
       }
     ],
     "thirdPartyIds": [

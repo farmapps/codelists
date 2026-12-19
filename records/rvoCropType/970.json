@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "970",
-    "name": "Hyacint, overige bloemkwekerijgewassen",
+    "name": "Hyacinth, other floriculture crops",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Hyacint, overige bloemkwekerijgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Hyazinthe, sonstige Blumenkulturen"
+      },
+      {
+        "lang": "fr",
+        "name": "Jacinthe, autres cultures florales"
       }
     ],
     "thirdPartyIds": [

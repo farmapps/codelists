@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.operationMainCategory",
   "listEntry": {
     "entryId": "6",
-    "name": "Zaaien, poten",
+    "name": "Sowing, planting",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zaaien, poten"
+      },
+      {
+        "lang": "de",
+        "name": "Säen, Legen"
+      },
+      {
+        "lang": "fr",
+        "name": "Semis, plantation"
       }
     ],
     "thirdPartyIds": [

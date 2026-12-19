@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "149",
-    "name": "Vermeerdering-pitten",
+    "name": "Propagation, cores",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vermeerdering-pitten"
+      },
+      {
+        "lang": "de",
+        "name": "Vermehrung, Kerne"
       },
       {
         "lang": "fr",

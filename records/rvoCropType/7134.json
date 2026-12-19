@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "7134",
-    "name": "Riet in water, anders dan een subsidiabele sloot",
+    "name": "Reed in water, other than an eligible ditch",
     "added": "2025-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Riet in water, anders dan een subsidiabele sloot"
+      },
+      {
+        "lang": "de",
+        "name": "Schilf im Wasser, außer in einem förderfähigen Graben"
+      },
+      {
+        "lang": "fr",
+        "name": "Roseau dans l'eau, hors fossé éligible"
       }
     ],
     "thirdPartyIds": [

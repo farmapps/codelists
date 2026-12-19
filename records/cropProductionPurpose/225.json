@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "225",
-    "name": "Opzetters",
+    "name": "Planted-up stock",
     "added": "2015-06-25T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Opzetters"
+      },
+      {
+        "lang": "de",
+        "name": "Aufsetzer"
       },
       {
         "lang": "fr",

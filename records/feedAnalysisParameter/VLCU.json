@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VLCU",
-    "name": "NorFor: Cu lds",
+    "name": "NorFor: Cu air-dry",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NorFor: Cu lds"
+      },
+      {
+        "lang": "de",
+        "name": "NorFor: Cu lufttrocken"
+      },
+      {
+        "lang": "fr",
+        "name": "NorFor: Cu MS à l'air"
       }
     ],
     "thirdPartyIds": [

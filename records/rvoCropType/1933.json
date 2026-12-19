@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1933",
-    "name": "Uien, poot en plant, 2e jaars",
+    "name": "Onions, sets and transplants, second year",
     "added": "2019-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Uien, poot en plant, 2e jaars"
+      },
+      {
+        "lang": "de",
+        "name": "Zwiebeln, Steck- und Pflanz-, 2. Jahr"
+      },
+      {
+        "lang": "fr",
+        "name": "Oignons, bulbilles et plants, deuxième année"
       }
     ],
     "thirdPartyIds": [

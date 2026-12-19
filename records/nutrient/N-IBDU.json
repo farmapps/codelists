@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "N-IBDU",
-    "name": "N-isbutylideenureum",
+    "name": "N-isobutylidene diurea",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "N-isbutylideenureum"
+      },
+      {
+        "lang": "de",
+        "name": "N-Isobutylidendiharnstoff"
+      },
+      {
+        "lang": "fr",
+        "name": "N-isobutylidène diurée"
       }
     ],
     "thirdPartyIds": [

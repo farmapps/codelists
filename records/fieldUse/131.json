@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "131",
-    "name": "Onderteelt",
+    "name": "Undersowing",
     "added": "2016-03-03T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Onderteelt"
+      },
+      {
+        "lang": "de",
+        "name": "Untersaat"
+      },
+      {
+        "lang": "fr",
+        "name": "Culture en sous-semis"
       }
     ],
     "thirdPartyIds": [

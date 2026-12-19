@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2747",
-    "name": "Peulen, productie",
+    "name": "Mangetout, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Peulen, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Zuckererbsen, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Pois mange-tout, production"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "VL",
-    "name": "Vlinderbloemige (klaver)",
+    "name": "Leguminous (clover)",
     "added": "2025-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vlinderbloemige (klaver)"
+      },
+      {
+        "lang": "de",
+        "name": "Leguminosen (Klee)"
+      },
+      {
+        "lang": "fr",
+        "name": "Légumineuses (trèfle)"
       }
     ],
     "thirdPartyIds": [

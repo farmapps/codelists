@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "bucket",
-    "name": "emmer",
+    "name": "bucket",
     "added": "2020-02-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "emmer"
+      },
+      {
+        "lang": "de",
+        "name": "Eimer"
+      },
+      {
+        "lang": "fr",
+        "name": "seau"
       }
     ],
     "thirdPartyIds": [

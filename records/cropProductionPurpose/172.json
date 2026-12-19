@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "172",
-    "name": "Sierteelt",
+    "name": "Ornamental cultivation",
     "added": "2012-11-23T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Sierteelt"
+      },
+      {
+        "lang": "de",
+        "name": "Zierpflanzenbau"
       },
       {
         "lang": "fr",

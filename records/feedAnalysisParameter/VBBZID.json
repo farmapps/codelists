@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBZID",
-    "name": "Index bestendig zetmeel (verse mais)",
+    "name": "Bypass starch index (fresh maize)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Index bestendig zetmeel (verse mais)"
+      },
+      {
+        "lang": "de",
+        "name": "Index beständige Stärke (Frischmais)"
+      },
+      {
+        "lang": "fr",
+        "name": "Indice amidon by-pass (maïs frais)"
       }
     ],
     "thirdPartyIds": [

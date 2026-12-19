@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "2050203",
     "name": "Root parsley",
+    "description": "9 March 2023: was deleted, has been restored.",
     "added": "2015-01-19T00:00:00Z",
     "modified": "2024-02-09T00:00:00Z",
     "localized": [
@@ -12,8 +13,14 @@
         "description": "9mrt23: was vervallen, is hersteld."
       },
       {
+        "lang": "de",
+        "name": "Wurzelpetersilie",
+        "description": "9. März 2023: war gelöscht, wurde wiederhergestellt."
+      },
+      {
         "lang": "fr",
-        "name": "Persil de carotte"
+        "name": "Persil de carotte",
+        "description": "9 mars 2023 : était supprimé, a été rétabli."
       }
     ],
     "thirdPartyIds": [

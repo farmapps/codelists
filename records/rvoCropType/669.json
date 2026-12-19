@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "669",
-    "name": "Zwaardherik (aaltjesvanggewas)",
+    "name": "Rocket (nematode trap crop)",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zwaardherik (aaltjesvanggewas)"
+      },
+      {
+        "lang": "de",
+        "name": "Ölrauke (Nematodenfangpflanze)"
+      },
+      {
+        "lang": "fr",
+        "name": "Roquette (plante piège à nématodes)"
       }
     ],
     "thirdPartyIds": [

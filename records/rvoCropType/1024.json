@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1024",
-    "name": "Pastinaak, zaden en opkweekmateriaal",
+    "name": "Parsnip, seeds and propagation material",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Pastinaak, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Pastinake, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Panais, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

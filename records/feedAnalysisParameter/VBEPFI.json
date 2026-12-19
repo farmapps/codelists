@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBEPFI",
-    "name": "VRE paard Finland",
+    "name": "DCP horse Finland",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "VRE paard Finland"
+      },
+      {
+        "lang": "de",
+        "name": "vRp Pferd Finnland"
+      },
+      {
+        "lang": "fr",
+        "name": "MAT digestibles cheval Finlande"
       }
     ],
     "thirdPartyIds": [

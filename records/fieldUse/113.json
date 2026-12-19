@@ -2,13 +2,24 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "113",
-    "name": "Eenmalige oogst",
+    "name": "Single harvest",
+    "description": "Is this a cultivation system?",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Eenmalige oogst",
         "description": "Is een TeeltSysteem?"
+      },
+      {
+        "lang": "de",
+        "name": "Einmalige Ernte",
+        "description": "Ist das ein Anbausystem?"
+      },
+      {
+        "lang": "fr",
+        "name": "Récolte unique",
+        "description": "S'agit-il d'un système de culture ?"
       }
     ],
     "thirdPartyIds": [

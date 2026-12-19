@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1051",
-    "name": "Iris, Bolvormend",
+    "name": "Iris, bulbous",
     "added": "2018-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Iris, Bolvormend"
+      },
+      {
+        "lang": "de",
+        "name": "Iris, zwiebelbildend"
+      },
+      {
+        "lang": "fr",
+        "name": "Iris bulbeux"
       }
     ],
     "thirdPartyIds": [

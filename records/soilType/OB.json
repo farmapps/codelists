@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilType",
   "listEntry": {
     "entryId": "OB",
-    "name": "Onbekend",
+    "name": "Unknown",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Onbekend"
+      },
+      {
+        "lang": "de",
+        "name": "Unbekannt"
+      },
+      {
+        "lang": "fr",
+        "name": "Inconnu"
       }
     ],
     "thirdPartyIds": [

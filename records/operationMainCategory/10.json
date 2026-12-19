@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.operationMainCategory",
   "listEntry": {
     "entryId": "10",
-    "name": "Oogsten",
+    "name": "Harvesting",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Oogsten"
+      },
+      {
+        "lang": "de",
+        "name": "Ernten"
+      },
+      {
+        "lang": "fr",
+        "name": "Récolte"
       }
     ],
     "thirdPartyIds": [

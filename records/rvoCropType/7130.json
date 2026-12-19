@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "7130",
-    "name": "Rogge, korrelgewas",
+    "name": "Rye, grain crop",
     "added": "2024-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rogge, korrelgewas"
+      },
+      {
+        "lang": "de",
+        "name": "Roggen, Körnerfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Seigle grain"
       }
     ],
     "thirdPartyIds": [

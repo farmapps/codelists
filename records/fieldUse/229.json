@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "229",
-    "name": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit tijdelijk",
+    "name": "Margin next to permanent grassland or a permanent crop, mainly temporary grass",
     "added": "2015-06-25T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit tijdelijk"
+      },
+      {
+        "lang": "de",
+        "name": "Rand neben Dauergrünland oder Dauerkultur, überwiegend Wechselgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Bordure le long de prairie permanente ou culture permanente, surtout herbe temporaire"
       }
     ],
     "thirdPartyIds": [

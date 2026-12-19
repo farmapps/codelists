@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPDE",
-    "name": "Den rund: Verteerbare Energie product",
+    "name": "DK cattle: Digestible energy product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Den rund: Verteerbare Energie product"
+      },
+      {
+        "lang": "de",
+        "name": "DK Rind: Verdauliche Energie Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "DK bovins: Énergie digestible produit"
       }
     ],
     "thirdPartyIds": [

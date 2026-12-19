@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2032",
-    "name": "Mais, energie-",
+    "name": "Maize, energy",
     "added": "2007-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Mais, energie-"
+      },
+      {
+        "lang": "de",
+        "name": "Mais, Energie-"
+      },
+      {
+        "lang": "fr",
+        "name": "Maïs énergie"
       }
     ],
     "thirdPartyIds": [

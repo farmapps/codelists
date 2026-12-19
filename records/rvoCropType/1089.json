@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1089",
-    "name": "Sierheesters en klimplanten, pot- en containerveld",
+    "name": "Ornamental shrubs and climbers, pot and container field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Sierheesters en klimplanten, pot- en containerveld"
+      },
+      {
+        "lang": "de",
+        "name": "Ziergehölze und Kletterpflanzen, Topf- und Containerfläche"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbustes d'ornement et plantes grimpantes, culture en pots et conteneurs"
       }
     ],
     "thirdPartyIds": [

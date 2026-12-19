@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "347",
-    "name": "Tagetes patula (Afrikaantje)",
+    "name": "Tagetes patula (French marigold)",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Tagetes patula (Afrikaantje)"
+      },
+      {
+        "lang": "de",
+        "name": "Tagetes patula (Studentenblume)"
+      },
+      {
+        "lang": "fr",
+        "name": "Tagetes patula (œillet d'Inde)"
       }
     ],
     "thirdPartyIds": [

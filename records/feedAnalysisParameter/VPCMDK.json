@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPCMDK",
-    "name": "Partijber: Gronddek (0=nee, 5=ja)",
+    "name": "Batch calculation: Soil cover (0=no, 5=yes)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Partijber: Gronddek (0=nee, 5=ja)"
+      },
+      {
+        "lang": "de",
+        "name": "Partieberechnung: Bodenabdeckung (0=nein, 5=ja)"
+      },
+      {
+        "lang": "fr",
+        "name": "Calcul du lot: Couverture de terre (0=non, 5=oui)"
       }
     ],
     "thirdPartyIds": [

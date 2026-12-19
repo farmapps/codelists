@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VFAATZ",
-    "name": "Den rund: AAT in FE excl. Zand",
+    "name": "DK cattle: AAT in FE excl. sand",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Den rund: AAT in FE excl. Zand"
+      },
+      {
+        "lang": "de",
+        "name": "DK Rind: AAT in FE ohne Sand"
+      },
+      {
+        "lang": "fr",
+        "name": "DK bovins: AAT dans FE hors sable"
       }
     ],
     "thirdPartyIds": [

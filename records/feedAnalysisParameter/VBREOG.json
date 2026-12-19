@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBREOG",
-    "name": "Ned rund: Oplosbaar ruw eiwit in gram",
+    "name": "NL cattle: Soluble crude protein in grams",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: Oplosbaar ruw eiwit in gram"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: Lösliches Rohprotein in Gramm"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: Protéines brutes solubles en grammes"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2767",
-    "name": "Sla, ijsberg-, productie",
+    "name": "Lettuce, iceberg, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Sla, ijsberg-, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Salat, Eisberg-, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Laitue iceberg, production"
       }
     ],
     "thirdPartyIds": [

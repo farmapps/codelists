@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNIDX",
-    "name": "Kuilkenner: stikstofindex",
+    "name": "Kuilkenner: nitrogen index",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kuilkenner: stikstofindex"
+      },
+      {
+        "lang": "de",
+        "name": "Kuilkenner: Stickstoffindex"
+      },
+      {
+        "lang": "fr",
+        "name": "Kuilkenner: indice azote"
       }
     ],
     "thirdPartyIds": [

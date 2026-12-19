@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAC",
-    "name": "Koolstof",
+    "name": "Carbon",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Koolstof"
+      },
+      {
+        "lang": "de",
+        "name": "Kohlenstoff"
+      },
+      {
+        "lang": "fr",
+        "name": "Carbone"
       }
     ],
     "thirdPartyIds": [

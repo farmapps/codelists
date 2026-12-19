@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "WK",
-    "name": "Witte klaver",
+    "name": "White clover",
     "added": "2017-07-19T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Witte klaver"
+      },
+      {
+        "lang": "de",
+        "name": "Weißklee"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle blanc"
       }
     ],
     "thirdPartyIds": [

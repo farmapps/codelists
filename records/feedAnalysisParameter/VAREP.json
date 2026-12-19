@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAREP",
-    "name": "Ruw eiwit pepsine zoutzuur",
+    "name": "Crude protein pepsin-HCl",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruw eiwit pepsine zoutzuur"
+      },
+      {
+        "lang": "de",
+        "name": "Rohprotein Pepsin-Salzsäure"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines brutes pepsine-HCl"
       }
     ],
     "thirdPartyIds": [

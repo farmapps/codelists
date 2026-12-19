@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "467",
-    "name": "Aanvulpunt (pF 3,3)",
+    "name": "Refill point (pF 3.3)",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aanvulpunt (pF 3,3)"
+      },
+      {
+        "lang": "de",
+        "name": "Nachfüllpunkt (pF 3,3)"
+      },
+      {
+        "lang": "fr",
+        "name": "Point de recharge (pF 3,3)"
       }
     ],
     "thirdPartyIds": [

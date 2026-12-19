@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "346",
-    "name": "Tagetes erecta (Afrikaantje)",
+    "name": "Tagetes erecta (African marigold)",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Tagetes erecta (Afrikaantje)"
+      },
+      {
+        "lang": "de",
+        "name": "Tagetes erecta (Studentenblume)"
+      },
+      {
+        "lang": "fr",
+        "name": "Tagetes erecta (rose d'Inde)"
       }
     ],
     "thirdPartyIds": [

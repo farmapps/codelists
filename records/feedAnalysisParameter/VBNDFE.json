@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNDFE",
-    "name": "NDF excl. aanhangend eiwit",
+    "name": "NDF excl. adhering protein",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NDF excl. aanhangend eiwit"
+      },
+      {
+        "lang": "de",
+        "name": "NDF ohne anhaftendes Protein"
+      },
+      {
+        "lang": "fr",
+        "name": "NDF hors protéines adhérentes"
       }
     ],
     "thirdPartyIds": [

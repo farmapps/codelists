@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "times",
-    "name": "keer",
+    "name": "times",
     "added": "2020-02-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "keer"
+      },
+      {
+        "lang": "de",
+        "name": "Mal"
+      },
+      {
+        "lang": "fr",
+        "name": "fois"
       }
     ],
     "thirdPartyIds": [

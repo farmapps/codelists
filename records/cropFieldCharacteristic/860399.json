@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860399",
-    "name": "Kosten loonwerk bewerking",
+    "name": "Contractor costs, tillage",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kosten loonwerk bewerking"
+      },
+      {
+        "lang": "de",
+        "name": "Lohnunternehmerkosten Bodenbearbeitung"
+      },
+      {
+        "lang": "fr",
+        "name": "Coût des travaux par entreprise, travail du sol"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "222",
-    "name": "Verse groente",
+    "name": "Fresh vegetables",
     "added": "2015-05-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Verse groente"
+      },
+      {
+        "lang": "de",
+        "name": "Frischgemüse"
+      },
+      {
+        "lang": "fr",
+        "name": "Légumes frais"
       }
     ],
     "thirdPartyIds": [

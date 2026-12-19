@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilType",
   "listEntry": {
     "entryId": "OZ",
-    "name": "Oude zeeklei",
+    "name": "Old marine clay",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Oude zeeklei"
+      },
+      {
+        "lang": "de",
+        "name": "Alter Seeklei"
+      },
+      {
+        "lang": "fr",
+        "name": "Argile marine ancienne"
       }
     ],
     "thirdPartyIds": [

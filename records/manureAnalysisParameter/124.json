@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "124",
-    "name": "Zink (mg)",
+    "name": "Zinc (mg)",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zink (mg)"
+      },
+      {
+        "lang": "de",
+        "name": "Zink (mg)"
+      },
+      {
+        "lang": "fr",
+        "name": "Zinc (mg)"
       }
     ],
     "thirdPartyIds": [

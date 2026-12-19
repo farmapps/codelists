@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDWZ",
-    "name": "Afname WZET% per maand",
+    "name": "Decrease WZET% per month",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Afname WZET% per maand"
+      },
+      {
+        "lang": "de",
+        "name": "Abnahme WZET% pro Monat"
+      },
+      {
+        "lang": "fr",
+        "name": "Diminution WZET% par mois"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860350",
-    "name": "Aantal uren p. ha handwerk mech-onkruidbestr",
+    "name": "Hours per ha of manual mechanical weed control",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantal uren p. ha handwerk mech-onkruidbestr"
+      },
+      {
+        "lang": "de",
+        "name": "Stunden pro ha manuelle mechanische Unkrautbekämpfung"
+      },
+      {
+        "lang": "fr",
+        "name": "Heures par ha de désherbage mécanique manuel"
       }
     ],
     "thirdPartyIds": [

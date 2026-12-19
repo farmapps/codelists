@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNCA3",
-    "name": "A3: other organic acids (% in DM)",
+    "name": "A3: Other organic acids (% in DM)",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "A3: other organic acids (% in DM)"
+      },
+      {
+        "lang": "de",
+        "name": "A3: Sonstige organische Säuren (% in TS)"
+      },
+      {
+        "lang": "fr",
+        "name": "A3 : Autres acides organiques (% dans la MS)"
       }
     ],
     "thirdPartyIds": [

@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VB_W_E",
-    "name": "BLGG %WRE (verslag)",
+    "name": "BLGG %WRE (report)",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "BLGG %WRE (verslag)"
+      },
+      {
+        "lang": "de",
+        "name": "BLGG %WRE (Bericht)"
+      },
+      {
+        "lang": "fr",
+        "name": "BLGG %WRE (rapport)"
       }
     ],
     "thirdPartyIds": [

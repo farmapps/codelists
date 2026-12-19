@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860583",
-    "name": "Behorende bij een, op deze datum compleet gezet bedrijf",
+    "name": "Belonging to a farm completed on this date",
     "added": "2018-12-03T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Behorende bij een, op deze datum compleet gezet bedrijf"
+      },
+      {
+        "lang": "de",
+        "name": "Zugehörig zu einem an diesem Datum vollständig erfassten Betrieb"
+      },
+      {
+        "lang": "fr",
+        "name": "Appartenant à une exploitation complétée à cette date"
       }
     ],
     "thirdPartyIds": [

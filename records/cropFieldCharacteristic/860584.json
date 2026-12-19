@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860584",
-    "name": "Geschatte gewasopbrengst in kg",
+    "name": "Estimated crop yield in kg",
     "added": "2020-08-19T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Geschatte gewasopbrengst in kg"
+      },
+      {
+        "lang": "de",
+        "name": "Geschätzter Ertrag in kg"
+      },
+      {
+        "lang": "fr",
+        "name": "Rendement estimé en kg"
       }
     ],
     "thirdPartyIds": [

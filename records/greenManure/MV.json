@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "MV",
-    "name": "Mengel vlinderbloemig",
+    "name": "Mixture, leguminous",
     "added": "2025-03-11T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Mengel vlinderbloemig"
+      },
+      {
+        "lang": "de",
+        "name": "Mischung mit Leguminosen"
+      },
+      {
+        "lang": "fr",
+        "name": "Mélange de légumineuses"
       }
     ],
     "thirdPartyIds": [

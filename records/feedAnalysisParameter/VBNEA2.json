@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNEA2",
-    "name": "A2: CP Soluble - NPN (als % RE totaal)",
+    "name": "A2: Soluble CP - NPN (as % of total CP)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "A2: CP Soluble - NPN (als % RE totaal)"
+      },
+      {
+        "lang": "de",
+        "name": "A2: Lösliches Rp - NPN (in % des Gesamt-Rp)"
+      },
+      {
+        "lang": "fr",
+        "name": "A2 : MAT solubles - NPN (en % des MAT totales)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "174",
-    "name": "Snijderij",
+    "name": "Cutting industry",
     "added": "2016-03-03T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Snijderij"
+      },
+      {
+        "lang": "de",
+        "name": "Schneiderei"
+      },
+      {
+        "lang": "fr",
+        "name": "Découpe"
       }
     ],
     "thirdPartyIds": [

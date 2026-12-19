@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "341",
-    "name": "C-anorganisch",
+    "name": "C-inorganic",
     "added": "2015-11-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C-anorganisch"
+      },
+      {
+        "lang": "de",
+        "name": "C-anorganisch"
+      },
+      {
+        "lang": "fr",
+        "name": "C inorganique"
       }
     ],
     "thirdPartyIds": [

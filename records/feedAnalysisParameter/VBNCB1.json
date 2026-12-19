@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNCB1",
-    "name": "B1: Starch (als % DS)",
+    "name": "B1: Starch (as % of DM)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "B1: Starch (als % DS)"
+      },
+      {
+        "lang": "de",
+        "name": "B1: Stärke (in % der TS)"
+      },
+      {
+        "lang": "fr",
+        "name": "B1 : Amidon (en % de la MS)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "604",
-    "name": "Ni-totaal",
+    "name": "Ni-total",
     "added": "2024-11-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ni-totaal"
+      },
+      {
+        "lang": "de",
+        "name": "Ni-gesamt"
+      },
+      {
+        "lang": "fr",
+        "name": "Ni total"
       }
     ],
     "thirdPartyIds": [

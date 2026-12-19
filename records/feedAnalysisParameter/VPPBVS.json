@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPPBVS",
-    "name": "Nor rund: PBV product Stavanger",
+    "name": "NO cattle: PBV product Stavanger",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Nor rund: PBV product Stavanger"
+      },
+      {
+        "lang": "de",
+        "name": "NO Rind: PBV Produkt Stavanger"
+      },
+      {
+        "lang": "fr",
+        "name": "NO bovins: PBV produit Stavanger"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2759",
-    "name": "Rodekool, productie",
+    "name": "Red cabbage, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rodekool, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Rotkohl, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou rouge, production"
       }
     ],
     "thirdPartyIds": [

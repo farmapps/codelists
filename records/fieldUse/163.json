@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "163",
-    "name": "Zwart",
+    "name": "Black",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zwart"
+      },
+      {
+        "lang": "de",
+        "name": "Schwarz"
+      },
+      {
+        "lang": "fr",
+        "name": "Noir"
       }
     ],
     "thirdPartyIds": [

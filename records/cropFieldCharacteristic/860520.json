@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860520",
-    "name": "Witte_Gele bietencysteaaltjes",
+    "name": "White/yellow beet cyst nematodes",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Witte_Gele bietencysteaaltjes"
+      },
+      {
+        "lang": "de",
+        "name": "Weiße/gelbe Rübenzystennematoden"
+      },
+      {
+        "lang": "fr",
+        "name": "Nématodes à kyste blancs/jaunes de la betterave"
       }
     ],
     "thirdPartyIds": [

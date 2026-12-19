@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6809",
-    "name": "Voederhaag",
+    "name": "Fodder hedge",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Voederhaag"
+      },
+      {
+        "lang": "de",
+        "name": "Futterhecke"
+      },
+      {
+        "lang": "fr",
+        "name": "Haie fourragère"
       }
     ],
     "thirdPartyIds": [

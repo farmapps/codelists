@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860244",
-    "name": "Aantasting gele roest",
+    "name": "Yellow rust infestation",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantasting gele roest"
+      },
+      {
+        "lang": "de",
+        "name": "Befall Gelbrost"
+      },
+      {
+        "lang": "fr",
+        "name": "Attaque de rouille jaune"
       }
     ],
     "thirdPartyIds": [

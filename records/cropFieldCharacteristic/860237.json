@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860237",
-    "name": "Wortelvliegbestrijding tweede vlucht",
+    "name": "Carrot fly control, second flight",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Wortelvliegbestrijding tweede vlucht"
+      },
+      {
+        "lang": "de",
+        "name": "Möhrenfliegenbekämpfung, zweiter Flug"
+      },
+      {
+        "lang": "fr",
+        "name": "Lutte contre la mouche de la carotte, second vol"
       }
     ],
     "thirdPartyIds": [

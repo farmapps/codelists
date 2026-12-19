@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoUseTitle",
   "listEntry": {
     "entryId": "10",
-    "name": "Pacht van geringe oppervlakten",
+    "name": "Lease of small areas",
     "added": "2014-11-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Pacht van geringe oppervlakten"
+      },
+      {
+        "lang": "de",
+        "name": "Pacht kleiner Flächen"
+      },
+      {
+        "lang": "fr",
+        "name": "Bail de petites surfaces"
       }
     ],
     "thirdPartyIds": [

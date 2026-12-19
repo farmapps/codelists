@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNFA3",
-    "name": "A3: other organic acids (% in NFC)",
+    "name": "A3: Other organic acids (% in NFC)",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "A3: other organic acids (% in NFC)"
+      },
+      {
+        "lang": "de",
+        "name": "A3: Sonstige organische Säuren (% in NFC)"
+      },
+      {
+        "lang": "fr",
+        "name": "A3 : Autres acides organiques (% des NFC)"
       }
     ],
     "thirdPartyIds": [

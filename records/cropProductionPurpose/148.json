@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "148",
-    "name": "Vermeerdering-kralen",
+    "name": "Propagation, bulblets",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vermeerdering-kralen"
+      },
+      {
+        "lang": "de",
+        "name": "Vermehrung, Brutkörner"
       },
       {
         "lang": "fr",

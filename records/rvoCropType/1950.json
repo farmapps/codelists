@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1950",
-    "name": "Onbekend/gewas niet opgegeven",
+    "name": "Unknown / crop not given",
     "added": "2015-01-01T00:00:00Z",
     "deleted": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Onbekend/gewas niet opgegeven"
+      },
+      {
+        "lang": "de",
+        "name": "Unbekannt / Kultur nicht angegeben"
+      },
+      {
+        "lang": "fr",
+        "name": "Inconnu / culture non indiquée"
       }
     ],
     "thirdPartyIds": [

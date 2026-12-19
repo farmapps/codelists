@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "238",
-    "name": "Haver",
+    "name": "Oats",
     "added": "1970-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Haver"
+      },
+      {
+        "lang": "de",
+        "name": "Hafer"
+      },
+      {
+        "lang": "fr",
+        "name": "Avoine"
       }
     ],
     "thirdPartyIds": [

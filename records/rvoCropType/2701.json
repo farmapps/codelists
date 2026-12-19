@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2701",
-    "name": "Aardbeien open grond, wachtbed",
+    "name": "Strawberries open field, holding bed",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aardbeien open grond, wachtbed"
+      },
+      {
+        "lang": "de",
+        "name": "Erdbeeren Freiland, Wartebeet"
+      },
+      {
+        "lang": "fr",
+        "name": "Fraises plein champ, planche d'attente"
       }
     ],
     "thirdPartyIds": [

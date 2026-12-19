@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPGSKN",
-    "name": "Gisten en schimmels",
+    "name": "Yeasts and moulds",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gisten en schimmels"
+      },
+      {
+        "lang": "de",
+        "name": "Hefen und Schimmelpilze"
+      },
+      {
+        "lang": "fr",
+        "name": "Levures et moisissures"
       }
     ],
     "thirdPartyIds": [

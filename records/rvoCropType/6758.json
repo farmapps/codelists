@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6758",
-    "name": "Klaver, incarnaat, groenbemesting, vanggewas",
+    "name": "Clover, crimson, green manure, catch crop",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Klaver, incarnaat, groenbemesting, vanggewas"
+      },
+      {
+        "lang": "de",
+        "name": "Klee, Inkarnat-, Gründüngung, Zwischenfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle incarnat, engrais vert, culture intermédiaire"
       }
     ],
     "thirdPartyIds": [

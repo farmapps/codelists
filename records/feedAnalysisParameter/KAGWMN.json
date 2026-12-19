@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KAGWMN",
-    "name": "Gewicht monster",
+    "name": "Sample weight",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gewicht monster"
+      },
+      {
+        "lang": "de",
+        "name": "Probengewicht"
+      },
+      {
+        "lang": "fr",
+        "name": "Poids de l'échantillon"
       }
     ],
     "thirdPartyIds": [

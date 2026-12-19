@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "shrink-pack",
-    "name": "krimp",
+    "name": "shrink pack",
     "added": "2016-11-11T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "krimp"
+      },
+      {
+        "lang": "de",
+        "name": "Schrumpfpackung"
+      },
+      {
+        "lang": "fr",
+        "name": "emballage sous film rétractable"
       }
     ],
     "thirdPartyIds": [

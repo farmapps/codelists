@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VACU",
-    "name": "Koper",
+    "name": "Copper",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Koper"
+      },
+      {
+        "lang": "de",
+        "name": "Kupfer"
+      },
+      {
+        "lang": "fr",
+        "name": "Cuivre"
       }
     ],
     "thirdPartyIds": [

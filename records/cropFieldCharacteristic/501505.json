@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "501505",
-    "name": "Groenbemester na de teelt",
+    "name": "Green manure after the crop",
     "added": "2017-07-25T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Groenbemester na de teelt"
+      },
+      {
+        "lang": "de",
+        "name": "Gründüngung nach der Kultur"
+      },
+      {
+        "lang": "fr",
+        "name": "Engrais vert après la culture"
       }
     ],
     "thirdPartyIds": [

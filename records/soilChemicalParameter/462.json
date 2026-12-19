@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "462",
-    "name": "Ti-plantbeschikbaar",
+    "name": "Ti-plant-available",
     "added": "2024-11-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ti-plantbeschikbaar"
+      },
+      {
+        "lang": "de",
+        "name": "Ti-pflanzenverfügbar"
+      },
+      {
+        "lang": "fr",
+        "name": "Ti assimilable"
       }
     ],
     "thirdPartyIds": [

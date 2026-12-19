@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3055",
-    "name": "Lisdodde",
+    "name": "Bulrush (Typha)",
     "added": "2020-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Lisdodde"
+      },
+      {
+        "lang": "de",
+        "name": "Rohrkolben"
+      },
+      {
+        "lang": "fr",
+        "name": "Massette"
       }
     ],
     "thirdPartyIds": [

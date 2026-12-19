@@ -1,0 +1,251 @@
+key	field	lang	source (nl)	generated
+1001	name	de	Planten	Pflanzen
+1001	name	fr	Planten	Repiquage
+1002	name	de	Afdraaien (instelling controleren)	Abdrehen (Einstellung prüfen)
+1002	name	fr	Afdraaien (instelling controleren)	Étalonnage (contrôle du réglage)
+1004	name	de	Waarnemen vanuit vliegtuig	Beobachtung vom Flugzeug aus
+1004	name	fr	Waarnemen vanuit vliegtuig	Télédétection par avion
+1005	name	de	Automatrisch laden big bales	Großballen automatisch laden
+1005	name	fr	Automatrisch laden big bales	Chargement automatique de grosses balles
+1006	name	de	Automatisch klimaatbeheersen	Automatische Klimasteuerung
+1006	name	fr	Automatisch klimaatbeheersen	Contrôle automatique du climat
+1007	name	de	Automatisch mechanisch bemonsteren	Automatische mechanische Probenahme
+1007	name	fr	Automatisch mechanisch bemonsteren	Échantillonnage mécanique automatique
+1008	name	de	Automatisch waarnemen weer	Automatische Wetterstation
+1008	name	fr	Automatisch waarnemen weer	Station météorologique automatique
+1009	name	de	Granulaat toedienen in de rij	Granulat in der Reihe ausbringen
+1009	name	fr	Granulaat toedienen in de rij	Application de granulés en bande
+1010	name	de	Rijenbespuiten	Bandspritzung
+1010	name	fr	Rijenbespuiten	Pulvérisation en bande
+1011	name	de	Drogen in bulk	Trocknung in Schüttung
+1011	name	fr	Drogen in bulk	Séchage en vrac
+1012	name	de	Kistenvullen	Kisten füllen
+1012	name	fr	Kistenvullen	Remplissage de caisses
+1013	name	de	Breedwerpig strooien	Breitwürfig streuen
+1013	name	fr	Breedwerpig strooien	Épandage à la volée
+1014	name	de	Branden	Abflammen
+1014	name	fr	Branden	Brûlage
+1015	name	de	Drogen in cascade-droger	Trocknung im Kaskadentrockner
+1015	name	fr	Drogen in cascade-droger	Séchage en cascade
+1016	name	de	Cultivateren	Grubbern
+1016	name	fr	Cultivateren	Chisel
+1017	name	de	Hakselen	Häckseln
+1017	name	fr	Hakselen	Hachage
+1018	name	de	Beregenen met pivot-installatie	Beregnung mit Kreisberegnungsanlage
+1018	name	fr	Beregenen met pivot-installatie	Irrigation par pivot central
+1019	name	de	Maaidorsen	Mähdreschen
+1019	name	fr	Maaidorsen	Moissonnage-battage
+1020	name	de	Grondbewerken met triltand	Bodenbearbeitung mit Federzinken
+1020	name	fr	Grondbewerken met triltand	Travail du sol au vibroculteur
+1021	name	de	Sorteren met bekersorteerinstallatie	Sortieren mit Becher-Sortieranlage
+1021	name	fr	Sorteren met bekersorteerinstallatie	Calibrage par godets
+1022	name	de	Diepploegen.	Tiefpflügen
+1022	name	fr	Diepploegen.	Labour profond
+1023	name	de	Schijveneggen	Scheibeneggen
+1023	name	fr	Schijveneggen	Hersage à disques
+1024	name	de	Schijvenploegen	Scheibenpflügen
+1024	name	fr	Schijvenploegen	Labour à disques
+1025	name	de	Maaien met schijvenmaaier	Mähen mit Scheibenmähwerk
+1025	name	fr	Maaien met schijvenmaaier	Fauchage à disques
+1026	name	de	Zaaien met zaaipijpen	Drillsaat
+1026	name	fr	Zaaien met zaaipijpen	Semis en ligne
+1027	name	de	Aanrijden met voertuig	Anfahren mit Fahrzeug
+1027	name	fr	Aanrijden met voertuig	Conduite d'un véhicule
+1028	name	de	Waarnemen met drone	Beobachtung mit Drohne
+1028	name	fr	Waarnemen met drone	Télédétection par drone
+1029	name	de	Drogen met trommeldroger	Trocknung im Trommeltrockner
+1029	name	fr	Drogen met trommeldroger	Séchage en tambour
+1030	name	de	Waarnemen met sensoren op machine	Beobachtung mit Sensoren an der Maschine
+1030	name	fr	Waarnemen met sensoren op machine	Télédétection par capteurs embarqués
+1031	name	de	Taludmaaien met klepelmaaier	Böschungsmähen mit Schlegelmäher
+1031	name	fr	Taludmaaien met klepelmaaier	Fauchage de talus au broyeur à fléaux
+1032	name	de	Transport met platte wagen	Transport mit Plattformwagen
+1032	name	fr	Transport met platte wagen	Transport sur plateau
+1033	name	de	Granulaat toedienen volvelds	Granulat ganzflächig ausbringen
+1033	name	fr	Granulaat toedienen volvelds	Application de granulés en plein
+1034	name	de	Volveldsbespuiting	Ganzflächige Spritzung
+1034	name	fr	Volveldsbespuiting	Pulvérisation en plein
+1035	name	de	Verdichten met vorenpakker	Verdichten mit Packer
+1035	name	fr	Verdichten met vorenpakker	Rappuyage au packer
+1036	name	de	Transport met graanwagen	Transport mit Getreidewagen
+1036	name	fr	Transport met graanwagen	Transport avec benne à grains
+1037	name	de	Hakken met de hand	Hacken von Hand
+1037	name	fr	Hakken met de hand	Binage manuel
+1038	name	de	Lossen in stortbak	Abladen in Annahmebunker
+1038	name	fr	Lossen in stortbak	Déchargement en trémie
+1039	name	de	Slangenbemesten	Schleppschlauchdüngung
+1039	name	fr	Slangenbemesten	Épandage par pendillards
+1040	name	de	Beregenen met haspelautomaat	Beregnung mit Schlauchtrommel
+1040	name	fr	Beregenen met haspelautomaat	Irrigation par enrouleur
+1041	name	de	Onkruid waarnemen met camera	Unkrauterkennung mit Kamera
+1041	name	fr	Onkruid waarnemen met camera	Détection des adventices par caméra
+1042	name	de	Rij Cultivateren	Reihengrubbern
+1042	name	fr	Rij Cultivateren	Décompactage en ligne
+1043	name	de	Drogen in opslag	Trocknung im Lager
+1043	name	fr	Drogen in opslag	Séchage en stockage
+1044	name	de	Mestinjecteren	Gülleinjektion
+1044	name	fr	Mestinjecteren	Injection de lisier
+1045	name	de	Insecten vangen met insectenval	Insektenfang mit Insektenfalle
+1045	name	fr	Insecten vangen met insectenval	Piégeage avec piège à insectes
+1046	name	de	Schoffelen	Hacken in der Reihe
+1046	name	fr	Schoffelen	Désherbage sur le rang
+1047	name	de	Beregenen met lineaire pivot	Beregnung mit Linearberegnungsanlage
+1047	name	fr	Beregenen met lineaire pivot	Irrigation par rampe frontale
+1048	name	de	Handmatig opzakken	Abfüllen in Säcke von Hand
+1048	name	fr	Handmatig opzakken	Ensachage manuel
+1049	name	de	Handmatig tellen	Zählen von Hand
+1049	name	fr	Handmatig tellen	Comptage manuel
+1050	name	de	Handmatig ziekten waarnemen	Krankheiten von Hand beobachten
+1050	name	fr	Handmatig ziekten waarnemen	Observation manuelle des maladies
+1051	name	de	Handmatig bemonsteren	Probenahme von Hand
+1051	name	fr	Handmatig bemonsteren	Échantillonnage manuel
+1052	name	de	Kleine pakken laden met de hand	Kleinballen von Hand laden
+1052	name	fr	Kleine pakken laden met de hand	Chargement manuel de petites balles
+1053	name	de	Handmatig sorteren	Sortieren von Hand
+1053	name	fr	Handmatig sorteren	Tri manuel
+1054	name	de	Risterploegen	Pflügen mit Streichblechpflug
+1054	name	fr	Risterploegen	Labour au versoir
+1055	name	de	Maaien	Mähen
+1055	name	fr	Maaien	Fauchage
+1056	name	de	Maaien	Mähen, Schwaden
+1056	name	fr	Maaien	Fauchage, andainage
+1057	name	de	Maaien en kneuzen	Mähen und Aufbereiten
+1057	name	fr	Maaien en kneuzen	Fauchage-conditionnement
+1058	name	de	Vaste grond zaaien met zaaipijpen	Direktsaat mit Drillmaschine
+1058	name	fr	Vaste grond zaaien met zaaipijpen	Semis direct en ligne
+1059	name	de	Vaste grond zaaien met precisiezaaier	Direktsaat mit Einzelkornsämaschine
+1059	name	fr	Vaste grond zaaien met precisiezaaier	Semis direct de précision
+1060	name	de	Verven	Streichen
+1060	name	fr	Verven	Peinture
+1061	name	de	Mulchen	Mulchen
+1061	name	fr	Mulchen	Paillage
+1062	name	de	Transport met opraapwagen	Transport mit Ladewagen
+1062	name	fr	Transport met opraapwagen	Transport avec autochargeuse
+1063	name	de	Dorsen met opraper	Dreschen mit Pick-up
+1063	name	fr	Dorsen met opraper	Battage avec pick-up
+1064	name	de	Irrigeren via buizen	Bewässerung über Rohre
+1064	name	fr	Irrigeren via buizen	Irrigation par tuyaux
+1065	name	de	Afdekken met plastic	Abdecken mit Folie
+1065	name	fr	Afdekken met plastic	Couverture plastique
+1066	name	de	Loofklappen	Krautschlagen
+1066	name	fr	Loofklappen	Broyage des fanes
+1067	name	de	Aardappels rooien op wagen	Kartoffelroden auf Wagen
+1067	name	fr	Aardappels rooien op wagen	Arrachage de pommes de terre avec chargement
+1068	name	de	Aardappels rooien in zwad	Kartoffelroden in Schwad
+1068	name	fr	Aardappels rooien in zwad	Arrachage de pommes de terre en andain
+1069	name	de	Aardappels poten	Kartoffeln legen
+1069	name	fr	Aardappels poten	Plantation de pommes de terre
+1070	name	de	Precisiezaaien	Einzelkornsaat
+1070	name	fr	Precisiezaaien	Semis de précision
+1071	name	de	Aanaarden	Anhäufeln
+1071	name	fr	Aanaarden	Buttage
+1072	name	de	Wiersen met nnn	Schwaden mit Rolabar-Rechen
+1072	name	fr	Wiersen met nnn	Andainage au râteau Rolabar
+1073	name	de	Rollen met tandenrol	Walzen mit Zahnwalze
+1073	name	fr	Rollen met tandenrol	Roulage au rouleau denté
+1074	name	de	Rollen	Walzen
+1074	name	fr	Rollen	Roulage
+1075	name	de	Volveldsfrezen	Ganzflächiges Fräsen
+1075	name	fr	Volveldsfrezen	Fraisage en plein
+1076	name	de	Rotorkopeggen	Kreiseleggen
+1076	name	fr	Rotorkopeggen	Hersage rotative
+1077	name	de	Sptfrezen of spitten	Spatenfräsen oder Spaten
+1077	name	fr	Sptfrezen of spitten	Bêchage rotatif
+1078	name	de	Frezen en aanaarden	Fräsen und Anhäufeln
+1078	name	fr	Frezen en aanaarden	Fraisage et buttage
+1079	name	de	Ronde balen persen	Rundballen pressen
+1079	name	fr	Ronde balen persen	Pressage de balles rondes
+1080	name	de	Waarnemen via de satelliet	Beobachtung per Satellit
+1080	name	fr	Waarnemen via de satelliet	Télédétection par satellite
+1081	name	de	Sorteren met zeven	Sortieren mit Sieben
+1081	name	fr	Sorteren met zeven	Calibrage par tamis
+1082	name	de	Dunnen	Vereinzeln
+1082	name	fr	Dunnen	Éclaircissage sélectif
+1083	name	de	Maaien met vingerbalk	Mähen mit Fingerbalken
+1083	name	fr	Maaien met vingerbalk	Fauchage à barre de coupe
+1084	name	de	Rijenbemesting	Reihendüngung
+1084	name	fr	Rijenbemesting	Fertilisation en bande
+1085	name	de	Oogsten met opraapwagen	Ernten mit Ladewagen
+1085	name	fr	Oogsten met opraapwagen	Récolte avec autochargeuse
+1086	name	de	Dunnen ad random	Zufälliges Vereinzeln
+1086	name	fr	Dunnen ad random	Éclaircissage aléatoire
+1087	name	de	Persen kleine pakken	Kleinballen pressen
+1087	name	fr	Persen kleine pakken	Pressage de petites balles
+1088	name	de	Grond verwijderen	Boden entfernen
+1088	name	fr	Grond verwijderen	Enlèvement de terre
+1089	name	de	Grond bemonsteren met bodemmonster apparaat	Bodenprobenahme mit Probennehmer
+1089	name	fr	Grond bemonsteren met bodemmonster apparaat	Échantillonnage du sol avec une sonde
+1090	name	de	Cultivateren met triltand	Grubbern mit Federzinken
+1090	name	fr	Cultivateren met triltand	Hersage à dents vibrantes
+1091	name	de	Vierkante grote balen persen	Quaderballen pressen
+1091	name	fr	Vierkante grote balen persen	Pressage de grosses balles carrées
+1092	name	de	Stationair grashakselen	Stationäres Grashäckseln
+1092	name	fr	Stationair grashakselen	Hachage d'herbe stationnaire
+1093	name	de	Schoonmaken met stoomrijniger	Reinigen mit Dampfreiniger
+1093	name	fr	Schoonmaken met stoomrijniger	Nettoyage à la vapeur
+1094	name	de	Hallen vullen	Hallen befüllen
+1094	name	fr	Hallen vullen	Remplissage des bâtiments de stockage
+1095	name	de	Stoppelploegen	Stoppelpflügen
+1095	name	fr	Stoppelploegen	Labour de déchaumage
+1096	name	de	Bietenrooien in zwad	Rübenroden in Schwad
+1096	name	fr	Bietenrooien in zwad	Arrachage de betteraves en andain
+1097	name	de	Bietenrooien in bunker	Rübenroden in Bunker
+1097	name	fr	Bietenrooien in bunker	Arrachage de betteraves en trémie
+1098	name	de	Bietenkoppen	Rüben köpfen
+1098	name	fr	Bietenkoppen	Effeuillage-décolletage des betteraves
+1099	name	de	Insecten vangen met net	Insektenfang mit Kescher
+1099	name	fr	Insecten vangen met net	Piégeage des insectes au filet
+1100	name	de	Schudden	Zetten, Wenden
+1100	name	fr	Schudden	Fanage
+1101	name	de	Laden met verrijker	Laden mit Teleskoplader
+1101	name	fr	Laden met verrijker	Chargement au chariot télescopique
+1102	name	de	Laden in kiepwagen	Laden in Kippanhänger
+1102	name	fr	Laden in kiepwagen	Chargement en benne basculante
+1103	name	de	Transport met kiepwagen	Transport mit Kippanhänger
+1103	name	fr	Transport met kiepwagen	Transport en benne basculante
+1104	name	de	Sorteren op gewicht	Sortieren nach Gewicht
+1104	name	fr	Sorteren op gewicht	Calibrage au poids
+1105	name	de	Bemonsteren met loopwiel	Probenahme mit Laufrad
+1105	name	fr	Bemonsteren met loopwiel	Échantillonnage avec roue
+1106	name	de	Wiersen met harkkeerder	Schwaden mit Sternradrechen
+1106	name	fr	Wiersen met harkkeerder	Andainage au râteau à soleils
+1107	name	de	Schudeggen	Zickzackeggen
+1107	name	fr	Schudeggen	Hersage à dents (zigzag)
+1108	name	de	Afstellen	Einstellen
+1108	name	fr	Afstellen	Réglage
+1109	name	de	Afdraaien (instelling controleren)	Abdrehen (Einstellung prüfen)
+1109	name	fr	Afdraaien (instelling controleren)	Étalonnage (contrôle du réglage)
+1110	name	de	Rijenfrezen	Reihenfräsen
+1110	name	fr	Rijenfrezen	Fraisage en bandes
+1111	name	de	kilveren	Kilveren (Planieren)
+1111	name	fr	kilveren	Nivellement (kilveren)
+1112	name	de	Onkruid strijden	Unkraut streichen
+1112	name	fr	Onkruid strijden	Désherbage par application localisée
+1113	name	de	Onkruid dippen	Unkraut dippen
+1113	name	fr	Onkruid dippen	Désherbage par trempage
+1114	name	de	Innunderen	Überfluten
+1114	name	fr	Innunderen	Inondation
+1115	name	de	Fertigatie	Fertigation
+1115	name	fr	Fertigatie	Fertigation
+1116	name	de	Druppel irrigatie	Tropfbewässerung
+1116	name	fr	Druppel irrigatie	Irrigation goutte-à-goutte
+1117	name	de	Woelen	Lockern
+1117	name	fr	Woelen	Décompactage
+1118	name	de	Hogedruk reinigen	Hochdruckreinigen
+1118	name	fr	Hogedruk reinigen	Nettoyage haute pression
+1119	name	de	Met hommels of bijen	Mit Hummeln oder Bienen
+1119	name	fr	Met hommels of bijen	Avec des bourdons ou des abeilles
+1120	name	de	Natuurlijke vijanden	Natürliche Feinde
+1120	name	fr	Natuurlijke vijanden	Ennemis naturels
+1121	name	de	Vangplaten en linten	Fangplatten und Fangbänder
+1121	name	fr	Vangplaten en linten	Plaques et rubans engluées
+1122	name	de	Paden spuiten	Fahrgassen spritzen
+1122	name	fr	Paden spuiten	Pulvérisation des passages
+1123	name	de	Dompelen	Tauchen
+1123	name	fr	Dompelen	Trempage
+1124	name	de	Douchen	Duschen
+1124	name	fr	Douchen	Douchage
+1125	name	de	Koken	Kochen
+1125	name	fr	Koken	Cuisson
+9999	name	de	niet gespecificeerd	Nicht angegeben
+9999	name	fr	niet gespecificeerd	Non spécifié

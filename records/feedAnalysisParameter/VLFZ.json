@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VLFZ",
-    "name": "Norfor: Formaldehydezuur (is altijd nul)",
+    "name": "Norfor: Formic acid (always zero)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Norfor: Formaldehydezuur (is altijd nul)"
+      },
+      {
+        "lang": "de",
+        "name": "Norfor: Ameisensäure (immer null)"
+      },
+      {
+        "lang": "fr",
+        "name": "Norfor: Acide formique (toujours zéro)"
       }
     ],
     "thirdPartyIds": [

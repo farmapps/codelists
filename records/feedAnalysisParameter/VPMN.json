@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPMN",
-    "name": "Mangaan product",
+    "name": "Manganese product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Mangaan product"
+      },
+      {
+        "lang": "de",
+        "name": "Mangan Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Manganèse produit"
       }
     ],
     "thirdPartyIds": [

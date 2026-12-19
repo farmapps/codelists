@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "400347",
-    "name": "Gewastoestand",
+    "name": "Crop condition",
     "added": "2013-09-27T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gewastoestand"
+      },
+      {
+        "lang": "de",
+        "name": "Bestandeszustand"
+      },
+      {
+        "lang": "fr",
+        "name": "État de la culture"
       }
     ],
     "thirdPartyIds": [

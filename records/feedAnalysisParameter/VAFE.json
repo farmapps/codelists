@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAFE",
-    "name": "IJzer",
+    "name": "Iron",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "IJzer"
+      },
+      {
+        "lang": "de",
+        "name": "Eisen"
+      },
+      {
+        "lang": "fr",
+        "name": "Fer"
       }
     ],
     "thirdPartyIds": [

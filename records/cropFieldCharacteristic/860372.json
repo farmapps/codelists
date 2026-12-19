@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860372",
-    "name": "Gewasstadium",
+    "name": "Crop stage",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gewasstadium"
+      },
+      {
+        "lang": "de",
+        "name": "Kulturstadium"
+      },
+      {
+        "lang": "fr",
+        "name": "Stade de la culture"
       }
     ],
     "thirdPartyIds": [

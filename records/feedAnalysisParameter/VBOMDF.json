@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBOMDF",
-    "name": "Dld rund: VCOS FAN1 GfE 2023",
+    "name": "DE cattle: OMD FAN1 GfE 2023",
     "added": "2026-06-16T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld rund: VCOS FAN1 GfE 2023"
+      },
+      {
+        "lang": "de",
+        "name": "DE Rind: VQOS FAN1 GfE 2023"
+      },
+      {
+        "lang": "fr",
+        "name": "DE bovins: dMO FAN1 GfE 2023"
       }
     ],
     "thirdPartyIds": [

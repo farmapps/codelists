@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoUseTitle",
   "listEntry": {
     "entryId": "14",
-    "name": "Onbekend/gebruikscode niet opgegeven",
+    "name": "Unknown / use code not given",
     "added": "2014-11-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Onbekend/gebruikscode niet opgegeven"
+      },
+      {
+        "lang": "de",
+        "name": "Unbekannt / Nutzungscode nicht angegeben"
+      },
+      {
+        "lang": "fr",
+        "name": "Inconnu / code d'utilisation non indiqué"
       }
     ],
     "thirdPartyIds": [

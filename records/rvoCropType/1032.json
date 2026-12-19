@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1032",
-    "name": "Goudsbloem",
+    "name": "Marigold (Calendula)",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Goudsbloem"
+      },
+      {
+        "lang": "de",
+        "name": "Ringelblume"
+      },
+      {
+        "lang": "fr",
+        "name": "Souci"
       }
     ],
     "thirdPartyIds": [

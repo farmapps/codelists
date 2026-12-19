@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "1020106",
     "name": "Canary grass",
+    "description": "DTG 2015",
     "added": "2013-10-02T00:00:00Z",
     "modified": "2024-02-09T00:00:00Z",
     "localized": [
@@ -12,8 +13,14 @@
         "description": "DTG 2015"
       },
       {
+        "lang": "de",
+        "name": "Kanariengras",
+        "description": "DTG 2015"
+      },
+      {
         "lang": "fr",
-        "name": "L'alpiste des Canaries ou l'alpiste des Canaries"
+        "name": "L'alpiste des Canaries ou l'alpiste des Canaries",
+        "description": "DTG 2015"
       }
     ],
     "thirdPartyIds": [

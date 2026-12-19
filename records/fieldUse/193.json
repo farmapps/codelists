@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "193",
-    "name": "Stengelproductie",
+    "name": "Stem production",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stengelproductie"
+      },
+      {
+        "lang": "de",
+        "name": "Stängelproduktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Production de tiges"
       }
     ],
     "thirdPartyIds": [

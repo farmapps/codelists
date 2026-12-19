@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KV2300",
-    "name": "C23:0 Tricosaanzuur",
+    "name": "C23:0 Tricosanoic acid",
     "added": "2015-12-05T00:00:00Z",
     "deleted": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C23:0 Tricosaanzuur"
+      },
+      {
+        "lang": "de",
+        "name": "C23:0 Tricosansäure"
+      },
+      {
+        "lang": "fr",
+        "name": "C23:0 Acide tricosanoïque"
       }
     ],
     "thirdPartyIds": [

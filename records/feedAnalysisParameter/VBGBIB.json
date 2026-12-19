@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBGBIB",
-    "name": "Dld: Gasbildung",
+    "name": "DE: Gas formation",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld: Gasbildung"
+      },
+      {
+        "lang": "de",
+        "name": "DE: Gasbildung"
+      },
+      {
+        "lang": "fr",
+        "name": "DE: Formation de gaz"
       }
     ],
     "thirdPartyIds": [

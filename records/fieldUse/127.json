@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "127",
-    "name": "Natuur maaigrasland",
+    "name": "Nature mown grassland",
     "added": "2016-03-03T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Natuur maaigrasland"
+      },
+      {
+        "lang": "de",
+        "name": "Naturmähgrünland"
+      },
+      {
+        "lang": "fr",
+        "name": "Prairie naturelle fauchée"
       }
     ],
     "thirdPartyIds": [

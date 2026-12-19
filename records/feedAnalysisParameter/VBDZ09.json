@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDZ09",
-    "name": "Verschil DZet 0-9 mnd (%)",
+    "name": "Difference DZET 0-9 months (%)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Verschil DZet 0-9 mnd (%)"
+      },
+      {
+        "lang": "de",
+        "name": "Differenz DZET 0-9 Monate (%)"
+      },
+      {
+        "lang": "fr",
+        "name": "Différence DZET 0-9 mois (%)"
       }
     ],
     "thirdPartyIds": [

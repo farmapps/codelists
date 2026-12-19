@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6808",
-    "name": "Tuunwallen",
+    "name": "Earth banks (tuunwallen)",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Tuunwallen"
+      },
+      {
+        "lang": "de",
+        "name": "Erdwälle (Tuunwallen)"
+      },
+      {
+        "lang": "fr",
+        "name": "Talus de terre (tuunwallen)"
       }
     ],
     "thirdPartyIds": [

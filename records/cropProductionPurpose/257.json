@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "257",
-    "name": "Onbeperkt weiden",
+    "name": "Unlimited grazing",
     "added": "2021-01-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Onbeperkt weiden"
+      },
+      {
+        "lang": "de",
+        "name": "Unbeschränkte Beweidung"
       },
       {
         "lang": "fr",

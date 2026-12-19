@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "428",
-    "name": "Gele mosterd",
+    "name": "White mustard",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gele mosterd"
+      },
+      {
+        "lang": "de",
+        "name": "Gelbsenf"
+      },
+      {
+        "lang": "fr",
+        "name": "Moutarde blanche"
       }
     ],
     "thirdPartyIds": [

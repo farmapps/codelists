@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMOBA",
-    "name": "Monsanto: Biogas Ausbeute",
+    "name": "Monsanto: Biogas yield",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Monsanto: Biogas Ausbeute"
+      },
+      {
+        "lang": "de",
+        "name": "Monsanto: Biogasausbeute"
+      },
+      {
+        "lang": "fr",
+        "name": "Monsanto: Rendement en biogaz"
       }
     ],
     "thirdPartyIds": [

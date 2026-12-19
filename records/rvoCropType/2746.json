@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2746",
-    "name": "Paksoi, zaden en opkweekmateriaal",
+    "name": "Pak choi, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Paksoi, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Pak Choi, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Pak-choï, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBRSM",
-    "name": "Kuilkenner mais: broeigevoeligheid",
+    "name": "Kuilkenner maize: heating susceptibility",
     "added": "2021-10-11T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kuilkenner mais: broeigevoeligheid"
+      },
+      {
+        "lang": "de",
+        "name": "Kuilkenner Mais: Nacherwärmungsneigung"
+      },
+      {
+        "lang": "fr",
+        "name": "Kuilkenner maïs: sensibilité à l'échauffement"
       }
     ],
     "thirdPartyIds": [

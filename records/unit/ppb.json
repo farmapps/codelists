@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "ppb",
-    "name": "ppb/µg (mycotoxinen)",
+    "name": "ppb/µg (mycotoxins)",
     "added": "2015-07-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "ppb/µg (mycotoxinen)"
+      },
+      {
+        "lang": "de",
+        "name": "ppb/µg (Mykotoxine)"
+      },
+      {
+        "lang": "fr",
+        "name": "ppb/µg (mycotoxines)"
       }
     ],
     "thirdPartyIds": [

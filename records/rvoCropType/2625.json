@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2625",
-    "name": "Struweelhaag",
+    "name": "Scrub hedge",
     "added": "2009-05-15T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Struweelhaag"
+      },
+      {
+        "lang": "de",
+        "name": "Gebüschhecke"
+      },
+      {
+        "lang": "fr",
+        "name": "Haie arbustive"
       }
     ],
     "thirdPartyIds": [

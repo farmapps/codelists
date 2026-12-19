@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "133",
-    "name": "Nitriet-stikstof",
+    "name": "Nitrite nitrogen",
     "added": "2021-02-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Nitriet-stikstof"
+      },
+      {
+        "lang": "de",
+        "name": "Nitritstickstoff"
+      },
+      {
+        "lang": "fr",
+        "name": "Azote nitreux"
       }
     ],
     "thirdPartyIds": [

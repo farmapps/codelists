@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPGISN",
-    "name": "Gisten",
+    "name": "Yeasts",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gisten"
+      },
+      {
+        "lang": "de",
+        "name": "Hefen"
+      },
+      {
+        "lang": "fr",
+        "name": "Levures"
       }
     ],
     "thirdPartyIds": [

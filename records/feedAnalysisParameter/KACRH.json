@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KACRH",
-    "name": "Chroom (microgram/kg)",
+    "name": "Chromium (microgram/kg)",
     "added": "2026-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Chroom (microgram/kg)"
+      },
+      {
+        "lang": "de",
+        "name": "Chrom (Mikrogramm/kg)"
+      },
+      {
+        "lang": "fr",
+        "name": "Chrome (microgramme/kg)"
       }
     ],
     "thirdPartyIds": [

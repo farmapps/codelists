@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAZETN",
-    "name": "Zetmeel (NIRS)",
+    "name": "Starch (NIRS)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zetmeel (NIRS)"
+      },
+      {
+        "lang": "de",
+        "name": "Stärke (NIRS)"
+      },
+      {
+        "lang": "fr",
+        "name": "Amidon (NIRS)"
       }
     ],
     "thirdPartyIds": [

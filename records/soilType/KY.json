@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilType",
   "listEntry": {
     "entryId": "KY",
-    "name": "Klei(IJsselmeergronden)",
+    "name": "Clay (IJsselmeer polders)",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Klei(IJsselmeergronden)"
+      },
+      {
+        "lang": "de",
+        "name": "Ton (IJsselmeerpolder)"
+      },
+      {
+        "lang": "fr",
+        "name": "Argile (polders de l'IJsselmeer)"
       }
     ],
     "thirdPartyIds": [

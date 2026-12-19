@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBP_S",
-    "name": "Zwavel (% DM)",
+    "name": "Sulphur (% DM)",
     "added": "2023-02-23T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zwavel (% DM)"
+      },
+      {
+        "lang": "de",
+        "name": "Schwefel (% TS)"
+      },
+      {
+        "lang": "fr",
+        "name": "Soufre (% MS)"
       }
     ],
     "thirdPartyIds": [

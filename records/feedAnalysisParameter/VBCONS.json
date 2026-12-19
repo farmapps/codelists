@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBCONS",
-    "name": "Kuilkenner: Conserveringsindex",
+    "name": "Kuilkenner: Preservation index",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kuilkenner: Conserveringsindex"
+      },
+      {
+        "lang": "de",
+        "name": "Kuilkenner: Konservierungsindex"
+      },
+      {
+        "lang": "fr",
+        "name": "Kuilkenner: Indice de conservation"
       }
     ],
     "thirdPartyIds": [

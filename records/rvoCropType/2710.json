@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2710",
-    "name": "Asperges, oppervlakte die productie oplevert",
+    "name": "Asparagus, area in production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Asperges, oppervlakte die productie oplevert"
+      },
+      {
+        "lang": "de",
+        "name": "Spargel, Fläche im Ertrag"
+      },
+      {
+        "lang": "fr",
+        "name": "Asperges, surface en production"
       }
     ],
     "thirdPartyIds": [

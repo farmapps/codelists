@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2755",
-    "name": "Rabarber, productie",
+    "name": "Rhubarb, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rabarber, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Rhabarber, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Rhubarbe, production"
       }
     ],
     "thirdPartyIds": [

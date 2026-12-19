@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fertilizer",
   "listEntry": {
     "entryId": "7446",
-    "name": "Kaliloog 33% (potassium hydroxide solution)",
+    "name": "Potassium hydroxide solution 33%",
     "added": "2019-10-09T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kaliloog 33%"
+      },
+      {
+        "lang": "de",
+        "name": "Kalilauge 33 %"
+      },
+      {
+        "lang": "fr",
+        "name": "Solution d'hydroxyde de potassium 33 %"
       }
     ],
     "thirdPartyIds": [

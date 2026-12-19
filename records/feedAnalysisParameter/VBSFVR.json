@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBSFVR",
-    "name": "Schothorst: Versienummer",
+    "name": "Schothorst: Version number",
     "added": "2025-07-02T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Schothorst: Versienummer"
+      },
+      {
+        "lang": "de",
+        "name": "Schothorst: Versionsnummer"
+      },
+      {
+        "lang": "fr",
+        "name": "Schothorst: Numéro de version"
       }
     ],
     "thirdPartyIds": [

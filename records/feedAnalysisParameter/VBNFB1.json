@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNFB1",
-    "name": "B1: Starch (als % NFC)",
+    "name": "B1: Starch (as % of NFC)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "B1: Starch (als % NFC)"
+      },
+      {
+        "lang": "de",
+        "name": "B1: Stärke (in % NFC)"
+      },
+      {
+        "lang": "fr",
+        "name": "B1 : Amidon (en % des NFC)"
       }
     ],
     "thirdPartyIds": [

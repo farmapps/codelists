@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1054",
-    "name": "Pioenroos, vermeerdering",
+    "name": "Peony, propagation",
     "added": "2018-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Pioenroos, vermeerdering"
+      },
+      {
+        "lang": "de",
+        "name": "Pfingstrose, Vermehrung"
+      },
+      {
+        "lang": "fr",
+        "name": "Pivoine, multiplication"
       }
     ],
     "thirdPartyIds": [

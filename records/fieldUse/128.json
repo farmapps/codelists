@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "128",
-    "name": "Natuur met beweiden",
+    "name": "Nature with grazing",
     "added": "2016-03-03T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Natuur met beweiden"
+      },
+      {
+        "lang": "de",
+        "name": "Natur mit Beweidung"
+      },
+      {
+        "lang": "fr",
+        "name": "Espace naturel pâturé"
       }
     ],
     "thirdPartyIds": [

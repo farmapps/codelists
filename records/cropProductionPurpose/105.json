@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "105",
-    "name": "Maat-B",
+    "name": "Size B",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Maat-B"
+      },
+      {
+        "lang": "de",
+        "name": "Größe B"
+      },
+      {
+        "lang": "fr",
+        "name": "Calibre B"
       }
     ],
     "thirdPartyIds": [

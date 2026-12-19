@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "223",
-    "name": "Spruitproductie",
+    "name": "Sprout production",
     "added": "2015-05-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Spruitproductie"
+      },
+      {
+        "lang": "de",
+        "name": "Sprossenproduktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Production de pousses"
       }
     ],
     "thirdPartyIds": [

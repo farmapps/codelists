@@ -2,13 +2,24 @@
   "$type": "nl.agroconnect.codelist.soilBiologicalParameter",
   "listEntry": {
     "entryId": "NBROF1",
-    "name": "Roofaaltjes",
+    "name": "Predatory nematodes",
+    "description": "New",
     "added": "2018-12-06T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Roofaaltjes",
         "description": "nieuw"
+      },
+      {
+        "lang": "de",
+        "name": "Räuberische Nematoden",
+        "description": "Neu"
+      },
+      {
+        "lang": "fr",
+        "name": "Nématodes prédateurs",
+        "description": "Nouveau"
       }
     ],
     "thirdPartyIds": [

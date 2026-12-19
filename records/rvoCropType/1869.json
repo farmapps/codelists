@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1869",
-    "name": "Bessen, blauwe",
+    "name": "Berries, blue",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bessen, blauwe"
+      },
+      {
+        "lang": "de",
+        "name": "Beeren, Heidel-"
+      },
+      {
+        "lang": "fr",
+        "name": "Myrtilles"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "500069",
-    "name": "Energie: inkoop groene electriciteit",
+    "name": "Energy: green electricity purchased",
     "added": "2020-02-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Energie: inkoop groene electriciteit"
+      },
+      {
+        "lang": "de",
+        "name": "Energie: Einkauf von Ökostrom"
+      },
+      {
+        "lang": "fr",
+        "name": "Énergie : achat d'électricité verte"
       }
     ],
     "thirdPartyIds": [

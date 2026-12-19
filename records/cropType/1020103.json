@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "1020103",
     "name": "Winter rye",
+    "description": "Discussion 19-11-15",
     "added": "2013-10-02T00:00:00Z",
     "modified": "2025-06-18T00:00:00Z",
     "localized": [
@@ -12,8 +13,14 @@
         "description": "discussie 19-11-15"
       },
       {
+        "lang": "de",
+        "name": "Winterroggen",
+        "description": "Diskussion 19.11.15"
+      },
+      {
         "lang": "fr",
-        "name": "Seigle d'hiver"
+        "name": "Seigle d'hiver",
+        "description": "Discussion du 19-11-15"
       }
     ],
     "thirdPartyIds": [

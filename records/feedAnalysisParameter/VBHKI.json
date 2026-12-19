@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBHKI",
-    "name": "ForFarmers: Herkauwindex",
+    "name": "ForFarmers: Rumination index",
     "added": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "ForFarmers: Herkauwindex"
+      },
+      {
+        "lang": "de",
+        "name": "ForFarmers: Wiederkauindex"
+      },
+      {
+        "lang": "fr",
+        "name": "ForFarmers: Indice de rumination"
       }
     ],
     "thirdPartyIds": [

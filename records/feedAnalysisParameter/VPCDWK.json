@@ -2,13 +2,24 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPCDWK",
-    "name": "Partijber: Wijze inkuilen (over/tegen elkaar)",
+    "name": "Batch calculation: Ensiling method (over/against each other)",
+    "description": "1 = ensiled in one go, 2 = ensiled against each other, 3 = ensiled on top of each other",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Partijber: Wijze inkuilen (over/tegen elkaar)",
         "description": "1 = in een keer ingekuild, 2 = tegen elkaar ingekuild, 3 = over elkaar ingekuild"
+      },
+      {
+        "lang": "de",
+        "name": "Partieberechnung: Art des Einsilierens (über-/aneinander)",
+        "description": "1 = in einem Durchgang einsiliert, 2 = aneinander einsiliert, 3 = übereinander einsiliert"
+      },
+      {
+        "lang": "fr",
+        "name": "Calcul du lot: Mode d'ensilage (superposé/accolé)",
+        "description": "1 = ensilé en une fois, 2 = ensilé côte à côte, 3 = ensilé en couches superposées"
       }
     ],
     "thirdPartyIds": [

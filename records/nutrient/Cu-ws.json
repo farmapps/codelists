@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "Cu-ws",
-    "name": "Cu-oplosbaar in water",
+    "name": "Cu-ws",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Cu-oplosbaar in water"
+      },
+      {
+        "lang": "de",
+        "name": "Cu-wasserlöslich"
+      },
+      {
+        "lang": "fr",
+        "name": "Cu soluble dans l'eau"
       }
     ],
     "thirdPartyIds": [

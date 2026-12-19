@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNCA4",
-    "name": "A4: Sugar (als % DS)",
+    "name": "A4: Sugar (as % of DM)",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "A4: Sugar (als % DS)"
+      },
+      {
+        "lang": "de",
+        "name": "A4: Zucker (in % der TS)"
+      },
+      {
+        "lang": "fr",
+        "name": "A4 : Sucres (en % de la MS)"
       }
     ],
     "thirdPartyIds": [

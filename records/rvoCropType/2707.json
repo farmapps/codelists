@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2707",
-    "name": "Aardbeien op stellingen, zaden en opkweekmateriaal",
+    "name": "Strawberries on benches, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aardbeien op stellingen, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Erdbeeren auf Stellagen, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Fraises sur tablettes, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

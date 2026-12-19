@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VP-NDF",
-    "name": "NDF in product (krachtvoergrondst.)",
+    "name": "NDF in product (concentrate ingredients)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NDF in product (krachtvoergrondst.)"
+      },
+      {
+        "lang": "de",
+        "name": "NDF im Produkt (Kraftfutterkomponenten)"
+      },
+      {
+        "lang": "fr",
+        "name": "NDF dans le produit (matières premières concentrés)"
       }
     ],
     "thirdPartyIds": [

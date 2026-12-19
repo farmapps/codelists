@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1075",
-    "name": "Sierheesters en klimplanten, open grond",
+    "name": "Ornamental shrubs and climbers, open field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Sierheesters en klimplanten, open grond"
+      },
+      {
+        "lang": "de",
+        "name": "Ziergehölze und Kletterpflanzen, Freiland"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbustes d'ornement et plantes grimpantes, plein champ"
       }
     ],
     "thirdPartyIds": [

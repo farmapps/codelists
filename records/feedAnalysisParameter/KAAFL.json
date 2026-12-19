@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KAAFL",
-    "name": "Aflatoxine1",
+    "name": "Aflatoxin 1",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aflatoxine1"
+      },
+      {
+        "lang": "de",
+        "name": "Aflatoxin 1"
+      },
+      {
+        "lang": "fr",
+        "name": "Aflatoxine 1"
       }
     ],
     "thirdPartyIds": [

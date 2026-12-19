@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VLSUIK",
-    "name": "Norfor: Suiker",
+    "name": "Norfor: Sugar",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Norfor: Suiker"
+      },
+      {
+        "lang": "de",
+        "name": "Norfor: Zucker"
+      },
+      {
+        "lang": "fr",
+        "name": "Norfor: Sucres"
       }
     ],
     "thirdPartyIds": [

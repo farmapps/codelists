@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBP_C",
-    "name": "C : ADIN (als % ds)",
+    "name": "C: ADIN (as % of DM)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C : ADIN (als % ds)"
+      },
+      {
+        "lang": "de",
+        "name": "C: ADIN (in % der TS)"
+      },
+      {
+        "lang": "fr",
+        "name": "C : ADIN (en % de la MS)"
       }
     ],
     "thirdPartyIds": [

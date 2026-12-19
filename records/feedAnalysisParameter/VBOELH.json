@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBOELH",
-    "name": "Ned kip: OE-leghennen",
+    "name": "NL poultry: OE laying hens",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned kip: OE-leghennen"
+      },
+      {
+        "lang": "de",
+        "name": "NL Geflügel: OE Legehennen"
+      },
+      {
+        "lang": "fr",
+        "name": "NL volailles: OE poules pondeuses"
       }
     ],
     "thirdPartyIds": [

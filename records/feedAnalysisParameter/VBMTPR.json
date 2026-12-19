@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMTPR",
-    "name": "Weisbach: MethaanopbLiter/kg pr",
+    "name": "Weisbach: Methane yield litre/kg product",
     "added": "2018-09-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Weisbach: MethaanopbLiter/kg pr"
+      },
+      {
+        "lang": "de",
+        "name": "Weisbach: Methanertrag Liter/kg Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Weisbach: Rendement en méthane litre/kg produit"
       }
     ],
     "thirdPartyIds": [

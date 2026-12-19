@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1940",
-    "name": "Voedselbos",
+    "name": "Food forest",
     "added": "2019-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Voedselbos"
+      },
+      {
+        "lang": "de",
+        "name": "Waldgarten"
+      },
+      {
+        "lang": "fr",
+        "name": "Forêt nourricière"
       }
     ],
     "thirdPartyIds": [

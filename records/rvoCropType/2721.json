@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2721",
-    "name": "Chinese kool, productie",
+    "name": "Chinese cabbage, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Chinese kool, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Chinakohl, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou chinois, production"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "cask",
-    "name": "fust",
+    "name": "cask",
     "added": "2016-11-11T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "fust"
+      },
+      {
+        "lang": "de",
+        "name": "Fass"
+      },
+      {
+        "lang": "fr",
+        "name": "fût"
       }
     ],
     "thirdPartyIds": [

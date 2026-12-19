@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "P2O5-alkaline-citrate",
-    "name": "P2O5-oplosbaar in alkalisch ammoniumcitraat",
+    "name": "P2O5-soluble in alkaline ammonium citrate",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "P2O5-oplosbaar in alkalisch ammoniumcitraat"
+      },
+      {
+        "lang": "de",
+        "name": "P2O5-löslich in alkalischem Ammoniumcitrat"
+      },
+      {
+        "lang": "fr",
+        "name": "P2O5 soluble dans le citrate d'ammonium alcalin"
       }
     ],
     "thirdPartyIds": [

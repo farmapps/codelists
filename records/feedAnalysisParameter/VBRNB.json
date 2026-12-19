@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBRNB",
-    "name": "Dld rund: RNBDuits (0 decimalen)",
+    "name": "DE cattle: RNB German (0 decimals)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld rund: RNBDuits (0 decimalen)"
+      },
+      {
+        "lang": "de",
+        "name": "DE Rind: RNB deutsch (0 Dezimalstellen)"
+      },
+      {
+        "lang": "fr",
+        "name": "DE bovins: RNB allemand (0 décimale)"
       }
     ],
     "thirdPartyIds": [

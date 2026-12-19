@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPNEE",
-    "name": "NDIN als % DS",
+    "name": "NDIN as % of DM",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NDIN als % DS"
+      },
+      {
+        "lang": "de",
+        "name": "NDIN in % der TS"
+      },
+      {
+        "lang": "fr",
+        "name": "NDIN en % de la MS"
       }
     ],
     "thirdPartyIds": [

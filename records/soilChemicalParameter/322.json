@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "322",
-    "name": "Mg-bezetting",
+    "name": "Mg saturation",
     "added": "2015-04-08T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Mg-bezetting"
+      },
+      {
+        "lang": "de",
+        "name": "Mg-Belegung"
+      },
+      {
+        "lang": "fr",
+        "name": "Saturation en Mg"
       }
     ],
     "thirdPartyIds": [

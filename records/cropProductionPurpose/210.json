@@ -2,13 +2,17 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "210",
-    "name": "Pootgoed",
+    "name": "Seed potatoes",
     "added": "2015-01-22T00:00:00Z",
     "modified": "2017-06-16T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Pootgoed"
+      },
+      {
+        "lang": "de",
+        "name": "Pflanzkartoffeln"
       },
       {
         "lang": "fr",

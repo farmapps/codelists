@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1091",
-    "name": "Vruchtbomen, moerbomen, pot- en containerveld",
+    "name": "Fruit trees, mother trees, pot and container field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vruchtbomen, moerbomen, pot- en containerveld"
+      },
+      {
+        "lang": "de",
+        "name": "Obstbäume, Mutterbäume, Topf- und Containerfläche"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbres fruitiers, arbres mères, culture en pots et conteneurs"
       }
     ],
     "thirdPartyIds": [

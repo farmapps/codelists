@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6748",
-    "name": "Beemdlangbloem, groenbemesting, vanggewas",
+    "name": "Meadow fescue, green manure, catch crop",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Beemdlangbloem, groenbemesting, vanggewas"
+      },
+      {
+        "lang": "de",
+        "name": "Wiesenschwingel, Gründüngung, Zwischenfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Fétuque des prés, engrais vert, culture intermédiaire"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPRPSM",
-    "name": "Zwe paard: VRE häst in prd",
+    "name": "SE horse: DCP horse in product",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zwe paard: VRE häst in prd"
+      },
+      {
+        "lang": "de",
+        "name": "SE Pferd: vRp Pferd im Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "SE cheval: MAT digestibles cheval dans le produit"
       }
     ],
     "thirdPartyIds": [

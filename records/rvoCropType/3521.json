@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3521",
-    "name": "Stoppelknollen",
+    "name": "Stubble turnips",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stoppelknollen"
+      },
+      {
+        "lang": "de",
+        "name": "Stoppelrüben"
+      },
+      {
+        "lang": "fr",
+        "name": "Navets de chaume"
       }
     ],
     "thirdPartyIds": [

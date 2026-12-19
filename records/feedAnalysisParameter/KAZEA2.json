@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KAZEA2",
-    "name": "Zearalenon2",
+    "name": "Zearalenone 2",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zearalenon2"
+      },
+      {
+        "lang": "de",
+        "name": "Zearalenon 2"
+      },
+      {
+        "lang": "fr",
+        "name": "Zéaralénone 2"
       }
     ],
     "thirdPartyIds": [

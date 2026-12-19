@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KWS",
-    "name": "Zwavel in water (BLGG)",
+    "name": "Sulphur in water (BLGG)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zwavel in water (BLGG)"
+      },
+      {
+        "lang": "de",
+        "name": "Schwefel in Wasser (BLGG)"
+      },
+      {
+        "lang": "fr",
+        "name": "Soufre dans l'eau (BLGG)"
       }
     ],
     "thirdPartyIds": [

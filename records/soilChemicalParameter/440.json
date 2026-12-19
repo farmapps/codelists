@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "440",
-    "name": "Ca-plantbeschikbaar",
+    "name": "Ca-plant-available",
     "added": "2021-02-02T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ca-plantbeschikbaar"
+      },
+      {
+        "lang": "de",
+        "name": "Ca-pflanzenverfügbar"
+      },
+      {
+        "lang": "fr",
+        "name": "Ca assimilable"
       }
     ],
     "thirdPartyIds": [

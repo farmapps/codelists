@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "332",
-    "name": "Grasland, natuurlijk. Hoofdfunctie natuur.",
+    "name": "Grassland, natural. Main function nature.",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Grasland, natuurlijk. Hoofdfunctie natuur."
+      },
+      {
+        "lang": "de",
+        "name": "Grünland, natürlich. Hauptfunktion Natur."
+      },
+      {
+        "lang": "fr",
+        "name": "Prairie naturelle. Fonction principale nature."
       }
     ],
     "thirdPartyIds": [

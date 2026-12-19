@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBN_48",
-    "name": "NDFverteerbaarheid 48 uur",
+    "name": "NDF digestibility 48 hours",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NDFverteerbaarheid 48 uur"
+      },
+      {
+        "lang": "de",
+        "name": "NDF-Verdaulichkeit 48 Stunden"
+      },
+      {
+        "lang": "fr",
+        "name": "Digestibilité NDF 48 heures"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VA_W_Z",
-    "name": "BLGG %WZET (meting)",
+    "name": "BLGG %WZET (measurement)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "BLGG %WZET (meting)"
+      },
+      {
+        "lang": "de",
+        "name": "BLGG %WZET (Messung)"
+      },
+      {
+        "lang": "fr",
+        "name": "BLGG %WZET (mesure)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VLBO",
-    "name": "NorFor: Bo lds (mg)",
+    "name": "NorFor: B air-dry (mg)",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NorFor: Bo lds (mg)"
+      },
+      {
+        "lang": "de",
+        "name": "NorFor: B lufttrocken (mg)"
+      },
+      {
+        "lang": "fr",
+        "name": "NorFor: B MS à l'air (mg)"
       }
     ],
     "thirdPartyIds": [

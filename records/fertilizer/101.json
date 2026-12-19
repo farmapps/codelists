@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "101",
     "name": "Blend, liquid",
+    "description": "Used for compound fertilizers and self-composed blends; for both MOR and MAN.",
     "added": "2012-02-24T00:00:00Z",
     "modified": "2022-09-15T00:00:00Z",
     "localized": [
@@ -10,6 +11,16 @@
         "lang": "nl",
         "name": "Mengmest, blend",
         "description": "Wordt gebruikt voor mengmeststoffen en zelf samengestelde blends; zowel voor MOR als voor MAN."
+      },
+      {
+        "lang": "de",
+        "name": "Mischdünger, flüssig",
+        "description": "Wird für Mischdünger und selbst zusammengestellte Blends verwendet; sowohl für MOR als auch für MAN."
+      },
+      {
+        "lang": "fr",
+        "name": "Engrais de mélange, liquide",
+        "description": "Utilisé pour les engrais composés et les mélanges faits soi-même ; pour MOR comme pour MAN."
       }
     ],
     "thirdPartyIds": [

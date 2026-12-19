@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "SP",
-    "name": "Spurrie",
+    "name": "Corn spurrey",
     "added": "2024-01-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Spurrie"
+      },
+      {
+        "lang": "de",
+        "name": "Ackerspörgel"
+      },
+      {
+        "lang": "fr",
+        "name": "Spergule des champs"
       }
     ],
     "thirdPartyIds": [

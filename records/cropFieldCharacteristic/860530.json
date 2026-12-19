@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860530",
-    "name": "Verdeling zand",
+    "name": "Sand distribution",
     "added": "2016-01-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Verdeling zand"
+      },
+      {
+        "lang": "de",
+        "name": "Sandverteilung"
+      },
+      {
+        "lang": "fr",
+        "name": "Répartition du sable"
       }
     ],
     "thirdPartyIds": [

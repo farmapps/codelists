@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VACN",
-    "name": "Koolstof/stikstof (CN) verhouding",
+    "name": "Carbon/nitrogen (C/N) ratio",
     "added": "2026-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Koolstof/stikstof (CN) verhouding"
+      },
+      {
+        "lang": "de",
+        "name": "Kohlenstoff/Stickstoff-Verhältnis (C/N)"
+      },
+      {
+        "lang": "fr",
+        "name": "Rapport carbone/azote (C/N)"
       }
     ],
     "thirdPartyIds": [

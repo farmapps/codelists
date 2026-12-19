@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6664",
-    "name": "Uien, rode zaai-",
+    "name": "Onions, red, from seed",
     "added": "2022-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Uien, rode zaai-"
+      },
+      {
+        "lang": "de",
+        "name": "Zwiebeln, rote Säzwiebeln"
+      },
+      {
+        "lang": "fr",
+        "name": "Oignons rouges de semis"
       }
     ],
     "thirdPartyIds": [

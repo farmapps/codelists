@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860358",
-    "name": "Aantasting ramularia",
+    "name": "Ramularia infestation",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantasting ramularia"
+      },
+      {
+        "lang": "de",
+        "name": "Befall Ramularia"
+      },
+      {
+        "lang": "fr",
+        "name": "Attaque de ramulariose"
       }
     ],
     "thirdPartyIds": [

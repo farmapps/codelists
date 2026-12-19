@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNCB3",
-    "name": "B3: Insoluble available fiber (als % DS)",
+    "name": "B3: Insoluble available fibre (as % of DM)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "B3: Insoluble available fiber (als % DS)"
+      },
+      {
+        "lang": "de",
+        "name": "B3: Unlösliche verfügbare Faser (in % der TS)"
+      },
+      {
+        "lang": "fr",
+        "name": "B3 : Fibres insolubles disponibles (en % de la MS)"
       }
     ],
     "thirdPartyIds": [

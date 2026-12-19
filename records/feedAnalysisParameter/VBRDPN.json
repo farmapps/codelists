@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBRDPN",
-    "name": "Fra rund: RDP",
+    "name": "FR cattle: RDP",
     "added": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fra rund: RDP"
+      },
+      {
+        "lang": "de",
+        "name": "FR Rind: RDP"
+      },
+      {
+        "lang": "fr",
+        "name": "FR bovins: RDP"
       }
     ],
     "thirdPartyIds": [

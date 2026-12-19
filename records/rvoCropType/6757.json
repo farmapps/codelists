@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6757",
-    "name": "Klaver, Alexandrijnse, klaverzaad",
+    "name": "Clover, Egyptian, clover seed",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Klaver, Alexandrijnse, klaverzaad"
+      },
+      {
+        "lang": "de",
+        "name": "Klee, Alexandriner, Kleesamen"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle d'Alexandrie, semences de trèfle"
       }
     ],
     "thirdPartyIds": [

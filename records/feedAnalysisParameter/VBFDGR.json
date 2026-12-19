@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBFDGR",
-    "name": "NorFor: Scandinavische voergroep",
+    "name": "NorFor: Scandinavian feed group",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NorFor: Scandinavische voergroep"
+      },
+      {
+        "lang": "de",
+        "name": "NorFor: Skandinavische Futtergruppe"
+      },
+      {
+        "lang": "fr",
+        "name": "NorFor: Groupe d'aliments scandinave"
       }
     ],
     "thirdPartyIds": [

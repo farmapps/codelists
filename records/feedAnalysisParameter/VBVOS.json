@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBVOS",
-    "name": "Ned rund: Verteerbare Org. Stof",
+    "name": "NL cattle: Digestible organic matter",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: Verteerbare Org. Stof"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: Verdauliche organische Substanz"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: Matière organique digestible"
       }
     ],
     "thirdPartyIds": [

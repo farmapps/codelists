@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "491",
-    "name": "Bacteriële biomassa hvh",
+    "name": "Bacterial biomass hvh",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bacteriële biomassa hvh"
+      },
+      {
+        "lang": "de",
+        "name": "Bakterielle Biomasse hvh"
+      },
+      {
+        "lang": "fr",
+        "name": "Biomasse bactérienne hvh"
       }
     ],
     "thirdPartyIds": [

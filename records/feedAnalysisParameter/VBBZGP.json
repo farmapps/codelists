@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBZGP",
-    "name": "Bestendig zetmeel Plus (hulpvariabele)",
+    "name": "Bypass starch Plus (auxiliary variable)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bestendig zetmeel Plus (hulpvariabele)"
+      },
+      {
+        "lang": "de",
+        "name": "Beständige Stärke Plus (Hilfsvariable)"
+      },
+      {
+        "lang": "fr",
+        "name": "Amidon by-pass Plus (variable auxiliaire)"
       }
     ],
     "thirdPartyIds": [

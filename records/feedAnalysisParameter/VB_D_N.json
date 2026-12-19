@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VB_D_N",
-    "name": "BLGG %DNDF (meting)",
+    "name": "BLGG %DNDF (measurement)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "BLGG %DNDF (meting)"
+      },
+      {
+        "lang": "de",
+        "name": "BLGG %DNDF (Messung)"
+      },
+      {
+        "lang": "fr",
+        "name": "BLGG %DNDF (mesure)"
       }
     ],
     "thirdPartyIds": [

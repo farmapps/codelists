@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBVM22",
-    "name": "Ned rund: Voeder Eenheid Melk 2022 in drogestof",
+    "name": "NL cattle: Feed unit milk 2022 in dry matter",
     "added": "2023-07-11T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: Voeder Eenheid Melk 2022 in drogestof"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: Futtereinheit Milch 2022 in Trockensubstanz"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: Unité fourragère lait 2022 dans la matière sèche"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNADF",
-    "name": "ADF als % NDF",
+    "name": "ADF as % of NDF",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "ADF als % NDF"
+      },
+      {
+        "lang": "de",
+        "name": "ADF in % der NDF"
+      },
+      {
+        "lang": "fr",
+        "name": "ADF en % du NDF"
       }
     ],
     "thirdPartyIds": [

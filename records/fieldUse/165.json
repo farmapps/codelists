@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "165",
-    "name": "Brouwerij",
+    "name": "Brewing",
     "added": "2012-11-14T00:00:00Z",
     "deleted": "2015-01-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Brouwerij"
+      },
+      {
+        "lang": "de",
+        "name": "Brauerei"
+      },
+      {
+        "lang": "fr",
+        "name": "Brasserie"
       }
     ],
     "thirdPartyIds": [

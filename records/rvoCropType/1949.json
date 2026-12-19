@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1949",
-    "name": "Aardperen",
+    "name": "Jerusalem artichokes",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aardperen"
+      },
+      {
+        "lang": "de",
+        "name": "Topinambur"
+      },
+      {
+        "lang": "fr",
+        "name": "Topinambours"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "105",
-    "name": "Droge stof",
+    "name": "Dry matter",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Droge stof"
+      },
+      {
+        "lang": "de",
+        "name": "Trockensubstanz"
+      },
+      {
+        "lang": "fr",
+        "name": "Matière sèche"
       }
     ],
     "thirdPartyIds": [

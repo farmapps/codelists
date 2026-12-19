@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "662",
-    "name": "Bos (SBL-regeling)",
+    "name": "Forest (SBL scheme)",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bos (SBL-regeling)"
+      },
+      {
+        "lang": "de",
+        "name": "Wald (SBL-Regelung)"
+      },
+      {
+        "lang": "fr",
+        "name": "Forêt (régime SBL)"
       }
     ],
     "thirdPartyIds": [

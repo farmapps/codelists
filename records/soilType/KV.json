@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilType",
   "listEntry": {
     "entryId": "KV",
-    "name": "Kleiig veen",
+    "name": "Clayey peat",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kleiig veen"
+      },
+      {
+        "lang": "de",
+        "name": "Toniger Torf"
+      },
+      {
+        "lang": "fr",
+        "name": "Tourbe argileuse"
       }
     ],
     "thirdPartyIds": [

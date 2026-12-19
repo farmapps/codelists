@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAB2",
-    "name": "Gasproductietechniek: B2",
+    "name": "Gas production technique: B2",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gasproductietechniek: B2"
+      },
+      {
+        "lang": "de",
+        "name": "Gasproduktionstechnik: B2"
+      },
+      {
+        "lang": "fr",
+        "name": "Technique de production de gaz : B2"
       }
     ],
     "thirdPartyIds": [

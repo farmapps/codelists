@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1068",
-    "name": "Buxus, open grond",
+    "name": "Box, open field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Buxus, open grond"
+      },
+      {
+        "lang": "de",
+        "name": "Buchsbaum, Freiland"
+      },
+      {
+        "lang": "fr",
+        "name": "Buis, plein champ"
       }
     ],
     "thirdPartyIds": [

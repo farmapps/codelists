@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAVZIW",
-    "name": "i-Valeriaanzuur (Wageningen)",
+    "name": "Isovaleric acid (Wageningen)",
     "added": "2016-03-01T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "i-Valeriaanzuur (Wageningen)"
+      },
+      {
+        "lang": "de",
+        "name": "Isovaleriansäure (Wageningen)"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide isovalérique (Wageningen)"
       }
     ],
     "thirdPartyIds": [

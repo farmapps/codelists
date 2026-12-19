@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPFO72",
-    "name": "FOSp 2u prd",
+    "name": "FOSp 2h product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "FOSp 2u prd"
+      },
+      {
+        "lang": "de",
+        "name": "FOSp 2 h Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "FOSp 2 h produit"
       }
     ],
     "thirdPartyIds": [

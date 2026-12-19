@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "988",
-    "name": "Zantedeschia, overige bloemkwekerijgewassen",
+    "name": "Zantedeschia, other floriculture crops",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zantedeschia, overige bloemkwekerijgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Zantedeschia, sonstige Blumenkulturen"
+      },
+      {
+        "lang": "fr",
+        "name": "Zantedeschia, autres cultures florales"
       }
     ],
     "thirdPartyIds": [

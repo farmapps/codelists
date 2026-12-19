@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoUseTitle",
   "listEntry": {
     "entryId": "9",
-    "name": "Erfpacht",
+    "name": "Long lease (emphyteusis)",
     "added": "2014-11-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Erfpacht"
+      },
+      {
+        "lang": "de",
+        "name": "Erbpacht"
+      },
+      {
+        "lang": "fr",
+        "name": "Bail emphytéotique"
       }
     ],
     "thirdPartyIds": [

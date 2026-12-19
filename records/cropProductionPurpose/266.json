@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "266",
-    "name": "Droog te oogsten, conserve",
+    "name": "Harvested dry, for canning",
     "added": "2024-02-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Droog te oogsten, conserve"
+      },
+      {
+        "lang": "de",
+        "name": "Trocken zu ernten, für Konserven"
+      },
+      {
+        "lang": "fr",
+        "name": "Récolté sec, pour la conserve"
       }
     ],
     "thirdPartyIds": [

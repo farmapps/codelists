@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "803",
-    "name": "Wikke, voeder-",
+    "name": "Vetch, fodder",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Wikke, voeder-"
+      },
+      {
+        "lang": "de",
+        "name": "Wicke, Futter-"
+      },
+      {
+        "lang": "fr",
+        "name": "Vesce fourragère"
       }
     ],
     "thirdPartyIds": [

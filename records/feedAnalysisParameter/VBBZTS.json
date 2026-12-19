@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBZTS",
-    "name": "DeHeus: Bestendig zetmeel",
+    "name": "DeHeus: Bypass starch",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "DeHeus: Bestendig zetmeel"
+      },
+      {
+        "lang": "de",
+        "name": "DeHeus: Beständige Stärke"
+      },
+      {
+        "lang": "fr",
+        "name": "DeHeus: Amidon by-pass"
       }
     ],
     "thirdPartyIds": [

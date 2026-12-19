@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2015",
-    "name": "Aardappelen, poot NAK",
+    "name": "Potatoes, seed NAK",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aardappelen, poot NAK"
+      },
+      {
+        "lang": "de",
+        "name": "Kartoffeln, Pflanz- NAK"
+      },
+      {
+        "lang": "fr",
+        "name": "Pommes de terre, plants NAK"
       }
     ],
     "thirdPartyIds": [

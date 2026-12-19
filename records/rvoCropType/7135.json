@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "7135",
-    "name": "Riet in een subsidiabele sloot",
+    "name": "Reed in an eligible ditch",
     "added": "2025-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Riet in een subsidiabele sloot"
+      },
+      {
+        "lang": "de",
+        "name": "Schilf in einem förderfähigen Graben"
+      },
+      {
+        "lang": "fr",
+        "name": "Roseau dans un fossé éligible"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "498",
-    "name": "As-plantbeschikbaar vrd",
+    "name": "As-plant-available vrd",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "As-plantbeschikbaar vrd"
+      },
+      {
+        "lang": "de",
+        "name": "As-pflanzenverfügbar vrd"
+      },
+      {
+        "lang": "fr",
+        "name": "As assimilable vrd"
       }
     ],
     "thirdPartyIds": [

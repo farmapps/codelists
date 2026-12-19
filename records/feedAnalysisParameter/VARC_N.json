@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VARC_N",
-    "name": "Ruwe celstof (NIRS)",
+    "name": "Crude fibre (NIRS)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruwe celstof (NIRS)"
+      },
+      {
+        "lang": "de",
+        "name": "Rohfaser (NIRS)"
+      },
+      {
+        "lang": "fr",
+        "name": "Cellulose brute (NIRS)"
       }
     ],
     "thirdPartyIds": [

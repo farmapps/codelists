@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNEUM",
-    "name": "NEMaint 3x USA DS",
+    "name": "NEMaint 3x USA DM",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NEMaint 3x USA DS"
+      },
+      {
+        "lang": "de",
+        "name": "NEMaint 3x USA TS"
+      },
+      {
+        "lang": "fr",
+        "name": "ENentretien 3x USA MS"
       }
     ],
     "thirdPartyIds": [

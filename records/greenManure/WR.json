@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "WR",
-    "name": "Westerwolds raaigras",
+    "name": "Westerwolds ryegrass",
     "added": "2017-07-19T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Westerwolds raaigras"
+      },
+      {
+        "lang": "de",
+        "name": "Einjähriges Weidelgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Ray-grass de Westerwold"
       }
     ],
     "thirdPartyIds": [

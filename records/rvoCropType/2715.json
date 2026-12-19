@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2715",
-    "name": "Boerenkool, productie",
+    "name": "Kale, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Boerenkool, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Grünkohl, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou frisé, production"
       }
     ],
     "thirdPartyIds": [

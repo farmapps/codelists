@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBUFVN",
-    "name": "Fra rund: UFV",
+    "name": "FR cattle: UFV",
     "added": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fra rund: UFV"
+      },
+      {
+        "lang": "de",
+        "name": "FR Rind: UFV"
+      },
+      {
+        "lang": "fr",
+        "name": "FR bovins: UFV"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "259",
-    "name": "Kali",
+    "name": "Potash",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kali"
+      },
+      {
+        "lang": "de",
+        "name": "Kali"
+      },
+      {
+        "lang": "fr",
+        "name": "Potasse"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "7126",
-    "name": "Overige gras, groenbemesting, vanggewas",
+    "name": "Other grass, green manure, catch crop",
     "added": "2024-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Overige gras, groenbemesting, vanggewas"
+      },
+      {
+        "lang": "de",
+        "name": "Sonstiges Gras, Gründüngung, Zwischenfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Autres graminées, engrais vert, culture intermédiaire"
       }
     ],
     "thirdPartyIds": [

@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KV1200",
-    "name": "C12:0 Laurinezuur",
+    "name": "C12:0 Lauric acid",
     "added": "2015-12-05T00:00:00Z",
     "deleted": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C12:0 Laurinezuur"
+      },
+      {
+        "lang": "de",
+        "name": "C12:0 Laurinsäure"
+      },
+      {
+        "lang": "fr",
+        "name": "C12:0 Acide laurique"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "bag",
-    "name": "zak",
+    "name": "bag",
     "added": "2020-02-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "zak"
+      },
+      {
+        "lang": "de",
+        "name": "Sack"
+      },
+      {
+        "lang": "fr",
+        "name": "sac"
       }
     ],
     "thirdPartyIds": [

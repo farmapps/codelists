@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "119",
-    "name": "Organische stikstof",
+    "name": "Organic nitrogen",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Organische stikstof"
+      },
+      {
+        "lang": "de",
+        "name": "Organischer Stickstoff"
+      },
+      {
+        "lang": "fr",
+        "name": "Azote organique"
       }
     ],
     "thirdPartyIds": [

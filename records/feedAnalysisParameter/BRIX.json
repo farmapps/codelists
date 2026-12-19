@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "BRIX",
-    "name": "Brixgetal (%)",
+    "name": "Brix value (%)",
     "added": "2026-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Brixgetal (%)"
+      },
+      {
+        "lang": "de",
+        "name": "Brix-Wert (%)"
+      },
+      {
+        "lang": "fr",
+        "name": "Indice Brix (%)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "105",
-    "name": "B-maat",
+    "name": "B size",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "B-maat"
+      },
+      {
+        "lang": "de",
+        "name": "Größe B"
+      },
+      {
+        "lang": "fr",
+        "name": "Calibre B"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "171",
-    "name": "Tarwe-vultarwe",
+    "name": "Wheat, filler wheat",
     "added": "2012-11-23T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Tarwe-vultarwe"
+      },
+      {
+        "lang": "de",
+        "name": "Weizen, Füllweizen"
       },
       {
         "lang": "fr",

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "476",
-    "name": "Microbiële biomassa",
+    "name": "Microbial biomass",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Microbiële biomassa"
+      },
+      {
+        "lang": "de",
+        "name": "Mikrobielle Biomasse"
+      },
+      {
+        "lang": "fr",
+        "name": "Biomasse microbienne"
       }
     ],
     "thirdPartyIds": [

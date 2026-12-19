@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6801",
-    "name": "Schouwpad",
+    "name": "Inspection path",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Schouwpad"
+      },
+      {
+        "lang": "de",
+        "name": "Kontrollpfad"
+      },
+      {
+        "lang": "fr",
+        "name": "Chemin d'inspection"
       }
     ],
     "thirdPartyIds": [

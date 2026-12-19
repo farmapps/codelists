@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "110",
-    "name": "Corncobmix",
+    "name": "Corn cob mix",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Corncobmix"
+      },
+      {
+        "lang": "de",
+        "name": "Corn-Cob-Mix"
       },
       {
         "lang": "fr",

@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "239",
-    "name": "Op stellingen productie",
+    "name": "Production on benches",
     "added": "2015-07-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Op stellingen productie"
+      },
+      {
+        "lang": "de",
+        "name": "Produktion auf Tischen"
       },
       {
         "lang": "fr",

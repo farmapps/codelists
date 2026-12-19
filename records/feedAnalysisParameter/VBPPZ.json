@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPPZ",
-    "name": "Propionzuur%",
+    "name": "Propionic acid %",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Propionzuur%"
+      },
+      {
+        "lang": "de",
+        "name": "Propionsäure %"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide propionique %"
       }
     ],
     "thirdPartyIds": [

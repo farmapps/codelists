@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VP-RAS",
-    "name": "Ruw as in product (krachtvoergrondst.)",
+    "name": "Crude ash in product (concentrate ingredients)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruw as in product (krachtvoergrondst.)"
+      },
+      {
+        "lang": "de",
+        "name": "Rohasche im Produkt (Kraftfutterkomponenten)"
+      },
+      {
+        "lang": "fr",
+        "name": "Cendres brutes dans le produit (matières premières concentrés)"
       }
     ],
     "thirdPartyIds": [

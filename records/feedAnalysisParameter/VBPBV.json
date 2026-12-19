@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPBV",
-    "name": "Den rund: PBV in ds",
+    "name": "DK cattle: PBV in DM",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Den rund: PBV in ds"
+      },
+      {
+        "lang": "de",
+        "name": "DK Rind: PBV in TS"
+      },
+      {
+        "lang": "fr",
+        "name": "DK bovins: PBV dans la MS"
       }
     ],
     "thirdPartyIds": [

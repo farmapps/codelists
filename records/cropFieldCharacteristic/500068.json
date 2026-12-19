@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "500068",
-    "name": "Energie: inkoop elektriciteit",
+    "name": "Energy: electricity purchased",
     "added": "2020-02-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Energie: inkoop elektriciteit"
+      },
+      {
+        "lang": "de",
+        "name": "Energie: Stromeinkauf"
+      },
+      {
+        "lang": "fr",
+        "name": "Énergie : achat d'électricité"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "338",
-    "name": "Rand, liggend op bouwland en direct grenzend aan bos. Geen landbouwproductie.",
+    "name": "Margin on arable land directly next to forest. No agricultural production.",
     "added": "2018-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rand, liggend op bouwland en direct grenzend aan bos. Geen landbouwproductie."
+      },
+      {
+        "lang": "de",
+        "name": "Rand auf Ackerland direkt neben Wald. Keine landwirtschaftliche Produktion."
+      },
+      {
+        "lang": "fr",
+        "name": "Bordure sur terres arables directement le long d'une forêt. Pas de production agricole."
       }
     ],
     "thirdPartyIds": [

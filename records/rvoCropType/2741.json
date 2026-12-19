@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2741",
-    "name": "Kroten/rode bieten, productie",
+    "name": "Beetroot, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kroten/rode bieten, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Rote Bete, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Betterave rouge, production"
       }
     ],
     "thirdPartyIds": [

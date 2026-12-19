@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "481",
-    "name": "Totaal schimmels",
+    "name": "Total fungi",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Totaal schimmels"
+      },
+      {
+        "lang": "de",
+        "name": "Pilze gesamt"
+      },
+      {
+        "lang": "fr",
+        "name": "Champignons totaux"
       }
     ],
     "thirdPartyIds": [

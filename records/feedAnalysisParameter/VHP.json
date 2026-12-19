@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VHP",
-    "name": "P2O5/ton",
+    "name": "P2O5/t",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "P2O5/ton"
+      },
+      {
+        "lang": "de",
+        "name": "P2O5/t"
+      },
+      {
+        "lang": "fr",
+        "name": "P2O5/t"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "368",
-    "name": "Na-bodemvoorraad",
+    "name": "Na soil reserve",
     "added": "2020-07-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Na-bodemvoorraad"
+      },
+      {
+        "lang": "de",
+        "name": "Na-Bodenvorrat"
+      },
+      {
+        "lang": "fr",
+        "name": "Réserve du sol en Na"
       }
     ],
     "thirdPartyIds": [

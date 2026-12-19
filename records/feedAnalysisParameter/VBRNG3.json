@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBRNG3",
-    "name": "Dld rund: RMD GfE 2023",
+    "name": "DE cattle: RMD GfE 2023",
     "added": "2025-12-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld rund: RMD GfE 2023"
+      },
+      {
+        "lang": "de",
+        "name": "DE Rind: RMD GfE 2023"
+      },
+      {
+        "lang": "fr",
+        "name": "DE bovins: RMD GfE 2023"
       }
     ],
     "thirdPartyIds": [

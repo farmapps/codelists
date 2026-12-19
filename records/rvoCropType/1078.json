@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1078",
-    "name": "Vruchtbomen, onderstammen, open grond",
+    "name": "Fruit trees, rootstocks, open field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vruchtbomen, onderstammen, open grond"
+      },
+      {
+        "lang": "de",
+        "name": "Obstbäume, Unterlagen, Freiland"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbres fruitiers, porte-greffes, plein champ"
       }
     ],
     "thirdPartyIds": [

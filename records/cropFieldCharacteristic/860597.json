@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860597",
-    "name": "Hoeveelheid water bij toepassing",
+    "name": "Amount of water at application",
     "added": "2021-04-07T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Hoeveelheid water bij toepassing"
+      },
+      {
+        "lang": "de",
+        "name": "Wassermenge bei der Anwendung"
+      },
+      {
+        "lang": "fr",
+        "name": "Quantité d'eau lors de l'application"
       }
     ],
     "thirdPartyIds": [

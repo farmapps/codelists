@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6794",
-    "name": "Groene braak, spontane opkomst",
+    "name": "Green fallow, spontaneous growth",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Groene braak, spontane opkomst"
+      },
+      {
+        "lang": "de",
+        "name": "Grünbrache, Selbstbegrünung"
+      },
+      {
+        "lang": "fr",
+        "name": "Jachère verte, végétation spontanée"
       }
     ],
     "thirdPartyIds": [

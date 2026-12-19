@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDVMS",
-    "name": "Schothorst: DarmVertbr.Methionine",
+    "name": "Schothorst: Intestinal digestible methionine",
     "added": "2021-08-19T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Schothorst: DarmVertbr.Methionine"
+      },
+      {
+        "lang": "de",
+        "name": "Schothorst: Darmverdauliches Methionin"
+      },
+      {
+        "lang": "fr",
+        "name": "Schothorst: Méthionine digestible dans l'intestin"
       }
     ],
     "thirdPartyIds": [

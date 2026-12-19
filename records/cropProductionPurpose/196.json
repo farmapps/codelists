@@ -2,7 +2,8 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "196",
-    "name": "Kruiden-zaad",
+    "name": "Herbs, seed",
+    "description": "Is this seed?",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
@@ -11,8 +12,14 @@
         "description": "Is Zaaizaad?"
       },
       {
+        "lang": "de",
+        "name": "Kräuter, Samen",
+        "description": "Ist das Saatgut?"
+      },
+      {
         "lang": "fr",
-        "name": "semences à base de plantes"
+        "name": "semences à base de plantes",
+        "description": "S'agit-il de semences ?"
       }
     ],
     "thirdPartyIds": [

@@ -3,12 +3,23 @@
   "listEntry": {
     "entryId": "2353",
     "name": "Liquid pig manure, solid fraction (40A)",
+    "description": "Source: Eurofins Agro",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vl.varkensmest vast(40A)",
         "description": "Bron: Eurofins Agro"
+      },
+      {
+        "lang": "de",
+        "name": "Schweinegülle, feste Fraktion (40A)",
+        "description": "Quelle: Eurofins Agro"
+      },
+      {
+        "lang": "fr",
+        "name": "Lisier de porcs, fraction solide (40A)",
+        "description": "Source : Eurofins Agro"
       }
     ],
     "thirdPartyIds": [

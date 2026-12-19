@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860262",
-    "name": "Laatste aardappelras",
+    "name": "Last potato variety",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Laatste aardappelras"
+      },
+      {
+        "lang": "de",
+        "name": "Letzte Kartoffelsorte"
+      },
+      {
+        "lang": "fr",
+        "name": "Dernière variété de pomme de terre"
       }
     ],
     "thirdPartyIds": [

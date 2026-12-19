@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBREO1",
-    "name": "REoplosbr als % RE totaal",
+    "name": "Soluble CP as % of total CP",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "REoplosbr als % RE totaal"
+      },
+      {
+        "lang": "de",
+        "name": "Lösliches Rp in % des Gesamt-Rp"
+      },
+      {
+        "lang": "fr",
+        "name": "MAT solubles en % des MAT totales"
       }
     ],
     "thirdPartyIds": [

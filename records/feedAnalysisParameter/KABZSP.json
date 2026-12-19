@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KABZSP",
-    "name": "Boterzuursporen",
+    "name": "Butyric acid spores",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Boterzuursporen"
+      },
+      {
+        "lang": "de",
+        "name": "Buttersäuresporen"
+      },
+      {
+        "lang": "fr",
+        "name": "Spores butyriques"
       }
     ],
     "thirdPartyIds": [

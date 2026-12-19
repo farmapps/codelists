@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPNDE",
-    "name": "NDF excl RE(%)",
+    "name": "NDF excl. CP (%)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NDF excl RE(%)"
+      },
+      {
+        "lang": "de",
+        "name": "NDF ohne Rp (%)"
+      },
+      {
+        "lang": "fr",
+        "name": "NDF hors MAT (%)"
       }
     ],
     "thirdPartyIds": [

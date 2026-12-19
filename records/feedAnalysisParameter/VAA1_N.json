@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAA1_N",
-    "name": "Gasproductietechniek: A1 (NIRS)",
+    "name": "Gas production technique: A1 (NIRS)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gasproductietechniek: A1 (NIRS)"
+      },
+      {
+        "lang": "de",
+        "name": "Gasproduktionstechnik: A1 (NIRS)"
+      },
+      {
+        "lang": "fr",
+        "name": "Technique de production de gaz : A1 (NIRS)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAPZDW",
-    "name": "Propionzuur (Wageningen)",
+    "name": "Propionic acid (Wageningen)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Propionzuur (Wageningen)"
+      },
+      {
+        "lang": "de",
+        "name": "Propionsäure (Wageningen)"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide propionique (Wageningen)"
       }
     ],
     "thirdPartyIds": [

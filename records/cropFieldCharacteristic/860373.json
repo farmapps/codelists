@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860373",
-    "name": "Kosten loonwerk gewasbescherming",
+    "name": "Contractor costs, crop protection",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kosten loonwerk gewasbescherming"
+      },
+      {
+        "lang": "de",
+        "name": "Lohnunternehmerkosten Pflanzenschutz"
+      },
+      {
+        "lang": "fr",
+        "name": "Coût des travaux par entreprise, protection des cultures"
       }
     ],
     "thirdPartyIds": [

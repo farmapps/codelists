@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1072",
-    "name": "Laanbomen/parkbomen, spillen, open grond",
+    "name": "Avenue trees/park trees, spindles, open field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Laanbomen/parkbomen, spillen, open grond"
+      },
+      {
+        "lang": "de",
+        "name": "Alleebäume/Parkbäume, Spindeln, Freiland"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbres d'alignement/arbres de parc, scions, plein champ"
       }
     ],
     "thirdPartyIds": [

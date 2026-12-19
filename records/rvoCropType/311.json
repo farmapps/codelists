@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "311",
-    "name": "Bonen, veld- (onder andere duiven-, paarden-, wierbonen)",
+    "name": "Beans, field (including pigeon, horse and tick beans)",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bonen, veld- (onder andere duiven-, paarden-, wierbonen)"
+      },
+      {
+        "lang": "de",
+        "name": "Bohnen, Acker- (u. a. Tauben-, Pferde-, Wickbohnen)"
+      },
+      {
+        "lang": "fr",
+        "name": "Féveroles (y compris pois d'Angole, fèves à cheval)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KAFEH",
-    "name": "IJzer (microgram/kg)",
+    "name": "Iron (microgram/kg)",
     "added": "2026-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "IJzer (microgram/kg)"
+      },
+      {
+        "lang": "de",
+        "name": "Eisen (Mikrogramm/kg)"
+      },
+      {
+        "lang": "fr",
+        "name": "Fer (microgramme/kg)"
       }
     ],
     "thirdPartyIds": [

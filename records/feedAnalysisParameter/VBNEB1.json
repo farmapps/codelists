@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNEB1",
-    "name": "B1: CP total - (CP Soluble + NDIN) (als %REtot)",
+    "name": "B1: Total CP - (soluble CP + NDIN) (as % of total CP)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "B1: CP total - (CP Soluble + NDIN) (als %REtot)"
+      },
+      {
+        "lang": "de",
+        "name": "B1: Gesamt-Rp - (lösliches Rp + NDIN) (in % des Gesamt-Rp)"
+      },
+      {
+        "lang": "fr",
+        "name": "B1 : MAT totales - (MAT solubles + NDIN) (en % des MAT totales)"
       }
     ],
     "thirdPartyIds": [

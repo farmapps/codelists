@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "272",
-    "name": "Hakhout",
+    "name": "Coppice",
     "added": "2024-12-09T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Hakhout"
+      },
+      {
+        "lang": "de",
+        "name": "Niederwald"
+      },
+      {
+        "lang": "fr",
+        "name": "Taillis"
       }
     ],
     "thirdPartyIds": [

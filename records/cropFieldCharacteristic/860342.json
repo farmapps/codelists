@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860342",
-    "name": "Aaltjes onderzoek",
+    "name": "Nematode test",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aaltjes onderzoek"
+      },
+      {
+        "lang": "de",
+        "name": "Nematodenuntersuchung"
+      },
+      {
+        "lang": "fr",
+        "name": "Analyse de nématodes"
       }
     ],
     "thirdPartyIds": [

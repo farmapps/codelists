@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "170",
-    "name": "Boon-wasboon",
+    "name": "Bean, wax bean",
     "added": "2012-11-23T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Boon-wasboon"
+      },
+      {
+        "lang": "de",
+        "name": "Bohne, Wachsbohne"
       },
       {
         "lang": "fr",

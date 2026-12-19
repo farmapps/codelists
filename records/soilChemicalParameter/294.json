@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "294",
-    "name": "Organische stof",
+    "name": "Organic matter",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Organische stof"
+      },
+      {
+        "lang": "de",
+        "name": "Organische Substanz"
+      },
+      {
+        "lang": "fr",
+        "name": "Matière organique"
       }
     ],
     "thirdPartyIds": [

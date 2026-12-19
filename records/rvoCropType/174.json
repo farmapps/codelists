@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "174",
-    "name": "Bloemzaden open grond",
+    "name": "Flower seeds open field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bloemzaden open grond"
+      },
+      {
+        "lang": "de",
+        "name": "Blumensamen Freiland"
+      },
+      {
+        "lang": "fr",
+        "name": "Semences de fleurs plein champ"
       }
     ],
     "thirdPartyIds": [

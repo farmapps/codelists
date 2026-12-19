@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VP-RVH",
-    "name": "Ruw vet in product (krachtvoergrondst.)",
+    "name": "Crude fat in product (concentrate ingredients)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruw vet in product (krachtvoergrondst.)"
+      },
+      {
+        "lang": "de",
+        "name": "Rohfett im Produkt (Kraftfutterkomponenten)"
+      },
+      {
+        "lang": "fr",
+        "name": "Matières grasses brutes dans le produit (matières premières concentrés)"
       }
     ],
     "thirdPartyIds": [

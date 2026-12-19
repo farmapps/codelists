@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPOEPL",
-    "name": "OE Pluimvee product",
+    "name": "OE poultry product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "OE Pluimvee product"
+      },
+      {
+        "lang": "de",
+        "name": "OE Geflügel Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "OE volailles produit"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "795",
-    "name": "Wilgenhakhout",
+    "name": "Willow coppice",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Wilgenhakhout"
+      },
+      {
+        "lang": "de",
+        "name": "Weidenniederwald"
+      },
+      {
+        "lang": "fr",
+        "name": "Taillis de saules"
       }
     ],
     "thirdPartyIds": [

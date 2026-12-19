@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "242",
-    "name": "Op stellingen, wachtbed",
+    "name": "On benches, holding bed",
     "added": "2015-07-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Op stellingen, wachtbed"
+      },
+      {
+        "lang": "de",
+        "name": "Auf Tischen, Wartebeet"
+      },
+      {
+        "lang": "fr",
+        "name": "Sur tablettes, planche d'attente"
       }
     ],
     "thirdPartyIds": [

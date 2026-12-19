@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "218",
-    "name": "Maïs-kolvensilage",
+    "name": "Maize, cob silage",
     "added": "2015-05-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Maïs-kolvensilage"
+      },
+      {
+        "lang": "de",
+        "name": "Mais, Kolbensilage"
       },
       {
         "lang": "fr",

@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VLMG",
-    "name": "NorFor: Mg lds",
+    "name": "NorFor: Mg air-dry",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NorFor: Mg lds"
+      },
+      {
+        "lang": "de",
+        "name": "NorFor: Mg lufttrocken"
+      },
+      {
+        "lang": "fr",
+        "name": "NorFor: Mg MS à l'air"
       }
     ],
     "thirdPartyIds": [

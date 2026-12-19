@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2775",
-    "name": "Spitskool, productie",
+    "name": "Pointed cabbage, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Spitskool, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Spitzkohl, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou pointu, production"
       }
     ],
     "thirdPartyIds": [

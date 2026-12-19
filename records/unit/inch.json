@@ -4,6 +4,16 @@
     "entryId": "inch",
     "name": "inch",
     "added": "2020-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "de",
+        "name": "Zoll"
+      },
+      {
+        "lang": "fr",
+        "name": "pouce"
+      }
+    ],
     "thirdPartyIds": [
       {
         "content": "INH",

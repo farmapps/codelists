@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "238",
-    "name": "Open grond productie",
+    "name": "Open field production",
     "added": "2015-07-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Open grond productie"
+      },
+      {
+        "lang": "de",
+        "name": "Freilandproduktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Production en plein champ"
       }
     ],
     "thirdPartyIds": [

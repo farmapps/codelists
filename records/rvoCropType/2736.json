@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2736",
-    "name": "Pompoen, zaden en opkweekmateriaal",
+    "name": "Pumpkin, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Pompoen, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Kürbis, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Potiron, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

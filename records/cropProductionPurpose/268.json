@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "268",
-    "name": "Maaien en weiden",
+    "name": "Mowing and grazing",
     "added": "2024-02-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Maaien en weiden"
+      },
+      {
+        "lang": "de",
+        "name": "Mähen und Beweiden"
+      },
+      {
+        "lang": "fr",
+        "name": "Fauche et pâturage"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "Mn-chelated",
-    "name": "Mn-totaal gecheleerd",
+    "name": "Mn-total chelated",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Mn-totaal gecheleerd"
+      },
+      {
+        "lang": "de",
+        "name": "Mn-gesamt chelatiert"
+      },
+      {
+        "lang": "fr",
+        "name": "Mn total chélaté"
       }
     ],
     "thirdPartyIds": [

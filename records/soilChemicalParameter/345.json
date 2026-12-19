@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "345",
-    "name": "Na-bezetting",
+    "name": "Na saturation",
     "added": "2015-11-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Na-bezetting"
+      },
+      {
+        "lang": "de",
+        "name": "Na-Belegung"
+      },
+      {
+        "lang": "fr",
+        "name": "Saturation en Na"
       }
     ],
     "thirdPartyIds": [

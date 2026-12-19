@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "670",
-    "name": "Japanse haver",
+    "name": "Black oat",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Japanse haver"
+      },
+      {
+        "lang": "de",
+        "name": "Rauhafer"
+      },
+      {
+        "lang": "fr",
+        "name": "Avoine rude"
       }
     ],
     "thirdPartyIds": [

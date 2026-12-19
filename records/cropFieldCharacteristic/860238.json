@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860238",
-    "name": "Aantal planten per meter",
+    "name": "Number of plants per metre",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantal planten per meter"
+      },
+      {
+        "lang": "de",
+        "name": "Anzahl Pflanzen pro Meter"
+      },
+      {
+        "lang": "fr",
+        "name": "Nombre de plantes par mètre"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.operationMainCategory",
   "listEntry": {
     "entryId": "18",
-    "name": "Loofdoding",
+    "name": "Haulm killing",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Loofdoding"
+      },
+      {
+        "lang": "de",
+        "name": "Krautabtötung"
+      },
+      {
+        "lang": "fr",
+        "name": "Défanage"
       }
     ],
     "thirdPartyIds": [

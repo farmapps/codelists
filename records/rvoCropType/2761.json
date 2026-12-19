@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2761",
-    "name": "Savooiekool, productie",
+    "name": "Savoy cabbage, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Savooiekool, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Wirsing, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou de Milan, production"
       }
     ],
     "thirdPartyIds": [

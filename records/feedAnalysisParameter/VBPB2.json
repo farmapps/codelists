@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPB2",
-    "name": "B2: NDIN - ADIN (als % ds)",
+    "name": "B2: NDIN - ADIN (as % of DM)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "B2: NDIN - ADIN (als % ds)"
+      },
+      {
+        "lang": "de",
+        "name": "B2: NDIN - ADIN (in % der TS)"
+      },
+      {
+        "lang": "fr",
+        "name": "B2 : NDIN - ADIN (en % de la MS)"
       }
     ],
     "thirdPartyIds": [

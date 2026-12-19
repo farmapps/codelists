@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "331",
-    "name": "K-voorraad",
+    "name": "K reserve",
     "added": "2015-11-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "K-voorraad"
+      },
+      {
+        "lang": "de",
+        "name": "K-Vorrat"
+      },
+      {
+        "lang": "fr",
+        "name": "Réserve en K"
       }
     ],
     "thirdPartyIds": [

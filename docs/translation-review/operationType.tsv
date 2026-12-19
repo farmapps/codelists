@@ -1,0 +1,805 @@
+key	field	lang	source (nl)	generated
+10000	name	de	Aanvoeren uitgangsmateriaal	Anliefern von Ausgangsmaterial
+10000	name	fr	Aanvoeren uitgangsmateriaal	Approvisionnement en matériel de départ
+100000	name	de	Oogsten	Ernten
+100000	name	fr	Oogsten	Récolte
+100100	name	de	Koppen, met voelwiel	Köpfen mit Tastrad
+100100	name	fr	Koppen, met voelwiel	Décolletage avec roue palpeuse
+100101	name	de	Koppen, met mes	Köpfen mit Messer
+100101	name	fr	Koppen, met mes	Décolletage au couteau
+100200	name	de	Ontbladeren	Entblättern
+100200	name	fr	Ontbladeren	Effeuillage
+100300	name	de	Bunkerrooien	Bunkerroden
+100300	name	fr	Bunkerrooien	Arrachage avec trémie
+100400	name	de	Ontbladeren en bunkerrooien	Entblättern und Bunkerroden
+100400	name	fr	Ontbladeren en bunkerrooien	Effeuillage et arrachage avec trémie
+100500	name	de	Ontbladeren/rooien/laden	Entblättern, Roden und Laden
+100500	name	fr	Ontbladeren/rooien/laden	Effeuillage, arrachage et chargement
+100600	name	de	Rooien en laden	Roden und Laden
+100600	name	fr	Rooien en laden	Arrachage et chargement
+100650	name	de	Handmatig, met vork	Von Hand, mit Gabel
+100650	name	fr	Handmatig, met vork	Manuel, à la fourche
+100651	name	de	Loofklappen en rooien in 1 werkgang	Krautschlagen und Roden in einem Arbeitsgang
+100651	name	fr	Loofklappen en rooien in 1 werkgang	Broyage des fanes et arrachage en un passage
+100652	name	de	Loofklappen en rooien in aparte werkgangen	Krautschlagen und Roden in getrennten Arbeitsgängen
+100652	name	fr	Loofklappen en rooien in aparte werkgangen	Broyage des fanes et arrachage en passages séparés
+100653	name	de	Handmatig, trekken	Von Hand, ziehen
+100653	name	fr	Handmatig, trekken	Manuel, arrachage à la main
+100700	name	de	Voorraadrooien (tweefase)	Vorratsroden (zweiphasig)
+100700	name	fr	Voorraadrooien (tweefase)	Arrachage en deux phases
+100800	name	de	Rooien drie fase	Roden dreiphasig
+100800	name	fr	Rooien drie fase	Arrachage en trois phases
+100900	name	de	Trekken	Ziehen
+100900	name	fr	Trekken	Arrachage
+101000	name	de	Plukken	Pflücken
+101000	name	fr	Plukken	Cueillette
+101100	name	de	Maaien	Mähen
+101100	name	fr	Maaien	Fauchage
+101200	name	de	Maaien en kneuzen	Mähen und Aufbereiten
+101200	name	fr	Maaien en kneuzen	Fauchage-conditionnement
+101300	name	de	Maaien en knippen	Mähen und Schneiden
+101300	name	fr	Maaien en knippen	Fauchage et coupe
+101400	name	de	Maaien en oprapen	Mähen und Aufnehmen
+101400	name	fr	Maaien en oprapen	Fauchage et ramassage
+101500	name	de	Uit het zwad laden	Aus dem Schwad laden
+101500	name	fr	Uit het zwad laden	Chargement depuis l'andain
+101600	name	de	Maaidorsen	Mähdreschen
+101600	name	fr	Maaidorsen	Moissonnage-battage
+101601	name	de	Maaidorsen en stohakselen	Mähdreschen und Strohhäckseln
+101601	name	fr	Maaidorsen en stohakselen	Moissonnage-battage et broyage de la paille
+101700	name	de	Zwadmaaien	Schwadmähen
+101700	name	fr	Zwadmaaien	Fauchage en andains
+101800	name	de	Zwaddorsen	Schwaddrusch
+101800	name	fr	Zwaddorsen	Battage d'andains
+101900	name	de	Hakselen en bunker	Häckseln in Bunker
+101900	name	fr	Hakselen en bunker	Hachage avec trémie
+102000	name	de	Hakselen en laden	Häckseln und Laden
+102000	name	fr	Hakselen en laden	Hachage et chargement
+102100	name	de	Hakselen (stro)	Häckseln (Stroh)
+102100	name	fr	Hakselen (stro)	Hachage (paille)
+102200	name	de	Op hoop rijden en vastrijden	Auf Haufen fahren und festfahren
+102200	name	fr	Op hoop rijden en vastrijden	Mise en tas et tassement
+102300	name	de	Oprapen en snijden en transport	Aufnehmen, Schneiden und Transport
+102300	name	fr	Oprapen en snijden en transport	Ramassage, coupe et transport
+102500	name	de	Persen kleine hoekige balen	Kleine Quaderballen pressen
+102500	name	fr	Persen kleine hoekige balen	Pressage de petites balles carrées
+102600	name	de	Persen grote hoekige balen	Große Quaderballen pressen
+102600	name	fr	Persen grote hoekige balen	Pressage de grosses balles carrées
+102700	name	de	Persen grote ronde balen	Große Rundballen pressen
+102700	name	fr	Persen grote ronde balen	Pressage de grosses balles rondes
+102800	name	de	Wiersen	Schwadmähen
+102800	name	fr	Wiersen	Fauchage en andains
+102900	name	de	Pakken laden	Ballen laden
+102900	name	fr	Pakken laden	Chargement de balles
+103200	name	de	Hoeken rooien	Ecken roden
+103200	name	fr	Hoeken rooien	Arrachage des coins
+103300	name	de	Afvoeren produkt/transport	Abfuhr Produkt/Transport
+103300	name	fr	Afvoeren produkt/transport	Évacuation du produit/transport
+103400	name	de	Keren	Wenden
+103400	name	fr	Keren	Retournement
+103500	name	de	Oprapen en snijden en transporteren en verdelen	Aufnehmen, Schneiden, Transportieren und Verteilen
+103500	name	fr	Oprapen en snijden en transporteren en verdelen	Ramassage, coupe, transport et répartition
+103600	name	de	Transp en verdelen (silage wagen)	Transport und Verteilen (Silagewagen)
+103600	name	fr	Transp en verdelen (silage wagen)	Transport et répartition (autochargeuse)
+103700	name	de	Verdelen en vastrijden	Verteilen und Festfahren
+103700	name	fr	Verdelen en vastrijden	Répartition et tassement
+103800	name	de	Schudden	Zetten, Wenden
+103800	name	fr	Schudden	Fanage
+103900	name	de	Spreiden gras	Zetten, Wenden
+103900	name	fr	Spreiden gras	Fanage
+104000	name	de	Beweiden	Beweiden
+104000	name	fr	Beweiden	Pâturage
+109900	name	de	Overige oogstwerkzaamheden	Sonstige Erntearbeiten
+109900	name	fr	Overige oogstwerkzaamheden	Autres travaux de récolte
+110000	name	de	Overige teeltmaatregelen algemeen	Sonstige Kulturmaßnahmen allgemein
+110000	name	fr	Overige teeltmaatregelen algemeen	Autres mesures culturales générales
+110100	name	de	Aanaarden en frezen	Anhäufeln und Fräsen
+110100	name	fr	Aanaarden en frezen	Buttage et fraisage
+110200	name	de	Dunnen en wieden	Vereinzeln und Jäten
+110200	name	fr	Dunnen en wieden	Éclaircissage et désherbage
+110300	name	de	Loofklappen	Krautschlagen
+110300	name	fr	Loofklappen	Broyage des fanes
+110400	name	de	Looftrekken	Krautziehen
+110400	name	fr	Looftrekken	Arrachage des fanes
+110500	name	de	Loofdoodspuiten	Chemische Krautabtötung
+110500	name	fr	Loofdoodspuiten	Défanage chimique
+110600	name	de	Loofbranden	Krautabflammen
+110600	name	fr	Loofbranden	Défanage thermique
+110700	name	de	Stoppelbewerken	Stoppelbearbeitung
+110700	name	fr	Stoppelbewerken	Déchaumage
+110800	name	de	Selecteren	Selektieren
+110800	name	fr	Selecteren	Sélection
+110900	name	de	Bladspreiden	Blattspreizen
+110900	name	fr	Bladspreiden	Écartement des feuilles
+110910	name	de	Plastic leggen	Folie verlegen
+110910	name	fr	Plastic leggen	Pose de film plastique
+110920	name	de	Vliesdoek leggen	Vlies verlegen
+110920	name	fr	Vliesdoek leggen	Pose de voile
+110930	name	de	Anti stuif spuiten	Spritzen gegen Winderosion
+110930	name	fr	Anti stuif spuiten	Pulvérisation anti-érosion éolienne
+110932	name	de	T- Tape aanleggen	T-Tape verlegen
+110932	name	fr	T- Tape aanleggen	Pose de T-Tape
+110934	name	de	Plastic verwijderen	Folie entfernen
+110934	name	fr	Plastic verwijderen	Retrait du film plastique
+110936	name	de	Vliesdoek verwijderen	Vlies entfernen
+110936	name	fr	Vliesdoek verwijderen	Retrait du voile
+110942	name	de	Ranken leggen (wiedbed)	Ranken legen (Wartebeet)
+110942	name	fr	Ranken leggen (wiedbed)	Placement des stolons (planche d'attente)
+110944	name	de	Stek plukken (wiedbed)	Stecklinge pflücken (Wartebeet)
+110944	name	fr	Stek plukken (wiedbed)	Récolte de boutures (planche d'attente)
+110946	name	de	Maaien moederplant	Mutterpflanzen mähen
+110946	name	fr	Maaien moederplant	Fauchage des pieds mères
+110948	name	de	Toppen	Köpfen
+110948	name	fr	Toppen	Écimage
+110950	name	de	Maaien DN Kubota	Mähen
+110950	name	fr	Maaien DN Kubota	Fauchage
+110952	name	de	Maaien DN Keulmac	Mähen
+110952	name	fr	Maaien DN Keulmac	Fauchage
+110954	name	de	Moederplanten frezen	Mutterpflanzen fräsen
+110954	name	fr	Moederplanten frezen	Fraisage des pieds mères
+110960	name	de	Bloemen verwijderen	Blüten entfernen
+110960	name	fr	Bloemen verwijderen	Suppression des fleurs
+110962	name	de	Ranken doorhalen	Ranken durchziehen
+110962	name	fr	Ranken doorhalen	Coupe des stolons
+110964	name	de	Stek steken	Stecklinge stecken
+110964	name	fr	Stek steken	Plantation de boutures
+110966	name	de	Kiek spuiten	Keimlinge spritzen
+110966	name	fr	Kiek spuiten	Désherbage chimique des plantules
+110968	name	de	Kiek hakken	Keimlinge hacken
+110968	name	fr	Kiek hakken	Binage des plantules
+110970	name	de	Veldkeuring	Feldbesichtigung
+110970	name	fr	Veldkeuring	Inspection au champ
+110971	name	de	Snoeien	Schneiden
+110971	name	fr	Snoeien	Taille
+110972	name	de	Bladplukken	Blätter pflücken
+110972	name	fr	Bladplukken	Effeuillage manuel
+110974	name	de	Bladblazen	Blätter blasen
+110974	name	fr	Bladblazen	Soufflage des feuilles
+110975	name	de	Maaien	Mähen
+110975	name	fr	Maaien	Fauchage
+110976	name	de	Terugmaaien	Zurückmähen
+110976	name	fr	Terugmaaien	Rabattage à la faucheuse
+110977	name	de	Rondsteken	Umstechen
+110977	name	fr	Rondsteken	Cernage
+110979	name	de	Vormsnoeien	Formschnitt
+110979	name	fr	Vormsnoeien	Taille de formation
+110980	name	de	Plantgaten ponzen	Pflanzlöcher stanzen
+110980	name	fr	Plantgaten ponzen	Poinçonnage des trous de plantation
+110981	name	de	Plantgaten boren	Pflanzlöcher bohren
+110981	name	fr	Plantgaten boren	Forage des trous de plantation
+110982	name	de	Ontstenen	Entsteinen
+110982	name	fr	Ontstenen	Épierrage
+119900	name	de	Overige teeltmaatregelen	Sonstige Kulturmaßnahmen allgemein
+119900	name	fr	Overige teeltmaatregelen	Autres mesures culturales générales
+120000	name	de	Product behandelen	Produktbehandlung
+120000	name	fr	Product behandelen	Traitement du produit
+120100	name	de	Stapelen en inschuren	Stapeln und Einlagern
+120100	name	fr	Stapelen en inschuren	Empilage et mise en stockage
+120200	name	de	Inschuren	Stapeln und Einlagern
+120200	name	fr	Inschuren	Empilage et mise en stockage
+120300	name	de	Drogen	Trocknen
+120300	name	fr	Drogen	Séchage
+120400	name	de	Koelen	Kühlen
+120400	name	fr	Koelen	Refroidissement
+120500	name	de	Verwarmen	Erwärmen
+120500	name	fr	Verwarmen	Chauffage
+120510	name	de	Snijden	Schneiden
+120510	name	fr	Snijden	Coupe
+120600	name	de	Gassen	Begasen
+120600	name	fr	Gassen	Gazage
+120700	name	de	Sorteren produkt	Produkt sortieren
+120700	name	fr	Sorteren produkt	Tri du produit
+120800	name	de	Schonen	Putzen
+120800	name	fr	Schonen	Nettoyage
+120820	name	de	Spoelen	Spülen
+120820	name	fr	Spoelen	Lavage
+120900	name	de	Zeven	Sieben
+120900	name	fr	Zeven	Tamisage
+121000	name	de	Opzakken	Absacken
+121000	name	fr	Opzakken	Ensachage
+121100	name	de	Wegen	Wiegen
+121100	name	fr	Wegen	Pesage
+121200	name	de	Bemonsteren	Probenahme
+121200	name	fr	Bemonsteren	Échantillonnage
+121300	name	de	Laden	Laden
+121300	name	fr	Laden	Chargement
+121500	name	de	Transporteren product	Produkt transportieren
+121500	name	fr	Transporteren product	Transport du produit
+121600	name	de	Inkuilen	Einsilieren
+121600	name	fr	Inkuilen	Ensilage
+121700	name	de	Afdekken voordroogkuil	Anwelksilo abdecken
+121700	name	fr	Afdekken voordroogkuil	Couverture du silo de préfané
+12500	name	de	Afvoer produkt uit opslag	Abfuhr Produkt aus dem Lager
+12500	name	fr	Afvoer produkt uit opslag	Sortie du produit du stockage
+12510	name	de	Transport in kisten op platte kar	Abfuhr Produkt aus dem Lager
+12510	name	fr	Transport in kisten op platte kar	Sortie du produit du stockage
+129900	name	de	Overige opslaan produkt	Sonstige Lagerung des Produkts
+129900	name	fr	Overige opslaan produkt	Autres stockages du produit
+130000	name	de	Grondontsmetten	Bodenentseuchung
+130000	name	fr	Grondontsmetten	Désinfection du sol
+130100	name	de	Stomen	Dämpfen
+130100	name	fr	Stomen	Vapeur
+130200	name	de	Spitinjecteren	Spatenfräsinjektion
+130200	name	fr	Spitinjecteren	Injection à la bêcheuse rotative
+130300	name	de	Schaarfreesinjecteur	Scharfräsinjektor
+130300	name	fr	Schaarfreesinjecteur	Injecteur à socs et fraise
+130400	name	de	Grondontsmetten nat	Bodenentseuchung nass
+130400	name	fr	Grondontsmetten nat	Désinfection du sol humide
+130500	name	de	Ploeginjecteur	Pfluginjektor
+130500	name	fr	Ploeginjecteur	Injection à la charrue
+130600	name	de	Gassen (grondontsmetten)	Begasen (Bodenentseuchung)
+130600	name	fr	Gassen (grondontsmetten)	Gazage (désinfection du sol)
+135000	name	de	Aanvoer en transport (grondontsmetten)	Produkt transportieren
+135000	name	fr	Aanvoer en transport (grondontsmetten)	Transport du produit
+139900	name	de	Overige grondontsmetten	Sonstige Bodenentseuchung
+139900	name	fr	Overige grondontsmetten	Autres désinfections du sol
+140000	name	de	Structuurverbeteren	Strukturverbesserung
+140000	name	fr	Structuurverbeteren	Amélioration de la structure
+140100	name	de	Bekalken	Kalken
+140100	name	fr	Bekalken	Chaulage
+149900	name	de	Overige structuur verbeteren	Sonstige Strukturverbesserung
+149900	name	fr	Overige structuur verbeteren	Autres améliorations de la structure
+150000	name	de	Profielverbeteren en grondverzet	Profilverbesserung und Erdbewegung
+150000	name	fr	Profielverbeteren en grondverzet	Amélioration du profil et terrassement
+150100	name	de	Diepploegen	Tiefpflügen
+150100	name	fr	Diepploegen	Labour profond
+150200	name	de	Mengwoelen	Mischlockern
+150200	name	fr	Mengwoelen	Décompactage mélangeur
+150300	name	de	Woelen	Lockern
+150300	name	fr	Woelen	Décompactage
+150400	name	de	Draineren	Dränieren
+150400	name	fr	Draineren	Drainage
+150500	name	de	Grondschuiven en verplaatssen	Erde schieben und verlagern
+150500	name	fr	Grondschuiven en verplaatssen	Terrassement et déplacement de terre
+150600	name	de	Graven	Graben
+150600	name	fr	Graven	Creusement
+150700	name	de	Egaliseren (profiel verbetering)	Planieren (Profilverbesserung)
+150700	name	fr	Egaliseren (profiel verbetering)	Nivellement (amélioration du profil)
+150800	name	de	Laden (profielverbetering)	Laden
+150800	name	fr	Laden (profielverbetering)	Chargement
+151000	name	de	Opfrezen	Auffräsen
+151000	name	fr	Opfrezen	Fraisage profond
+151100	name	de	Kultivateren	Grubbern
+151100	name	fr	Kultivateren	Chisel
+151200	name	de	Uitzetten en opmeten	Abstecken und Vermessen
+151200	name	fr	Uitzetten en opmeten	Piquetage et arpentage
+159900	name	de	Overige profielverbeteren	Sonstige Profilverbesserung
+159900	name	fr	Overige profielverbeteren	Autres améliorations du profil
+160000	name	de	Onderhouden perceel en afwatering	Pflege von Parzelle und Entwässerung
+160000	name	fr	Onderhouden perceel en afwatering	Entretien de la parcelle et du drainage
+160100	name	de	Greppelploegen	Grüppenpflügen
+160100	name	fr	Greppelploegen	Labour de rigoles
+160200	name	de	Greppelfrezen	Grüppenfräsen
+160200	name	fr	Greppelfrezen	Fraisage de rigoles
+160300	name	de	Drains doorspuiten en onderhouden	Dränagen spülen und pflegen
+160300	name	fr	Drains doorspuiten en onderhouden	Curage et entretien des drains
+160400	name	de	Slotenreinigen	Gräben reinigen
+160400	name	fr	Slotenreinigen	Nettoyage des fossés
+160500	name	de	Walsnijden	Uferkante schneiden
+160500	name	fr	Walsnijden	Coupe des berges
+160600	name	de	Taludmaaien	Böschung mähen
+160600	name	fr	Taludmaaien	Fauchage des talus
+160700	name	de	Talud klepelen	Böschung mulchen
+160700	name	fr	Talud klepelen	Broyage des talus
+160800	name	de	Afrasteren	Einzäunen
+160800	name	fr	Afrasteren	Clôture
+160900	name	de	Baggeren	Ausbaggern
+160900	name	fr	Baggeren	Dragage
+161000	name	de	Maaikorven	Mähkorbräumen
+161000	name	fr	Maaikorven	Faucardage au godet
+161100	name	de	Walkantfrezen	Uferkante fräsen
+161100	name	fr	Walkantfrezen	Fraisage des berges
+161200	name	de	Dammen	Dämme anlegen
+161200	name	fr	Dammen	Construction de barrages
+169900	name	de	Overig perceel en afwatering	Sonstige Pflege von Parzelle und Entwässerung
+169900	name	fr	Overig perceel en afwatering	Autres entretiens de la parcelle et du drainage
+20000	name	de	Bewaren uitgangsmateriaal	Lagerung des Ausgangsmaterials
+20000	name	fr	Bewaren uitgangsmateriaal	Stockage du matériel de départ
+250000	name	de	Mest en compostverwerking	Mist- und Kompostverarbeitung
+250000	name	fr	Mest en compostverwerking	Traitement des effluents et du compost
+250100	name	de	Mest transporteren	Wirtschaftsdünger transportieren
+250100	name	fr	Mest transporteren	Transport des effluents
+250200	name	de	Mixen	Mischlockern
+250200	name	fr	Mixen	Décompactage mélangeur
+250300	name	de	Omzetten	Umsetzen
+250300	name	fr	Omzetten	Retournement
+250400	name	de	Laden mest of compost	Mist oder Kompost laden
+250400	name	fr	Laden mest of compost	Chargement d'effluents ou de compost
+250500	name	de	Verkleinen	Häckseln (Stroh)
+250500	name	fr	Verkleinen	Hachage (paille)
+250600	name	de	Nat maken	Befeuchten
+250600	name	fr	Nat maken	Humidification
+250700	name	de	Zeven mest of compost	Mist oder Kompost sieben
+250700	name	fr	Zeven mest of compost	Tamisage d'effluents ou de compost
+259900	name	de	Overige mest en compostverwerken	Sonstige Mist- und Kompostverarbeitung
+259900	name	fr	Overige mest en compostverwerken	Autres traitements des effluents et du compost
+280100	name	de	Financiele en technische administratie	Finanzielle und technische Verwaltung
+280100	name	fr	Financiele en technische administratie	Administration financière et technique
+280200	name	de	Plannen	Planen
+280200	name	fr	Plannen	Planification
+280300	name	de	Evalueren	Auswerten
+280300	name	fr	Evalueren	Évaluation
+289900	name	de	Overige boekhouden	Sonstige Buchhaltung
+289900	name	fr	Overige boekhouden	Autres tâches administratives
+290000	name	de	Transporteren	Produkt transportieren
+290000	name	fr	Transporteren	Transport du produit
+290100	name	de	Transport vee	Viehtransport
+290100	name	fr	Transport vee	Transport du bétail
+290200	name	de	Transport voer	Futtertransport
+290200	name	fr	Transport voer	Transport d'aliments
+290300	name	de	Transport mest	Wirtschaftsdünger transportieren
+290300	name	fr	Transport mest	Transport des effluents
+290400	name	de	Transport materialen	Materialtransport
+290400	name	fr	Transport materialen	Transport de matériel
+299900	name	de	Transport overig	Sonstiger Transport
+299900	name	fr	Transport overig	Autres transports
+30000	name	de	Voorbehandelen uitgangsmateriaal	Vorbehandlung des Ausgangsmaterials
+30000	name	fr	Voorbehandelen uitgangsmateriaal	Prétraitement du matériel de départ
+30100	name	de	Ontsmetten	Desinfizieren
+30100	name	fr	Ontsmetten	Désinfection
+30200	name	de	Handmatig sorteren uitgangmateriaal	Ausgangsmaterial von Hand sortieren
+30200	name	fr	Handmatig sorteren uitgangmateriaal	Tri manuel du matériel de départ
+30210	name	de	Sorteren door screening	Sortieren durch Sieben
+30210	name	fr	Sorteren door screening	Calibrage par tamisage
+30220	name	de	Sorteren op gewicht	Sortieren nach Gewicht
+30220	name	fr	Sorteren op gewicht	Calibrage au poids
+30300	name	de	Sorteren uitgangsmateriaal	Ausgangsmaterial sortieren
+30300	name	fr	Sorteren uitgangsmateriaal	Tri du matériel de départ
+30310	name	de	Grond verwijderen	Erde entfernen
+30310	name	fr	Grond verwijderen	Enlèvement de terre
+30400	name	de	Opzakken of in fust doen	Absacken oder in Gebinde füllen
+30400	name	fr	Opzakken of in fust doen	Ensachage ou mise en contenants
+30410	name	de	Verpakken in net	In Netze verpacken
+30410	name	fr	Verpakken in net	Conditionnement en filets
+30500	name	de	Opwarmen	Erwärmen
+30500	name	fr	Opwarmen	Chauffage
+30501	name	de	Opwarmen, elektrisch	Erwärmen
+30501	name	fr	Opwarmen, elektrisch	Chauffage
+30502	name	de	Opwarmen, gas	Erwärmen
+30502	name	fr	Opwarmen, gas	Chauffage
+30503	name	de	Opwarmen, diesel	Erwärmen
+30503	name	fr	Opwarmen, diesel	Chauffage
+39900	name	de	Overige uitgangsmateriaal	Sonstiges Ausgangsmaterial
+39900	name	fr	Overige uitgangsmateriaal	Autres matériels de départ
+40000	name	de	Grondbewerken	Bodenbearbeitung
+40000	name	fr	Grondbewerken	Travail du sol
+400000	name	de	Waarnemen	Beobachten
+400000	name	fr	Waarnemen	Observation
+400100	name	de	Remote sensing	Fernerkundung
+400100	name	fr	Remote sensing	Télédétection
+400200	name	de	Planten tellen	Pflanzen zählen
+400200	name	fr	Planten tellen	Comptage des plantes
+400300	name	de	Insecten vangen	Insekten fangen
+400300	name	fr	Insecten vangen	Piégeage des insectes
+400400	name	de	Waarnemen weer	Wetterbeobachtung
+400400	name	fr	Waarnemen weer	Observation météorologique
+400500	name	de	Waarnemen onkruid	Unkrautbeobachtung
+400500	name	fr	Waarnemen onkruid	Observation des adventices
+400600	name	de	Waarnemen ziekten en plagen	Beobachtung von Krankheiten und Schädlingen
+400600	name	fr	Waarnemen ziekten en plagen	Observation des maladies et ravageurs
+400620	name	de	Waarnemen gewasstadium	Beobachtung des Kulturstadiums
+400620	name	fr	Waarnemen gewasstadium	Observation du stade de la culture
+400700	name	de	Grashoogte meten	Grashöhe messen
+400700	name	fr	Grashoogte meten	Mesure de la hauteur de l'herbe
+40100	name	de	Volvelds frezen	Ganzflächig fräsen
+40100	name	fr	Volvelds frezen	Fraisage en plein
+40200	name	de	Cultivateren triltand	Grubbern mit Federzinken
+40200	name	fr	Cultivateren triltand	Hersage à dents vibrantes
+40201	name	de	Cultivateren vleugelschaar	Grubbern mit Flügelschar
+40201	name	fr	Cultivateren vleugelschaar	Chisel à socs à ailettes
+40300	name	de	Cultivateren stijftand	Grubbern mit Starrzinken
+40300	name	fr	Cultivateren stijftand	Chisel à dents rigides
+40400	name	de	Cultivateren en verkruimelen	Grubbern und Krümeln
+40400	name	fr	Cultivateren en verkruimelen	Chisel et émiettement
+40500	name	de	Ploegen	Pflügen
+40500	name	fr	Ploegen	Labour
+40501	name	de	Ploegen met cultivateren	Pflügen mit Grubbern
+40501	name	fr	Ploegen met cultivateren	Labour avec chisel
+40502	name	de	Ploegen met woelpoot	Pflügen mit Untergrundlockerer
+40502	name	fr	Ploegen met woelpoot	Labour avec sous-soleuse
+40503	name	de	Ploegen met vorenpakken	Pflügen mit Packer
+40503	name	fr	Ploegen met vorenpakken	Labour avec packer
+40700	name	de	Schijvenploegen	Scheibenpflügen
+40700	name	fr	Schijvenploegen	Labour à disques
+40710	name	de	Schijveneggen	Scheibeneggen
+40710	name	fr	Schijveneggen	Hersage à disques
+40800	name	de	Stoppelploegen	Stoppelpflügen
+40800	name	fr	Stoppelploegen	Labour de déchaumage
+40810	name	de	Ploegen met ondergronders	Pflügen mit Untergrundlockerer
+40810	name	fr	Ploegen met ondergronders	Labour avec sous-soleuse
+40820	name	de	Ploegen met vorenpakkers en ondergronders	Pflügen mit Packer und Untergrundlockerer
+40820	name	fr	Ploegen met vorenpakkers en ondergronders	Labour avec packer et sous-soleuse
+40900	name	de	Spitten	Umgraben
+40900	name	fr	Spitten	Bêchage
+40910	name	de	Diepspitten	Tiefspaten
+40910	name	fr	Diepspitten	Bêchage profond
+41000	name	de	Spitfrezen	Spatenfräsen
+41000	name	fr	Spitfrezen	Bêchage rotatif
+41100	name	de	Woelen	Lockern
+41100	name	fr	Woelen	Décompactage
+41101	name	de	Woelen en zaaibedbereiding	Lockern und Saatbettbereitung
+41101	name	fr	Woelen en zaaibedbereiding	Décompactage et préparation du lit de semence
+41200	name	de	Rollen	Walzen
+41200	name	fr	Rollen	Roulage
+41300	name	de	Cultivateren en vorenpakken	Grubbern und Packen
+41300	name	fr	Cultivateren en vorenpakken	Chisel et rappuyage au packer
+41400	name	de	Onderwerken groenbemester	Gründüngung einarbeiten
+41400	name	fr	Onderwerken groenbemester	Enfouissement de l'engrais vert
+41500	name	de	Rijenfrezen	Reihenfräsen
+41500	name	fr	Rijenfrezen	Fraisage en lignes
+41600	name	de	Ruggen trekken	Dämme ziehen
+41600	name	fr	Ruggen trekken	Formation de buttes
+41610	name	de	Bedden leggen	Beete anlegen
+41610	name	fr	Bedden leggen	Formation de planches
+41612	name	de	Opbouw bedden	Beete anlegen
+41612	name	fr	Opbouw bedden	Formation de planches
+41614	name	de	Afbouw bedden	Beete abbauen
+41614	name	fr	Afbouw bedden	Démontage des planches
+41615	name	de	Vorenpakker	Packer
+41615	name	fr	Vorenpakker	Packer
+41616	name	de	Eco-ploeg	Ecopflug
+41616	name	fr	Eco-ploeg	Charrue écologique
+41617	name	de	Koppensneller/koppenvlakker	Vorgewendeplanierer
+41617	name	fr	Koppensneller/koppenvlakker	Niveleuse de tournières
+49900	name	de	Overige grondbewerken	Sonstige Bodenbearbeitung
+49900	name	fr	Overige grondbewerken	Autres travaux du sol
+50000	name	de	Bereiden zaai-, poot-, plantbed	Saat-, Pflanz- und Legebettbereitung
+50000	name	fr	Bereiden zaai-, poot-, plantbed	Préparation du lit de semis et de plantation
+500000	name	de	Grondbemonsteren	Bodenprobenahme
+500000	name	fr	Grondbemonsteren	Échantillonnage du sol
+500100	name	de	Bemonsteren op alen	Probenahme auf Nematoden
+500100	name	fr	Bemonsteren op alen	Échantillonnage pour l'analyse des nématodes
+500200	name	de	Bemonsteren op boden chemie	Probenahme für die chemische Bodenanalyse
+500200	name	fr	Bemonsteren op boden chemie	Échantillonnage pour l'analyse chimique du sol
+50100	name	de	Frezen volvelds	Ganzflächig fräsen
+50100	name	fr	Frezen volvelds	Fraisage en plein
+50200	name	de	Ploegen en vorenpakker	Pflügen und Packer
+50200	name	fr	Ploegen en vorenpakker	Labour et packer
+50300	name	de	Cultivateren triltand	Grubbern mit Federzinken
+50300	name	fr	Cultivateren triltand	Hersage à dents vibrantes
+50301	name	de	Cultivateren triltand en verkruimelen	Grubbern mit Federzinken und Krümeln
+50301	name	fr	Cultivateren triltand en verkruimelen	Hersage à dents vibrantes et émiettement
+50302	name	de	Cultivateren triltand en rollen	Grubbern mit Federzinken und Walzen
+50302	name	fr	Cultivateren triltand en rollen	Hersage à dents vibrantes et roulage
+50310	name	de	Zaaibedcombinatie	Saatbettkombination
+50310	name	fr	Zaaibedcombinatie	Combiné de préparation du lit de semence
+50400	name	de	Rotorkopeggen	Kreiseleggen
+50400	name	fr	Rotorkopeggen	Hersage rotative
+50410	name	de	Sleepeggen	Schleppeggen
+50410	name	fr	Sleepeggen	Hersage à la herse traînée
+50500	name	de	Schudeggen	Rüttelegge
+50500	name	fr	Schudeggen	Herse alternative
+50700	name	de	Rollen of slepen	Walzen oder Schleppen
+50700	name	fr	Rollen of slepen	Roulage ou traînage
+50800	name	de	Egaliseren	Planieren
+50800	name	fr	Egaliseren	Nivellement
+50801	name	de	Egaliseren voor de vorst	Planieren vor dem Frost
+50801	name	fr	Egaliseren voor de vorst	Nivellement avant le gel
+50802	name	de	Egaliseren over de vorst	Planieren über den Frost
+50802	name	fr	Egaliseren over de vorst	Nivellement pendant le gel
+50803	name	de	Egaliseren na de vorst	Planieren nach dem Frost
+50803	name	fr	Egaliseren na de vorst	Nivellement après le gel
+50900	name	de	Grondverkruimelen	Boden krümeln
+50900	name	fr	Grondverkruimelen	Émiettement du sol
+51100	name	de	Wiel aan wiel vastrijden	Rad an Rad festfahren
+51100	name	fr	Wiel aan wiel vastrijden	Tassement roue contre roue
+59900	name	de	Overige zaai, poot, plantbewerken	Sonstige Saat-, Lege- und Pflanzbettbearbeitung
+59900	name	fr	Overige zaai, poot, plantbewerken	Autres préparations du lit de semis et de plantation
+60000	name	de	Zaaien, poten, planten	Säen, Legen, Pflanzen
+60000	name	fr	Zaaien, poten, planten	Semis et plantation
+600000	name	de	Reparatie en onderhoud	Reparatur und Wartung
+600000	name	fr	Reparatie en onderhoud	Réparation et entretien
+600100	name	de	Gebouwen reparatie en onderhoud	Reparatur und Wartung von Gebäuden
+600100	name	fr	Gebouwen reparatie en onderhoud	Réparation et entretien des bâtiments
+600200	name	de	Machine reparatie en onderhoud	Reparatur und Wartung von Maschinen
+600200	name	fr	Machine reparatie en onderhoud	Réparation et entretien des machines
+60100	name	de	In rijen zaaien	In Reihen säen
+60100	name	fr	In rijen zaaien	Semis en lignes
+60101	name	de	Rotorkopeggen en zaaien	Kreiseleggen und Säen
+60101	name	fr	Rotorkopeggen en zaaien	Hersage rotative et semis
+60102	name	de	Schudeggen en zaaien	Rütteleggen und Säen
+60102	name	fr	Schudeggen en zaaien	Herse alternative et semis
+60103	name	de	Zaaibedbereiding en zaaien	Saatbettbereitung und Säen
+60103	name	fr	Zaaibedbereiding en zaaien	Préparation du lit de semence et semis
+60141	name	de	Zaaien en rijenbehandeling	Säen und Reihenbehandlung
+60141	name	fr	Zaaien en rijenbehandeling	Semis et traitement des rangs
+60200	name	de	Precisiezaaien	Einzelkornsaat
+60200	name	fr	Precisiezaaien	Semis de précision
+60300	name	de	Breedwerpig zaaien	Breitsaat
+60300	name	fr	Breedwerpig zaaien	Semis à la volée
+60400	name	de	Doorzaaien	Nachsaat
+60400	name	fr	Doorzaaien	Sursemis
+60500	name	de	Poten	Säen, Legen, Pflanzen
+60500	name	fr	Poten	Semis et plantation
+60501	name	de	Rotorkopeggen en poten	Kreiseleggen und Legen
+60501	name	fr	Rotorkopeggen en poten	Hersage rotative et plantation
+60502	name	de	Schudeggen en poten	Rütteleggen und Legen
+60502	name	fr	Schudeggen en poten	Herse alternative et plantation
+60503	name	de	Poten en volveldsfrezen	Legen und ganzflächig fräsen
+60503	name	fr	Poten en volveldsfrezen	Plantation et fraisage en plein
+60600	name	de	Planten	Säen, Legen, Pflanzen
+60600	name	fr	Planten	Semis et plantation
+60610	name	de	Planten frigo	Frigopflanzen pflanzen
+60610	name	fr	Planten frigo	Plantation de plants frigo
+60620	name	de	Planten vers	Frischpflanzen pflanzen
+60620	name	fr	Planten vers	Plantation de plants frais
+60630	name	de	Planten wachtbed	Pflanzen ins Wartebeet
+60630	name	fr	Planten wachtbed	Plantation en planche d'attente
+60650	name	de	Planten voor stekvermeerdering	Pflanzen zur Stecklingsvermehrung
+60650	name	fr	Planten voor stekvermeerdering	Plantation pour multiplication par boutures
+65000	name	de	Aanvoeren of transporteren	Anliefern oder Transportieren
+65000	name	fr	Aanvoeren of transporteren	Approvisionnement ou transport
+69900	name	de	Overige zaaien, poten, planten	Sonstiges Säen, Legen, Pflanzen
+69900	name	fr	Overige zaaien, poten, planten	Autres semis et plantations
+70000	name	de	Bemesten	Düngen
+70000	name	fr	Bemesten	Fertilisation
+70100	name	de	Mest verspreiden	Wirtschaftsdünger ausbringen
+70100	name	fr	Mest verspreiden	Épandage des effluents
+70150	name	de	Rijenbemesting	Reihendüngung
+70150	name	fr	Rijenbemesting	Fertilisation localisée en lignes
+70200	name	de	Mest verregenen met haspel	Gülle verregnen mit Schlauchtrommel
+70200	name	fr	Mest verregenen met haspel	Épandage de lisier par enrouleur
+70300	name	de	Mest verregenen met buizen	Gülle verregnen mit Rohren
+70300	name	fr	Mest verregenen met buizen	Épandage de lisier par tuyaux d'irrigation
+70400	name	de	Kunstmest strooien	Mineraldünger streuen
+70400	name	fr	Kunstmest strooien	Épandage d'engrais minéral
+70500	name	de	Vaste mest verspreiden	Wirtschaftsdünger ausbringen
+70500	name	fr	Vaste mest verspreiden	Épandage des effluents
+70600	name	de	Bovengrondsverspreiden vloeibare mest	Oberflächliche Ausbringung flüssiger Wirtschaftsdünger
+70600	name	fr	Bovengrondsverspreiden vloeibare mest	Épandage en surface d'effluents liquides
+70601	name	de	Bovengrondsverspreiden klepelsysteem	Oberflächliche Ausbringung mit Schlegelstreuer
+70601	name	fr	Bovengrondsverspreiden klepelsysteem	Épandage en surface à fléaux
+70602	name	de	Bovengrondsverspreiden schijvensysteem	Oberflächliche Ausbringung mit Scheibenstreuer
+70602	name	fr	Bovengrondsverspreiden schijvensysteem	Épandage en surface à disques
+70700	name	de	Mest injecteren	Gülle injizieren
+70700	name	fr	Mest injecteren	Injection de lisier
+70800	name	de	Zodebemesten	Schlitzverfahren
+70800	name	fr	Zodebemesten	Injection en sillons ouverts
+70900	name	de	Spuiten vloeibare mest	Flüssigdünger spritzen
+70900	name	fr	Spuiten vloeibare mest	Pulvérisation d'engrais liquide
+70910	name	de	Druppelen meststof	Tröpfchendüngung
+70910	name	fr	Druppelen meststof	Fertigation goutte-à-goutte
+70912	name	de	Bemesten via fertigatie	Düngen über Fertigation
+70912	name	fr	Bemesten via fertigatie	Fertilisation par fertigation
+71000	name	de	Sleepvoetenbemesting	Schleppschuhdüngung
+71000	name	fr	Sleepvoetenbemesting	Épandage par sabots traînés
+71050	name	de	Sleepslangenbemesting	Schleppschlauchdüngung
+71050	name	fr	Sleepslangenbemesting	Épandage par pendillards
+71100	name	de	Compost strooien	Kompost streuen
+71100	name	fr	Compost strooien	Épandage de compost
+75000	name	de	Mest transporteren	Wirtschaftsdünger transportieren
+75000	name	fr	Mest transporteren	Transport des effluents
+79900	name	de	Overige bemesten	Sonstiges Düngen
+79900	name	fr	Overige bemesten	Autres fertilisations
+80000	name	de	Gewasbeschermen	Pflanzenschutz
+80000	name	fr	Gewasbeschermen	Protection des cultures
+80050	name	de	Plantgatbehandeling	Pflanzlochbehandlung
+80050	name	fr	Plantgatbehandeling	Traitement des trous de plantation
+80060	name	de	Poederen	Stäuben
+80060	name	fr	Poederen	Poudrage
+80070	name	de	Roken	Räuchern
+80070	name	fr	Roken	Fumigation par fumée
+80080	name	de	Nevelen	Vernebeln
+80080	name	fr	Nevelen	Nébulisation
+80100	name	de	Schoffelen (mechanisch of handmatig)	Hacken (mechanisch oder von Hand)
+80100	name	fr	Schoffelen (mechanisch of handmatig)	Binage (mécanique ou manuel)
+80110	name	de	Schoffelen (mechanisch)	Hacken (mechanisch)
+80110	name	fr	Schoffelen (mechanisch)	Binage (mécanique)
+80111	name	de	Aanaarden	Dämme ziehen
+80111	name	fr	Aanaarden	Formation de buttes
+80120	name	de	Schoffelen (handmatig)	Hacken (von Hand)
+80120	name	fr	Schoffelen (handmatig)	Binage (manuel)
+80122	name	de	Onkruid wieden (wiedbed)	Hacken (von Hand)
+80122	name	fr	Onkruid wieden (wiedbed)	Binage (manuel)
+80124	name	de	Onkruid wieden en bloemen verwijderen (wiedbed)	Unkraut jäten und Blüten entfernen (Wartebeet)
+80124	name	fr	Onkruid wieden en bloemen verwijderen (wiedbed)	Désherbage et suppression des fleurs (planche d'attente)
+80125	name	de	Bloemen verwijderen, koppen	Blüten entfernen
+80125	name	fr	Bloemen verwijderen, koppen	Suppression des fleurs
+80190	name	de	Spuiten	Spritzen
+80190	name	fr	Spuiten	Pulvérisation
+80200	name	de	Volveldsbespuiten	Ganzflächig spritzen
+80200	name	fr	Volveldsbespuiten	Pulvérisation en plein
+80207	name	de	Wingspraying	Wingspraying
+80207	name	fr	Wingspraying	Pulvérisation Wingspraying
+80250	name	de	Volvelds met kantdop	Ganzflächig mit Randdüse
+80250	name	fr	Volvelds met kantdop	En plein avec buse de bordure
+80260	name	de	Volvelds driftarme en kantdop	Ganzflächig abdriftarm mit Randdüse
+80260	name	fr	Volvelds driftarme en kantdop	En plein à dérive réduite avec buse de bordure
+80261	name	de	Volvelds driftarme en kantdop	Ganzflächig abdriftarm mit Randdüse
+80261	name	fr	Volvelds driftarme en kantdop	En plein à dérive réduite avec buse de bordure
+80271	name	de	Volvelds met 50% driftreductiedop	Ganzflächig mit 50 % Abdriftminderungsdüse
+80271	name	fr	Volvelds met 50% driftreductiedop	En plein avec buse de réduction de dérive 50 %
+80272	name	de	Volvelds met 75% driftreductiedop	Ganzflächig mit 75 % Abdriftminderungsdüse
+80272	name	fr	Volvelds met 75% driftreductiedop	En plein avec buse de réduction de dérive 75 %
+80273	name	de	Volvelds met 90% driftreductiedop	Ganzflächig mit 90 % Abdriftminderungsdüse
+80273	name	fr	Volvelds met 90% driftreductiedop	En plein avec buse de réduction de dérive 90 %
+80274	name	de	Volvelds met driftreductiedop	Ganzflächig mit Abdriftminderungsdüse
+80274	name	fr	Volvelds met driftreductiedop	En plein avec buse de réduction de dérive
+80275	name	de	Volvelds met Hardi TwinForce	Ganzflächig mit Hardi TwinForce
+80275	name	fr	Volvelds met Hardi TwinForce	En plein avec Hardi TwinForce
+80276	name	de	Volvelds met luchtondersteuning	Ganzflächig mit Luftunterstützung
+80276	name	fr	Volvelds met luchtondersteuning	En plein avec assistance d'air
+80277	name	de	Volvelds spuiten met driftarme dop en luchtondersteuning	Ganzflächig mit abdriftarmer Düse und Luftunterstützung
+80277	name	fr	Volvelds spuiten met driftarme dop en luchtondersteuning	En plein avec buse anti-dérive et assistance d'air
+80278	name	de	Volvelds met 50% driftreductiedop	Ganzflächig abgeschirmt mit 50 % Abdriftminderungsdüse
+80278	name	fr	Volvelds met 50% driftreductiedop	En plein sous carter avec buse de réduction de dérive 50 %
+80279	name	de	Volvelds met 75% driftreductiedop	Ganzflächig abgeschirmt mit 75 % Abdriftminderungsdüse
+80279	name	fr	Volvelds met 75% driftreductiedop	En plein sous carter avec buse de réduction de dérive 75 %
+80280	name	de	Volvelds met 90% driftreductiedop	Ganzflächig abgeschirmt mit 90 % Abdriftminderungsdüse
+80280	name	fr	Volvelds met 90% driftreductiedop	En plein sous carter avec buse de réduction de dérive 90 %
+80281	name	de	Volvelds met driftreductiedop	Abgeschirmtes Spritzgestänge mit Luftunterstützung
+80281	name	fr	Volvelds met driftreductiedop	Rampe sous carter avec assistance d'air
+80282	name	de	Volvelds met 95% driftreductie	Ganzflächig mit 95 % Abdriftminderung
+80282	name	fr	Volvelds met 95% driftreductie	En plein avec réduction de dérive 95 %
+80300	name	de	Spuiten in de rij	Spritzen in der Reihe
+80300	name	fr	Spuiten in de rij	Pulvérisation sur le rang
+80350	name	de	Rijenspuit luchtondersteund	Reihenspritze mit Luftunterstützung
+80350	name	fr	Rijenspuit luchtondersteund	Pulvérisation sur le rang avec assistance d'air
+80400	name	de	Kappenbespuiting (tussen rij)	Abgeschirmte Spritzung zwischen den Reihen
+80400	name	fr	Kappenbespuiting (tussen rij)	Pulvérisation sous cache entre les rangs
+80450	name	de	Overkapte spuitb. luchtondersteund	Abgeschirmtes Spritzgestänge mit Luftunterstützung
+80450	name	fr	Overkapte spuitb. luchtondersteund	Rampe sous carter avec assistance d'air
+80500	name	de	Schoffelen en rijenbespuiten	Hacken und Reihenspritzung
+80500	name	fr	Schoffelen en rijenbespuiten	Binage et pulvérisation sur le rang
+80506	name	de	Selecteren	Selektieren
+80506	name	fr	Selecteren	Sélection
+80510	name	de	Strokenspuiten	Spritzen in der Reihe
+80510	name	fr	Strokenspuiten	Pulvérisation sur le rang
+80600	name	de	Spuiten met vliegtuig	Spritzen mit Flugzeug
+80600	name	fr	Spuiten met vliegtuig	Pulvérisation par avion
+80650	name	de	Spuiten met helicopter	Spritzen mit Hubschrauber
+80650	name	fr	Spuiten met helicopter	Pulvérisation par hélicoptère
+80700	name	de	Chemische hak	Chemische Hacke
+80700	name	fr	Chemische hak	Binage chimique
+80702	name	de	Gewasbeschermen via fertigatie	Pflanzenschutz über Fertigation
+80702	name	fr	Gewasbeschermen via fertigatie	Protection des cultures par fertigation
+80800	name	de	Handmatig pleksgewijs spuiten	Punktuelles Spritzen von Hand
+80800	name	fr	Handmatig pleksgewijs spuiten	Pulvérisation localisée manuelle
+80801	name	de	Spuiten met spuitkar	Spritzen mit Spritzwagen
+80801	name	fr	Spuiten met spuitkar	Pulvérisation avec chariot
+80802	name	de	Spuiten met spuitboom	Spritzen mit Spritzgestänge
+80802	name	fr	Spuiten met spuitboom	Pulvérisation avec rampe
+80850	name	de	Spuiten met handgedragen spuitboom luchtondersteund	Spritzen mit handgetragenem Gestänge mit Luftunterstützung
+80850	name	fr	Spuiten met handgedragen spuitboom luchtondersteund	Pulvérisation avec rampe portée à la main avec assistance d'air
+80851	name	de	Knolbehandeling	Knollenbehandlung
+80851	name	fr	Knolbehandeling	Traitement des tubercules
+80900	name	de	Biologisch bestrijden	Biologische Bekämpfung
+80900	name	fr	Biologisch bestrijden	Lutte biologique
+81000	name	de	Mechanische bestrijden	Mechanische Bekämpfung
+81000	name	fr	Mechanische bestrijden	Lutte mécanique
+81100	name	de	Rijentoepassing granulaat	Granulat in der Reihe
+81100	name	fr	Rijentoepassing granulaat	Granulés sur le rang
+81150	name	de	Volvelds granulaat	Granulat ganzflächig
+81150	name	fr	Volvelds granulaat	Granulés en plein
+81200	name	de	Plaatsen lokaas	Köder auslegen
+81200	name	fr	Plaatsen lokaas	Pose d'appâts
+81300	name	de	Wieden	Jäten
+81300	name	fr	Wieden	Désherbage
+81400	name	de	Strokenroleg	Streifenrollegge
+81400	name	fr	Strokenroleg	Herse rotative en bandes
+81500	name	de	Strokenfrezen	Streifenfräsen
+81500	name	fr	Strokenfrezen	Fraisage en bandes
+81520	name	de	Bedden frezen	Beete fräsen
+81520	name	fr	Bedden frezen	Fraisage des planches
+81600	name	de	Strokenborstelen	Streifenbürsten
+81600	name	fr	Strokenborstelen	Brossage en bandes
+81700	name	de	Onkruidstrijkrol	Unkrautstreichwalze
+81700	name	fr	Onkruidstrijkrol	Rouleau humecteur
+81800	name	de	Machinaal pleksgewijs spuiten	Maschinelles punktuelles Spritzen
+81800	name	fr	Machinaal pleksgewijs spuiten	Pulvérisation localisée mécanique
+81900	name	de	Mollen bestrijden	Maulwurfbekämpfung
+81900	name	fr	Mollen bestrijden	Lutte contre les taupes
+82000	name	de	Slakkenkorrels strooien	Schneckenkorn streuen
+82000	name	fr	Slakkenkorrels strooien	Épandage de granulés anti-limaces
+82010	name	de	Strooien	Streuen
+82010	name	fr	Strooien	Épandage
+82020	name	de	Uithangen	Aufhängen
+82020	name	fr	Uithangen	Suspension
+82030	name	de	Plaatsen	Platzieren
+82030	name	fr	Plaatsen	Placement
+82040	name	de	Verdampen	Verdampfen
+82040	name	fr	Verdampen	Évaporation
+82050	name	de	Aangieten	Angießen
+82050	name	fr	Aangieten	Arrosage au pied
+82060	name	de	Druppelen gewasbeschermingsmiddel	Tropfen Pflanzenschutzmittel
+82060	name	fr	Druppelen gewasbeschermingsmiddel	Goutte-à-goutte de produit phytopharmaceutique
+82070	name	de	Foggen	Vernebeln
+82070	name	fr	Foggen	Nébulisation
+82072	name	de	LVM	LVM
+82072	name	fr	LVM	LVM
+82080	name	de	Insmeren	Einstreichen
+82080	name	fr	Insmeren	Badigeonnage
+82090	name	de	Onderdoor spuiten	Unterblattspritzung
+82090	name	fr	Onderdoor spuiten	Pulvérisation par dessous
+82100	name	de	Spuitbus	Spraydose
+82100	name	fr	Spuitbus	Bombe aérosol
+82110	name	de	Stuiven	Stäuben
+82110	name	fr	Stuiven	Poudrage
+82111	name	de	Blower-dwarsstroomspuiten	Gebläsespritze Querstrom
+82111	name	fr	Blower-dwarsstroomspuiten	Pulvérisateur à flux tangentiel
+82112	name	de	Blower-axiaalstroomspuiten	Gebläsespritze Axialstrom
+82112	name	fr	Blower-axiaalstroomspuiten	Pulvérisateur à flux axial
+82113	name	de	Wiedeggen	Schleppeggen
+82113	name	fr	Wiedeggen	Hersage à la herse traînée
+82114	name	de	Torsiewieden	Torsionshacken
+82114	name	fr	Torsiewieden	Désherbage par torsion
+82115	name	de	Vingerwieden	Fingerhacken
+82115	name	fr	Vingerwieden	Désherbage à doigts
+82116	name	de	Rotorwieden	Rotorhacken
+82116	name	fr	Rotorwieden	Désherbage rotatif
+82117	name	de	Wiedeggen met Treffler eg	Striegeln mit Treffler-Egge
+82117	name	fr	Wiedeggen met Treffler eg	Hersage avec herse étrille Treffler
+82118	name	de	Schoffelen in de rij (met plantherkenning)	Hacken in der Reihe (mit Pflanzenerkennung)
+82118	name	fr	Schoffelen in de rij (met plantherkenning)	Binage sur le rang (avec reconnaissance des plantes)
+82119	name	de	Schoffelen cameragestuurd	Kameragesteuertes Hacken
+82119	name	fr	Schoffelen cameragestuurd	Binage guidé par caméra
+82120	name	de	Schoffelen RTK-GPS gestuurd	RTK-GPS-gesteuertes Hacken
+82120	name	fr	Schoffelen RTK-GPS gestuurd	Binage guidé par RTK-GPS
+82121	name	de	Branden volvelds	Ganzflächig abflammen
+82121	name	fr	Branden volvelds	Désherbage thermique en plein
+82122	name	de	Branden in de rij	Abflammen in der Reihe
+82122	name	fr	Branden in de rij	Désherbage thermique sur le rang
+82123	name	de	Branden tussen de rij	Abflammen zwischen den Reihen
+82123	name	fr	Branden tussen de rij	Désherbage thermique entre les rangs
+82124	name	de	Thermisch volvelds	Thermisch ganzflächig
+82124	name	fr	Thermisch volvelds	Désherbage thermique en plein
+82125	name	de	Thermisch in de rij	Thermisch in der Reihe
+82125	name	fr	Thermisch in de rij	Désherbage thermique sur le rang
+82126	name	de	Thermisch tussen de rij	Thermisch zwischen den Reihen
+82126	name	fr	Thermisch tussen de rij	Désherbage thermique entre les rangs
+82127	name	de	Pnuematisch in de rij	Pneumatisch in der Reihe
+82127	name	fr	Pnuematisch in de rij	Désherbage pneumatique sur le rang
+82137	name	de	Onkruidrobot Chemisch	Unkrautroboter chemisch
+82137	name	fr	Onkruidrobot Chemisch	Robot de désherbage chimique
+82138	name	de	Onkruidrobot Mechanisch	Unkrautroboter mechanisch
+82138	name	fr	Onkruidrobot Mechanisch	Robot de désherbage mécanique
+82139	name	de	Onkruidrobot Thermisch	Unkrautroboter thermisch
+82139	name	fr	Onkruidrobot Thermisch	Robot de désherbage thermique
+82140	name	de	Onkruid (af)maaien	Unkraut mähen
+82140	name	fr	Onkruid (af)maaien	Fauchage des adventices
+82141	name	de	Staafwieden	Stabjäten
+82141	name	fr	Staafwieden	Désherbage à la tige
+82142	name	de	Onkruid trekken met de hand	Unkraut von Hand ziehen
+82142	name	fr	Onkruid trekken met de hand	Arrachage manuel des adventices
+82143	name	de	Onkruid trekken met machine	Unkraut maschinell ziehen
+82143	name	fr	Onkruid trekken met machine	Arrachage mécanique des adventices
+82145	name	de	Laser onkruid wieden	Laser-Unkrautbekämpfung
+82145	name	fr	Laser onkruid wieden	Désherbage au laser
+82146	name	de	Electrisch loofdoden	Elektrische Krautabtötung
+82146	name	fr	Electrisch loofdoden	Défanage électrique
+82147	name	de	Electrisch onkruid wieden	Elektrische Unkrautbekämpfung
+82147	name	fr	Electrisch onkruid wieden	Désherbage électrique
+82148	name	de	Dompelen	Tauchen
+82148	name	fr	Dompelen	Trempage
+82149	name	de	Douchen	Duschen
+82149	name	fr	Douchen	Douchage
+82150	name	de	Schuimen	Schäumen
+82150	name	fr	Schuimen	Moussage
+82151	name	de	Heetkoken	Heißkochen
+82151	name	fr	Heetkoken	Cuisson à chaud
+85000	name	de	Aanvoeren/transport	Produkt transportieren
+85000	name	fr	Aanvoeren/transport	Transport du produit
+89900	name	de	Overige gewasbeschermen	Sonstiger Pflanzenschutz
+89900	name	fr	Overige gewasbeschermen	Autres protections des cultures
+90000	name	de	Irrigeren/beregenen/bevloeien	Bewässern, Beregnen, Fluten
+90000	name	fr	Irrigeren/beregenen/bevloeien	Irrigation, aspersion, submersion
+90100	name	de	Beregenen met haspelinstallatie	Beregnen mit Schlauchtrommel
+90100	name	fr	Beregenen met haspelinstallatie	Aspersion par enrouleur
+90200	name	de	Bevloeien, vlak perceel	Fluten, ebene Parzelle
+90200	name	fr	Bevloeien, vlak perceel	Submersion, parcelle plane
+90201	name	de	Bevloeien, voren irigatie	Fluten, ebene Parzelle
+90201	name	fr	Bevloeien, voren irigatie	Submersion, parcelle plane
+90202	name	de	Bevloeien, stroken irrigatie	Fluten, ebene Parzelle
+90202	name	fr	Bevloeien, stroken irrigatie	Submersion, parcelle plane
+90300	name	de	Beregenen met buizeninstallatie	Beregnen mit Rohrberegnung
+90300	name	fr	Beregenen met buizeninstallatie	Aspersion par tuyaux
+90310	name	de	Aanregenen op rij	Anregnen in der Reihe
+90310	name	fr	Aanregenen op rij	Arrosage de démarrage sur le rang
+90320	name	de	Beregenen T-Tape	Beregnen mit T-Tape
+90320	name	fr	Beregenen T-Tape	Irrigation par T-Tape
+90400	name	de	Beregenen met beregeningsboom	Beregnen mit Beregnungsbalken
+90400	name	fr	Beregenen met beregeningsboom	Irrigation par rampe
+99900	name	de	Overige beregenen/bevloeien	Sonstiges Beregnen und Fluten
+99900	name	fr	Overige beregenen/bevloeien	Autres irrigations
+999999	name	de	Onbekend	Unbekannt
+999999	name	fr	Onbekend	Inconnu

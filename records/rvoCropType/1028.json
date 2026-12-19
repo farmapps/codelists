@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1028",
-    "name": "Lavas (Maggiplant), productie",
+    "name": "Lovage, production",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Lavas (Maggiplant), productie"
+      },
+      {
+        "lang": "de",
+        "name": "Liebstöckel, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Livèche, production"
       }
     ],
     "thirdPartyIds": [

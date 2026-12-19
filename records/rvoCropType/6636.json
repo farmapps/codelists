@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6636",
-    "name": "Naakte haver",
+    "name": "Naked oats",
     "added": "2021-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Naakte haver"
+      },
+      {
+        "lang": "de",
+        "name": "Nackthafer"
+      },
+      {
+        "lang": "fr",
+        "name": "Avoine nue"
       }
     ],
     "thirdPartyIds": [

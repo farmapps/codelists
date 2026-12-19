@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "326",
-    "name": "Overige-bezetting",
+    "name": "Other saturation",
     "added": "2015-04-08T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Overige-bezetting"
+      },
+      {
+        "lang": "de",
+        "name": "Sonstige Belegung"
+      },
+      {
+        "lang": "fr",
+        "name": "Autre saturation"
       }
     ],
     "thirdPartyIds": [

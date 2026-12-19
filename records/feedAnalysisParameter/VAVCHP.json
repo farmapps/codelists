@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAVCHP",
-    "name": "Vocht Parchim in Lds",
+    "name": "Moisture Parchim in air-dry matter",
     "added": "2015-12-05T00:00:00Z",
     "deleted": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vocht Parchim in Lds"
+      },
+      {
+        "lang": "de",
+        "name": "Feuchte Parchim in Lufttrockensubstanz"
+      },
+      {
+        "lang": "fr",
+        "name": "Humidité Parchim dans la matière sèche à l'air"
       }
     ],
     "thirdPartyIds": [

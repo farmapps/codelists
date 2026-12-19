@@ -8,6 +8,14 @@
       {
         "lang": "nl",
         "name": "graden Fahrenheit"
+      },
+      {
+        "lang": "de",
+        "name": "Grad Fahrenheit"
+      },
+      {
+        "lang": "fr",
+        "name": "degré Fahrenheit"
       }
     ],
     "thirdPartyIds": [

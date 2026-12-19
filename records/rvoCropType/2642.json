@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2642",
-    "name": "Bosje",
+    "name": "Copse",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bosje"
+      },
+      {
+        "lang": "de",
+        "name": "Wäldchen"
+      },
+      {
+        "lang": "fr",
+        "name": "Bosquet"
       }
     ],
     "thirdPartyIds": [

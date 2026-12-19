@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1088",
-    "name": "Sierconiferen, pot- en containerveld",
+    "name": "Ornamental conifers, pot and container field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Sierconiferen, pot- en containerveld"
+      },
+      {
+        "lang": "de",
+        "name": "Zierkoniferen, Topf- und Containerfläche"
+      },
+      {
+        "lang": "fr",
+        "name": "Conifères d'ornement, culture en pots et conteneurs"
       }
     ],
     "thirdPartyIds": [

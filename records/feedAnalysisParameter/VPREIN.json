@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPREIN",
-    "name": "RE totaal product",
+    "name": "CP total product",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "RE totaal product"
+      },
+      {
+        "lang": "de",
+        "name": "Rp gesamt Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "MAT totales produit"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860624",
-    "name": "Gewashoogte groenbemester",
+    "name": "Green manure crop height",
     "added": "2025-07-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gewashoogte groenbemester"
+      },
+      {
+        "lang": "de",
+        "name": "Bestandeshöhe der Gründüngung"
+      },
+      {
+        "lang": "fr",
+        "name": "Hauteur de l'engrais vert"
       }
     ],
     "thirdPartyIds": [

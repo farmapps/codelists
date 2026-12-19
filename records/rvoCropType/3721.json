@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3721",
-    "name": "Faunaranden, bouwland",
+    "name": "Wildlife margins, arable land",
     "added": "2011-01-01T00:00:00Z",
     "deleted": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Faunaranden, bouwland"
+      },
+      {
+        "lang": "de",
+        "name": "Faunaränder, Ackerland"
+      },
+      {
+        "lang": "fr",
+        "name": "Bandes faunistiques, terres arables"
       }
     ],
     "thirdPartyIds": [

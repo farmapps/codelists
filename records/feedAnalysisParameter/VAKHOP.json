@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAKHOP",
-    "name": "Oplosbare koolhydraten NIRS",
+    "name": "Soluble carbohydrates NIRS",
     "added": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Oplosbare koolhydraten NIRS"
+      },
+      {
+        "lang": "de",
+        "name": "Lösliche Kohlenhydrate NIRS"
+      },
+      {
+        "lang": "fr",
+        "name": "Glucides solubles NIRS"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1010",
-    "name": "Sierui, overige bloemkwekerijgewassen",
+    "name": "Ornamental onion, other floriculture crops",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Sierui, overige bloemkwekerijgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Zierlauch, sonstige Blumenkulturen"
+      },
+      {
+        "lang": "fr",
+        "name": "Ail d'ornement, autres cultures florales"
       }
     ],
     "thirdPartyIds": [

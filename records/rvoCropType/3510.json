@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3510",
-    "name": "Boekweit",
+    "name": "Buckwheat",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Boekweit"
+      },
+      {
+        "lang": "de",
+        "name": "Buchweizen"
+      },
+      {
+        "lang": "fr",
+        "name": "Sarrasin"
       }
     ],
     "thirdPartyIds": [

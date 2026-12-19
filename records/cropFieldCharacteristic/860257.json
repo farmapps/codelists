@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860257",
-    "name": "Merk en type frees",
+    "name": "Make and type of rotary cultivator",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Merk en type frees"
+      },
+      {
+        "lang": "de",
+        "name": "Marke und Typ der Fräse"
+      },
+      {
+        "lang": "fr",
+        "name": "Marque et type de fraise"
       }
     ],
     "thirdPartyIds": [

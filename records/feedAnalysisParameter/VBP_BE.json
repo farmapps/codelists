@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBP_BE",
-    "name": "Beschikbaar fosfor berekend",
+    "name": "Available phosphorus calculated",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Beschikbaar fosfor berekend"
+      },
+      {
+        "lang": "de",
+        "name": "Verfügbarer Phosphor berechnet"
+      },
+      {
+        "lang": "fr",
+        "name": "Phosphore disponible calculé"
       }
     ],
     "thirdPartyIds": [

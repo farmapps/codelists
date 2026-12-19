@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860215",
-    "name": "Aantal jaar pootgoed vermeerderd",
+    "name": "Number of years seed potatoes propagated",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantal jaar pootgoed vermeerderd"
+      },
+      {
+        "lang": "de",
+        "name": "Anzahl Jahre Pflanzgut vermehrt"
+      },
+      {
+        "lang": "fr",
+        "name": "Nombre d'années de multiplication des plants"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VANO3N2",
-    "name": "Nitraatstikstof (mg/kg)",
+    "name": "Nitrate nitrogen (mg/kg)",
     "added": "2026-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Nitraatstikstof (mg/kg)"
+      },
+      {
+        "lang": "de",
+        "name": "Nitratstickstoff (mg/kg)"
+      },
+      {
+        "lang": "fr",
+        "name": "Azote nitrique (mg/kg)"
       }
     ],
     "thirdPartyIds": [

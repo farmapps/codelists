@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBLUTM",
-    "name": "Kuilkenner: Lutumgehalte grond",
+    "name": "Kuilkenner: Soil clay content",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kuilkenner: Lutumgehalte grond"
+      },
+      {
+        "lang": "de",
+        "name": "Kuilkenner: Tongehalt des Bodens"
+      },
+      {
+        "lang": "fr",
+        "name": "Kuilkenner: Teneur en argile du sol"
       }
     ],
     "thirdPartyIds": [

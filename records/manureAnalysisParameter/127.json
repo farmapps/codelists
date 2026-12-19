@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "127",
-    "name": "Zwavel (SO3)",
+    "name": "Sulphur (SO3)",
     "added": "2021-02-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zwavel (SO3)"
+      },
+      {
+        "lang": "de",
+        "name": "Schwefel (SO3)"
+      },
+      {
+        "lang": "fr",
+        "name": "Soufre (SO3)"
       }
     ],
     "thirdPartyIds": [

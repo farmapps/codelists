@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860402",
-    "name": "Datum pootgoed uit bewaring",
+    "name": "Date seed potatoes out of storage",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Datum pootgoed uit bewaring"
+      },
+      {
+        "lang": "de",
+        "name": "Datum Pflanzgut aus dem Lager"
+      },
+      {
+        "lang": "fr",
+        "name": "Date de sortie de stockage des plants"
       }
     ],
     "thirdPartyIds": [

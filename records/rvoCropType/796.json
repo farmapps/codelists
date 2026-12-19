@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "796",
-    "name": "Kerstbomen",
+    "name": "Christmas trees",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kerstbomen"
+      },
+      {
+        "lang": "de",
+        "name": "Weihnachtsbäume"
+      },
+      {
+        "lang": "fr",
+        "name": "Sapins de Noël"
       }
     ],
     "thirdPartyIds": [

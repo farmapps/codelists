@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBAPDN",
-    "name": "APDN Zwi Algemeen",
+    "name": "APDN CH general",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "APDN Zwi Algemeen"
+      },
+      {
+        "lang": "de",
+        "name": "APDN CH allgemein"
+      },
+      {
+        "lang": "fr",
+        "name": "APDN CH général"
       }
     ],
     "thirdPartyIds": [

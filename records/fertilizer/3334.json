@@ -3,12 +3,23 @@
   "listEntry": {
     "entryId": "3334",
     "name": "Calf manure, processed",
+    "description": "Source: Eurofins Agro",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kalvergier (bewerkt)",
         "description": "Bron: Eurofins Agro"
+      },
+      {
+        "lang": "de",
+        "name": "Kälbermist, verarbeitet",
+        "description": "Quelle: Eurofins Agro"
+      },
+      {
+        "lang": "fr",
+        "name": "Fumier de veaux, transformé",
+        "description": "Source : Eurofins Agro"
       }
     ],
     "thirdPartyIds": [

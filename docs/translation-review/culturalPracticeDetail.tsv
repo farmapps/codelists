@@ -1,0 +1,149 @@
+key	field	lang	source (nl)	generated
+1001	name	de	Klimaatbeheersing	Klimasteuerung
+1001	name	fr	Klimaatbeheersing	Contrôle du climat
+1002	name	de	Opwarmen	Erwärmen
+1002	name	fr	Opwarmen	Réchauffage
+1003	name	de	Drogen	Trocknen
+1003	name	fr	Drogen	Séchage
+1004	name	de	Koelen	Kühlen
+1004	name	fr	Koelen	Refroidissement
+1005	name	de	Gassen	Begasen
+1005	name	fr	Gassen	Fumigation
+1006	name	de	Bemonsteren op nematoden	Probenahme auf Nematoden
+1006	name	fr	Bemonsteren op nematoden	Échantillonnage des nématodes
+1007	name	de	Chemische bemonstering bodem	Chemische Bodenprobenahme
+1007	name	fr	Chemische bemonstering bodem	Échantillonnage chimique du sol
+101	name	de	Diepploegen	Tiefpflügen
+101	name	fr	Diepploegen	Labour profond
+102	name	de	Woelen	Lockern
+102	name	fr	Woelen	Décompactage
+103	name	de	Draineren	Dränieren
+103	name	fr	Draineren	Drainage
+104	name	de	Egaliseren	Planieren
+104	name	fr	Egaliseren	Nivellement
+105	name	de	Profielverbeteren bodem	Bodenprofilverbesserung
+105	name	fr	Profielverbeteren bodem	Amélioration du profil du sol
+1201	name	de	Waarnemen op afstand	Fernerkundung
+1201	name	fr	Waarnemen op afstand	Télédétection
+1202	name	de	Planten tellen	Pflanzen zählen
+1202	name	fr	Planten tellen	Comptage des plantes
+1203	name	de	Insecten vangen	Insektenfang
+1203	name	fr	Insecten vangen	Piégeage des insectes
+1204	name	de	Waarnemen weer	Wetterbeobachtung
+1204	name	fr	Waarnemen weer	Observation météorologique
+1205	name	de	Waarnemen onkruid	Unkrautbeobachtung
+1205	name	fr	Waarnemen onkruid	Observation des adventices
+1206	name	de	Waarnemen siekten en plagen	Beobachtung von Krankheiten und Schädlingen
+1206	name	fr	Waarnemen siekten en plagen	Observation des maladies et ravageurs
+1301	name	de	Greppelfrezen	Grüppenfräsen
+1301	name	fr	Greppelfrezen	Creusement de rigoles
+1302	name	de	Drains doorspuiten	Dränagen spülen
+1302	name	fr	Drains doorspuiten	Curage des drains
+1303	name	de	Sloten schonmaken	Gräben reinigen
+1303	name	fr	Sloten schonmaken	Nettoyage des fossés
+1304	name	de	Onderhouden talud	Böschungspflege
+1304	name	fr	Onderhouden talud	Entretien des talus
+1305	name	de	Maaikorven, baggeren	Mähkorbräumen, Ausbaggern
+1305	name	fr	Maaikorven, baggeren	Faucardage, dragage
+1306	name	de	Afrasteren	Einzäunen
+1306	name	fr	Afrasteren	Clôture
+1401	name	de	Onderhoud gebouwen	Gebäudewartung
+1401	name	fr	Onderhoud gebouwen	Entretien des bâtiments
+1402	name	de	Onderhoud machines	Maschinenwartung
+1402	name	fr	Onderhoud machines	Entretien des machines
+1403	name	de	Boekhouden	Buchhaltung
+1403	name	fr	Boekhouden	Comptabilité
+1404	name	de	Plannen	Planen
+1404	name	fr	Plannen	Planification
+1405	name	de	Evalueren	Auswerten
+1405	name	fr	Evalueren	Évaluation
+201	name	de	Grondbewerken	Stoppelbearbeitung
+201	name	fr	Grondbewerken	Déchaumage
+202	name	de	Grondbewerken	Grundbodenbearbeitung
+202	name	fr	Grondbewerken	Travail du sol principal
+203	name	de	Woelen	Untergrundlockerung
+203	name	fr	Woelen	Sous-solage
+204	name	de	Zaaibedbereiding	Saatbettbereitung
+204	name	fr	Zaaibedbereiding	Préparation du lit de semence
+205	name	de	Mulchen	Mulchen
+205	name	fr	Mulchen	Paillage
+206	name	de	Rijwoelen	Streifenbearbeitung
+206	name	fr	Rijwoelen	Travail du sol en bandes
+207	name	de	Aandrukken	Andrücken
+207	name	fr	Aandrukken	Rappuyage
+301	name	de	Zaaien, poten, planten	Säen, Legen, Pflanzen
+301	name	fr	Zaaien, poten, planten	Semis et plantation
+401	name	de	Mechanische onkruidbestrijding	Mechanische Unkrautbekämpfung
+401	name	fr	Mechanische onkruidbestrijding	Désherbage mécanique
+402	name	de	Chemische onkruidbestrijding	Chemische Unkrautbekämpfung
+402	name	fr	Chemische onkruidbestrijding	Désherbage chimique
+403	name	de	Nematode bestrijden	Nematodenbekämpfung
+403	name	fr	Nematode bestrijden	Lutte contre les nématodes
+404	name	de	Plaagbestrijden	Schädlingsbekämpfung
+404	name	fr	Plaagbestrijden	Lutte contre les ravageurs
+405	name	de	Ziekte bestrijding	Krankheitsbekämpfung
+405	name	fr	Ziekte bestrijding	Lutte contre les maladies
+501	name	de	Dunnen	Vereinzeln
+501	name	fr	Dunnen	Éclaircissage
+502	name	de	Aanaarden	Anhäufeln
+502	name	fr	Aanaarden	Buttage
+503	name	de	Groeireguleren	Wachstumsregulierung
+503	name	fr	Groeireguleren	Régulation de la croissance
+504	name	de	Loofdoden	Krautabtötung
+504	name	fr	Loofdoden	Défanage
+601	name	de	Bemesten	Düngen
+601	name	fr	Bemesten	Fertilisation
+602	name	de	Organisch bemesten	Organisch düngen
+602	name	fr	Organisch bemesten	Fertilisation organique
+701	name	de	Beregenen	Beregnen
+701	name	fr	Beregenen	Aspersion
+702	name	de	Watergeven/bevloeien	Bewässern, Fluten
+702	name	fr	Watergeven/bevloeien	Arrosage, irrigation par submersion
+711	name	de	Bestuiven	Bestäuben
+711	name	fr	Bestuiven	Pollinisation
+801	name	de	Maaien	Mähen
+801	name	fr	Maaien	Fauchage
+802	name	de	Hakselen	Häckseln
+802	name	fr	Hakselen	Hachage
+803	name	de	Kneuzen	Quetschen
+803	name	fr	Kneuzen	Conditionnement (écrasement)
+804	name	de	Grasschudden	Zetten, Wenden
+804	name	fr	Grasschudden	Fanage
+805	name	de	Wiersen	Schwaden
+805	name	fr	Wiersen	Andainage
+806	name	de	Persen	Pressen
+806	name	fr	Persen	Pressage
+807	name	de	Maaidoorsen	Mähdreschen
+807	name	fr	Maaidoorsen	Moissonnage-battage
+808	name	de	Loofverwijderen	Krautentfernung
+808	name	fr	Loofverwijderen	Enlèvement mécanique du feuillage
+809	name	de	Rooien	Roden
+809	name	fr	Rooien	Arrachage
+810	name	de	Geoogst product laden	Erntegut laden
+810	name	fr	Geoogst product laden	Chargement du produit récolté
+901	name	de	Verplaatsen product	Produkt transportieren
+901	name	fr	Verplaatsen product	Transport du produit
+902	name	de	Snijden	Schneiden
+902	name	fr	Snijden	Coupe
+903	name	de	Ontsmetten	Desinfizieren
+903	name	fr	Ontsmetten	Désinfection
+904	name	de	Lossen product	Produkt abladen
+904	name	fr	Lossen product	Déchargement du produit
+905	name	de	Verdelen en vastrijden	Verteilen und Festfahren
+905	name	fr	Verdelen en vastrijden	Répartition et tassement
+906	name	de	Samenpersen bij opslaan	Verdichten beim Einlagern
+906	name	fr	Samenpersen bij opslaan	Compactage lors du stockage
+907	name	de	Afdekken opslag	Lager abdecken
+907	name	fr	Afdekken opslag	Couverture du stockage
+908	name	de	Herverpakken	Umpacken
+908	name	fr	Herverpakken	Reconditionnement
+909	name	de	Sorteren	Sortieren
+909	name	fr	Sorteren	Calibrage
+910	name	de	Sorteren	Sortieren
+910	name	fr	Sorteren	Tri
+911	name	de	Bemonsteren	Probenahme
+911	name	fr	Bemonsteren	Échantillonnage
+912	name	de	Afleveren uit opslag	Auslagern
+912	name	fr	Afleveren uit opslag	Déstockage
+913	name	de	Nat maken	Befeuchten
+913	name	fr	Nat maken	Humidification

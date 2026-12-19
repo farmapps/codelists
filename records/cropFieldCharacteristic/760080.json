@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "760080",
-    "name": "Afstand in de rij",
+    "name": "Distance in the row",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Afstand in de rij"
+      },
+      {
+        "lang": "de",
+        "name": "Abstand in der Reihe"
+      },
+      {
+        "lang": "fr",
+        "name": "Distance sur le rang"
       }
     ],
     "thirdPartyIds": [

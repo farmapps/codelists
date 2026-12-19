@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.allocationType",
   "listEntry": {
     "entryId": "ADDITIVE",
-    "name": "Toevoeging, hulpstof",
+    "name": "Additive, auxiliary substance",
     "added": "2013-09-27T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Toevoeging, hulpstof"
+      },
+      {
+        "lang": "de",
+        "name": "Zusatz, Hilfsstoff"
+      },
+      {
+        "lang": "fr",
+        "name": "Additif, auxiliaire"
       }
     ],
     "thirdPartyIds": [

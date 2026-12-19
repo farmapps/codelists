@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2700",
-    "name": "Aardbeien open grond, vermeerdering",
+    "name": "Strawberries open field, propagation",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aardbeien open grond, vermeerdering"
+      },
+      {
+        "lang": "de",
+        "name": "Erdbeeren Freiland, Vermehrung"
+      },
+      {
+        "lang": "fr",
+        "name": "Fraises plein champ, multiplication"
       }
     ],
     "thirdPartyIds": [

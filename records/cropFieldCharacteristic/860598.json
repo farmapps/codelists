@@ -8,6 +8,14 @@
       {
         "lang": "nl",
         "name": "Temperatuur"
+      },
+      {
+        "lang": "de",
+        "name": "Lufttemperatur"
+      },
+      {
+        "lang": "fr",
+        "name": "Température de l'air"
       }
     ],
     "thirdPartyIds": [

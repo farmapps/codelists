@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VFDSZ",
-    "name": "Den rund: Torstof/FE excl. Zand",
+    "name": "DK cattle: Dry matter/FE excl. sand",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Den rund: Torstof/FE excl. Zand"
+      },
+      {
+        "lang": "de",
+        "name": "DK Rind: Trockensubstanz/FE ohne Sand"
+      },
+      {
+        "lang": "fr",
+        "name": "DK bovins: Matière sèche/FE hors sable"
       }
     ],
     "thirdPartyIds": [

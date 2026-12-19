@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNAT2",
-    "name": "NorFor:AATp 20 kg ds",
+    "name": "NorFor: AATp 20 kg DM",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NorFor:AATp 20 kg ds"
+      },
+      {
+        "lang": "de",
+        "name": "NorFor: AATp 20 kg TS"
+      },
+      {
+        "lang": "fr",
+        "name": "NorFor: AATp 20 kg MS"
       }
     ],
     "thirdPartyIds": [

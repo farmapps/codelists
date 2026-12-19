@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "P2O5-citric-acid",
-    "name": "P2O5-oplosbaar in 2% citroenzuur",
+    "name": "P2O5-soluble in 2% citric acid",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "P2O5-oplosbaar in 2% citroenzuur"
+      },
+      {
+        "lang": "de",
+        "name": "P2O5-löslich in 2 % Zitronensäure"
+      },
+      {
+        "lang": "fr",
+        "name": "P2O5 soluble dans l'acide citrique à 2 %"
       }
     ],
     "thirdPartyIds": [

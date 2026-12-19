@@ -146,6 +146,7 @@
   },
   "CL015": {
    "lexicon": "fieldPhase",
+   "source": "records",
    "title": "Field phase",
    "file": "CL015.FasePerceel.v2015p02.xlsx",
    "columns": {
@@ -169,6 +170,7 @@
   },
   "CL017": {
    "lexicon": "irrigationWaterSource",
+   "source": "records",
    "title": "Irrigation water source",
    "file": "CL017.HerkomstWater.v2015p01.xlsx",
    "columns": {
@@ -180,6 +182,7 @@
   },
   "CL018": {
    "lexicon": "operationMainCategory",
+   "source": "records",
    "title": "Operation main category",
    "file": "CL018.BewerkingHoofdcategorie.v2015p01.xlsx",
    "columns": {
@@ -202,6 +205,7 @@
   },
   "CL020": {
    "lexicon": "unit",
+   "source": "records",
    "title": "Unit of measurement",
    "file": "CL020.UnitsOfMeasurement.v2025p03.xlsx",
    "fixup": "cl020",
@@ -437,6 +441,7 @@
   },
   "CL021": {
    "lexicon": "soilType",
+   "source": "records",
    "title": "Soil type (soil analysis)",
    "file": "CL021.Grondsoort.v2015p01.xlsx",
    "columns": {
@@ -448,6 +453,7 @@
   },
   "CL022": {
    "lexicon": "fertilizer",
+   "source": "records",
    "title": "Fertilizer",
    "file": "CL022.Meststoffen.v2026p12.xlsx",
    "columns": {
@@ -646,6 +652,7 @@
   },
   "CL035": {
    "lexicon": "soilChemicalParameter",
+   "source": "records",
    "title": "Soil chemical analysis parameter",
    "file": "CL035.SoilChemicalParameters.v2026p02.xlsx",
    "listid_also": [
@@ -863,6 +870,7 @@
   },
   "CL074": {
    "lexicon": "soilBiologicalParameter",
+   "source": "records",
    "title": "Soil biological analysis parameter",
    "file": "CL074.SoilBiologicalParameters_Eurofins_Agro.v2020p01.xlsx",
    "sheet": "vertaal dx akkerweb",
@@ -963,6 +971,7 @@
   },
   "CL104": {
    "lexicon": "greenManure",
+   "source": "records",
    "title": "Green manure",
    "file": "CL104.Groenbemester.v2025p01.xlsx",
    "columns": {
@@ -976,6 +985,7 @@
   },
   "CL127": {
    "lexicon": "operationType",
+   "source": "records",
    "title": "Operation type",
    "file": "CL127.SoortBewerking.v2026p04.xlsx",
    "header_row": 5,
@@ -1094,6 +1104,7 @@
   },
   "CL232": {
    "lexicon": "cropVariety",
+   "source": "records",
    "title": "Crop variety",
    "file": "CL232.Rassenlijst EDI-Crop.v2026p14.xlsx",
    "columns": {
@@ -1140,6 +1151,7 @@
   },
   "CL251": {
    "lexicon": "cropProductionPurpose",
+   "source": "records",
    "title": "Crop production purpose",
    "file": "CL251.Teeltdoelen.v2024p03.xlsx",
    "sheet": "Teeltdoelen",
@@ -1203,6 +1215,7 @@
   },
   "CL256": {
    "lexicon": "operationStatus",
+   "source": "records",
    "title": "Operation status",
    "file": "CL256.StatusBewerking.v2018p01.xlsx",
    "columns": {
@@ -1237,6 +1250,7 @@
   },
   "CL259": {
    "lexicon": "cultivationGroup",
+   "source": "records",
    "title": "Cultivation group",
    "file": "CL259.Teeltgroep.v2023p01.xlsx",
    "columns": {
@@ -1277,6 +1291,7 @@
   },
   "CL263": {
    "lexicon": "cropType",
+   "source": "records",
    "title": "Crop type",
    "file": "CL263.Crop types.v2026p02.xlsx",
    "extra": {
@@ -1302,6 +1317,7 @@
   },
   "CL264": {
    "lexicon": "cropTypeVariety",
+   "source": "records",
    "title": "Crop type and variety",
    "file": "CL264.GewassenRassen.v2026p14.xlsx",
    "integer_key": [["Code gewas (EDI-Teelt), CL263", 7], ["Code ras (EDI-Teelt), CL232", 5]],
@@ -1329,6 +1345,7 @@
   },
   "CL265": {
    "lexicon": "cropFieldCharacteristic",
+   "source": "records",
    "title": "Crop field, operation and allocation characteristic",
    "file": "CL265.CropFieldCharacteristics_TreatmentCharacteristics.v2026p02.xlsx",
    "columns": {
@@ -1386,6 +1403,7 @@
   },
   "CL271": {
    "lexicon": "allocationType",
+   "source": "records",
    "title": "Allocation type",
    "file": "CL271.AllocationTypeCode.v2024p01.xlsx",
    "columns": {
@@ -1466,6 +1484,7 @@
   },
   "CL291": {
    "lexicon": "culturalPractice",
+   "source": "records",
    "title": "Cultural practice (level 1)",
    "file": "CL291.CulturalPractice.v2015p01.xlsx",
    "header_row": 5,
@@ -1479,6 +1498,7 @@
   },
   "CL292": {
    "lexicon": "operationTechnique",
+   "source": "records",
    "title": "Operation technique",
    "file": "CL292.OperationTechnique.v2020p01.xlsx",
    "header_row": 4,
@@ -1492,6 +1512,7 @@
   },
   "CL293": {
    "lexicon": "culturalPracticeDetail",
+   "source": "records",
    "title": "Cultural practice (level 2)",
    "file": "CL293.CulturalPractisce, CL292.OperationTechnique.v2016p01.xlsx",
    "header_row": 5,
@@ -1614,6 +1635,7 @@
   },
   "CL363": {
    "lexicon": "nutrient",
+   "source": "records",
    "title": "Nutrient",
    "file": "CL363.Nutrienten.v2022p01.xlsx",
    "manual_lexicon": true,
@@ -1924,6 +1946,7 @@
   },
   "CL404": {
    "lexicon": "feedAnalysisParameter",
+   "source": "records",
    "title": "Feed, silage and crop analysis parameter",
    "file": "CL404.ParametersVoerKuilGewasOnderzoek.v2026p02.xlsx",
    "extra": {
@@ -1944,6 +1967,7 @@
   },
   "CL405": {
    "lexicon": "soilTextureClass",
+   "source": "records",
    "title": "Soil texture class",
    "file": "CL405.Grondsoorten.v2023p02.xlsx",
    "columns": {
@@ -2015,6 +2039,7 @@
   },
   "CL411": {
    "lexicon": "rvoCropType",
+   "source": "records",
    "title": "Crop type (RVO)",
    "file": "CL411.CropTypeCode RVO.v2025.p01.xlsx",
    "columns": {
@@ -2026,6 +2051,7 @@
   },
   "CL412": {
    "lexicon": "rvoUseTitle",
+   "source": "records",
    "title": "Use title (RVO)",
    "file": "CL412.Gebruikstitel_RVO.v2015p01.xlsx",
    "columns": {
@@ -2159,6 +2185,7 @@
   },
   "CL445": {
    "lexicon": "manureAnalysisParameter",
+   "source": "records",
    "title": "Manure analysis parameter",
    "file": "CL445.ParametersMestonderzoek.v2021p02.xlsx",
    "extra": {
@@ -3096,6 +3123,7 @@
   },
   "CL888": {
    "lexicon": "fieldUse",
+   "source": "records",
    "title": "Field use",
    "file": "CL888.FieldUseCode.v2024p01.xlsx",
    "columns": {
@@ -3161,6 +3189,7 @@
   },
   "CL961": {
    "lexicon": "rvoCropCategory",
+   "source": "records",
    "title": "Crop category (RVO)",
    "file": "CL961.GewasCategorie_RVO_PDOK_BRP.v202601.xlsx",
    "columns": {

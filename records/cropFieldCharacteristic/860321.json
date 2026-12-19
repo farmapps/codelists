@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860321",
-    "name": "Gemiddeld onderwatergewicht",
+    "name": "Average underwater weight",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gemiddeld onderwatergewicht"
+      },
+      {
+        "lang": "de",
+        "name": "Durchschnittliches Unterwassergewicht"
+      },
+      {
+        "lang": "fr",
+        "name": "Poids sous l'eau moyen"
       }
     ],
     "thirdPartyIds": [

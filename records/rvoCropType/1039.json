@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1039",
-    "name": "Chrysant, overige bloemkwekerijgewassen",
+    "name": "Chrysanthemum, other floriculture crops",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Chrysant, overige bloemkwekerijgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Chrysantheme, sonstige Blumenkulturen"
+      },
+      {
+        "lang": "fr",
+        "name": "Chrysanthème, autres cultures florales"
       }
     ],
     "thirdPartyIds": [

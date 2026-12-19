@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "163",
-    "name": "Kleur-zwart",
+    "name": "Colour black",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kleur-zwart"
+      },
+      {
+        "lang": "de",
+        "name": "Farbe Schwarz"
       },
       {
         "lang": "fr",

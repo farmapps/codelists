@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "308",
-    "name": "Erwten (droog te oogsten)",
+    "name": "Peas (harvested dry)",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Erwten (droog te oogsten)"
+      },
+      {
+        "lang": "de",
+        "name": "Erbsen (trocken zu ernten)"
+      },
+      {
+        "lang": "fr",
+        "name": "Pois (récoltés secs)"
       }
     ],
     "thirdPartyIds": [

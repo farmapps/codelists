@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "168",
-    "name": "Parijse wortelen",
+    "name": "Paris carrots",
     "added": "2012-11-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Parijse wortelen"
+      },
+      {
+        "lang": "de",
+        "name": "Pariser Karotten"
+      },
+      {
+        "lang": "fr",
+        "name": "Carottes de Paris"
       }
     ],
     "thirdPartyIds": [

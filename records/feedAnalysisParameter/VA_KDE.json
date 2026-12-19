@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VA_KDE",
-    "name": "BLGG kdRE (meting)",
+    "name": "BLGG kdRE (measurement)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "BLGG kdRE (meting)"
+      },
+      {
+        "lang": "de",
+        "name": "BLGG kdRE (Messung)"
+      },
+      {
+        "lang": "fr",
+        "name": "BLGG kdRE (mesure)"
       }
     ],
     "thirdPartyIds": [

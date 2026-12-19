@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2750",
-    "name": "Prei, zaden en opkweekmateriaal",
+    "name": "Leek, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "deleted": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Prei, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Porree, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Poireau, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

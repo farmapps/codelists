@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "760866",
-    "name": "Afstand tussen de rijen",
+    "name": "Row spacing",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Afstand tussen de rijen"
+      },
+      {
+        "lang": "de",
+        "name": "Reihenabstand"
+      },
+      {
+        "lang": "fr",
+        "name": "Écartement entre rangs"
       }
     ],
     "thirdPartyIds": [

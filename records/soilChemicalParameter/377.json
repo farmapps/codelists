@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "377",
-    "name": "Verslemping",
+    "name": "Slaking",
     "added": "2020-07-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Verslemping"
+      },
+      {
+        "lang": "de",
+        "name": "Verschlämmung"
+      },
+      {
+        "lang": "fr",
+        "name": "Battance"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "167",
-    "name": "Peen-bospeen",
+    "name": "Carrot, bunched carrots",
     "added": "2012-11-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Peen-bospeen"
+      },
+      {
+        "lang": "de",
+        "name": "Möhre, Bundmöhren"
       },
       {
         "lang": "fr",

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "380",
-    "name": "Vochthoudend vermogen",
+    "name": "Water holding capacity",
     "added": "2020-10-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vochthoudend vermogen"
+      },
+      {
+        "lang": "de",
+        "name": "Wasserhaltevermögen"
+      },
+      {
+        "lang": "fr",
+        "name": "Capacité de rétention d'eau"
       }
     ],
     "thirdPartyIds": [

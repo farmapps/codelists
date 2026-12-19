@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBTOTZ",
-    "name": "Kuilkenner: totaal zuren (berekend)",
+    "name": "Kuilkenner: total acids (calculated)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kuilkenner: totaal zuren (berekend)"
+      },
+      {
+        "lang": "de",
+        "name": "Kuilkenner: Gesamtsäuren (berechnet)"
+      },
+      {
+        "lang": "fr",
+        "name": "Kuilkenner: acides totaux (calculés)"
       }
     ],
     "thirdPartyIds": [

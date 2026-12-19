@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VLCO",
-    "name": "NorFor: Co lds (mg)",
+    "name": "NorFor: Co air-dry (mg)",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NorFor: Co lds (mg)"
+      },
+      {
+        "lang": "de",
+        "name": "NorFor: Co lufttrocken (mg)"
+      },
+      {
+        "lang": "fr",
+        "name": "NorFor: Co MS à l'air (mg)"
       }
     ],
     "thirdPartyIds": [

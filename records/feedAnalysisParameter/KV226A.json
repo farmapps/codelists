@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KV226A",
-    "name": "C22:6 Docosahexeenzr c4",
+    "name": "C22:6 Docosahexaenoic acid c4",
     "added": "2015-12-05T00:00:00Z",
     "deleted": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C22:6 Docosahexeenzr c4"
+      },
+      {
+        "lang": "de",
+        "name": "C22:6 Docosahexaensäure c4"
+      },
+      {
+        "lang": "fr",
+        "name": "C22:6 Acide docosahexaénoïque c4"
       }
     ],
     "thirdPartyIds": [

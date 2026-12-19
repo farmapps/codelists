@@ -3,11 +3,22 @@
   "listEntry": {
     "entryId": "7455",
     "name": "Potassium chloride, liquid",
+    "description": "Royal Brinkman",
     "added": "2020-06-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kaliumchloride vlb.",
+        "description": "Royal Brinkman"
+      },
+      {
+        "lang": "de",
+        "name": "Kaliumchlorid, flüssig",
+        "description": "Royal Brinkman"
+      },
+      {
+        "lang": "fr",
+        "name": "Chlorure de potassium liquide",
         "description": "Royal Brinkman"
       }
     ],

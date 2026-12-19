@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNELF",
-    "name": "Fra rund: NEL",
+    "name": "FR cattle: NEL",
     "added": "2016-03-01T00:00:00Z",
     "deleted": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fra rund: NEL"
+      },
+      {
+        "lang": "de",
+        "name": "FR Rind: NEL"
+      },
+      {
+        "lang": "fr",
+        "name": "FR bovins: NEL"
       }
     ],
     "thirdPartyIds": [

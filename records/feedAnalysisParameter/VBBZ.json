@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBZ",
-    "name": "Boterzuur (berekend)",
+    "name": "Butyric acid (calculated)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Boterzuur (berekend)"
+      },
+      {
+        "lang": "de",
+        "name": "Buttersäure (berechnet)"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide butyrique (calculé)"
       }
     ],
     "thirdPartyIds": [

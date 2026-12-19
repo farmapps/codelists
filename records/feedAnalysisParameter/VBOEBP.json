@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBOEBP",
-    "name": "Ned rund: Onbestendig Eiwit balans Blgg2007",
+    "name": "NL cattle: Rumen degradable protein balance Blgg2007",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: Onbestendig Eiwit balans Blgg2007"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: Bilanz pansenabbaubares Protein Blgg2007"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: Bilan protéines dégradables Blgg2007"
       }
     ],
     "thirdPartyIds": [

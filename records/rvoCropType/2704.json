@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2704",
-    "name": "Aardbeien op stellingen, vermeerdering",
+    "name": "Strawberries on benches, propagation",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aardbeien op stellingen, vermeerdering"
+      },
+      {
+        "lang": "de",
+        "name": "Erdbeeren auf Stellagen, Vermehrung"
+      },
+      {
+        "lang": "fr",
+        "name": "Fraises sur tablettes, multiplication"
       }
     ],
     "thirdPartyIds": [

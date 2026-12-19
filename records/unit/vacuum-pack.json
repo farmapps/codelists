@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "vacuum-pack",
-    "name": "vacuum verpakt",
+    "name": "vacuum packed",
     "added": "2016-11-11T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "vacuum verpakt"
+      },
+      {
+        "lang": "de",
+        "name": "vakuumverpackt"
+      },
+      {
+        "lang": "fr",
+        "name": "emballé sous vide"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2733",
-    "name": "Meloen, productie",
+    "name": "Melon, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Meloen, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Melone, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Melon, production"
       }
     ],
     "thirdPartyIds": [

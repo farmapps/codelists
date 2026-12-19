@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2785",
-    "name": "Winterpeen, productie",
+    "name": "Winter carrots, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Winterpeen, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Wintermöhren, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Carottes d'hiver, production"
       }
     ],
     "thirdPartyIds": [

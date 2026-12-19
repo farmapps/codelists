@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "311",
-    "name": "Afslibbaar",
+    "name": "Silt and clay fraction (afslibbaar)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Afslibbaar"
+      },
+      {
+        "lang": "de",
+        "name": "Abschlämmbare Teile"
+      },
+      {
+        "lang": "fr",
+        "name": "Fraction fine lavable"
       }
     ],
     "thirdPartyIds": [

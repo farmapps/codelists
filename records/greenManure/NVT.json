@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "NVT",
-    "name": "Niet van toepassing",
+    "name": "Not applicable",
     "added": "2025-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Niet van toepassing"
+      },
+      {
+        "lang": "de",
+        "name": "Nicht zutreffend"
+      },
+      {
+        "lang": "fr",
+        "name": "Sans objet"
       }
     ],
     "thirdPartyIds": [

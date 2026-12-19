@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.irrigationWaterSource",
   "listEntry": {
     "entryId": "SW",
-    "name": "Slootwater",
+    "name": "Ditch water",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Slootwater"
+      },
+      {
+        "lang": "de",
+        "name": "Grabenwasser"
+      },
+      {
+        "lang": "fr",
+        "name": "Eau de fossé"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860359",
-    "name": "Aantasting rhizoctonia",
+    "name": "Rhizoctonia infestation",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantasting rhizoctonia"
+      },
+      {
+        "lang": "de",
+        "name": "Befall Rhizoctonia"
+      },
+      {
+        "lang": "fr",
+        "name": "Attaque de rhizoctone"
       }
     ],
     "thirdPartyIds": [

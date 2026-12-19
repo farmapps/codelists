@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3502",
-    "name": "Bladkool",
+    "name": "Fodder kale",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bladkool"
+      },
+      {
+        "lang": "de",
+        "name": "Futterkohl"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou fourrager"
       }
     ],
     "thirdPartyIds": [

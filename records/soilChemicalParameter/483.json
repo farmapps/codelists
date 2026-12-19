@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "483",
-    "name": "Overige schimmels",
+    "name": "Other fungi",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Overige schimmels"
+      },
+      {
+        "lang": "de",
+        "name": "Sonstige Pilze"
+      },
+      {
+        "lang": "fr",
+        "name": "Autres champignons"
       }
     ],
     "thirdPartyIds": [

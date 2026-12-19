@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAVCOT",
-    "name": "VCOS-Tilley & Terry",
+    "name": "OMD Tilley & Terry",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "VCOS-Tilley & Terry"
+      },
+      {
+        "lang": "de",
+        "name": "VQOS Tilley & Terry"
+      },
+      {
+        "lang": "fr",
+        "name": "dMO Tilley & Terry"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNEA1",
-    "name": "A1: NPN (als % RE totaal)",
+    "name": "A1: NPN (as % of total CP)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "A1: NPN (als % RE totaal)"
+      },
+      {
+        "lang": "de",
+        "name": "A1: NPN (in % des Gesamt-Rp)"
+      },
+      {
+        "lang": "fr",
+        "name": "A1 : NPN (en % des MAT totales)"
       }
     ],
     "thirdPartyIds": [

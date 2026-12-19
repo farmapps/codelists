@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1083",
-    "name": "Ericaceae (Zoals erica, calluna, rododendron, azalea), pot- en containerveld",
+    "name": "Ericaceae (such as erica, calluna, rhododendron, azalea), pot and container field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ericaceae (Zoals erica, calluna, rododendron, azalea), pot- en containerveld"
+      },
+      {
+        "lang": "de",
+        "name": "Ericaceae (wie Erika, Calluna, Rhododendron, Azalee), Topf- und Containerfläche"
+      },
+      {
+        "lang": "fr",
+        "name": "Éricacées (comme bruyère, callune, rhododendron, azalée), culture en pots et conteneurs"
       }
     ],
     "thirdPartyIds": [

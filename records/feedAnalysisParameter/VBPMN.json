@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPMN",
-    "name": "PMN Zwi Algemeen",
+    "name": "PMN CH general",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "PMN Zwi Algemeen"
+      },
+      {
+        "lang": "de",
+        "name": "PMN CH allgemein"
+      },
+      {
+        "lang": "fr",
+        "name": "PMN CH général"
       }
     ],
     "thirdPartyIds": [

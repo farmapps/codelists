@@ -3,12 +3,23 @@
   "listEntry": {
     "entryId": "6305",
     "name": "Veal calf slurry, pink meat",
+    "description": "Source: Eurofins Agro",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vleeskalveren drijfmest - roze vlees",
         "description": "Bron: Eurofins Agro"
+      },
+      {
+        "lang": "de",
+        "name": "Mastkälbergülle, Rosé-Kalb",
+        "description": "Quelle: Eurofins Agro"
+      },
+      {
+        "lang": "fr",
+        "name": "Lisier de veaux, viande rosée",
+        "description": "Source : Eurofins Agro"
       }
     ],
     "thirdPartyIds": [

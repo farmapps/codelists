@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDPPF",
-    "name": "Dld paard: Vert.Ruw eiwit",
+    "name": "DE horse: Digestible crude protein",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld paard: Vert.Ruw eiwit"
+      },
+      {
+        "lang": "de",
+        "name": "DE Pferd: Verdauliches Rohprotein"
+      },
+      {
+        "lang": "fr",
+        "name": "DE cheval: Protéines brutes digestibles"
       }
     ],
     "thirdPartyIds": [

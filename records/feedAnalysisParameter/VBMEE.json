@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMEE",
-    "name": "ME ELOS ds",
+    "name": "ME ELOS DM",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "ME ELOS ds"
+      },
+      {
+        "lang": "de",
+        "name": "ME ELOS TS"
+      },
+      {
+        "lang": "fr",
+        "name": "EM ELOS MS"
       }
     ],
     "thirdPartyIds": [

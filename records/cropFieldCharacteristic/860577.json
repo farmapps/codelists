@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860577",
-    "name": "Spuitdop",
+    "name": "Spray nozzle",
     "added": "2017-09-04T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Spuitdop"
+      },
+      {
+        "lang": "de",
+        "name": "Spritzdüse"
+      },
+      {
+        "lang": "fr",
+        "name": "Buse de pulvérisation"
       }
     ],
     "thirdPartyIds": [

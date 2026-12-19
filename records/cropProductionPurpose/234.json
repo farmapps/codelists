@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "234",
-    "name": "Aanplant lopend seizoen",
+    "name": "Planted in the current season",
     "added": "2015-07-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aanplant lopend seizoen"
+      },
+      {
+        "lang": "de",
+        "name": "Pflanzung laufende Saison"
       },
       {
         "lang": "fr",

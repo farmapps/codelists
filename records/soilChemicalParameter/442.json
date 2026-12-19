@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "442",
-    "name": "C/org.stof-ratio",
+    "name": "C/organic matter ratio",
     "added": "2021-03-02T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C/org.stof-ratio"
+      },
+      {
+        "lang": "de",
+        "name": "C/organische Substanz-Verhältnis"
+      },
+      {
+        "lang": "fr",
+        "name": "Rapport C/matière organique"
       }
     ],
     "thirdPartyIds": [

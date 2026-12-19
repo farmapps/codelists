@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860243",
-    "name": "Aantasting meeldauw",
+    "name": "Powdery mildew infestation",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantasting meeldauw"
+      },
+      {
+        "lang": "de",
+        "name": "Befall Mehltau"
+      },
+      {
+        "lang": "fr",
+        "name": "Attaque d'oïdium"
       }
     ],
     "thirdPartyIds": [

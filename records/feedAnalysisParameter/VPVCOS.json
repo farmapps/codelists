@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPVCOS",
-    "name": "Vert.coëf.Org.Stof tbv Samplinq",
+    "name": "Organic matter digestibility for Samplinq",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vert.coëf.Org.Stof tbv Samplinq"
+      },
+      {
+        "lang": "de",
+        "name": "Verdaulichkeit organische Substanz für Samplinq"
+      },
+      {
+        "lang": "fr",
+        "name": "Digestibilité de la matière organique pour Samplinq"
       }
     ],
     "thirdPartyIds": [

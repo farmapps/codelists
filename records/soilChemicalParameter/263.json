@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "263",
-    "name": "Koolzure kalk",
+    "name": "Calcium carbonate",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Koolzure kalk"
+      },
+      {
+        "lang": "de",
+        "name": "Kohlensaurer Kalk"
+      },
+      {
+        "lang": "fr",
+        "name": "Carbonate de calcium"
       }
     ],
     "thirdPartyIds": [

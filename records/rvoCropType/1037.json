@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1037",
-    "name": "Peterselie, productie",
+    "name": "Parsley, production",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Peterselie, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Petersilie, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Persil, production"
       }
     ],
     "thirdPartyIds": [

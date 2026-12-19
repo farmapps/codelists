@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPOELH",
-    "name": "OE Leghennen product",
+    "name": "OE laying hens product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "OE Leghennen product"
+      },
+      {
+        "lang": "de",
+        "name": "OE Legehennen Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "OE poules pondeuses produit"
       }
     ],
     "thirdPartyIds": [

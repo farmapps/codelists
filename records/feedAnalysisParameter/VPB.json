@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPB",
-    "name": "Partijber: Breedte",
+    "name": "Batch calculation: Width",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Partijber: Breedte"
+      },
+      {
+        "lang": "de",
+        "name": "Partieberechnung: Breite"
+      },
+      {
+        "lang": "fr",
+        "name": "Calcul du lot: Largeur"
       }
     ],
     "thirdPartyIds": [

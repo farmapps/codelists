@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPUNF",
-    "name": "Onverteerbare NDF als % DS",
+    "name": "Indigestible NDF as % of DM",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Onverteerbare NDF als % DS"
+      },
+      {
+        "lang": "de",
+        "name": "Unverdauliche NDF in % der TS"
+      },
+      {
+        "lang": "fr",
+        "name": "NDF indigestible en % de la MS"
       }
     ],
     "thirdPartyIds": [

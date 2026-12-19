@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "132",
-    "name": "Onderzetters",
+    "name": "Undersown crops",
     "added": "2012-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Onderzetters"
+      },
+      {
+        "lang": "de",
+        "name": "Untersaaten"
+      },
+      {
+        "lang": "fr",
+        "name": "Sous-semis"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBVOSC",
-    "name": "vOS Zwi Algemeen",
+    "name": "DOM CH general",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "vOS Zwi Algemeen"
+      },
+      {
+        "lang": "de",
+        "name": "vOS CH allgemein"
+      },
+      {
+        "lang": "fr",
+        "name": "MOD CH général"
       }
     ],
     "thirdPartyIds": [

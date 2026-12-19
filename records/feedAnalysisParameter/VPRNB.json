@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPRNB",
-    "name": "RNB product (0 decimalen)",
+    "name": "RNB product (0 decimals)",
     "added": "2015-12-05T00:00:00Z",
     "deleted": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "RNB product (0 decimalen)"
+      },
+      {
+        "lang": "de",
+        "name": "RNB Produkt (0 Dezimalstellen)"
+      },
+      {
+        "lang": "fr",
+        "name": "RNB produit (0 décimale)"
       }
     ],
     "thirdPartyIds": [

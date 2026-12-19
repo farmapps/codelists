@@ -2,11 +2,19 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860306",
-    "name": "Pathotype AM",
+    "name": "AM pathotype",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
+        "name": "Pathotype AM"
+      },
+      {
+        "lang": "de",
+        "name": "Pathotyp AM"
+      },
+      {
+        "lang": "fr",
         "name": "Pathotype AM"
       }
     ],

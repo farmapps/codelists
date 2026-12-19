@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "2050211",
     "name": "Spring carrots",
+    "description": "Should really be registered as Carrot (2050201) with a specific production purpose from CL251.",
     "added": "2015-01-22T00:00:00Z",
     "modified": "2024-03-25T00:00:00Z",
     "localized": [
@@ -12,8 +13,14 @@
         "description": "Moet eigenlijk als Peen (2050201) geregistreerd worden met een specifiek teeltdoel uit CL251."
       },
       {
+        "lang": "de",
+        "name": "Frühmöhren",
+        "description": "Sollte eigentlich als Möhre (2050201) mit einem bestimmten Anbauzweck aus CL251 erfasst werden."
+      },
+      {
         "lang": "fr",
-        "name": "Carotte"
+        "name": "Carotte",
+        "description": "Devrait en fait être enregistré comme carotte (2050201) avec une destination spécifique de CL251."
       }
     ],
     "thirdPartyIds": [

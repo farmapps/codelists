@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1090",
-    "name": "Trek- en besheesters, pot- en containerveld",
+    "name": "Forcing and berry shrubs, pot and container field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Trek- en besheesters, pot- en containerveld"
+      },
+      {
+        "lang": "de",
+        "name": "Treib- und Beerensträucher, Topf- und Containerfläche"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbustes à forcer et à baies, culture en pots et conteneurs"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilType",
   "listEntry": {
     "entryId": "MA",
-    "name": "Maasklei",
+    "name": "Meuse clay",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Maasklei"
+      },
+      {
+        "lang": "de",
+        "name": "Maaston"
+      },
+      {
+        "lang": "fr",
+        "name": "Argile de la Meuse"
       }
     ],
     "thirdPartyIds": [

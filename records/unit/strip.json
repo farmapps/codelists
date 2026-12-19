@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "strip",
-    "name": "reep",
+    "name": "strip",
     "added": "2016-11-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "reep"
+      },
+      {
+        "lang": "de",
+        "name": "Streifen"
+      },
+      {
+        "lang": "fr",
+        "name": "bande"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "173",
-    "name": "Suiker",
+    "name": "Sugar",
     "added": "2013-10-02T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Suiker"
+      },
+      {
+        "lang": "de",
+        "name": "Zucker"
+      },
+      {
+        "lang": "fr",
+        "name": "Sucre"
       }
     ],
     "thirdPartyIds": [

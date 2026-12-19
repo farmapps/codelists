@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDZG9",
-    "name": "Verteerbr.zetmeel(g) 9 mnd",
+    "name": "Digestible starch (g) 9 months",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Verteerbr.zetmeel(g) 9 mnd"
+      },
+      {
+        "lang": "de",
+        "name": "Verdauliche Stärke (g) 9 Monate"
+      },
+      {
+        "lang": "fr",
+        "name": "Amidon digestible (g) 9 mois"
       }
     ],
     "thirdPartyIds": [

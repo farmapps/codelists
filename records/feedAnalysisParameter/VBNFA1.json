@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNFA1",
-    "name": "A1: Acids (als % NFC)",
+    "name": "A1: Acids (as % of NFC)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "A1: Acids (als % NFC)"
+      },
+      {
+        "lang": "de",
+        "name": "A1: Säuren (in % NFC)"
+      },
+      {
+        "lang": "fr",
+        "name": "A1 : Acides (en % des NFC)"
       }
     ],
     "thirdPartyIds": [

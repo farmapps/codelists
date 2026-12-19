@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPAEE",
-    "name": "ADIN als % DS",
+    "name": "ADIN as % of DM",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "ADIN als % DS"
+      },
+      {
+        "lang": "de",
+        "name": "ADIN in % der TS"
+      },
+      {
+        "lang": "fr",
+        "name": "ADIN en % de la MS"
       }
     ],
     "thirdPartyIds": [

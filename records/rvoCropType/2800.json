@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2800",
-    "name": "Prei, winter, zaden en opkweekmateriaal",
+    "name": "Leek, winter, seeds and propagation material",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Prei, winter, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Porree, Winter, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Poireau, hiver, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

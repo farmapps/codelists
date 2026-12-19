@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "7125",
-    "name": "Overige groenbemesters, niet-vlinderbloemige-, niet zijnde gras",
+    "name": "Other green manures, non-leguminous, not grass",
     "added": "2024-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Overige groenbemesters, niet-vlinderbloemige-, niet zijnde gras"
+      },
+      {
+        "lang": "de",
+        "name": "Sonstige Gründüngung, ohne Leguminosen, kein Gras"
+      },
+      {
+        "lang": "fr",
+        "name": "Autres engrais verts, non légumineux, hors graminées"
       }
     ],
     "thirdPartyIds": [

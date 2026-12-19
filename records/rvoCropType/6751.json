@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6751",
-    "name": "Engels raaigras, groenbemesting, vanggewas",
+    "name": "Perennial ryegrass, green manure, catch crop",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Engels raaigras, groenbemesting, vanggewas"
+      },
+      {
+        "lang": "de",
+        "name": "Deutsches Weidelgras, Gründüngung, Zwischenfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Ray-grass anglais, engrais vert, culture intermédiaire"
       }
     ],
     "thirdPartyIds": [

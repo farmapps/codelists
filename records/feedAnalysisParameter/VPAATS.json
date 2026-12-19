@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPAATS",
-    "name": "Nor rund: AAT product Stavanger",
+    "name": "NO cattle: AAT product Stavanger",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Nor rund: AAT product Stavanger"
+      },
+      {
+        "lang": "de",
+        "name": "NO Rind: AAT Produkt Stavanger"
+      },
+      {
+        "lang": "fr",
+        "name": "NO bovins: AAT produit Stavanger"
       }
     ],
     "thirdPartyIds": [

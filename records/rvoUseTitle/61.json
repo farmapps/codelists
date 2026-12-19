@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoUseTitle",
   "listEntry": {
     "entryId": "61",
-    "name": "Reguliere pacht kortlopend",
+    "name": "Regular lease, short-term",
     "added": "2014-11-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Reguliere pacht kortlopend"
+      },
+      {
+        "lang": "de",
+        "name": "Reguläre Pacht, kurzfristig"
+      },
+      {
+        "lang": "fr",
+        "name": "Bail régulier, de courte durée"
       }
     ],
     "thirdPartyIds": [

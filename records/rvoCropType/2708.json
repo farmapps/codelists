@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2708",
-    "name": "Andijvie, productie",
+    "name": "Endive, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Andijvie, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Endivie, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Chicorée frisée, production"
       }
     ],
     "thirdPartyIds": [

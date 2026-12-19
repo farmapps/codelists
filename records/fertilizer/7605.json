@@ -3,12 +3,23 @@
   "listEntry": {
     "entryId": "7605",
     "name": "Calcium chloride 21%",
+    "description": "Liquid; quantity expressed in litres",
     "added": "2021-02-17T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "CalciumChloride 21%",
         "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      },
+      {
+        "lang": "de",
+        "name": "Calciumchlorid 21 %",
+        "description": "Flüssig; Menge in Litern angegeben"
+      },
+      {
+        "lang": "fr",
+        "name": "Chlorure de calcium 21 %",
+        "description": "Liquide ; quantité exprimée en litres"
       }
     ],
     "thirdPartyIds": [

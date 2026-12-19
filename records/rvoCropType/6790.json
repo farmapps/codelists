@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6790",
-    "name": "Westerwolds raaigras, graszaad",
+    "name": "Westerwolds ryegrass, grass seed",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Westerwolds raaigras, graszaad"
+      },
+      {
+        "lang": "de",
+        "name": "Einjähriges Weidelgras, Grassamen"
+      },
+      {
+        "lang": "fr",
+        "name": "Ray-grass de Westerwold, semences de graminées"
       }
     ],
     "thirdPartyIds": [

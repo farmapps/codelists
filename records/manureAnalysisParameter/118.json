@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "118",
-    "name": "Nitraat-stikstof",
+    "name": "Nitrate nitrogen",
     "added": "2021-02-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Nitraat-stikstof"
+      },
+      {
+        "lang": "de",
+        "name": "Nitratstickstoff"
+      },
+      {
+        "lang": "fr",
+        "name": "Azote nitrique"
       }
     ],
     "thirdPartyIds": [

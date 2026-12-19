@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "991",
-    "name": "Overige bloemen, overige bloemkwekerijgewassen",
+    "name": "Other flowers, other floriculture crops",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Overige bloemen, overige bloemkwekerijgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Sonstige Blumen, sonstige Blumenkulturen"
+      },
+      {
+        "lang": "fr",
+        "name": "Autres fleurs, autres cultures florales"
       }
     ],
     "thirdPartyIds": [

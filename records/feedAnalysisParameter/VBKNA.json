@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBKNA",
-    "name": "Kuilkenner: K/Na-verhouding",
+    "name": "Kuilkenner: K/Na ratio",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kuilkenner: K/Na-verhouding"
+      },
+      {
+        "lang": "de",
+        "name": "Kuilkenner: K/Na-Verhältnis"
+      },
+      {
+        "lang": "fr",
+        "name": "Kuilkenner: Rapport K/Na"
       }
     ],
     "thirdPartyIds": [

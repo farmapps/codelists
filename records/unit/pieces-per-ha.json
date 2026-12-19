@@ -8,6 +8,14 @@
       {
         "lang": "nl",
         "name": "stuks per ha"
+      },
+      {
+        "lang": "de",
+        "name": "Anzahl pro Hektar"
+      },
+      {
+        "lang": "fr",
+        "name": "nombre par hectare"
       }
     ],
     "thirdPartyIds": [

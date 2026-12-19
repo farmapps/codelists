@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBOESK",
-    "name": "Ned kip: OE-slachtkuikens",
+    "name": "NL poultry: OE broilers",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned kip: OE-slachtkuikens"
+      },
+      {
+        "lang": "de",
+        "name": "NL Geflügel: OE Masthähnchen"
+      },
+      {
+        "lang": "fr",
+        "name": "NL volailles: OE poulets de chair"
       }
     ],
     "thirdPartyIds": [

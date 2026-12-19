@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "480",
-    "name": "Gram negatief",
+    "name": "Gram negative",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gram negatief"
+      },
+      {
+        "lang": "de",
+        "name": "Gramnegativ"
+      },
+      {
+        "lang": "fr",
+        "name": "Gram négatif"
       }
     ],
     "thirdPartyIds": [

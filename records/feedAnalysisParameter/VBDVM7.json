@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDVM7",
-    "name": "Ned rund: Darmverteerbaar Methionine CVB2007",
+    "name": "NL cattle: Intestinal digestible methionine CVB2007",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: Darmverteerbaar Methionine CVB2007"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: Darmverdauliches Methionin CVB2007"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: Méthionine digestible dans l'intestin CVB2007"
       }
     ],
     "thirdPartyIds": [

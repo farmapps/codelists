@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "252",
-    "name": "Bloten weiland",
+    "name": "Pasture only",
     "added": "2021-01-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bloten weiland"
+      },
+      {
+        "lang": "de",
+        "name": "Reine Weide"
       },
       {
         "lang": "fr",

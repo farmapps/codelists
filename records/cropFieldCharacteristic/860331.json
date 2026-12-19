@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860331",
-    "name": "Kosten zaaizaad",
+    "name": "Seed costs",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kosten zaaizaad"
+      },
+      {
+        "lang": "de",
+        "name": "Saatgutkosten"
+      },
+      {
+        "lang": "fr",
+        "name": "Coût des semences"
       }
     ],
     "thirdPartyIds": [

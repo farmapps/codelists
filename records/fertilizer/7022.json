@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fertilizer",
   "listEntry": {
     "entryId": "7022",
-    "name": "Secretory foam, flow",
+    "name": "Sugar factory lime, flow",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ecume de secrerie-Flow"
+      },
+      {
+        "lang": "de",
+        "name": "Carbokalk, flüssig"
+      },
+      {
+        "lang": "fr",
+        "name": "Écumes de sucrerie, liquide"
       }
     ],
     "thirdPartyIds": [

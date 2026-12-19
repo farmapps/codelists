@@ -2,7 +2,8 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "194",
-    "name": "Kruiden-vers",
+    "name": "Herbs, fresh",
+    "description": "Is this fresh consumption?",
     "added": "2015-01-22T00:00:00Z",
     "localized": [
       {
@@ -11,8 +12,14 @@
         "description": "Is Verse consumtie?"
       },
       {
+        "lang": "de",
+        "name": "Kräuter, frisch",
+        "description": "Ist das Frischverzehr?"
+      },
+      {
         "lang": "fr",
-        "name": "herbes fraîches"
+        "name": "herbes fraîches",
+        "description": "S'agit-il de consommation fraîche ?"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "606",
-    "name": "Zn-totaal",
+    "name": "Zn-total",
     "added": "2024-11-12T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zn-totaal"
+      },
+      {
+        "lang": "de",
+        "name": "Zn-gesamt"
+      },
+      {
+        "lang": "fr",
+        "name": "Zn total"
       }
     ],
     "thirdPartyIds": [

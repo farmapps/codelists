@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860620",
-    "name": "Gewasstadium Ui",
+    "name": "Crop stage onion",
     "added": "2025-06-17T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gewasstadium Ui"
+      },
+      {
+        "lang": "de",
+        "name": "Kulturstadium Zwiebel"
+      },
+      {
+        "lang": "fr",
+        "name": "Stade de la culture oignon"
       }
     ],
     "thirdPartyIds": [

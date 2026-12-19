@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "169",
-    "name": "Waspeen",
+    "name": "Washed carrots",
     "added": "2012-11-15T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Waspeen"
+      },
+      {
+        "lang": "de",
+        "name": "Waschmöhren"
+      },
+      {
+        "lang": "fr",
+        "name": "Carottes lavées"
       }
     ],
     "thirdPartyIds": [

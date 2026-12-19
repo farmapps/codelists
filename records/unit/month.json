@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "month",
-    "name": "maand",
+    "name": "month",
     "added": "2020-02-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "maand"
+      },
+      {
+        "lang": "de",
+        "name": "Monat"
+      },
+      {
+        "lang": "fr",
+        "name": "mois"
       }
     ],
     "thirdPartyIds": [

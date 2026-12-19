@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "293",
-    "name": "Natrium (Na)",
+    "name": "Sodium (Na)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Natrium (Na)"
+      },
+      {
+        "lang": "de",
+        "name": "Natrium (Na)"
+      },
+      {
+        "lang": "fr",
+        "name": "Sodium (Na)"
       }
     ],
     "thirdPartyIds": [

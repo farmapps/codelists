@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPKGFE",
-    "name": "Totaal FE",
+    "name": "Total FE",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Totaal FE"
+      },
+      {
+        "lang": "de",
+        "name": "FE gesamt"
+      },
+      {
+        "lang": "fr",
+        "name": "FE total"
       }
     ],
     "thirdPartyIds": [

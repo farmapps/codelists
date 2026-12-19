@@ -8,6 +8,14 @@
       {
         "lang": "nl",
         "name": "Luchtvochtigheid"
+      },
+      {
+        "lang": "de",
+        "name": "Luftfeuchtigkeit"
+      },
+      {
+        "lang": "fr",
+        "name": "Humidité de l'air"
       }
     ],
     "thirdPartyIds": [

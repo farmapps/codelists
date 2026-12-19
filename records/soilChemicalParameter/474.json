@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "474",
-    "name": "S/OS %",
+    "name": "S/OM %",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "S/OS %"
+      },
+      {
+        "lang": "de",
+        "name": "S/OS %"
+      },
+      {
+        "lang": "fr",
+        "name": "S/MO %"
       }
     ],
     "thirdPartyIds": [

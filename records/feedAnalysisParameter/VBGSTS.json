@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBGSTS",
-    "name": "Weisbach: BiogasopbrLiter/kg ds",
+    "name": "Weisbach: Biogas yield litre/kg DM",
     "added": "2018-09-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Weisbach: BiogasopbrLiter/kg ds"
+      },
+      {
+        "lang": "de",
+        "name": "Weisbach: Biogasertrag Liter/kg TS"
+      },
+      {
+        "lang": "fr",
+        "name": "Weisbach: Rendement en biogaz litre/kg MS"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2711",
-    "name": "Asperges, oppervlakte die nog geen productie oplevert",
+    "name": "Asparagus, area not yet in production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Asperges, oppervlakte die nog geen productie oplevert"
+      },
+      {
+        "lang": "de",
+        "name": "Spargel, Fläche noch nicht im Ertrag"
+      },
+      {
+        "lang": "fr",
+        "name": "Asperges, surface pas encore en production"
       }
     ],
     "thirdPartyIds": [

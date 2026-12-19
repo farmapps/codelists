@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VANH4N",
-    "name": "Ammoniumstikstof (mg/kg)",
+    "name": "Ammonium nitrogen (mg/kg)",
     "added": "2026-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ammoniumstikstof (mg/kg)"
+      },
+      {
+        "lang": "de",
+        "name": "Ammoniumstickstoff (mg/kg)"
+      },
+      {
+        "lang": "fr",
+        "name": "Azote ammoniacal (mg/kg)"
       }
     ],
     "thirdPartyIds": [

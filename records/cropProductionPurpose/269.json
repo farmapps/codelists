@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "269",
-    "name": "Trekken",
+    "name": "Forcing",
     "added": "2024-02-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Trekken"
+      },
+      {
+        "lang": "de",
+        "name": "Treiberei"
+      },
+      {
+        "lang": "fr",
+        "name": "Forçage"
       }
     ],
     "thirdPartyIds": [

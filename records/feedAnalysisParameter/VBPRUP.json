@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPRUP",
-    "name": "Rumen Undegradable Protein (als % ds)",
+    "name": "Rumen undegradable protein (as % of DM)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rumen Undegradable Protein (als % ds)"
+      },
+      {
+        "lang": "de",
+        "name": "Pansenbeständiges Protein (in % der TS)"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines non dégradables dans le rumen (en % de la MS)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860423",
-    "name": "Beregeningsmethode",
+    "name": "Irrigation method",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Beregeningsmethode"
+      },
+      {
+        "lang": "de",
+        "name": "Beregnungsmethode"
+      },
+      {
+        "lang": "fr",
+        "name": "Méthode d'irrigation"
       }
     ],
     "thirdPartyIds": [

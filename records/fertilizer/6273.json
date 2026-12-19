@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fertilizer",
   "listEntry": {
     "entryId": "6273",
-    "name": "Layting hen solid manure, slatted floor",
+    "name": "Laying hen solid manure, slatted floor",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Legkippen vaste mest - rooster"
+      },
+      {
+        "lang": "de",
+        "name": "Legehennenmist, Spaltenboden"
+      },
+      {
+        "lang": "fr",
+        "name": "Fientes de poules pondeuses, caillebotis"
       }
     ],
     "thirdPartyIds": [

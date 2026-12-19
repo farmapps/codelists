@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "N-CDU",
-    "name": "N-crotonylideendiureum",
+    "name": "N-crotonylidene diurea",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "N-crotonylideendiureum"
+      },
+      {
+        "lang": "de",
+        "name": "N-Crotonylidendiharnstoff"
+      },
+      {
+        "lang": "fr",
+        "name": "N-crotonylidène diurée"
       }
     ],
     "thirdPartyIds": [

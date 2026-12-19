@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1093",
-    "name": "Vruchtbomen, overig, pot- en containerveld",
+    "name": "Fruit trees, other, pot and container field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vruchtbomen, overig, pot- en containerveld"
+      },
+      {
+        "lang": "de",
+        "name": "Obstbäume, sonstige, Topf- und Containerfläche"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbres fruitiers, autres, culture en pots et conteneurs"
       }
     ],
     "thirdPartyIds": [

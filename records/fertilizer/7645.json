@@ -3,12 +3,23 @@
   "listEntry": {
     "entryId": "7645",
     "name": "Epsom salt 37%",
+    "description": "Liquid; quantity expressed in litres",
     "added": "2021-10-30T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bitterzout 37%",
         "description": "vloeibaar, hoeveelheid uitgedrukt in liter"
+      },
+      {
+        "lang": "de",
+        "name": "Bittersalz 37 %",
+        "description": "Flüssig; Menge in Litern angegeben"
+      },
+      {
+        "lang": "fr",
+        "name": "Sel d'Epsom 37 %",
+        "description": "Liquide ; quantité exprimée en litres"
       }
     ],
     "thirdPartyIds": [

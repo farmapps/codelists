@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860253",
-    "name": "Merk wortelrooier",
+    "name": "Make of carrot harvester",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Merk wortelrooier"
+      },
+      {
+        "lang": "de",
+        "name": "Marke Möhrenroder"
+      },
+      {
+        "lang": "fr",
+        "name": "Marque de l'arracheuse à carottes"
       }
     ],
     "thirdPartyIds": [

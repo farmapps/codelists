@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fertilizer",
   "listEntry": {
     "entryId": "6052",
-    "name": "Kali 60 (chlorinated)",
+    "name": "Potash 60 (chloride)",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kali 60 (chloorhoudend)"
+      },
+      {
+        "lang": "de",
+        "name": "Kali 60 (chloridhaltig)"
+      },
+      {
+        "lang": "fr",
+        "name": "Potasse 60 (chlorurée)"
       }
     ],
     "thirdPartyIds": [

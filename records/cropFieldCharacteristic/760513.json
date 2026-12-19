@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "760513",
-    "name": "Uitgangsmateriaal NAK nummer",
+    "name": "Propagation material NAK number",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Uitgangsmateriaal NAK nummer"
+      },
+      {
+        "lang": "de",
+        "name": "Ausgangsmaterial NAK-Nummer"
+      },
+      {
+        "lang": "fr",
+        "name": "Numéro NAK du matériel de départ"
       }
     ],
     "thirdPartyIds": [

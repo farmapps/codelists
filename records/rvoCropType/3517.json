@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "3517",
-    "name": "Sarepta mosterd/Caliente",
+    "name": "Brown mustard / Caliente",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Sarepta mosterd/Caliente"
+      },
+      {
+        "lang": "de",
+        "name": "Sareptasenf / Caliente"
+      },
+      {
+        "lang": "fr",
+        "name": "Moutarde brune / Caliente"
       }
     ],
     "thirdPartyIds": [

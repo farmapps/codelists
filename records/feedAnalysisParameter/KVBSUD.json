@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KVBSUD",
-    "name": "Som onverzadigde vetzuren DS",
+    "name": "Sum of unsaturated fatty acids DM",
     "added": "2015-12-05T00:00:00Z",
     "deleted": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Som onverzadigde vetzuren DS"
+      },
+      {
+        "lang": "de",
+        "name": "Summe ungesättigter Fettsäuren TS"
+      },
+      {
+        "lang": "fr",
+        "name": "Somme des acides gras insaturés MS"
       }
     ],
     "thirdPartyIds": [

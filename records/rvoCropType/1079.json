@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1079",
-    "name": "Vruchtbomen, overig, open grond",
+    "name": "Fruit trees, other, open field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vruchtbomen, overig, open grond"
+      },
+      {
+        "lang": "de",
+        "name": "Obstbäume, sonstige, Freiland"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbres fruitiers, autres, plein champ"
       }
     ],
     "thirdPartyIds": [

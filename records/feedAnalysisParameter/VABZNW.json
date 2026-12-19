@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VABZNW",
-    "name": "n-Boterzuur (Wageningen)",
+    "name": "n-Butyric acid (Wageningen)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "n-Boterzuur (Wageningen)"
+      },
+      {
+        "lang": "de",
+        "name": "n-Buttersäure (Wageningen)"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide n-butyrique (Wageningen)"
       }
     ],
     "thirdPartyIds": [

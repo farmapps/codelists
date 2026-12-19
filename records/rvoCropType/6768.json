@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6768",
-    "name": "Overig graszaad",
+    "name": "Other grass seed",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Overig graszaad"
+      },
+      {
+        "lang": "de",
+        "name": "Sonstige Grassamen"
+      },
+      {
+        "lang": "fr",
+        "name": "Autres semences de graminées"
       }
     ],
     "thirdPartyIds": [

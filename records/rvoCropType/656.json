@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "656",
-    "name": "Zonnekroon",
+    "name": "Cup plant (Silphium)",
     "added": "2018-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zonnekroon"
+      },
+      {
+        "lang": "de",
+        "name": "Durchwachsene Silphie"
+      },
+      {
+        "lang": "fr",
+        "name": "Silphium perfolié"
       }
     ],
     "thirdPartyIds": [

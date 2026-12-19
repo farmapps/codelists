@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBOE72",
-    "name": "Ned rund: Onbest.Eiwit balans CVB2007 2 uur",
+    "name": "NL cattle: Rumen degradable protein balance CVB2007 2 hours",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: Onbest.Eiwit balans CVB2007 2 uur"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: Bilanz pansenabbaubares Protein CVB2007 2 Stunden"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: Bilan protéines dégradables CVB2007 2 heures"
       }
     ],
     "thirdPartyIds": [

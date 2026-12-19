@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.operationMainCategory",
   "listEntry": {
     "entryId": "14",
-    "name": "Grondverbeteren",
+    "name": "Soil improvement",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Grondverbeteren"
+      },
+      {
+        "lang": "de",
+        "name": "Bodenverbesserung"
+      },
+      {
+        "lang": "fr",
+        "name": "Amélioration du sol"
       }
     ],
     "thirdPartyIds": [

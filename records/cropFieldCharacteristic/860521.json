@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860521",
-    "name": "Stengelaaltjes",
+    "name": "Stem nematodes",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stengelaaltjes"
+      },
+      {
+        "lang": "de",
+        "name": "Stängelnematoden"
+      },
+      {
+        "lang": "fr",
+        "name": "Nématodes des tiges"
       }
     ],
     "thirdPartyIds": [

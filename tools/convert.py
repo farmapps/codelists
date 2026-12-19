@@ -21,6 +21,8 @@ Configuration per list (tools/codelists.json, "lists" -> "CLnnn"):
                deleted, notes. A column spec is a header text (matched case- and
                whitespace-insensitive), a 0-based column index, a list of specs
                (first non-empty value wins) or a template "{Header A}: {Header B}".
+  source       "records": the list is maintained in records/<lexicon> and is not converted
+               (its records and lexicon are not overwritten; the min set lists)
   notes_lang   language of the notes column: "nl" (default) or "en"
   key          template for the record key when the code alone is not unique
   duplicates   "current" (default: identical repeats are merged; on conflict an entry
@@ -533,13 +535,18 @@ def unit_keys(records):
             for i in rec['listEntry'].get('thirdPartyIds', []) if i['schemeId'] == 'cl020'}
 
 
-def load_units():
-    """CL020 code -> record key, from the unit records in records/unit."""
+def load_records(lexicon):
+    """Record key -> record, from records/<lexicon>."""
     records = {}
-    for p in glob.glob(os.path.join(ROOT, 'records/unit/*.json')):
+    for p in sorted(glob.glob(os.path.join(ROOT, 'records', lexicon, '*.json'))):
         with open(p, encoding='utf-8') as fh:
             records[os.path.basename(p)[:-5]] = json.load(fh)
-    return unit_keys(records)
+    return records
+
+
+def load_units():
+    """CL020 code -> record key, from the unit records in records/unit."""
+    return unit_keys(load_records('unit'))
 
 
 def write_records(lexicon, records):
@@ -600,6 +607,10 @@ def write_report(results, skipped_lists, config):
              '| List | Lexicon | Source | Records | Deleted | Notes |', '|---|---|---|---|---|---|']
     for cl, (cfg, records, rep) in sorted(results.items()):
         deleted = sum('deleted' in r['listEntry'] for r in records.values())
+        if cfg.get('source') == 'records':
+            lines.append(f"| {cl} | `{cfg['lexicon']}` | records (was {cfg['file']}) | {len(records)} | "
+                         f"{deleted} | maintained in the records, not converted |")
+            continue
         notes = []
         if rep['skipped']:
             reasons = {}
@@ -657,9 +668,15 @@ def main(argv):
         overview = read_overview(zf, config['overview'])
         # units first: other lists reference CL020 codes
         order = sorted(wanted, key=lambda c: c != 'CL020')
-        units = {} if 'CL020' in order else load_units()
+        converted = 'CL020' in order and lists['CL020'].get('source') != 'records'
+        units = {} if converted else load_units()
         for cl in order:
             cfg = lists[cl]
+            if cfg.get('source') == 'records':  # maintained in the records, not converted
+                results[cl] = (cfg, load_records(cfg['lexicon']), None)
+                if argv:
+                    print(f"{cl}: maintained in records/{cfg['lexicon']}, not converted")
+                continue
             try:
                 records, rep = convert(cl, cfg, zf, units, overview, tmp)
             except Exception as e:  # report and continue with the other lists

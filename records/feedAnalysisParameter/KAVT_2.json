@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KAVT_2",
-    "name": "Vomitoxine2",
+    "name": "Vomitoxin 2",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vomitoxine2"
+      },
+      {
+        "lang": "de",
+        "name": "Vomitoxin 2"
+      },
+      {
+        "lang": "fr",
+        "name": "Vomitoxine 2"
       }
     ],
     "thirdPartyIds": [

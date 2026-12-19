@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1020",
-    "name": "Valeriaan, zaden en opkweekmateriaal",
+    "name": "Valerian, seeds and propagation material",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Valeriaan, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Baldrian, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Valériane, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

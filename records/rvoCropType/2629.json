@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2629",
-    "name": "Struweelrand",
+    "name": "Scrub margin",
     "added": "2009-05-15T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Struweelrand"
+      },
+      {
+        "lang": "de",
+        "name": "Gebüschsaum"
+      },
+      {
+        "lang": "fr",
+        "name": "Lisière arbustive"
       }
     ],
     "thirdPartyIds": [

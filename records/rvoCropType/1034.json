@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1034",
-    "name": "Kanariezaad",
+    "name": "Canary seed",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kanariezaad"
+      },
+      {
+        "lang": "de",
+        "name": "Kanariensaat"
+      },
+      {
+        "lang": "fr",
+        "name": "Alpiste"
       }
     ],
     "thirdPartyIds": [

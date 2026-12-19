@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6800",
-    "name": "Ruigtes op landbouwpercelen",
+    "name": "Rough vegetation on agricultural fields",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruigtes op landbouwpercelen"
+      },
+      {
+        "lang": "de",
+        "name": "Ruderalflächen auf landwirtschaftlichen Parzellen"
+      },
+      {
+        "lang": "fr",
+        "name": "Friches sur parcelles agricoles"
       }
     ],
     "thirdPartyIds": [

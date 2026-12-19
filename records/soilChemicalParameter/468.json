@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "468",
-    "name": "Verwelkingspunt (pF 4,2)",
+    "name": "Wilting point (pF 4.2)",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Verwelkingspunt (pF 4,2)"
+      },
+      {
+        "lang": "de",
+        "name": "Welkepunkt (pF 4,2)"
+      },
+      {
+        "lang": "fr",
+        "name": "Point de flétrissement (pF 4,2)"
       }
     ],
     "thirdPartyIds": [

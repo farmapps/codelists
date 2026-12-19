@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2706",
-    "name": "Aardbeien op stellingen, productie",
+    "name": "Strawberries on benches, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aardbeien op stellingen, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Erdbeeren auf Stellagen, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Fraises sur tablettes, production"
       }
     ],
     "thirdPartyIds": [

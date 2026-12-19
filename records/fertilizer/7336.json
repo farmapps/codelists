@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fertilizer",
   "listEntry": {
     "entryId": "7336",
-    "name": "Tripelsuper 45% P2O5",
+    "name": "Triple superphosphate 45% P2O5",
     "added": "2019-08-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Tripelsuper P2O5"
+      },
+      {
+        "lang": "de",
+        "name": "Triplesuperphosphat 45 % P2O5"
+      },
+      {
+        "lang": "fr",
+        "name": "Superphosphate triple 45 % P2O5"
       }
     ],
     "thirdPartyIds": [

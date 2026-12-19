@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMETL",
-    "name": "Methaanopbrengst",
+    "name": "Methane yield",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Methaanopbrengst"
+      },
+      {
+        "lang": "de",
+        "name": "Methanertrag"
+      },
+      {
+        "lang": "fr",
+        "name": "Rendement en méthane"
       }
     ],
     "thirdPartyIds": [

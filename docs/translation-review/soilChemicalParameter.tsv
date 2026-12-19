@@ -1,0 +1,605 @@
+key	field	lang	source (nl)	generated
+250	name	de	Borium	Bor
+250	name	en	Borium	Boron
+250	name	fr	Borium	Bore
+251	name	de	Borium	Bor
+251	name	en	Borium	Boron
+251	name	fr	Borium	Bore
+252	name	de	C/N-ratio	C/N-Verhältnis
+252	name	en	C/N-ratio	C/N ratio
+252	name	fr	C/N-ratio	Rapport C/N
+253	name	de	CEC (klei-humus)	KAK (Ton-Humus)
+253	name	en	CEC (klei-humus)	CEC (clay-humus)
+253	name	fr	CEC (klei-humus)	CEC (argilo-humique)
+254	name	de	CEC-bezetting	KAK-Belegung
+254	name	en	CEC-bezetting	CEC saturation
+254	name	fr	CEC-bezetting	Saturation de la CEC
+255	name	de	Fosfaat	Phosphat
+255	name	en	Fosfaat	Phosphate
+255	name	fr	Fosfaat	Phosphate
+256	name	de	Fosfaat	Phosphat
+256	name	en	Fosfaat	Phosphate
+256	name	fr	Fosfaat	Phosphate
+257	name	de	Fosfor - P-CaCl2	Phosphor - P-CaCl2
+257	name	en	Fosfor - P-CaCl2	Phosphorus - P-CaCl2
+257	name	fr	Fosfor - P-CaCl2	Phosphore - P-CaCl2
+258	name	de	K-getal	K-Zahl
+258	name	en	K-getal	K index
+258	name	fr	K-getal	Indice K
+259	name	de	Kali	Kali
+259	name	en	Kali	Potash
+259	name	fr	Kali	Potasse
+260	name	de	Kalium	Kalium
+260	name	en	Kalium	Potassium
+260	name	fr	Kalium	Potassium
+261	name	de	Kobalt	Kobalt
+261	name	en	Kobalt	Cobalt
+261	name	fr	Kobalt	Cobalt
+262	name	de	Kobalt	Kobalt
+262	name	en	Kobalt	Cobalt
+262	name	fr	Kobalt	Cobalt
+263	name	de	Koolzure kalk	Kohlensaurer Kalk
+263	name	en	Koolzure kalk	Calcium carbonate
+263	name	fr	Koolzure kalk	Carbonate de calcium
+264	name	de	Koper	Kupfer
+264	name	en	Koper	Copper
+264	name	fr	Koper	Cuivre
+265	name	de	Koper	Kupfer
+265	name	en	Koper	Copper
+265	name	fr	Koper	Cuivre
+266	name	de	Lutum	Tonfraktion (Lutum)
+266	name	en	Lutum	Clay fraction (lutum)
+266	name	fr	Lutum	Fraction argileuse (lutum)
+267	name	de	Magnesia	Magnesia
+267	name	fr	Magnesia	Magnésie
+268	name	de	Magnesium	Magnesium
+268	name	fr	Magnesium	Magnésium
+269	name	de	Magnesium	Magnesium
+269	name	fr	Magnesium	Magnésium
+270	name	de	Mangaan	Mangan
+270	name	en	Mangaan	Manganese
+270	name	fr	Mangaan	Manganèse
+271	name	de	Mangaan	Mangan
+271	name	en	Mangaan	Manganese
+271	name	fr	Mangaan	Manganèse
+272	name	de	N-leverend vermogen	N-Nachlieferungsvermögen
+272	name	en	N-leverend vermogen	N-supplying capacity
+272	name	fr	N-leverend vermogen	Capacité de fourniture en N
+273	name	de	Natrium	Natrium
+273	name	en	Natrium	Sodium
+273	name	fr	Natrium	Sodium
+274	name	de	Natron	Natron (Na2O)
+274	name	en	Natron	Soda (Na2O)
+274	name	fr	Natron	Soude (Na2O)
+275	name	de	Organische stof	Organische Substanz
+275	name	en	Organische stof	Organic matter
+275	name	fr	Organische stof	Matière organique
+276	name	de	S-aanvoer	S-Zufuhr
+276	name	en	S-aanvoer	S supply
+276	name	fr	S-aanvoer	Apport en S
+277	name	de	S-leverend vermogen	S-Nachlieferungsvermögen
+277	name	en	S-leverend vermogen	S-supplying capacity
+277	name	fr	S-leverend vermogen	Capacité de fourniture en S
+278	name	de	Slib	Schlämmbare Teile (Slib)
+278	name	en	Slib	Silt fraction (slib)
+278	name	fr	Slib	Fraction fine (slib)
+279	name	de	Stikstof-totaal	Stickstoff-gesamt
+279	name	en	Stikstof-totaal	Nitrogen-total
+279	name	fr	Stikstof-totaal	Azote total
+280	name	de	Stikstof-totaal	Stickstoff-gesamt
+280	name	en	Stikstof-totaal	Nitrogen-total
+280	name	fr	Stikstof-totaal	Azote total
+281	name	de	Zink	Zink
+281	name	en	Zink	Zinc
+281	name	fr	Zink	Zinc
+282	name	de	Zuurgraad	Säuregrad
+282	name	en	Zuurgraad	Acidity
+282	name	fr	Zuurgraad	Acidité
+283	name	de	Zwavel-totaal	Schwefel-gesamt
+283	name	en	Zwavel-totaal	Sulphur-total
+283	name	fr	Zwavel-totaal	Soufre total
+288	name	de	Nitraat-N vv	Nitrat-N vv
+288	name	en	Nitraat-N vv	Nitrate-N vv
+288	name	fr	Nitraat-N vv	N nitrique vv
+291	name	de	Mangaan (Mn)	Mangan (Mn)
+291	name	en	Mangaan (Mn)	Manganese (Mn)
+291	name	fr	Mangaan (Mn)	Manganèse (Mn)
+292	name	de	Molybdeen (Mo)	Molybdän (Mo)
+292	name	en	Molybdeen (Mo)	Molybdenum (Mo)
+292	name	fr	Molybdeen (Mo)	Molybdène (Mo)
+293	name	de	Natrium (Na)	Natrium (Na)
+293	name	en	Natrium (Na)	Sodium (Na)
+293	name	fr	Natrium (Na)	Sodium (Na)
+294	name	de	Organische stof	Organische Substanz
+294	name	en	Organische stof	Organic matter
+294	name	fr	Organische stof	Matière organique
+295	name	de	Stikstof (NH4-N)	Stickstoff (NH4-N)
+295	name	en	Stikstof (NH4-N)	Nitrogen (NH4-N)
+295	name	fr	Stikstof (NH4-N)	Azote (NH4-N)
+296	name	de	Stikstof (NO3-N)	Stickstoff (NO3-N)
+296	name	en	Stikstof (NO3-N)	Nitrogen (NO3-N)
+296	name	fr	Stikstof (NO3-N)	Azote (NO3-N)
+297	name	de	Zink (Zn)	Zink (Zn)
+297	name	en	Zink (Zn)	Zinc (Zn)
+297	name	fr	Zink (Zn)	Zinc (Zn)
+298	name	de	Magnesium (Mg)	Magnesium (Mg)
+298	name	fr	Magnesium (Mg)	Magnésium (Mg)
+299	name	de	Zuurgraad	Säuregrad
+299	name	en	Zuurgraad	Acidity
+299	name	fr	Zuurgraad	Acidité
+300	description	en	milliSiemens/centimeter	milliSiemens/centimetre
+301	name	de	Zuurgraad	Säuregrad
+301	name	en	Zuurgraad	Acidity
+301	name	fr	Zuurgraad	Acidité
+302	name	de	Lutum	Tonfraktion (Lutum)
+302	name	en	Lutum	Clay fraction (lutum)
+302	name	fr	Lutum	Fraction argileuse (lutum)
+303	name	de	Koper (Cu)	Kupfer (Cu)
+303	name	en	Koper (Cu)	Copper (Cu)
+303	name	fr	Koper (Cu)	Cuivre (Cu)
+304	name	de	Koolzure kalk	Kohlensaurer Kalk
+304	name	en	Koolzure kalk	Calcium carbonate
+304	name	fr	Koolzure kalk	Carbonate de calcium
+305	name	de	Kalium (K)	Kalium (K)
+305	name	en	Kalium (K)	Potassium (K)
+305	name	fr	Kalium (K)	Potassium (K)
+306	name	de	Fosfor (P)	Phosphor (P)
+306	name	en	Fosfor (P)	Phosphorus (P)
+306	name	fr	Fosfor (P)	Phosphore (P)
+307	name	de	Zwavel (S)	Schwefel (S)
+307	name	en	Zwavel (S)	Sulphur (S)
+307	name	fr	Zwavel (S)	Soufre (S)
+308	name	de	Chloor (Cl)	Chlor (Cl)
+308	name	en	Chloor (Cl)	Chlorine (Cl)
+308	name	fr	Chloor (Cl)	Chlore (Cl)
+309	name	de	Calcium (Ca)	Calcium (Ca)
+309	name	fr	Calcium (Ca)	Calcium (Ca)
+310	name	de	Borium (B)	Bor (B)
+310	name	en	Borium (B)	Boron (B)
+310	name	fr	Borium (B)	Bore (B)
+311	name	de	Afslibbaar	Abschlämmbare Teile
+311	name	en	Afslibbaar	Silt and clay fraction (afslibbaar)
+311	name	fr	Afslibbaar	Fraction fine lavable
+312	name	de	IJzer (Fe)	Eisen (Fe)
+312	name	en	IJzer (Fe)	Iron (Fe)
+312	name	fr	IJzer (Fe)	Fer (Fe)
+313	name	de	Zwavel	Schwefel
+313	name	en	Zwavel	Sulphur
+313	name	fr	Zwavel	Soufre
+314	name	de	Silicium (Si)	Silizium (Si)
+314	name	en	Silicium (Si)	Silicon (Si)
+314	name	fr	Silicium (Si)	Silicium (Si)
+315	name	de	Selenium	Selen
+315	name	fr	Selenium	Sélénium
+316	name	de	Ca-bezetting	Ca-Belegung
+316	name	en	Ca-bezetting	Ca saturation
+316	name	fr	Ca-bezetting	Saturation en Ca
+317	name	de	K-bezetting	K-Belegung
+317	name	en	K-bezetting	K saturation
+317	name	fr	K-bezetting	Saturation en K
+318	name	de	Mg-bezetting	Mg-Belegung
+318	name	en	Mg-bezetting	Mg saturation
+318	name	fr	Mg-bezetting	Saturation en Mg
+319	name	de	Microbiële activiteit	Mikrobielle Aktivität
+319	name	en	Microbiële activiteit	Microbial activity
+319	name	fr	Microbiële activiteit	Activité microbienne
+320	name	de	Bemonsterde laag	Beprobte Schicht
+320	name	en	Bemonsterde laag	Sampled layer
+320	name	fr	Bemonsterde laag	Couche échantillonnée
+321	name	de	Ca-bezetting	Ca-Belegung
+321	name	en	Ca-bezetting	Ca saturation
+321	name	fr	Ca-bezetting	Saturation en Ca
+322	name	de	Mg-bezetting	Mg-Belegung
+322	name	en	Mg-bezetting	Mg saturation
+322	name	fr	Mg-bezetting	Saturation en Mg
+323	name	de	K-bezetting	K-Belegung
+323	name	en	K-bezetting	K saturation
+323	name	fr	K-bezetting	Saturation en K
+324	name	de	Na-bezetting	Na-Belegung
+324	name	en	Na-bezetting	Na saturation
+324	name	fr	Na-bezetting	Saturation en Na
+325	name	de	H-bezetting	H-Belegung
+325	name	en	H-bezetting	H saturation
+325	name	fr	H-bezetting	Saturation en H
+326	name	de	Overige-bezetting	Sonstige Belegung
+326	name	en	Overige-bezetting	Other saturation
+326	name	fr	Overige-bezetting	Autre saturation
+330	name	de	C/S-ratio	C/S-Verhältnis
+330	name	en	C/S-ratio	C/S ratio
+330	name	fr	C/S-ratio	Rapport C/S
+331	name	de	K-voorraad	K-Vorrat
+331	name	en	K-voorraad	K reserve
+331	name	fr	K-voorraad	Réserve en K
+332	name	de	Calcium	Calcium
+332	name	fr	Calcium	Calcium
+333	name	de	Ca-voorraad	Ca-Vorrat
+333	name	en	Ca-voorraad	Ca reserve
+333	name	fr	Ca-voorraad	Réserve en Ca
+334	name	de	K/Mg-ratio	K/Mg-Verhältnis
+334	name	en	K/Mg-ratio	K/Mg ratio
+334	name	fr	K/Mg-ratio	Rapport K/Mg
+335	name	de	Silicium	Silizium
+335	name	en	Silicium	Silicon
+335	name	fr	Silicium	Silicium
+336	name	de	IJzer	Eisen
+336	name	en	IJzer	Iron
+336	name	fr	IJzer	Fer
+337	name	de	Molybdeen	Molybdän
+337	name	en	Molybdeen	Molybdenum
+337	name	fr	Molybdeen	Molybdène
+338	name	de	Se-getal	Se-Zahl
+338	name	en	Se-getal	Se index
+338	name	fr	Se-getal	Indice Se
+340	name	de	C-organisch	C-organisch
+340	name	en	C-organisch	C-organic
+340	name	fr	C-organisch	C organique
+341	name	de	C-anorganisch	C-anorganisch
+341	name	en	C-anorganisch	C-inorganic
+341	name	fr	C-anorganisch	C inorganique
+342	name	de	Silt	Schluff
+342	name	fr	Silt	Limon
+343	name	de	Zand	Sand
+343	name	en	Zand	Sand
+343	name	fr	Zand	Sable
+345	name	de	Na-bezetting	Na-Belegung
+345	name	en	Na-bezetting	Na saturation
+345	name	fr	Na-bezetting	Saturation en Na
+346	name	de	H-bezetting	H-Belegung
+346	name	en	H-bezetting	H saturation
+346	name	fr	H-bezetting	Saturation en H
+347	name	de	Al-bezetting	Al-Belegung
+347	name	en	Al-bezetting	Al saturation
+347	name	fr	Al-bezetting	Saturation en Al
+367	name	de	Mg-bodemvoorraad	Mg-Bodenvorrat
+367	name	en	Mg-bodemvoorraad	Mg soil reserve
+367	name	fr	Mg-bodemvoorraad	Réserve du sol en Mg
+368	name	de	Na-bodemvoorraad	Na-Bodenvorrat
+368	name	en	Na-bodemvoorraad	Na soil reserve
+368	name	fr	Na-bodemvoorraad	Réserve du sol en Na
+369	name	de	Zuurgraad (pH)	Säuregrad (pH)
+369	name	en	Zuurgraad (pH)	Acidity (pH)
+369	name	fr	Zuurgraad (pH)	Acidité (pH)
+370	name	de	P-bodemvoorraad (P)	P-Bodenvorrat (P)
+370	name	en	P-bodemvoorraad (P)	P soil reserve (P)
+370	name	fr	P-bodemvoorraad (P)	Réserve du sol en P (P)
+371	name	de	Microbiële biomassa	Mikrobielle Biomasse
+371	name	en	Microbiële biomassa	Microbial biomass
+371	name	fr	Microbiële biomassa	Biomasse microbienne
+372	name	de	Bacteriële biomassa	Bakterielle Biomasse
+372	name	en	Bacteriële biomassa	Bacterial biomass
+372	name	fr	Bacteriële biomassa	Biomasse bactérienne
+373	name	de	Schimmel biomassa	Pilzbiomasse
+373	name	en	Schimmel biomassa	Fungal biomass
+373	name	fr	Schimmel biomassa	Biomasse fongique
+374	name	de	Schimmel/bacterie-ratio	Pilz/Bakterien-Verhältnis
+374	name	en	Schimmel/bacterie-ratio	Fungi/bacteria ratio
+374	name	fr	Schimmel/bacterie-ratio	Rapport champignons/bactéries
+375	name	de	C-totaal	C-gesamt
+375	name	en	C-totaal	C-total
+375	name	fr	C-totaal	C total
+376	name	de	Verkruimelbaarheid	Krümelbarkeit
+376	name	en	Verkruimelbaarheid	Crumbling ability
+376	name	fr	Verkruimelbaarheid	Friabilité
+377	name	de	Verslemping	Verschlämmung
+377	name	en	Verslemping	Slaking
+377	name	fr	Verslemping	Battance
+378	name	de	Stuifgevoeligheid	Winderosionsanfälligkeit
+378	name	en	Stuifgevoeligheid	Wind erosion susceptibility
+378	name	fr	Stuifgevoeligheid	Sensibilité à l'érosion éolienne
+379	name	de	restvocht	Restfeuchte
+379	name	en	restvocht	Residual moisture
+379	name	fr	restvocht	Humidité résiduelle
+380	name	de	Vochthoudend vermogen	Wasserhaltevermögen
+380	name	en	Vochthoudend vermogen	Water holding capacity
+380	name	fr	Vochthoudend vermogen	Capacité de rétention d'eau
+381	description	en	milliSiemens/centimeter	milliSiemens/centimetre
+394	name	de	M50 mediaan	M50 Median
+394	name	en	M50 mediaan	M50 median
+394	name	fr	M50 mediaan	Médiane M50
+396	name	de	N-totaal oplosbaar	N-gesamt löslich
+396	name	en	N-totaal oplosbaar	N-total soluble
+396	name	fr	N-totaal oplosbaar	N total soluble
+397	name	de	N-org oplosbaar	N-org löslich
+397	name	en	N-org oplosbaar	N-org soluble
+397	name	fr	N-org oplosbaar	N org soluble
+398	name	de	P-totaal	P-gesamt
+398	name	en	P-totaal	P-total
+398	name	fr	P-totaal	P total
+399	name	de	P-oxalaat	P-Oxalat
+399	name	en	P-oxalaat	P-oxalate
+399	name	fr	P-oxalaat	P oxalate
+400	name	de	Fe-oxalaat	Fe-Oxalat
+400	name	en	Fe-oxalaat	Fe-oxalate
+400	name	fr	Fe-oxalaat	Fe oxalate
+401	name	de	Al-oxalaat	Al-Oxalat
+401	name	en	Al-oxalaat	Al-oxalate
+401	name	fr	Al-oxalaat	Al oxalate
+402	name	de	N-mineraal	N-mineralisch
+402	name	en	N-mineraal	N-mineral
+402	name	fr	N-mineraal	N minéral
+403	name	de	N-totale bodemvoorraad	N-Gesamtbodenvorrat
+403	name	en	N-totale bodemvoorraad	N total soil reserve
+403	name	fr	N-totale bodemvoorraad	Réserve totale du sol en N
+404	name	de	S-plantbeschikbaar	S-pflanzenverfügbar
+404	name	en	S-plantbeschikbaar	S-plant-available
+404	name	fr	S-plantbeschikbaar	S assimilable
+405	name	de	S-totaal	S-gesamt
+405	name	en	S-totaal	S-total
+405	name	fr	S-totaal	S total
+406	name	de	P-plantbeschikbaar	P-pflanzenverfügbar
+406	name	en	P-plantbeschikbaar	P-plant-available
+406	name	fr	P-plantbeschikbaar	P assimilable
+407	name	de	P-bodemvoorraad (P2O5)	P-Bodenvorrat (P2O5)
+407	name	en	P-bodemvoorraad (P2O5)	P soil reserve (P2O5)
+407	name	fr	P-bodemvoorraad (P2O5)	Réserve du sol en P (P2O5)
+408	name	de	P-totaal	P-gesamt
+408	name	en	P-totaal	P-total
+408	name	fr	P-totaal	P total
+409	name	de	K-plantbeschikbaar	K-pflanzenverfügbar
+409	name	en	K-plantbeschikbaar	K-plant-available
+409	name	fr	K-plantbeschikbaar	K assimilable
+410	name	de	K-bodemvoorraad	K-Bodenvorrat
+410	name	en	K-bodemvoorraad	K soil reserve
+410	name	fr	K-bodemvoorraad	Réserve du sol en K
+411	name	de	Mg-plantbeschikbaar	Mg-pflanzenverfügbar
+411	name	en	Mg-plantbeschikbaar	Mg-plant-available
+411	name	fr	Mg-plantbeschikbaar	Mg assimilable
+412	name	de	Mg-bodemvoorraad	Mg-Bodenvorrat
+412	name	en	Mg-bodemvoorraad	Mg soil reserve
+412	name	fr	Mg-bodemvoorraad	Réserve du sol en Mg
+413	name	de	Na-plantbeschikbaar	Na-pflanzenverfügbar
+413	name	en	Na-plantbeschikbaar	Na-plant-available
+413	name	fr	Na-plantbeschikbaar	Na assimilable
+414	name	de	Na-bodemvoorraad	Na-Bodenvorrat
+414	name	en	Na-bodemvoorraad	Na soil reserve
+414	name	fr	Na-bodemvoorraad	Réserve du sol en Na
+415	name	de	Cl-plantbeschikbaar	Cl-pflanzenverfügbar
+415	name	en	Cl-plantbeschikbaar	Cl-plant-available
+415	name	fr	Cl-plantbeschikbaar	Cl assimilable
+416	name	de	Si-plantbeschikbaar	Si-pflanzenverfügbar
+416	name	en	Si-plantbeschikbaar	Si-plant-available
+416	name	fr	Si-plantbeschikbaar	Si assimilable
+417	name	de	Fe-plantbeschikbaar	Fe-pflanzenverfügbar
+417	name	en	Fe-plantbeschikbaar	Fe-plant-available
+417	name	fr	Fe-plantbeschikbaar	Fe assimilable
+418	name	de	Zn-plantbeschikbaar	Zn-pflanzenverfügbar
+418	name	en	Zn-plantbeschikbaar	Zn-plant-available
+418	name	fr	Zn-plantbeschikbaar	Zn assimilable
+419	name	de	Mn-plantbeschikbaar	Mn-pflanzenverfügbar
+419	name	en	Mn-plantbeschikbaar	Mn-plant-available
+419	name	fr	Mn-plantbeschikbaar	Mn assimilable
+420	name	de	Cu-plantbeschikbaar	Cu-pflanzenverfügbar
+420	name	en	Cu-plantbeschikbaar	Cu-plant-available
+420	name	fr	Cu-plantbeschikbaar	Cu assimilable
+421	name	de	Co-plantbeschikbaar	Co-pflanzenverfügbar
+421	name	en	Co-plantbeschikbaar	Co-plant-available
+421	name	fr	Co-plantbeschikbaar	Co assimilable
+422	name	de	B-plantbeschikbaar	B-pflanzenverfügbar
+422	name	en	B-plantbeschikbaar	B-plant-available
+422	name	fr	B-plantbeschikbaar	B assimilable
+423	name	de	Mo-plantbeschikbaar	Mo-pflanzenverfügbar
+423	name	en	Mo-plantbeschikbaar	Mo-plant-available
+423	name	fr	Mo-plantbeschikbaar	Mo assimilable
+424	name	de	Se-plantbeschikbaar	Se-pflanzenverfügbar
+424	name	en	Se-plantbeschikbaar	Se-plant-available
+424	name	fr	Se-plantbeschikbaar	Se assimilable
+439	description	en	milliSiemens/centimeter	milliSiemens/centimetre
+440	name	de	Ca-plantbeschikbaar	Ca-pflanzenverfügbar
+440	name	en	Ca-plantbeschikbaar	Ca-plant-available
+440	name	fr	Ca-plantbeschikbaar	Ca assimilable
+441	name	de	Ca-voorraad	Ca-Vorrat
+441	name	en	Ca-voorraad	Ca reserve
+441	name	fr	Ca-voorraad	Réserve en Ca
+442	name	de	C/org.stof-ratio	C/organische Substanz-Verhältnis
+442	name	en	C/org.stof-ratio	C/organic matter ratio
+442	name	fr	C/org.stof-ratio	Rapport C/matière organique
+443	name	de	P-totaal (P)	P-gesamt (P)
+443	name	en	P-totaal (P)	P-total (P)
+443	name	fr	P-totaal (P)	P total (P)
+447	name	de	Bulkdichtheid	Lagerungsdichte
+447	name	en	Bulkdichtheid	Bulk density
+447	name	fr	Bulkdichtheid	Densité apparente
+448	name	de	Org.stof voorraad	Vorrat organische Substanz
+448	name	en	Org.stof voorraad	Organic matter reserve
+448	name	fr	Org.stof voorraad	Réserve de matière organique
+449	name	de	P-buffering	P-Pufferung
+449	name	en	P-buffering	P buffering
+449	name	fr	P-buffering	Pouvoir tampon en P
+455	name	de	Al-plantbeschikbaar	Al-pflanzenverfügbar
+455	name	en	Al-plantbeschikbaar	Al-plant-available
+455	name	fr	Al-plantbeschikbaar	Al assimilable
+456	name	de	As-plantbeschikbaar	As-pflanzenverfügbar
+456	name	en	As-plantbeschikbaar	As-plant-available
+456	name	fr	As-plantbeschikbaar	As assimilable
+457	name	de	Cd-plantbeschikbaar	Cd-pflanzenverfügbar
+457	name	en	Cd-plantbeschikbaar	Cd-plant-available
+457	name	fr	Cd-plantbeschikbaar	Cd assimilable
+458	name	de	Cr-plantbeschikbaar	Cr-pflanzenverfügbar
+458	name	en	Cr-plantbeschikbaar	Cr-plant-available
+458	name	fr	Cr-plantbeschikbaar	Cr assimilable
+459	name	de	Pb-plantbeschikbaar	Pb-pflanzenverfügbar
+459	name	en	Pb-plantbeschikbaar	Pb-plant-available
+459	name	fr	Pb-plantbeschikbaar	Pb assimilable
+460	name	de	Ni-plantbeschikbaar	Ni-pflanzenverfügbar
+460	name	en	Ni-plantbeschikbaar	Ni-plant-available
+460	name	fr	Ni-plantbeschikbaar	Ni assimilable
+461	name	de	Sn-plantbeschikbaar	Sn-pflanzenverfügbar
+461	name	en	Sn-plantbeschikbaar	Sn-plant-available
+461	name	fr	Sn-plantbeschikbaar	Sn assimilable
+462	name	de	Ti-plantbeschikbaar	Ti-pflanzenverfügbar
+462	name	en	Ti-plantbeschikbaar	Ti-plant-available
+462	name	fr	Ti-plantbeschikbaar	Ti assimilable
+463	name	de	V-plantbeschikbaar	V-pflanzenverfügbar
+463	name	en	V-plantbeschikbaar	V-plant-available
+463	name	fr	V-plantbeschikbaar	V assimilable
+464	name	de	Hot water carbon	Heißwasserlöslicher Kohlenstoff
+464	name	fr	Hot water carbon	Carbone extractible à l'eau chaude
+465	name	de	Na-adsorptie ratio	Natrium-Adsorptionsverhältnis
+465	name	en	Na-adsorptie ratio	Sodium adsorption ratio
+465	name	fr	Na-adsorptie ratio	Rapport d'adsorption du sodium
+466	name	de	Veldcapaciteit (pF 2,0)	Feldkapazität (pF 2,0)
+466	name	en	Veldcapaciteit (pF 2,0)	Field capacity (pF 2.0)
+466	name	fr	Veldcapaciteit (pF 2,0)	Capacité au champ (pF 2,0)
+467	name	de	Aanvulpunt (pF 3,3)	Nachfüllpunkt (pF 3,3)
+467	name	en	Aanvulpunt (pF 3,3)	Refill point (pF 3.3)
+467	name	fr	Aanvulpunt (pF 3,3)	Point de recharge (pF 3,3)
+468	name	de	Verwelkingspunt (pF 4,2)	Welkepunkt (pF 4,2)
+468	name	en	Verwelkingspunt (pF 4,2)	Wilting point (pF 4.2)
+468	name	fr	Verwelkingspunt (pF 4,2)	Point de flétrissement (pF 4,2)
+469	name	de	P-Bindend Vermogen	P-Bindungsvermögen
+469	name	en	P-Bindend Vermogen	P-binding capacity
+469	name	fr	P-Bindend Vermogen	Capacité de fixation du P
+470	name	de	P-verzadigingsgraad	P-Sättigungsgrad
+470	name	en	P-verzadigingsgraad	P saturation degree
+470	name	fr	P-verzadigingsgraad	Degré de saturation en P
+471	name	de	Klei/C-org-ratio	Ton/C-org-Verhältnis
+471	name	en	Klei/C-org-ratio	Clay/C-org ratio
+471	name	fr	Klei/C-org-ratio	Rapport argile/C org
+472	name	de	C/OS %	C/OS %
+472	name	en	C/OS %	C/OM %
+472	name	fr	C/OS %	C/MO %
+473	name	de	N/OS %	N/OS %
+473	name	en	N/OS %	N/OM %
+473	name	fr	N/OS %	N/MO %
+474	name	de	S/OS %	S/OS %
+474	name	en	S/OS %	S/OM %
+474	name	fr	S/OS %	S/MO %
+475	name	de	Zuurgraad (pH-H2O)	Säuregrad (pH-H2O)
+475	name	en	Zuurgraad (pH-H2O)	Acidity (pH-H2O)
+475	name	fr	Zuurgraad (pH-H2O)	Acidité (pH-H2O)
+476	name	de	Microbiële biomassa	Mikrobielle Biomasse
+476	name	en	Microbiële biomassa	Microbial biomass
+476	name	fr	Microbiële biomassa	Biomasse microbienne
+477	name	de	Totaal bacteriën	Bakterien gesamt
+477	name	en	Totaal bacteriën	Total bacteria
+477	name	fr	Totaal bacteriën	Bactéries totales
+478	name	de	Gram positief	Grampositiv
+478	name	en	Gram positief	Gram positive
+478	name	fr	Gram positief	Gram positif
+479	name	de	Actinomyceten	Actinomyceten
+479	name	en	Actinomyceten	Actinomycetes
+479	name	fr	Actinomyceten	Actinomycètes
+480	name	de	Gram negatief	Gramnegativ
+480	name	en	Gram negatief	Gram negative
+480	name	fr	Gram negatief	Gram négatif
+481	name	de	Totaal schimmels	Pilze gesamt
+481	name	en	Totaal schimmels	Total fungi
+481	name	fr	Totaal schimmels	Champignons totaux
+482	name	de	Arbusculaire Mycorrhiza	Arbuskuläre Mykorrhiza
+482	name	en	Arbusculaire Mycorrhiza	Arbuscular mycorrhiza
+482	name	fr	Arbusculaire Mycorrhiza	Mycorhizes arbusculaires
+483	name	de	Overige schimmels	Sonstige Pilze
+483	name	en	Overige schimmels	Other fungi
+483	name	fr	Overige schimmels	Autres champignons
+484	name	de	Protozoa	Protozoen
+484	name	fr	Protozoa	Protozoaires
+485	name	de	Gram(+)/Gram(-) ratio	Gram(+)/Gram(-)-Verhältnis
+485	name	fr	Gram(+)/Gram(-) ratio	Rapport Gram(+)/Gram(-)
+486	name	de	Shannon Wiener Index	Shannon-Wiener-Index
+486	name	en	Shannon Wiener Index	Shannon-Wiener index
+486	name	fr	Shannon Wiener Index	Indice de Shannon-Wiener
+487	name	de	P-Bindend Vermogen vrd	P-Bindungsvermögen vrd
+487	name	en	P-Bindend Vermogen vrd	P-binding capacity vrd
+487	name	fr	P-Bindend Vermogen vrd	Capacité de fixation du P vrd
+488	name	de	C-org bodemvoorraad	C-org-Bodenvorrat
+488	name	en	C-org bodemvoorraad	C-org soil reserve
+488	name	fr	C-org bodemvoorraad	Réserve du sol en C org
+489	name	de	C-anorg bodemvoorraad	C-anorg-Bodenvorrat
+489	name	en	C-anorg bodemvoorraad	C-inorg soil reserve
+489	name	fr	C-anorg bodemvoorraad	Réserve du sol en C inorg
+490	name	de	POX-C bodemvoorraad	POX-C-Bodenvorrat
+490	name	en	POX-C bodemvoorraad	POX-C soil reserve
+490	name	fr	POX-C bodemvoorraad	Réserve du sol en POX-C
+491	name	de	Bacteriële biomassa hvh	Bakterielle Biomasse hvh
+491	name	en	Bacteriële biomassa hvh	Bacterial biomass hvh
+491	name	fr	Bacteriële biomassa hvh	Biomasse bactérienne hvh
+492	name	de	Microbiële biomassa hvh	Mikrobielle Biomasse hvh
+492	name	en	Microbiële biomassa hvh	Microbial biomass hvh
+492	name	fr	Microbiële biomassa hvh	Biomasse microbienne hvh
+493	name	de	Schimmel biomassa hvh	Pilzbiomasse hvh
+493	name	en	Schimmel biomassa hvh	Fungal biomass hvh
+493	name	fr	Schimmel biomassa hvh	Biomasse fongique hvh
+494	name	de	N-plantbeschikbaar	N-pflanzenverfügbar
+494	name	en	N-plantbeschikbaar	N-plant-available
+494	name	fr	N-plantbeschikbaar	N assimilable
+495	name	de	C-totaal bodemvoorraad	C-gesamt-Bodenvorrat
+495	name	en	C-totaal bodemvoorraad	C-total soil reserve
+495	name	fr	C-totaal bodemvoorraad	Réserve du sol en C total
+496	name	de	Ni-plantbeschikbaar vrd	Ni-pflanzenverfügbar vrd
+496	name	en	Ni-plantbeschikbaar vrd	Ni-plant-available vrd
+496	name	fr	Ni-plantbeschikbaar vrd	Ni assimilable vrd
+497	name	de	Al-plantbeschikbaar vrd	Al-pflanzenverfügbar vrd
+497	name	en	Al-plantbeschikbaar vrd	Al-plant-available vrd
+497	name	fr	Al-plantbeschikbaar vrd	Al assimilable vrd
+498	name	de	As-plantbeschikbaar vrd	As-pflanzenverfügbar vrd
+498	name	en	As-plantbeschikbaar vrd	As-plant-available vrd
+498	name	fr	As-plantbeschikbaar vrd	As assimilable vrd
+499	name	de	Cd-plantbeschikbaar vrd	Cd-pflanzenverfügbar vrd
+499	name	en	Cd-plantbeschikbaar vrd	Cd-plant-available vrd
+499	name	fr	Cd-plantbeschikbaar vrd	Cd assimilable vrd
+500	name	de	Cr-plantbeschikbaar vrd	Cr-pflanzenverfügbar vrd
+500	name	en	Cr-plantbeschikbaar vrd	Cr-plant-available vrd
+500	name	fr	Cr-plantbeschikbaar vrd	Cr assimilable vrd
+501	name	de	Pb-plantbeschikbaar vrd	Pb-pflanzenverfügbar vrd
+501	name	en	Pb-plantbeschikbaar vrd	Pb-plant-available vrd
+501	name	fr	Pb-plantbeschikbaar vrd	Pb assimilable vrd
+502	name	de	Sn-plantbeschikbaar vrd	Sn-pflanzenverfügbar vrd
+502	name	en	Sn-plantbeschikbaar vrd	Sn-plant-available vrd
+502	name	fr	Sn-plantbeschikbaar vrd	Sn assimilable vrd
+503	name	de	Ti-plantbeschikbaar vrd	Ti-pflanzenverfügbar vrd
+503	name	en	Ti-plantbeschikbaar vrd	Ti-plant-available vrd
+503	name	fr	Ti-plantbeschikbaar vrd	Ti assimilable vrd
+504	name	de	V-plantbeschikbaar vrd	V-pflanzenverfügbar vrd
+504	name	en	V-plantbeschikbaar vrd	V-plant-available vrd
+504	name	fr	V-plantbeschikbaar vrd	V assimilable vrd
+505	name	de	Ca/Mg-ratio	Ca/Mg-Verhältnis
+505	name	en	Ca/Mg-ratio	Ca/Mg ratio
+505	name	fr	Ca/Mg-ratio	Rapport Ca/Mg
+506	name	de	K/Ca-ratio	K/Ca-Verhältnis
+506	name	en	K/Ca-ratio	K/Ca ratio
+506	name	fr	K/Ca-ratio	Rapport K/Ca
+507	name	de	Mg/K-ratio	Mg/K-Verhältnis
+507	name	en	Mg/K-ratio	Mg/K ratio
+507	name	fr	Mg/K-ratio	Rapport Mg/K
+508	name	de	P-totaal	P-gesamt
+508	name	en	P-totaal	P-total
+508	name	fr	P-totaal	P total
+509	name	de	K-bodemvoorraad	K-Bodenvorrat
+509	name	en	K-bodemvoorraad	K soil reserve
+509	name	fr	K-bodemvoorraad	Réserve du sol en K
+510	name	de	Ca-plantbeschikbaar	Ca-pflanzenverfügbar
+510	name	en	Ca-plantbeschikbaar	Ca-plant-available
+510	name	fr	Ca-plantbeschikbaar	Ca assimilable
+511	name	de	Ca-bodemvoorraad	Ca-Bodenvorrat
+511	name	en	Ca-bodemvoorraad	Ca soil reserve
+511	name	fr	Ca-bodemvoorraad	Réserve du sol en Ca
+512	name	de	Mg-bodemvoorraad	Mg-Bodenvorrat
+512	name	en	Mg-bodemvoorraad	Mg soil reserve
+512	name	fr	Mg-bodemvoorraad	Réserve du sol en Mg
+600	description	de	idem aan nummering bij compost	Wie die Nummerierung bei Kompost
+600	description	en	idem aan nummering bij compost	Same as the numbering for compost
+600	description	fr	idem aan nummering bij compost	Identique à la numérotation pour le compost
+600	name	de	Cd-totaal	Cd-gesamt
+600	name	en	Cd-totaal	Cd-total
+600	name	fr	Cd-totaal	Cd total
+601	name	de	Cr-totaal	Cr-gesamt
+601	name	en	Cr-totaal	Cr-total
+601	name	fr	Cr-totaal	Cr total
+602	name	de	Cu-totaal	Cu-gesamt
+602	name	en	Cu-totaal	Cu-total
+602	name	fr	Cu-totaal	Cu total
+603	name	de	Hg-totaal	Hg-gesamt
+603	name	en	Hg-totaal	Hg-total
+603	name	fr	Hg-totaal	Hg total
+604	name	de	Ni-totaal	Ni-gesamt
+604	name	en	Ni-totaal	Ni-total
+604	name	fr	Ni-totaal	Ni total
+605	name	de	Pb-totaal	Pb-gesamt
+605	name	en	Pb-totaal	Pb-total
+605	name	fr	Pb-totaal	Pb total
+606	name	de	Zn-totaal	Zn-gesamt
+606	name	en	Zn-totaal	Zn-total
+606	name	fr	Zn-totaal	Zn total
+607	name	de	As-totaal	As-gesamt
+607	name	en	As-totaal	As-total
+607	name	fr	As-totaal	As total

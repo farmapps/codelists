@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBVEP",
-    "name": "Ned paard: Energiewaarde paarden",
+    "name": "NL horse: Energy value horses",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned paard: Energiewaarde paarden"
+      },
+      {
+        "lang": "de",
+        "name": "NL Pferd: Energiewert Pferde"
+      },
+      {
+        "lang": "fr",
+        "name": "NL cheval: Valeur énergétique chevaux"
       }
     ],
     "thirdPartyIds": [

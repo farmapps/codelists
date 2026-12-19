@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1046",
-    "name": "Vergeet mij nietje",
+    "name": "Forget-me-not",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vergeet mij nietje"
+      },
+      {
+        "lang": "de",
+        "name": "Vergissmeinnicht"
+      },
+      {
+        "lang": "fr",
+        "name": "Myosotis"
       }
     ],
     "thirdPartyIds": [

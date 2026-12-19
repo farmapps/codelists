@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBDWZT",
-    "name": "Afname %BZET totaal",
+    "name": "Decrease %BZET total",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Afname %BZET totaal"
+      },
+      {
+        "lang": "de",
+        "name": "Abnahme %BZET gesamt"
+      },
+      {
+        "lang": "fr",
+        "name": "Diminution %BZET totale"
       }
     ],
     "thirdPartyIds": [

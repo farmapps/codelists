@@ -4,6 +4,16 @@
     "entryId": "cm3",
     "name": "cubic centimetre",
     "added": "2020-08-24T00:00:00Z",
+    "localized": [
+      {
+        "lang": "de",
+        "name": "Kubikzentimeter"
+      },
+      {
+        "lang": "fr",
+        "name": "centimètre cube"
+      }
+    ],
     "thirdPartyIds": [
       {
         "content": "CMQ",

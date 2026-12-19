@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "g-per-16gN",
-    "name": "?",
+    "name": "gram per 16 gram N",
     "added": "2015-07-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "gram per 16gN"
+      },
+      {
+        "lang": "de",
+        "name": "Gramm pro 16 g N"
+      },
+      {
+        "lang": "fr",
+        "name": "gramme pour 16 g N"
       }
     ],
     "thirdPartyIds": [

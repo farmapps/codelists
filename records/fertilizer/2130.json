@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fertilizer",
   "listEntry": {
     "entryId": "2130",
-    "name": "BORAX(decahydraat)",
+    "name": "Borax (decahydrate)",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "BORAX(decahydraat)"
+      },
+      {
+        "lang": "de",
+        "name": "Borax (Decahydrat)"
+      },
+      {
+        "lang": "fr",
+        "name": "Borax (décahydraté)"
       }
     ],
     "thirdPartyIds": [

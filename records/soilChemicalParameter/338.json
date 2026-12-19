@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "338",
-    "name": "Se-getal",
+    "name": "Se index",
     "added": "2015-11-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Se-getal"
+      },
+      {
+        "lang": "de",
+        "name": "Se-Zahl"
+      },
+      {
+        "lang": "fr",
+        "name": "Indice Se"
       }
     ],
     "thirdPartyIds": [

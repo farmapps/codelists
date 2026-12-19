@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2734",
-    "name": "Meloen, zaden en opkweekmateriaal",
+    "name": "Melon, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Meloen, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Melone, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Melon, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

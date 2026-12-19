@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1042",
-    "name": "Angelica, productie",
+    "name": "Angelica, production",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Angelica, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Engelwurz, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Angélique, production"
       }
     ],
     "thirdPartyIds": [

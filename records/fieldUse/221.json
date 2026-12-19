@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "221",
-    "name": "Vruchtproductie",
+    "name": "Fruit production",
     "added": "2015-05-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Vruchtproductie"
+      },
+      {
+        "lang": "de",
+        "name": "Fruchtproduktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Production de fruits"
       }
     ],
     "thirdPartyIds": [

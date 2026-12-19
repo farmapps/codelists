@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAFRCT",
-    "name": "Fructanen NIRS",
+    "name": "Fructans NIRS",
     "added": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Fructanen NIRS"
+      },
+      {
+        "lang": "de",
+        "name": "Fruktane NIRS"
+      },
+      {
+        "lang": "fr",
+        "name": "Fructanes NIRS"
       }
     ],
     "thirdPartyIds": [

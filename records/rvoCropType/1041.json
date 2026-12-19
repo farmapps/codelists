@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1041",
-    "name": "Chrysant, bloembollen en -knollen",
+    "name": "Chrysanthemum, flower bulbs and tubers",
     "added": "2016-01-01T00:00:00Z",
     "deleted": "2018-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Chrysant, bloembollen en -knollen"
+      },
+      {
+        "lang": "de",
+        "name": "Chrysantheme, Blumenzwiebeln und -knollen"
+      },
+      {
+        "lang": "fr",
+        "name": "Chrysanthème, bulbes et tubercules à fleurs"
       }
     ],
     "thirdPartyIds": [

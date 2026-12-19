@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6791",
-    "name": "Westerwolds raaigras, groenbemesting, vanggewas",
+    "name": "Westerwolds ryegrass, green manure, catch crop",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Westerwolds raaigras, groenbemesting, vanggewas"
+      },
+      {
+        "lang": "de",
+        "name": "Einjähriges Weidelgras, Gründüngung, Zwischenfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Ray-grass de Westerwold, engrais vert, culture intermédiaire"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1067",
-    "name": "Bos- en haagplanten, open grond",
+    "name": "Forest and hedge plants, open field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bos- en haagplanten, open grond"
+      },
+      {
+        "lang": "de",
+        "name": "Forst- und Heckenpflanzen, Freiland"
+      },
+      {
+        "lang": "fr",
+        "name": "Plants forestiers et de haies, plein champ"
       }
     ],
     "thirdPartyIds": [

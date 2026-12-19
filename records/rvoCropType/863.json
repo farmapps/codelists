@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "863",
-    "name": "Bos zonder herplantplicht",
+    "name": "Forest without replanting obligation",
     "added": "1970-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bos zonder herplantplicht"
+      },
+      {
+        "lang": "de",
+        "name": "Wald ohne Wiederaufforstungspflicht"
+      },
+      {
+        "lang": "fr",
+        "name": "Forêt sans obligation de replantation"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2763",
-    "name": "Schorseneren, productie",
+    "name": "Black salsify, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Schorseneren, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Schwarzwurzeln, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Scorsonère, production"
       }
     ],
     "thirdPartyIds": [

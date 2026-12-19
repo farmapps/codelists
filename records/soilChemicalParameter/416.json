@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "416",
-    "name": "Si-plantbeschikbaar",
+    "name": "Si-plant-available",
     "added": "2020-10-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Si-plantbeschikbaar"
+      },
+      {
+        "lang": "de",
+        "name": "Si-pflanzenverfügbar"
+      },
+      {
+        "lang": "fr",
+        "name": "Si assimilable"
       }
     ],
     "thirdPartyIds": [

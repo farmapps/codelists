@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "654",
-    "name": "Brandnetel",
+    "name": "Stinging nettle",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Brandnetel"
+      },
+      {
+        "lang": "de",
+        "name": "Brennnessel"
+      },
+      {
+        "lang": "fr",
+        "name": "Ortie"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBVEM",
-    "name": "Ned rund: Voeder Eenheid Melk",
+    "name": "NL cattle: Feed unit milk (VEM)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned rund: Voeder Eenheid Melk"
+      },
+      {
+        "lang": "de",
+        "name": "NL Rind: Futtereinheit Milch (VEM)"
+      },
+      {
+        "lang": "fr",
+        "name": "NL bovins: Unité fourragère lait (VEM)"
       }
     ],
     "thirdPartyIds": [

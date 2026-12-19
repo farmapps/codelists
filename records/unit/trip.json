@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "trip",
-    "name": "rit",
+    "name": "trip",
     "added": "2020-02-26T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "rit"
+      },
+      {
+        "lang": "de",
+        "name": "Fahrt"
+      },
+      {
+        "lang": "fr",
+        "name": "trajet"
       }
     ],
     "thirdPartyIds": [

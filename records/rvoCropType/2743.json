@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2743",
-    "name": "Kruiden, productie",
+    "name": "Herbs, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kruiden, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Kräuter, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Herbes aromatiques, production"
       }
     ],
     "thirdPartyIds": [

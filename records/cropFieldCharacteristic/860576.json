@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860576",
-    "name": "Weersomstandigheid bij spuiten",
+    "name": "Weather conditions during spraying",
     "added": "2017-09-04T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Weersomstandigheid bij spuiten"
+      },
+      {
+        "lang": "de",
+        "name": "Wetterbedingungen beim Spritzen"
+      },
+      {
+        "lang": "fr",
+        "name": "Conditions météorologiques lors de la pulvérisation"
       }
     ],
     "thirdPartyIds": [

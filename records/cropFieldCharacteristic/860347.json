@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860347",
-    "name": "Plantaantal beinvloed-reden 1",
+    "name": "Plant count affected, reason 1",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Plantaantal beinvloed-reden 1"
+      },
+      {
+        "lang": "de",
+        "name": "Pflanzenzahl beeinflusst, Grund 1"
+      },
+      {
+        "lang": "fr",
+        "name": "Nombre de plantes affecté, raison 1"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNE_C",
-    "name": "C : ADIN (als % RE totaal)",
+    "name": "C: ADIN (as % of total CP)",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "C : ADIN (als % RE totaal)"
+      },
+      {
+        "lang": "de",
+        "name": "C: ADIN (in % des Gesamt-Rp)"
+      },
+      {
+        "lang": "fr",
+        "name": "C : ADIN (en % des MAT totales)"
       }
     ],
     "thirdPartyIds": [

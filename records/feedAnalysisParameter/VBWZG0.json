@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBWZG0",
-    "name": "Oplosbr.zetmeel(g) 0 mnd",
+    "name": "Soluble starch (g) 0 months",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Oplosbr.zetmeel(g) 0 mnd"
+      },
+      {
+        "lang": "de",
+        "name": "Lösliche Stärke (g) 0 Monate"
+      },
+      {
+        "lang": "fr",
+        "name": "Amidon soluble (g) 0 mois"
       }
     ],
     "thirdPartyIds": [

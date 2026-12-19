@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fertilizer",
   "listEntry": {
     "entryId": "7021",
-    "name": "Secretory foam, filter",
+    "name": "Sugar factory lime, filter",
     "added": "2012-02-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ecume de secrerie-Filter"
+      },
+      {
+        "lang": "de",
+        "name": "Carbokalk, Filter"
+      },
+      {
+        "lang": "fr",
+        "name": "Écumes de sucrerie, filtre"
       }
     ],
     "thirdPartyIds": [

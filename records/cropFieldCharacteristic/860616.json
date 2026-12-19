@@ -8,6 +8,14 @@
       {
         "lang": "nl",
         "name": "Luchtdruk"
+      },
+      {
+        "lang": "de",
+        "name": "Luftdruck"
+      },
+      {
+        "lang": "fr",
+        "name": "Pression atmosphérique"
       }
     ],
     "thirdPartyIds": [

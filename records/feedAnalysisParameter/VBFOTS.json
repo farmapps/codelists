@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBFOTS",
-    "name": "Weisbach: FermOrgDS g/kg ds",
+    "name": "Weisbach: FermOrgDS g/kg DM",
     "added": "2018-09-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Weisbach: FermOrgDS g/kg ds"
+      },
+      {
+        "lang": "de",
+        "name": "Weisbach: FermOrgDS g/kg TS"
+      },
+      {
+        "lang": "fr",
+        "name": "Weisbach: FermOrgDS g/kg MS"
       }
     ],
     "thirdPartyIds": [

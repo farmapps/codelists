@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6760",
-    "name": "Klaver, Perzische, groenbemesting, vanggewas",
+    "name": "Clover, Persian, green manure, catch crop",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Klaver, Perzische, groenbemesting, vanggewas"
+      },
+      {
+        "lang": "de",
+        "name": "Klee, Persischer, Gründüngung, Zwischenfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle de Perse, engrais vert, culture intermédiaire"
       }
     ],
     "thirdPartyIds": [

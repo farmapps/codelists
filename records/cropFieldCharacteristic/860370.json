@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860370",
-    "name": "Zaadsoort",
+    "name": "Seed type",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zaadsoort"
+      },
+      {
+        "lang": "de",
+        "name": "Saatgutart"
+      },
+      {
+        "lang": "fr",
+        "name": "Type de semence"
       }
     ],
     "thirdPartyIds": [

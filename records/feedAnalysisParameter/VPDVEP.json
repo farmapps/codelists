@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPDVEP",
-    "name": "DVE+ prd",
+    "name": "DVE+ product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "DVE+ prd"
+      },
+      {
+        "lang": "de",
+        "name": "DVE+ Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "DVE+ produit"
       }
     ],
     "thirdPartyIds": [

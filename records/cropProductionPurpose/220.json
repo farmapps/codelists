@@ -2,12 +2,16 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "220",
-    "name": "Gras-zoden",
+    "name": "Grass, turf",
     "added": "2015-05-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gras-zoden"
+      },
+      {
+        "lang": "de",
+        "name": "Gras, Rollrasen"
       },
       {
         "lang": "fr",

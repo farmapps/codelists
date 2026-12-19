@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "KAAFLH",
-    "name": "Aflatoxine screening",
+    "name": "Aflatoxin screening",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aflatoxine screening"
+      },
+      {
+        "lang": "de",
+        "name": "Aflatoxin-Screening"
+      },
+      {
+        "lang": "fr",
+        "name": "Dépistage des aflatoxines"
       }
     ],
     "thirdPartyIds": [

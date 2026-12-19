@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "Cu-chelated",
-    "name": "Cu-totaal gecheleerd",
+    "name": "Cu-total chelated",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Cu-totaal gecheleerd"
+      },
+      {
+        "lang": "de",
+        "name": "Cu-gesamt chelatiert"
+      },
+      {
+        "lang": "fr",
+        "name": "Cu total chélaté"
       }
     ],
     "thirdPartyIds": [

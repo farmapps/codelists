@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1085",
-    "name": "Laanbomen/parkbomen, opzetters, pot- en containerveld",
+    "name": "Avenue trees/park trees, planted-up stock, pot and container field",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Laanbomen/parkbomen, opzetters, pot- en containerveld"
+      },
+      {
+        "lang": "de",
+        "name": "Alleebäume/Parkbäume, Aufsetzer, Topf- und Containerfläche"
+      },
+      {
+        "lang": "fr",
+        "name": "Arbres d'alignement/arbres de parc, plants repiqués, culture en pots et conteneurs"
       }
     ],
     "thirdPartyIds": [

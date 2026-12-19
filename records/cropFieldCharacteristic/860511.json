@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860511",
-    "name": "Verwachte oogstdatum",
+    "name": "Expected harvest date",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Verwachte oogstdatum"
+      },
+      {
+        "lang": "de",
+        "name": "Erwartetes Erntedatum"
+      },
+      {
+        "lang": "fr",
+        "name": "Date de récolte prévue"
       }
     ],
     "thirdPartyIds": [

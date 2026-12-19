@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "blank-per-kg",
-    "name": "blanco per kilogram",
+    "name": "blank per kilogram",
     "added": "2015-07-24T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "blancoper kilogram"
+      },
+      {
+        "lang": "de",
+        "name": "leer pro Kilogramm"
+      },
+      {
+        "lang": "fr",
+        "name": "vide par kilogramme"
       }
     ],
     "thirdPartyIds": [

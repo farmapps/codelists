@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "IR",
-    "name": "Italiaans raaigras",
+    "name": "Italian ryegrass",
     "added": "2017-07-19T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Italiaans raaigras"
+      },
+      {
+        "lang": "de",
+        "name": "Welsches Weidelgras"
+      },
+      {
+        "lang": "fr",
+        "name": "Ray-grass d'Italie"
       }
     ],
     "thirdPartyIds": [

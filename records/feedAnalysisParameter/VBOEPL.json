@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBOEPL",
-    "name": "Ned kip: OE-pluimvee",
+    "name": "NL poultry: OE poultry",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ned kip: OE-pluimvee"
+      },
+      {
+        "lang": "de",
+        "name": "NL Geflügel: OE Geflügel"
+      },
+      {
+        "lang": "fr",
+        "name": "NL volailles: OE volailles"
       }
     ],
     "thirdPartyIds": [

@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VLZET",
-    "name": "Norfor: Zetmeel",
+    "name": "Norfor: Starch",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Norfor: Zetmeel"
+      },
+      {
+        "lang": "de",
+        "name": "Norfor: Stärke"
+      },
+      {
+        "lang": "fr",
+        "name": "Norfor: Amidon"
       }
     ],
     "thirdPartyIds": [

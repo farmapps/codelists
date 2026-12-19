@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860296",
-    "name": "Stuifbestrijding",
+    "name": "Wind erosion control",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stuifbestrijding"
+      },
+      {
+        "lang": "de",
+        "name": "Bekämpfung der Winderosion"
+      },
+      {
+        "lang": "fr",
+        "name": "Lutte contre l'érosion éolienne"
       }
     ],
     "thirdPartyIds": [

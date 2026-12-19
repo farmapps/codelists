@@ -2,7 +2,8 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "WG",
-    "name": "Wintergerst",
+    "name": "Winter barley",
+    "description": "Was a duplicate of WI",
     "added": "2024-01-31T00:00:00Z",
     "modified": "2025-03-12T00:00:00Z",
     "localized": [
@@ -10,6 +11,16 @@
         "lang": "nl",
         "name": "Wintergerst",
         "description": "was dubbel met WI"
+      },
+      {
+        "lang": "de",
+        "name": "Wintergerste",
+        "description": "War ein Duplikat von WI"
+      },
+      {
+        "lang": "fr",
+        "name": "Orge d'hiver",
+        "description": "Était un doublon de WI"
       }
     ],
     "thirdPartyIds": [

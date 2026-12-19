@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2725",
-    "name": "Knolselderij, productie",
+    "name": "Celeriac, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Knolselderij, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Knollensellerie, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Céleri-rave, production"
       }
     ],
     "thirdPartyIds": [

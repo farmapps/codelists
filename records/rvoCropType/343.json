@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "343",
-    "name": "Sloot",
+    "name": "Ditch",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Sloot"
+      },
+      {
+        "lang": "de",
+        "name": "Graben"
+      },
+      {
+        "lang": "fr",
+        "name": "Fossé"
       }
     ],
     "thirdPartyIds": [

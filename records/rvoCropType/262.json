@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "262",
-    "name": "Uien, zaai-",
+    "name": "Onions, from seed",
     "added": "2001-01-01T00:00:00Z",
     "deleted": "2022-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Uien, zaai-"
+      },
+      {
+        "lang": "de",
+        "name": "Zwiebeln, Sä-"
+      },
+      {
+        "lang": "fr",
+        "name": "Oignons de semis"
       }
     ],
     "thirdPartyIds": [

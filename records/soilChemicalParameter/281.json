@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "281",
-    "name": "Zink",
+    "name": "Zinc",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zink"
+      },
+      {
+        "lang": "de",
+        "name": "Zink"
+      },
+      {
+        "lang": "fr",
+        "name": "Zinc"
       }
     ],
     "thirdPartyIds": [

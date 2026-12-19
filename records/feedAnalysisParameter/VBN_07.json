@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBN_07",
-    "name": "NDFverteerbaarheid 07 uur",
+    "name": "NDF digestibility 7 hours",
     "added": "2021-08-02T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NDFverteerbaarheid 07 uur"
+      },
+      {
+        "lang": "de",
+        "name": "NDF-Verdaulichkeit 7 Stunden"
+      },
+      {
+        "lang": "fr",
+        "name": "Digestibilité NDF 7 heures"
       }
     ],
     "thirdPartyIds": [

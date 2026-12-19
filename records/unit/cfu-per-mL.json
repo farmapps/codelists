@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.unit",
   "listEntry": {
     "entryId": "cfu-per-mL",
-    "name": "KVE per millilitre",
+    "name": "CFU per millilitre",
     "added": "2022-02-25T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "kve per milliliter"
+      },
+      {
+        "lang": "de",
+        "name": "KBE pro Milliliter"
+      },
+      {
+        "lang": "fr",
+        "name": "UFC par millilitre"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilType",
   "listEntry": {
     "entryId": "RI",
-    "name": "Rivierklei",
+    "name": "River clay",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rivierklei"
+      },
+      {
+        "lang": "de",
+        "name": "Flussklei"
+      },
+      {
+        "lang": "fr",
+        "name": "Argile fluviale"
       }
     ],
     "thirdPartyIds": [

@@ -2,8 +2,9 @@
 
     python3 docs/proposals/croptype-lexicon/convert_cl263.py
 
-Run from the repository root. Converts CL263, CL260 and CL261 with tools/convert.py (list
-entries, botanical name) and adds what this proposal describes. Writes, all under
+Run from the repository root. Takes the crop types from records/cropType (maintained in the
+records), converts CL260 and CL261 with tools/convert.py, reads the groups from the CL263 sheet
+and adds what this proposal describes. Writes, all under
 docs/proposals/croptype-lexicon/records/:
 
 - cropType/<code>.json       every crop type, with its groups, provisional flag and GPC codes
@@ -121,8 +122,8 @@ def main():
         write(f'{out}/cropSubgroup/{rkey}.json', rec)
 
     # Crop types.
-    crops, rep = conv['CL263']
-    sheet = rep['sheet']
+    crops = C.load_records('cropType')  # the records are the source; the sheet only for the groups
+    sheet = conv['CL263'][1]['sheet']
     rows = collections.defaultdict(list)
     for r in sheet.rows[sheet.header_row + 1:]:
         c = C.normalise_code(sheet.value(r, 'Code gewassoort (CL263)'))

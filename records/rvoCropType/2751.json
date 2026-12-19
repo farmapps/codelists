@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2751",
-    "name": "Pronkbonen, productie",
+    "name": "Runner beans, production",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Pronkbonen, productie"
+      },
+      {
+        "lang": "de",
+        "name": "Feuerbohnen, Produktion"
+      },
+      {
+        "lang": "fr",
+        "name": "Haricots d'Espagne, production"
       }
     ],
     "thirdPartyIds": [

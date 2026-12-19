@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "GM",
-    "name": "Gele mosterd",
+    "name": "White mustard",
     "added": "2025-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Gele mosterd"
+      },
+      {
+        "lang": "de",
+        "name": "Gelbsenf"
+      },
+      {
+        "lang": "fr",
+        "name": "Moutarde blanche"
       }
     ],
     "thirdPartyIds": [

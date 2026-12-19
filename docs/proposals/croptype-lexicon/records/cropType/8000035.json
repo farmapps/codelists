@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "8000035",
     "name": "Orange",
+    "description": "Already exists as 4030114",
     "added": "2016-10-11T00:00:00Z",
     "modified": "2024-02-09T00:00:00Z",
     "deleted": "2019-03-14T00:00:00Z",
@@ -13,8 +14,14 @@
         "description": "bestaat al onder 4030114"
       },
       {
+        "lang": "de",
+        "name": "Orange",
+        "description": "Existiert bereits als 4030114"
+      },
+      {
         "lang": "fr",
-        "name": "Orange"
+        "name": "Orange",
+        "description": "Existe déjà sous 4030114"
       }
     ],
     "thirdPartyIds": [

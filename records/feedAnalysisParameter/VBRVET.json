@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBRVET",
-    "name": "Ruw vet (berekend)",
+    "name": "Crude fat (calculated)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruw vet (berekend)"
+      },
+      {
+        "lang": "de",
+        "name": "Rohfett (berechnet)"
+      },
+      {
+        "lang": "fr",
+        "name": "Matières grasses brutes (calculées)"
       }
     ],
     "thirdPartyIds": [

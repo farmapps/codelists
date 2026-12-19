@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBREIN",
-    "name": "Ruw eiwit totaal",
+    "name": "Crude protein total",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruw eiwit totaal"
+      },
+      {
+        "lang": "de",
+        "name": "Rohprotein gesamt"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines brutes totales"
       }
     ],
     "thirdPartyIds": [

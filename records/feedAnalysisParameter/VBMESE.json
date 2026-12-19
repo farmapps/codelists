@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMESE",
-    "name": "Zwe rund: Metaboliseerbare energie",
+    "name": "SE cattle: Metabolisable energy",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Zwe rund: Metaboliseerbare energie"
+      },
+      {
+        "lang": "de",
+        "name": "SE Rind: Umsetzbare Energie"
+      },
+      {
+        "lang": "fr",
+        "name": "SE bovins: Énergie métabolisable"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "397",
-    "name": "N-org oplosbaar",
+    "name": "N-org soluble",
     "added": "2020-10-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "N-org oplosbaar"
+      },
+      {
+        "lang": "de",
+        "name": "N-org löslich"
+      },
+      {
+        "lang": "fr",
+        "name": "N org soluble"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBBZ3G",
-    "name": "Bestendigheid zetmeel (g) 3 mnd",
+    "name": "Starch resistance (g) 3 months",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bestendigheid zetmeel (g) 3 mnd"
+      },
+      {
+        "lang": "de",
+        "name": "Stärkebeständigkeit (g) 3 Monate"
+      },
+      {
+        "lang": "fr",
+        "name": "Résistance de l'amidon (g) 3 mois"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "232",
-    "name": "Verharding zonder voegen (bijv. asfalt, beton)",
+    "name": "Paving without joints (e.g. asphalt, concrete)",
     "added": "2015-06-25T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Verharding zonder voegen (bijv. asfalt, beton)"
+      },
+      {
+        "lang": "de",
+        "name": "Fugenlose Befestigung (z. B. Asphalt, Beton)"
+      },
+      {
+        "lang": "fr",
+        "name": "Revêtement sans joints (p. ex. asphalte, béton)"
       }
     ],
     "thirdPartyIds": [

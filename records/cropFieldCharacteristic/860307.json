@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860307",
-    "name": "Code-stuifbestrijding",
+    "name": "Wind erosion control code",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Code-stuifbestrijding"
+      },
+      {
+        "lang": "de",
+        "name": "Code Winderosionsbekämpfung"
+      },
+      {
+        "lang": "fr",
+        "name": "Code de lutte contre l'érosion éolienne"
       }
     ],
     "thirdPartyIds": [

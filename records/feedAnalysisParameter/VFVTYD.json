@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VFVTYD",
-    "name": "Den rund: TygTidFE",
+    "name": "DK cattle: TygTidFE",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Den rund: TygTidFE"
+      },
+      {
+        "lang": "de",
+        "name": "DK Rind: TygTidFE"
+      },
+      {
+        "lang": "fr",
+        "name": "DK bovins: TygTidFE"
       }
     ],
     "thirdPartyIds": [

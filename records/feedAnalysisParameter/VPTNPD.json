@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPTNPD",
-    "name": "Hoeveelheid volgens opgave (ton)",
+    "name": "Quantity as stated (t)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Hoeveelheid volgens opgave (ton)"
+      },
+      {
+        "lang": "de",
+        "name": "Menge laut Angabe (t)"
+      },
+      {
+        "lang": "fr",
+        "name": "Quantité déclarée (t)"
       }
     ],
     "thirdPartyIds": [

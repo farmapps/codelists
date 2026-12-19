@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "117",
-    "name": "Faunarand",
+    "name": "Wildlife margin",
     "added": "2016-03-03T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Faunarand"
+      },
+      {
+        "lang": "de",
+        "name": "Faunarand (Blühstreifen)"
+      },
+      {
+        "lang": "fr",
+        "name": "Bande faunistique"
       }
     ],
     "thirdPartyIds": [

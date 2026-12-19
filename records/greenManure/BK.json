@@ -2,13 +2,24 @@
   "$type": "nl.agroconnect.codelist.greenManure",
   "listEntry": {
     "entryId": "BK",
-    "name": "Bladkool",
+    "name": "Fodder kale",
+    "description": "Was a duplicate of BL",
     "added": "2024-01-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bladkool",
         "description": "was dubbel met BL"
+      },
+      {
+        "lang": "de",
+        "name": "Futterkohl",
+        "description": "War ein Duplikat von BL"
+      },
+      {
+        "lang": "fr",
+        "name": "Chou fourrager",
+        "description": "Était un doublon de BL"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860591",
-    "name": "Interne naam geweide diergroep.",
+    "name": "Internal name of grazed animal group",
     "added": "2021-01-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Interne naam geweide diergroep."
+      },
+      {
+        "lang": "de",
+        "name": "Interner Name der beweideten Tiergruppe"
+      },
+      {
+        "lang": "fr",
+        "name": "Nom interne du groupe d'animaux pâturant"
       }
     ],
     "thirdPartyIds": [

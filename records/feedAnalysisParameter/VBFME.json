@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBFME",
-    "name": "FME Eng (MJ)",
+    "name": "FME UK (MJ)",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "FME Eng (MJ)"
+      },
+      {
+        "lang": "de",
+        "name": "FME UK (MJ)"
+      },
+      {
+        "lang": "fr",
+        "name": "FME UK (MJ)"
       }
     ],
     "thirdPartyIds": [

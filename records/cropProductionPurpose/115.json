@@ -2,11 +2,15 @@
   "$type": "nl.agroconnect.codelist.cropProductionPurpose",
   "listEntry": {
     "entryId": "115",
-    "name": "Energiemais",
+    "name": "Energy maize",
     "added": "2020-07-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
+        "name": "Energiemais"
+      },
+      {
+        "lang": "de",
         "name": "Energiemais"
       },
       {

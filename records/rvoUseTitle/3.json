@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoUseTitle",
   "listEntry": {
     "entryId": "3",
-    "name": "In gebruik van een terreinbeherende organisatie",
+    "name": "In use by a nature management organisation",
     "added": "2014-11-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "In gebruik van een terreinbeherende organisatie"
+      },
+      {
+        "lang": "de",
+        "name": "In Nutzung einer Naturschutzorganisation"
+      },
+      {
+        "lang": "fr",
+        "name": "Utilisé par un organisme de gestion des espaces naturels"
       }
     ],
     "thirdPartyIds": [

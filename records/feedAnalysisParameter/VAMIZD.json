@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAMIZD",
-    "name": "Mierenzuur NIRS ds",
+    "name": "Formic acid NIRS DM",
     "added": "2020-05-13T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Mierenzuur NIRS ds"
+      },
+      {
+        "lang": "de",
+        "name": "Ameisensäure NIRS TS"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide formique NIRS MS"
       }
     ],
     "thirdPartyIds": [

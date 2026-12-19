@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "470",
-    "name": "P-verzadigingsgraad",
+    "name": "P saturation degree",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "P-verzadigingsgraad"
+      },
+      {
+        "lang": "de",
+        "name": "P-Sättigungsgrad"
+      },
+      {
+        "lang": "fr",
+        "name": "Degré de saturation en P"
       }
     ],
     "thirdPartyIds": [

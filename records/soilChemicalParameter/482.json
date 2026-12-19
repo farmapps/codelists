@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "482",
-    "name": "Arbusculaire Mycorrhiza",
+    "name": "Arbuscular mycorrhiza",
     "added": "2026-05-18T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Arbusculaire Mycorrhiza"
+      },
+      {
+        "lang": "de",
+        "name": "Arbuskuläre Mykorrhiza"
+      },
+      {
+        "lang": "fr",
+        "name": "Mycorhizes arbusculaires"
       }
     ],
     "thirdPartyIds": [

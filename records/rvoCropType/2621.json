@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2621",
-    "name": "Houtwal en houtsingel",
+    "name": "Wooded bank and tree strip",
     "added": "2009-05-15T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Houtwal en houtsingel"
+      },
+      {
+        "lang": "de",
+        "name": "Wallhecke und Gehölzstreifen"
+      },
+      {
+        "lang": "fr",
+        "name": "Talus boisé et bande boisée"
       }
     ],
     "thirdPartyIds": [

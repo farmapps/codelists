@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860573",
-    "name": "Opmerking teelt",
+    "name": "Cultivation remark",
     "added": "2017-09-04T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Opmerking teelt"
+      },
+      {
+        "lang": "de",
+        "name": "Anmerkung Anbau"
+      },
+      {
+        "lang": "fr",
+        "name": "Remarque sur la culture"
       }
     ],
     "thirdPartyIds": [

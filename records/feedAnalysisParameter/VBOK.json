@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBOK",
-    "name": "Overige koolhydraten",
+    "name": "Other carbohydrates",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Overige koolhydraten"
+      },
+      {
+        "lang": "de",
+        "name": "Sonstige Kohlenhydrate"
+      },
+      {
+        "lang": "fr",
+        "name": "Autres glucides"
       }
     ],
     "thirdPartyIds": [

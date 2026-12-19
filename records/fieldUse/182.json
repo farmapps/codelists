@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.fieldUse",
   "listEntry": {
     "entryId": "182",
-    "name": "Met peul",
+    "name": "With pod",
     "added": "2015-01-22T00:00:00Z",
     "deleted": "2015-05-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Met peul"
+      },
+      {
+        "lang": "de",
+        "name": "Mit Hülse"
+      },
+      {
+        "lang": "fr",
+        "name": "Avec cosse"
       }
     ],
     "thirdPartyIds": [

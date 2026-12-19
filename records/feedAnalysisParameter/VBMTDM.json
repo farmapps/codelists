@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMTDM",
-    "name": "Monsanto: kg melk/ton ds",
+    "name": "Monsanto: kg milk/t DM",
     "added": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Monsanto: kg melk/ton ds"
+      },
+      {
+        "lang": "de",
+        "name": "Monsanto: kg Milch/t TS"
+      },
+      {
+        "lang": "fr",
+        "name": "Monsanto: kg de lait/t MS"
       }
     ],
     "thirdPartyIds": [

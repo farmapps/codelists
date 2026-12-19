@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBNFID",
-    "name": "NorFor: Volgnummer onderzoek in FAS",
+    "name": "NorFor: Analysis sequence number in FAS",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "NorFor: Volgnummer onderzoek in FAS"
+      },
+      {
+        "lang": "de",
+        "name": "NorFor: Laufende Untersuchungsnummer in FAS"
+      },
+      {
+        "lang": "fr",
+        "name": "NorFor: Numéro d'ordre de l'analyse dans FAS"
       }
     ],
     "thirdPartyIds": [

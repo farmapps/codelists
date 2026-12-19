@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "272",
-    "name": "N-leverend vermogen",
+    "name": "N-supplying capacity",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "N-leverend vermogen"
+      },
+      {
+        "lang": "de",
+        "name": "N-Nachlieferungsvermögen"
+      },
+      {
+        "lang": "fr",
+        "name": "Capacité de fourniture en N"
       }
     ],
     "thirdPartyIds": [

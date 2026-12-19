@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VB_D_O",
-    "name": "BLGG %DOS (meting)",
+    "name": "BLGG %DOS (measurement)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "BLGG %DOS (meting)"
+      },
+      {
+        "lang": "de",
+        "name": "BLGG %DOS (Messung)"
+      },
+      {
+        "lang": "fr",
+        "name": "BLGG %DOS (mesure)"
       }
     ],
     "thirdPartyIds": [

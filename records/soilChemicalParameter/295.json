@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "295",
-    "name": "Stikstof (NH4-N)",
+    "name": "Nitrogen (NH4-N)",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stikstof (NH4-N)"
+      },
+      {
+        "lang": "de",
+        "name": "Stickstoff (NH4-N)"
+      },
+      {
+        "lang": "fr",
+        "name": "Azote (NH4-N)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6756",
-    "name": "Klaver, Alexandrijnse, groenbemesting, vanggewas",
+    "name": "Clover, Egyptian, green manure, catch crop",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Klaver, Alexandrijnse, groenbemesting, vanggewas"
+      },
+      {
+        "lang": "de",
+        "name": "Klee, Alexandriner, Gründüngung, Zwischenfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle d'Alexandrie, engrais vert, culture intermédiaire"
       }
     ],
     "thirdPartyIds": [

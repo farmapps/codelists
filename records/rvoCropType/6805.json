@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6805",
-    "name": "Sneeuwklokje, overige bloemkwekerijgewassen",
+    "name": "Snowdrop, other floriculture crops",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Sneeuwklokje, overige bloemkwekerijgewassen"
+      },
+      {
+        "lang": "de",
+        "name": "Schneeglöckchen, sonstige Blumenkulturen"
+      },
+      {
+        "lang": "fr",
+        "name": "Perce-neige, autres cultures florales"
       }
     ],
     "thirdPartyIds": [

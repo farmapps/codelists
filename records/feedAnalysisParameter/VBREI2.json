@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBREI2",
-    "name": "Ruw eiwit + NH3-N uit Lds",
+    "name": "Crude protein + NH3-N from air-dry matter",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ruw eiwit + NH3-N uit Lds"
+      },
+      {
+        "lang": "de",
+        "name": "Rohprotein + NH3-N aus Lufttrockensubstanz"
+      },
+      {
+        "lang": "fr",
+        "name": "Protéines brutes + NH3-N de la MS à l'air"
       }
     ],
     "thirdPartyIds": [

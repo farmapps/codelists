@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBVNXP",
-    "name": "Dld rund: VerbNXP (in ontwikkeling)",
+    "name": "DE cattle: VerbNXP (in development)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld rund: VerbNXP (in ontwikkeling)"
+      },
+      {
+        "lang": "de",
+        "name": "DE Rind: VerbNXP (in Entwicklung)"
+      },
+      {
+        "lang": "fr",
+        "name": "DE bovins: VerbNXP (en développement)"
       }
     ],
     "thirdPartyIds": [

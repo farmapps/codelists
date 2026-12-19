@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6787",
-    "name": "Timothee, groenbemesting, vanggewas",
+    "name": "Timothy, green manure, catch crop",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Timothee, groenbemesting, vanggewas"
+      },
+      {
+        "lang": "de",
+        "name": "Wiesenlieschgras, Gründüngung, Zwischenfrucht"
+      },
+      {
+        "lang": "fr",
+        "name": "Fléole des prés, engrais vert, culture intermédiaire"
       }
     ],
     "thirdPartyIds": [

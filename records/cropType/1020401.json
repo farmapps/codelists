@@ -3,6 +3,7 @@
   "listEntry": {
     "entryId": "1020401",
     "name": "Corn",
+    "description": "Discussion 19-11-15",
     "added": "2013-10-02T00:00:00Z",
     "modified": "2024-02-09T00:00:00Z",
     "localized": [
@@ -12,8 +13,14 @@
         "description": "discussie 19-11-15"
       },
       {
+        "lang": "de",
+        "name": "Mais",
+        "description": "Diskussion 19.11.15"
+      },
+      {
         "lang": "fr",
-        "name": "Maïs"
+        "name": "Maïs",
+        "description": "Discussion du 19-11-15"
       }
     ],
     "thirdPartyIds": [

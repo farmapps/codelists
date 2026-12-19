@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6763",
-    "name": "Klaver, rode, klaverzaad",
+    "name": "Clover, red, clover seed",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Klaver, rode, klaverzaad"
+      },
+      {
+        "lang": "de",
+        "name": "Klee, Rot-, Kleesamen"
+      },
+      {
+        "lang": "fr",
+        "name": "Trèfle violet, semences de trèfle"
       }
     ],
     "thirdPartyIds": [

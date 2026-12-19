@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860401",
-    "name": "Aantasting vergelingsziekte",
+    "name": "Beet yellows infestation",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Aantasting vergelingsziekte"
+      },
+      {
+        "lang": "de",
+        "name": "Befall Vergilbungskrankheit"
+      },
+      {
+        "lang": "fr",
+        "name": "Attaque de jaunisse"
       }
     ],
     "thirdPartyIds": [

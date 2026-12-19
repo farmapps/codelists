@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "500073",
-    "name": "Water: verbruik regenwater",
+    "name": "Water: rainwater consumption",
     "added": "2020-02-28T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Water: verbruik regenwater"
+      },
+      {
+        "lang": "de",
+        "name": "Wasser: Verbrauch Regenwasser"
+      },
+      {
+        "lang": "fr",
+        "name": "Eau : consommation d'eau de pluie"
       }
     ],
     "thirdPartyIds": [

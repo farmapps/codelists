@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "250",
-    "name": "Borium",
+    "name": "Boron",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Borium"
+      },
+      {
+        "lang": "de",
+        "name": "Bor"
+      },
+      {
+        "lang": "fr",
+        "name": "Bore"
       }
     ],
     "thirdPartyIds": [

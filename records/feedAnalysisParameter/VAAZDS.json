@@ -2,13 +2,24 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VAAZDS",
-    "name": "Azijnzuur ds",
+    "name": "Acetic acid DM",
+    "description": "For feed code 178: use VBAZDS",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Azijnzuur ds",
         "description": "For feed code 178: use VBAZDS"
+      },
+      {
+        "lang": "de",
+        "name": "Essigsäure TS",
+        "description": "Für Futtercode 178: VBAZDS verwenden"
+      },
+      {
+        "lang": "fr",
+        "name": "Acide acétique MS",
+        "description": "Pour le code d'aliment 178 : utiliser VBAZDS"
       }
     ],
     "thirdPartyIds": [

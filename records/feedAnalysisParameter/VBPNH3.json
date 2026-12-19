@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBPNH3",
-    "name": "Ammoniakfractie als % DS",
+    "name": "Ammonia fraction as % of DM",
     "added": "2016-03-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Ammoniakfractie als % DS"
+      },
+      {
+        "lang": "de",
+        "name": "Ammoniakfraktion in % der TS"
+      },
+      {
+        "lang": "fr",
+        "name": "Fraction ammoniacale en % de la MS"
       }
     ],
     "thirdPartyIds": [

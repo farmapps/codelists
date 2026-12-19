@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "1031",
-    "name": "Wilde marjolein (Oregano), zaden en opkweekmateriaal",
+    "name": "Oregano, seeds and propagation material",
     "added": "2016-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Wilde marjolein (Oregano), zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Oregano, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Origan, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

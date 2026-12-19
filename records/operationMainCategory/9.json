@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.operationMainCategory",
   "listEntry": {
     "entryId": "9",
-    "name": "Irrigeren, beregenen",
+    "name": "Irrigation, sprinkling",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Irrigeren, beregenen"
+      },
+      {
+        "lang": "de",
+        "name": "Bewässern, Beregnen"
+      },
+      {
+        "lang": "fr",
+        "name": "Irrigation, aspersion"
       }
     ],
     "thirdPartyIds": [

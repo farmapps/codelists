@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "276",
-    "name": "S-aanvoer",
+    "name": "S supply",
     "added": "2026-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "S-aanvoer"
+      },
+      {
+        "lang": "de",
+        "name": "S-Zufuhr"
+      },
+      {
+        "lang": "fr",
+        "name": "Apport en S"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860586",
-    "name": "Mutatiedatum van de registratie",
+    "name": "Registration change date",
     "added": "2020-12-23T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Mutatiedatum van de registratie"
+      },
+      {
+        "lang": "de",
+        "name": "Änderungsdatum der Registrierung"
+      },
+      {
+        "lang": "fr",
+        "name": "Date de modification de l'enregistrement"
       }
     ],
     "thirdPartyIds": [

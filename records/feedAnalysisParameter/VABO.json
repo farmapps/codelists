@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VABO",
-    "name": "Borium",
+    "name": "Boron",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Borium"
+      },
+      {
+        "lang": "de",
+        "name": "Bor"
+      },
+      {
+        "lang": "fr",
+        "name": "Bore"
       }
     ],
     "thirdPartyIds": [

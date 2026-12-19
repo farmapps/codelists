@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VA_W_O",
-    "name": "BLGG %WOS (meting)",
+    "name": "BLGG %WOS (measurement)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "BLGG %WOS (meting)"
+      },
+      {
+        "lang": "de",
+        "name": "BLGG %WOS (Messung)"
+      },
+      {
+        "lang": "fr",
+        "name": "BLGG %WOS (mesure)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.nutrient",
   "listEntry": {
     "entryId": "Co-chelated",
-    "name": "Co-totaal gecheleerd",
+    "name": "Co-total chelated",
     "added": "2015-08-31T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Co-totaal gecheleerd"
+      },
+      {
+        "lang": "de",
+        "name": "Co-gesamt chelatiert"
+      },
+      {
+        "lang": "fr",
+        "name": "Co total chélaté"
       }
     ],
     "thirdPartyIds": [

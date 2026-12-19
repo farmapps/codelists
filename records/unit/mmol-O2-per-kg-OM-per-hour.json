@@ -8,6 +8,14 @@
       {
         "lang": "nl",
         "name": "mmol O2/kg org.stof/uur"
+      },
+      {
+        "lang": "de",
+        "name": "mmol O2 pro kg organische Substanz pro Stunde"
+      },
+      {
+        "lang": "fr",
+        "name": "mmol O2 par kg de matière organique par heure"
       }
     ],
     "thirdPartyIds": [

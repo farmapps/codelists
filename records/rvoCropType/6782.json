@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "6782",
-    "name": "Rietzwenkgras, graszaad",
+    "name": "Tall fescue, grass seed",
     "added": "2023-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Rietzwenkgras, graszaad"
+      },
+      {
+        "lang": "de",
+        "name": "Rohrschwingel, Grassamen"
+      },
+      {
+        "lang": "fr",
+        "name": "Fétuque élevée, semences de graminées"
       }
     ],
     "thirdPartyIds": [

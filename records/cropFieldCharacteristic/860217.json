@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860217",
-    "name": "Droging pootgoed",
+    "name": "Seed potato drying",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Droging pootgoed"
+      },
+      {
+        "lang": "de",
+        "name": "Trocknung Pflanzgut"
+      },
+      {
+        "lang": "fr",
+        "name": "Séchage des plants"
       }
     ],
     "thirdPartyIds": [

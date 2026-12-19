@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "7124",
-    "name": "Raapzaad, winter",
+    "name": "Turnip rape, winter",
     "added": "2024-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Raapzaad, winter"
+      },
+      {
+        "lang": "de",
+        "name": "Rübsen, Winter-"
+      },
+      {
+        "lang": "fr",
+        "name": "Navette d'hiver"
       }
     ],
     "thirdPartyIds": [

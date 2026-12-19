@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.cropFieldCharacteristic",
   "listEntry": {
     "entryId": "860311",
-    "name": "Knolziekte pootgoed",
+    "name": "Seed potato tuber disease",
     "added": "2013-04-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Knolziekte pootgoed"
+      },
+      {
+        "lang": "de",
+        "name": "Knollenkrankheit Pflanzgut"
+      },
+      {
+        "lang": "fr",
+        "name": "Maladie des tubercules de plants"
       }
     ],
     "thirdPartyIds": [

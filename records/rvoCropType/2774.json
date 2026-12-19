@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2774",
-    "name": "Spinazie, zaden en opkweekmateriaal",
+    "name": "Spinach, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Spinazie, zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Spinat, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Épinard, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

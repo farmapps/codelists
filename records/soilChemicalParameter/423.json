@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.soilChemicalParameter",
   "listEntry": {
     "entryId": "423",
-    "name": "Mo-plantbeschikbaar",
+    "name": "Mo-plant-available",
     "added": "2020-10-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Mo-plantbeschikbaar"
+      },
+      {
+        "lang": "de",
+        "name": "Mo-pflanzenverfügbar"
+      },
+      {
+        "lang": "fr",
+        "name": "Mo assimilable"
       }
     ],
     "thirdPartyIds": [

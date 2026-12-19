@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "7137",
-    "name": "Bonen, overig",
+    "name": "Beans, other",
     "added": "2025-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Bonen, overig"
+      },
+      {
+        "lang": "de",
+        "name": "Bohnen, sonstige"
+      },
+      {
+        "lang": "fr",
+        "name": "Haricots, autres"
       }
     ],
     "thirdPartyIds": [

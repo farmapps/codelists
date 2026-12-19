@@ -2,13 +2,21 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VLLDS",
-    "name": "Norfor: Torstof (lds)",
+    "name": "Norfor: Dry matter (air-dry)",
     "added": "2015-12-05T00:00:00Z",
     "modified": "2017-08-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Norfor: Torstof (lds)"
+      },
+      {
+        "lang": "de",
+        "name": "Norfor: Trockensubstanz (lufttrocken)"
+      },
+      {
+        "lang": "fr",
+        "name": "Norfor: Matière sèche (à l'air)"
       }
     ],
     "thirdPartyIds": [

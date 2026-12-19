@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPK",
-    "name": "Kali (kg)",
+    "name": "Potash (kg)",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kali (kg)"
+      },
+      {
+        "lang": "de",
+        "name": "Kali (kg)"
+      },
+      {
+        "lang": "fr",
+        "name": "Potasse (kg)"
       }
     ],
     "thirdPartyIds": [

@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBMEG3",
-    "name": "Dld rund: ME GfE 2023",
+    "name": "DE cattle: ME GfE 2023",
     "added": "2025-12-22T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Dld rund: ME GfE 2023"
+      },
+      {
+        "lang": "de",
+        "name": "DE Rind: ME GfE 2023"
+      },
+      {
+        "lang": "fr",
+        "name": "DE bovins: ME GfE 2023"
       }
     ],
     "thirdPartyIds": [

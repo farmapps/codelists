@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.rvoCropType",
   "listEntry": {
     "entryId": "2780",
-    "name": "Stamsperziebonen (=stamslabonen), zaden en opkweekmateriaal",
+    "name": "Dwarf French beans, seeds and propagation material",
     "added": "2015-01-01T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stamsperziebonen (=stamslabonen), zaden en opkweekmateriaal"
+      },
+      {
+        "lang": "de",
+        "name": "Buschbohnen, Saatgut und Anzuchtmaterial"
+      },
+      {
+        "lang": "fr",
+        "name": "Haricots nains, semences et matériel de multiplication"
       }
     ],
     "thirdPartyIds": [

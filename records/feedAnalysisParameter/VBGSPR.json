@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VBGSPR",
-    "name": "Weisbach: BiogasopbrLiter/kg pr",
+    "name": "Weisbach: Biogas yield litre/kg product",
     "added": "2018-09-10T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Weisbach: BiogasopbrLiter/kg pr"
+      },
+      {
+        "lang": "de",
+        "name": "Weisbach: Biogasertrag Liter/kg Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Weisbach: Rendement en biogaz litre/kg produit"
       }
     ],
     "thirdPartyIds": [

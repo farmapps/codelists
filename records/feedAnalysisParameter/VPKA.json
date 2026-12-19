@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPKA",
-    "name": "Kalium product",
+    "name": "Potassium product",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Kalium product"
+      },
+      {
+        "lang": "de",
+        "name": "Kalium Produkt"
+      },
+      {
+        "lang": "fr",
+        "name": "Potassium produit"
       }
     ],
     "thirdPartyIds": [

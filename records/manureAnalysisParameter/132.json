@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.manureAnalysisParameter",
   "listEntry": {
     "entryId": "132",
-    "name": "Molybdeen (Mo)",
+    "name": "Molybdenum (Mo)",
     "added": "2021-02-14T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Molybdeen (Mo)"
+      },
+      {
+        "lang": "de",
+        "name": "Molybdän (Mo)"
+      },
+      {
+        "lang": "fr",
+        "name": "Molybdène (Mo)"
       }
     ],
     "thirdPartyIds": [

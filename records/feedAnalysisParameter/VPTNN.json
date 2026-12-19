@@ -2,12 +2,20 @@
   "$type": "nl.agroconnect.codelist.feedAnalysisParameter",
   "listEntry": {
     "entryId": "VPTNN",
-    "name": "Stikstof per ton",
+    "name": "Nitrogen per tonne",
     "added": "2015-12-05T00:00:00Z",
     "localized": [
       {
         "lang": "nl",
         "name": "Stikstof per ton"
+      },
+      {
+        "lang": "de",
+        "name": "Stickstoff pro Tonne"
+      },
+      {
+        "lang": "fr",
+        "name": "Azote par tonne"
       }
     ],
     "thirdPartyIds": [
